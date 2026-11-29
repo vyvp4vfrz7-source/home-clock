@@ -1,63 +1,65 @@
 {
- "date": "2026-11-28",
- "updated": "2026-11-28T05:09:48+00:00",
- "id": "traitors-nest-frances-hardinge",
- "t": "Traitors' Nest",
- "tz": "叛徒之巢",
+ "date": "2026-11-29",
+ "updated": "2026-11-29T05:09:36+00:00",
+ "id": "age-of-alchemy-kit-chapman",
+ "t": "The Age of Alchemy: How Early Innovators Shaped Modern Chemistry",
+ "tz": "煉金術時代",
  "tz_note": "暫譯",
- "a": "Frances Hardinge",
- "published": "27 Aug 2026",
- "publisher": "First Ink / Pan Macmillan (UK); Amulet Books / Abrams (US)",
- "pages": 416,
- "age": "12+",
+ "a": "Kit Chapman",
+ "published": "30 Apr 2026",
+ "publisher": "Profile Books",
+ "pages": 320,
  "isbn": [
-  "9781529090659",
-  "9781419794148"
+  "9781805221159"
  ],
- "cover_url": "https://ik.imagekit.io/panmac/tr:f-jpg,di-placeholder_portrait_aMjPtD9YZ.jpg,w-350/edition/9781529090666.jpg",
- "tag": "小說",
- "en": "In the Kingdom of Thaletal, powerful Players fight a Great Game by moving whole castles across the land like chess pieces. Fifteen-year-old Burr's quiet village is thrown into chaos when a new castle lands on its doorstep, and then the castle itself is carried off to a far corner of the kingdom, where the Magpie Maiden's birds come to collect debts. Haunted by his father's execution after a failed rebellion, Burr teams up with his sisters, his friends and a sharp-witted heiress to survive. A twisty, inventive fantasy about power, loyalty and who really pays for war, for teens and adult fantasy fans alike.",
- "zh": "喺Thaletal王國，有權有勢嘅「棋手」玩一場「大博弈」，竟然將成座城堡當棋子咁喺地圖上搬嚟搬去。十五歲嘅Burr住喺一條平靜小村，點知一座新城堡突然落喺村口，打亂晒所有人嘅生活；之後城堡仲被搬去王國嘅偏遠角落，嗰度有「喜鵲少女」嘅喜鵲上門追債。佢爸爸喺一場失敗嘅叛亂之後被處決，Burr同兩個家姐、朋友，仲有一位精明嘅女繼承人聯手求存。故事充滿轉折，講權力、忠誠同戰爭代價，少年同成年奇幻迷都啱睇。",
+ "cover_url": "https://royalsociety.org/-/media/science-book-prize/2026/age-of-alchemy.jpg",
+ "tag": "歷史",
+ "en": "Science journalist Kit Chapman goes looking for the first chemists and finds them far earlier and further afield than the usual story of Newton and the lab coat. He travels from Sri Lankan forgers who made steel thousands of years ago to Tapputi, a perfumer on the Tigris, alchemists in Roman Egypt such as Mary the Jewess, Tang Dynasty herbalists, Mayan stoneworkers and medieval thinkers like Jabir and Ibn Sina. Along the way he explains distillation, smelting, pigments, elixirs of immortality and how modern physics finally turned one element into another. Winner of the 2026 Royal Society Trivedi Science Book Prize, it suits curious teens and anyone who found school chemistry dry.",
+ "zh": "科學記者 Kit Chapman 想搵出世上第一批化學家，結果發現佢哋比牛頓同實驗室早得多，亦遠遠唔止喺歐洲。佢由幾千年前斯里蘭卡打出鋼鐵嘅工匠講起，再到底格里斯河畔嘅調香師 Tapputi、羅馬時代埃及嘅煉金術士「猶太女人瑪利亞」、唐朝草藥師、瑪雅石匠，以至 Jabir 同伊本・西那。書中順便講清楚蒸餾、冶煉、顏料、長生不老藥點樣演變，同埋現代物理點樣真係將一種元素變成另一種。呢本書攞咗 2026 年英國皇家學會科學書獎，好啱覺得化學堂悶嘅年輕人。",
  "reviews": [
   {
-   "src": "Kirkus (starred)",
-   "d": "Layered and lush; an expertly woven tapestry of a fantasy, recommended for 13 to adult.",
-   "dz": "層次豐富、文筆華麗，編織得好精巧，十三歲到成人都啱。",
-   "url": "https://www.kirkusreviews.com/book-reviews/frances-hardinge/traitors-nest/"
+   "src": "Royal Society prize judges",
+   "d": "The panel called it dazzling and accessible; chair Mike Benton said it could change how chemistry is taught in schools.",
+   "dz": "評審話佢精彩易讀，主席話可能改變學校教化學嘅方法。",
+   "url": "https://www.royalsociety.org/news/2026/09/science-book-prize-winner-2026/"
   },
   {
-   "src": "School Reading List (UK)",
-   "d": "An incredible fantasy: beautifully written with a compelling pace; recommended for readers aged 12 and up.",
-   "dz": "出色奇幻小說，文筆優美、節奏吸引，建議十二歲以上。",
-   "url": "https://schoolreadinglist.co.uk/childrens-book-reviews/traitors-nest/"
+   "src": "BBC History Magazine",
+   "d": "Hugely entertaining: a globe-trotting, time-travelling tour of where chemistry really began.",
+   "dz": "非常好睇，周遊列國、穿越時空咁追溯化學嘅源頭。",
+   "url": "https://profilebooks.com/work/the-age-of-alchemy/"
   },
   {
-   "src": "Shelf Awareness (starred)",
-   "d": "Calls it an outstandingly creative and unusual fantasy novel.",
-   "dz": "評為極有創意、與眾不同嘅奇幻小說。",
-   "url": "https://www.shelf-awareness.com/theshelf/2026-07-22/starred_children_s_review:_traitors_nest.html"
+   "src": "Kirkus Reviews",
+   "d": "Delightful, rigorous and compelling, and a fresh model for how the history of science can be written.",
+   "dz": "有趣又嚴謹，為科學史寫作開咗新路。",
+   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/27133"
   },
   {
-   "src": "Common Sense Media",
-   "d": "Stellar writing and characters; some violence (an execution), very little romance or swearing; fine for 12+.",
-   "dz": "文筆同角色一流；有少量暴力（處決），幾乎冇情愛粗口，十二歲以上合適。",
-   "url": "https://www.commonsensemedia.org/book-reviews/traitors-nest"
+   "src": "Publishers Weekly",
+   "d": "A starred review praising an awe-inspiring history of a vital scientific field.",
+   "dz": "星級書評，讚佢係一部令人驚嘆嘅重要科學史。",
+   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/27133"
   }
  ],
- "ken": "Castles moving like chess pieces, debt-collecting magpies and a hero who outwits the powerful: pure imagination.",
- "kzh": "城堡好似棋子咁郁、喜鵲上門追債，主角以智鬥強權，想像力爆燈！",
+ "ken": "It turns chemistry into a world-spanning adventure of forgers, perfumers and would-be immortals.",
+ "kzh": "將化學變成一場環遊世界嘅冒險，有鐵匠、調香師同想長生不老嘅人。",
  "sources": [
   {
-   "title": "Pan Macmillan: Traitors' Nest",
-   "url": "https://www.panmacmillan.com/authors/frances-hardinge/traitors-nest/9781529090666"
+   "title": "Royal Society: Age of Alchemy wins 2026 Trivedi Science Book Prize",
+   "url": "https://www.royalsociety.org/news/2026/09/science-book-prize-winner-2026/"
   },
   {
-   "title": "Abrams: Traitors' Nest",
-   "url": "https://www.abramsbooks.com/product/traitors-nest_9798896844969/"
+   "title": "Royal Society book page",
+   "url": "https://www.royalsociety.org/medals-and-prizes/science-book-prize/books/2026/age-of-alchemy/"
   },
   {
-   "title": "Kirkus: 30 most anticipated YA books fall 2026",
-   "url": "https://www.kirkusreviews.com/book-lists/30-most-anticipated-young-adult-books-fall-2026/"
+   "title": "Profile Books: The Age of Alchemy",
+   "url": "https://profilebooks.com/work/the-age-of-alchemy/"
+  },
+  {
+   "title": "BookBrowse: The Age of Alchemy",
+   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/27133"
   }
  ]
 }
