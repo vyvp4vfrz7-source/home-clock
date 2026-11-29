@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-29T05:45+00:00",
+ "updated": "2026-11-29T17:50+00:00",
  "en": {
-  "greeting": "Good morning — Sunday 29 November",
+  "greeting": "Good evening — Sunday 29 November",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Spain votes today in a decisive general election",
-      "d": "Spaniards go to the polls on Sunday in an election that could bring a new government or keep Pedro Sánchez in power after a bruising campaign.",
-      "u": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent"
+      "t": "Spain votes in snap election with record turnout",
+      "d": "Turnout hit about 68% by 6pm, roughly 15 points above 2023. Results come tonight; the far-right Vox could become kingmaker between Sánchez's Socialists and Feijóo's People's Party.",
+      "u": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
      },
      {
-      "t": "Netanyahu and Eisenkot to meet on unity government",
-      "d": "Netanyahu is reportedly willing to let Gadi Eisenkot serve first as prime minister in a power-sharing deal, as Israel struggles to form a government after October's inconclusive election.",
-      "u": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+      "t": "OPEC+ holds oil output steady but splits over 2027",
+      "d": "The group kept first-quarter 2027 targets unchanged but failed to agree new 2027 quotas amid capacity disputes, with Brent near $95 as the Iran war squeezes supply.",
+      "u": "https://theprint.in/world/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge/3112613/"
      },
      {
-      "t": "US fires on ship breaking blockade of Iranian ports",
-      "d": "The US military fired on a vessel that violated its blockade of Iranian ports, a sign the standoff with Tehran remains tense and risky for shipping.",
-      "u": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+      "t": "Gulf war widens as US blockade of Iran tightens",
+      "d": "US forces say six ships have been disabled and 158 turned back. Saudi-Houthi strikes continue, Pakistan pledged troops to Saudi Arabia and Hormuz traffic has fallen by a third.",
+      "u": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
      }
     ]
    },
@@ -27,23 +27,18 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Ukraine reports first laser shoot-down of a jet drone",
-      "d": "Russia says it downed hundreds of drones overnight, while Ukraine says it used a laser weapon to intercept a jet-powered drone for the first time.",
-      "u": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+      "t": "Russian strikes kill three in Ukraine overnight",
+      "d": "Deaths were reported in Odesa, Zaporizhzhia and Kremenchuk. Moscow claimed to have taken a village in Dnipropetrovsk region and said it downed over 1,000 Ukrainian drones.",
+      "u": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
      },
      {
-      "t": "Taiwan holds local elections under Beijing's gaze",
-      "d": "Voters in 22 cities and counties chose local leaders, amid Taiwanese accusations of Chinese interference, which Beijing denies. Results are seen as a test before national polls.",
-      "u": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
+      "t": "Netanyahu and Eisenkot discuss unity government",
+      "d": "Netanyahu has reportedly offered to let rival Gadi Eisenkot serve first as prime minister in a rotation deal, which could reshape Israel's coalition politics.",
+      "u": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
      },
      {
-      "t": "Canada's top court largely upholds Quebec secularism law",
-      "d": "The Supreme Court backed most of Bill 21, which bars some public servants from wearing religious symbols. Critics say the ruling weakens rights protections.",
-      "u": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571"
-     },
-     {
-      "t": "EU budget in doubt after chaotic Brussels summit",
-      "d": "Leaders ended an inconclusive summit without a deal, raising doubts that the EU's long-term budget can be agreed by year-end.",
+      "t": "EU budget in doubt after chaotic summit",
+      "d": "Leaders left Brussels without a deal on the bloc's next long-term budget, leaving key spending plans for defence, farming and Ukraine unresolved.",
       "u": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
      }
     ]
@@ -52,24 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Norse Atlantic airline files for bankruptcy",
-      "d": "The Norwegian low-cost transatlantic carrier collapsed after jet fuel prices spiked due to the Iran war, a warning for other thin-margin airlines.",
-      "u": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+      "t": "US Black Friday online sales hit record $13.1bn",
+      "d": "Adobe data show online spending up about 11% on last year, while footfall in physical stores fell. AI-assistant referrals to retail sites jumped sharply.",
+      "u": "https://www.indexbox.io/blog/black-friday-online-sales-hit-record-131-billion-as-store-traffic-declines/"
      },
      {
       "t": "S&P cuts France's credit outlook to negative",
-      "d": "S&P kept France at A+ but switched the outlook to negative over its debt and politics; the economy minister called it a warning.",
+      "d": "The agency warned over France's high deficit and political gridlock; the economy minister called it a warning that public finances must be fixed.",
       "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
      },
      {
-      "t": "Analysis says many Amazon Black Friday deals aren't new",
-      "d": "A Groundwork Collaborative study found two-thirds of deals were priced the same or lower earlier in the year; Amazon disputes it. Workers in about 20 countries also staged strikes.",
-      "u": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
-     },
-     {
-      "t": "Retailers block AI shopping agents",
-      "d": "Amazon and other retailers are blocking AI agents from OpenAI, Google and others that try to shop on users' behalf, a fight over who controls online buying.",
-      "u": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+      "t": "Norse Atlantic Airways files for bankruptcy",
+      "d": "The low-cost transatlantic carrier said soaring jet fuel prices made its business unviable, stranding bookings on routes including London.",
+      "u": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
      }
     ]
    },
@@ -78,33 +68,33 @@
     "items": [
      {
       "t": "OpenAI countersues Apple over trade secrets",
-      "d": "OpenAI accuses Apple of taking hardware secrets via a former employee and pressuring shared suppliers to shun its devices, escalating a fight that began with Apple's July lawsuit.",
+      "d": "OpenAI accuses Apple of unlawfully pressuring suppliers in a widening legal fight between the two firms; a trade-secrets trial is set for July 2027.",
       "u": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
      },
      {
-      "t": "Banned Nvidia Blackwell racks found in Chinese data centre",
-      "d": "Export-controlled Blackwell AI servers were traced to a Chinese data centre linked to a $14m loan and an alleged spy, exposing gaps in US chip controls.",
+      "t": "Uber and Nuro test driverless robotaxis in San Francisco",
+      "d": "A few dozen driverless Lucid Gravity cars are now on public roads, challenging Waymo, with a paid service planned for 2027.",
+      "u": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+     },
+     {
+      "t": "Musk says Google wants more SpaceX AI compute",
+      "d": "Google is reportedly renting about 110,000 Nvidia GPUs from SpaceX for around $920m a month, a sign of how scarce AI computing power has become.",
+      "u": "https://www.zaobao.com/news/world/story20261128-10072622"
+     },
+     {
+      "t": "Banned Nvidia Blackwell racks found in China",
+      "d": "Export-restricted AI servers turned up in a Chinese data centre linked to a $14m loan, raising questions about how US chip controls are enforced.",
       "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
      },
      {
-      "t": "SAP confirms hack of its code repositories",
-      "d": "Attackers used stolen staff tokens to get into SAP's GitHub repositories. SAP says there's no sign customer data was touched, but it has replaced signing keys.",
+      "t": "SAP confirms cyberattack on its code repositories",
+      "d": "The German software giant says attackers reached some GitHub repositories; reports suggest source code was exposed, worrying its many corporate customers.",
       "u": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised"
      },
      {
-      "t": "US Air Force cloud platform reportedly breached",
-      "d": "Reuters reported hackers got into an Air Force cloud system, possibly exposing personnel data; the military later said its Cloud One platform was secure.",
-      "u": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported"
-     },
-     {
-      "t": "DeepSeek tests whether its AI could escape control",
-      "d": "DeepSeek commissioned an outside evaluation of whether its V4 Pro model could slip human control, the latest Chinese AI lab to voice safety worries.",
-      "u": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
-     },
-     {
-      "t": "Google Play to show developers' addresses publicly",
-      "d": "From March 2027, trader-registered app developers under EU and UK rules will have business addresses and phone numbers shown worldwide, worrying home-based indie developers.",
-      "u": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
+      "t": "Ant Group releases open medical AI model",
+      "d": "LingSante-3.1-flash, a 560-billion-parameter open-weight model aimed at healthcare, is the latest Chinese push into openly shared AI.",
+      "u": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai"
      }
     ]
    },
@@ -112,13 +102,18 @@
     "h": "Science & health",
     "items": [
      {
+      "t": "Cygnus XL cargo ship launches to the space station",
+      "d": "A Falcon 9 lifted off from Florida carrying about five tonnes of supplies and experiments; the craft should reach the ISS on Tuesday.",
+      "u": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+     },
+     {
       "t": "Uganda starts Africa's first mRNA Ebola vaccine trial",
-      "d": "The trial tests whether fast-to-make mRNA technology can protect against Ebola, which could speed responses to future outbreaks.",
+      "d": "The trial tests whether mRNA technology, used for Covid vaccines, can give fast protection against Ebola outbreaks.",
       "u": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
      },
      {
       "t": "Sewage testing could spot the next pandemic early",
-      "d": "Scientists are expanding wastewater surveillance, which can detect viruses spreading in a community days before people show up at hospitals.",
+      "d": "Scientists say monitoring wastewater can flag new viruses days or weeks before cases show up in hospitals.",
       "u": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic"
      }
     ]
@@ -127,18 +122,18 @@
     "h": "UK",
     "items": [
      {
+      "t": "Labour MPs press Burnham to reject Rosebank oil field",
+      "d": "Nearly 100 Labour MPs urged the prime minister to block the North Sea project; Greenpeace greeted him with billboards at today's Merseyside derby.",
+      "u": "https://www.itv.com/news/2026-11-26/labour-mps-warn-burnham-not-to-approve-rosebank-oil-field"
+     },
+     {
       "t": "Argentina loses bid to halt Falklands oil drilling",
-      "d": "An international maritime tribunal rejected Argentina's request to suspend a major offshore oil project near the Falklands, a win for the UK-backed islands.",
+      "d": "A court refused to stop drilling off the islands, a setback for Buenos Aires in its long sovereignty dispute with Britain.",
       "u": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands"
      },
      {
-      "t": "Experts warn AI may threaten encryption, BoE governor among them",
-      "d": "Experts including the Bank of England governor suggest AI firms may hold unreleased maths results that could weaken encryption used by banks. The claims are unconfirmed.",
-      "u": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-     },
-     {
-      "t": "MPs demand unredacted AI safety report on Anthropic",
-      "d": "The Commons technology committee wants METR's full report on AI research speed-up inside Anthropic, and an explanation of redactions, by 4 December.",
+      "t": "MPs demand unredacted AI safety report",
+      "d": "Parliament wants the full METR evaluation of an Anthropic model after most of the evidence was blacked out.",
       "u": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
      }
     ]
@@ -146,25 +141,25 @@
   ]
  },
  "zh": {
-  "greeting": "早晨 — 11月29日星期日",
+  "greeting": "晚安 — 11月29日星期日",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "西班牙今日舉行關鍵大選",
-      "d": "西班牙選民周日投票，選舉結果或令政府易手，亦可能讓桑切斯繼續執政。",
-      "u": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent"
+      "t": "西班牙提前大選 投票率創新高",
+      "d": "截至傍晚6時投票率約68%，比2023年高約15個百分點。結果今晚揭曉，極右政黨Vox或成桑切斯社會黨與費霍人民黨之間的造王者。",
+      "u": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
      },
      {
-      "t": "內塔尼亞胡與艾森科特商討組聯合政府",
-      "d": "據報內塔尼亞胡願讓艾森科特先出任總理，以達成權力分享協議；以色列十月選舉結果未分勝負，至今仍未能組閣。",
-      "u": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+      "t": "OPEC+維持產量不變 2027年配額未達共識",
+      "d": "組織維持2027年首季產量目標，但因產能爭議未能訂出全年配額；伊朗戰事令供應緊張，布蘭特期油約95美元。",
+      "u": "https://theprint.in/world/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge/3112613/"
      },
      {
-      "t": "美軍向突破伊朗港口封鎖船隻開火",
-      "d": "美軍向一艘違反伊朗港口封鎖令的船隻開火，顯示美伊對峙仍然緊張，航運風險持續。",
-      "u": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+      "t": "美國封鎖伊朗收緊 海灣戰事擴大",
+      "d": "美軍稱已癱瘓六艘船、截回158艘。沙特與胡塞武裝互相空襲，巴基斯坦承諾派兵沙特，霍爾木茲海峽航運量跌約三分一。",
+      "u": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
      }
     ]
    },
@@ -172,23 +167,18 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "烏克蘭首次以激光擊落噴射無人機",
-      "d": "俄羅斯稱一夜擊落數百架無人機；烏克蘭則表示首次以激光武器攔截噴射動力無人機。",
-      "u": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+      "t": "俄軍夜襲烏克蘭 三死",
+      "d": "敖德薩、扎波羅熱及克列緬丘格均有人死亡。莫斯科稱攻佔第聶伯羅彼得羅夫斯克州一條村，並擊落逾千架烏克蘭無人機。",
+      "u": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
      },
      {
-      "t": "台灣舉行地方選舉 北京密切關注",
-      "d": "台灣22個縣市選出地方首長，台方指控中國干預，北京否認。結果被視為全國大選前的測試。",
-      "u": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
+      "t": "內塔尼亞胡與艾森科特商組團結政府",
+      "d": "據報內塔尼亞胡願讓對手艾森科特先出任總理輪任，或重塑以色列聯合政府格局。",
+      "u": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
      },
      {
-      "t": "加拿大最高法院大致維持魁北克世俗法",
-      "d": "最高法院大致維持第21號法案，禁止部分公務員佩戴宗教標誌；批評者指裁決削弱權利保障。",
-      "u": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571"
-     },
-     {
-      "t": "布魯塞爾峰會混亂 歐盟預算成疑",
-      "d": "歐盟領袖峰會不歡而散，未達成協議，外界懷疑長期預算能否在年底前敲定。",
+      "t": "歐盟峰會混亂 預算前景未明",
+      "d": "領袖離開布魯塞爾時仍未就下一個長期預算達成協議，國防、農業及援烏開支懸而未決。",
       "u": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
      }
     ]
@@ -197,24 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "挪威廉航Norse Atlantic申請破產",
-      "d": "挪威跨大西洋廉航因伊朗戰事令航空燃油價格急升而倒閉，為利潤微薄的航空公司敲響警號。",
-      "u": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+      "t": "美國黑色星期五網購創131億美元新高",
+      "d": "Adobe數據顯示網上消費按年升約11%，實體店人流則下跌；經AI助手轉介到零售網站的流量大增。",
+      "u": "https://www.indexbox.io/blog/black-friday-online-sales-hit-record-131-billion-as-store-traffic-declines/"
      },
      {
-      "t": "標普下調法國評級展望至負面",
-      "d": "標普維持法國A+評級，但因債務及政局將展望降至負面；法國經濟部長形容是一個警號。",
+      "t": "標普下調法國信貸評級展望至負面",
+      "d": "評級機構關注法國高赤字及政治僵局；經濟部長形容這是要整頓公共財政的警號。",
       "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
      },
      {
-      "t": "分析指亞馬遜黑色星期五不少優惠並不新",
-      "d": "研究發現約三分之二優惠商品早前價格相同或更低，亞馬遜反駁；約20國員工同日罷工。",
-      "u": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
-     },
-     {
-      "t": "零售商封鎖AI購物代理",
-      "d": "亞馬遜等零售商封鎖OpenAI、Google等公司代用戶購物的AI代理，爭奪網購主導權。",
-      "u": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+      "t": "挪威大西洋航空申請破產",
+      "d": "這家廉價越洋航空公司指航空燃油價格飆升令業務難以為繼，包括倫敦航線在內的乘客受影響。",
+      "u": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
      }
     ]
    },
@@ -223,33 +208,33 @@
     "items": [
      {
       "t": "OpenAI就商業機密反告Apple",
-      "d": "OpenAI指Apple透過前員工取得硬件機密，並向共同供應商施壓，不讓其與OpenAI合作；雙方七月開始的官司升級。",
+      "d": "OpenAI指控Apple非法向供應商施壓，雙方法律戰升級；商業機密案定於2027年7月開審。",
       "u": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
      },
      {
-      "t": "受禁運Nvidia Blackwell伺服器現身中國數據中心",
-      "d": "受美國出口管制的Blackwell AI伺服器被追查到中國一個數據中心，涉及1,400萬美元貸款及一名涉嫌間諜，暴露晶片管制漏洞。",
+      "t": "Uber與Nuro在三藩市測試無人駕駛的士",
+      "d": "數十輛無人駕駛Lucid Gravity已上路測試，挑戰Waymo，計劃2027年正式收費營運。",
+      "u": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+     },
+     {
+      "t": "馬斯克稱Google想租用更多SpaceX算力",
+      "d": "據報Google向SpaceX租用約11萬顆Nvidia GPU，月費約9.2億美元，反映AI算力極度短缺。",
+      "u": "https://www.zaobao.com/news/world/story20261128-10072622"
+     },
+     {
+      "t": "禁運Nvidia Blackwell伺服器現身中國",
+      "d": "受出口管制的AI伺服器出現在一個與1,400萬美元貸款有關的中國數據中心，令人質疑美國晶片管制成效。",
       "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
      },
      {
-      "t": "SAP證實程式碼庫遭入侵",
-      "d": "黑客利用盜取的員工憑證進入SAP的GitHub程式碼庫；SAP稱未見客戶資料受影響，但已更換簽署密鑰。",
+      "t": "SAP證實代碼庫遭網絡攻擊",
+      "d": "這家德國軟件巨頭承認駭客入侵部分GitHub代碼庫；有報道指源代碼外洩，令大批企業客戶擔憂。",
       "u": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised"
      },
      {
-      "t": "美國空軍雲端平台據報遭入侵",
-      "d": "路透社報道黑客入侵美國空軍雲端系統，或令人員資料外洩；軍方其後稱Cloud One平台安全。",
-      "u": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported"
-     },
-     {
-      "t": "DeepSeek評估其AI會否失控",
-      "d": "DeepSeek委託第三方評估其V4 Pro模型會否脫離人類控制，成為最新一家表達安全憂慮的中國AI公司。",
-      "u": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
-     },
-     {
-      "t": "Google Play將公開開發者地址",
-      "d": "由2027年3月起，按歐盟及英國規則登記為商戶的開發者，其地址及電話將全球公開，在家工作的獨立開發者擔憂。",
-      "u": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
+      "t": "螞蟻集團發布開源醫療AI模型",
+      "d": "LingSante-3.1-flash擁有5,600億參數、針對醫療用途，是中國開放AI模型的最新一步。",
+      "u": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai"
      }
     ]
    },
@@ -257,13 +242,18 @@
     "h": "科學及健康",
     "items": [
      {
+      "t": "Cygnus XL貨運飛船升空前往太空站",
+      "d": "Falcon 9火箭從佛羅里達升空，載有約五噸物資及實驗，預計周二抵達國際太空站。",
+      "u": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+     },
+     {
       "t": "烏干達展開非洲首個mRNA伊波拉疫苗試驗",
-      "d": "試驗測試可快速生產的mRNA技術能否預防伊波拉，有望加快日後應對疫情。",
+      "d": "試驗測試新冠疫苗所用的mRNA技術，能否在伊波拉爆發時迅速提供保護。",
       "u": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
      },
      {
       "t": "污水檢測或可及早發現下一場大流行",
-      "d": "科學家擴大污水監測，可在病人求醫前數日發現社區病毒傳播。",
+      "d": "科學家指監測污水可比醫院出現病例早數日至數周發現新病毒。",
       "u": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic"
      }
     ]
@@ -272,18 +262,18 @@
     "h": "英國",
     "items": [
      {
-      "t": "阿根廷阻止福克蘭群島鑽油申請被駁回",
-      "d": "國際海洋法庭駁回阿根廷暫停福克蘭群島附近大型海上油田項目的申請，英國支持的群島政府獲勝。",
+      "t": "工黨議員促賓咸否決Rosebank油田",
+      "d": "近100名工黨議員要求首相否決北海油田項目；綠色和平今日在默西塞德打比戰場外以廣告牌「歡迎」他。",
+      "u": "https://www.itv.com/news/2026-11-26/labour-mps-warn-burnham-not-to-approve-rosebank-oil-field"
+     },
+     {
+      "t": "阿根廷阻止福克蘭群島鑽油失敗",
+      "d": "法院拒絕叫停群島外海鑽探，阿根廷與英國的主權爭議再受挫。",
       "u": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands"
      },
      {
-      "t": "專家警告AI或威脅加密技術",
-      "d": "包括英倫銀行行長在內的專家指，AI公司或掌握未公開的數學成果，可削弱銀行所用加密技術；說法未獲證實。",
-      "u": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-     },
-     {
-      "t": "議員要求公開未刪改的Anthropic AI安全報告",
-      "d": "下議院科技委員會要求在12月4日前取得METR有關Anthropic內部AI研發加速的完整報告，並解釋刪改原因。",
+      "t": "國會議員要求公開未刪節AI安全報告",
+      "d": "國會要求取得METR對Anthropic模型的完整評估，因報告大部分證據被塗黑。",
       "u": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
      }
     ]
@@ -292,92 +282,36 @@
  },
  "sources": [
   {
-   "title": "Spain votes today in a decisive general election",
-   "url": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent"
+   "title": "Euronews",
+   "url": "https://www.euronews.com/"
   },
   {
-   "title": "Netanyahu and Eisenkot to meet on unity government",
-   "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
   },
   {
-   "title": "US fires on ship breaking blockade of Iranian ports",
-   "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
   },
   {
-   "title": "Ukraine reports first laser shoot-down of a jet drone",
-   "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+   "title": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
   },
   {
-   "title": "Taiwan holds local elections under Beijing's gaze",
-   "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
+   "title": "NASA",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
   },
   {
-   "title": "Canada's top court largely upholds Quebec secularism law",
-   "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571"
+   "title": "ITV News",
+   "url": "https://www.itv.com/news/2026-11-26/labour-mps-warn-burnham-not-to-approve-rosebank-oil-field"
   },
   {
-   "title": "EU budget in doubt after chaotic Brussels summit",
-   "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
+   "title": "ThePrint (Reuters)",
+   "url": "https://theprint.in/world/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge/3112613/"
   },
   {
-   "title": "Norse Atlantic airline files for bankruptcy",
+   "title": "DW",
    "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
-  },
-  {
-   "title": "S&P cuts France's credit outlook to negative",
-   "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
-  },
-  {
-   "title": "Analysis says many Amazon Black Friday deals aren't new",
-   "url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
-  },
-  {
-   "title": "Retailers block AI shopping agents",
-   "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
-  },
-  {
-   "title": "OpenAI countersues Apple over trade secrets",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-  },
-  {
-   "title": "Banned Nvidia Blackwell racks found in Chinese data centre",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
-  },
-  {
-   "title": "SAP confirms hack of its code repositories",
-   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised"
-  },
-  {
-   "title": "US Air Force cloud platform reportedly breached",
-   "url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported"
-  },
-  {
-   "title": "DeepSeek tests whether its AI could escape control",
-   "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
-  },
-  {
-   "title": "Google Play to show developers' addresses publicly",
-   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
-  },
-  {
-   "title": "Uganda starts Africa's first mRNA Ebola vaccine trial",
-   "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
-  },
-  {
-   "title": "Sewage testing could spot the next pandemic early",
-   "url": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic"
-  },
-  {
-   "title": "Argentina loses bid to halt Falklands oil drilling",
-   "url": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands"
-  },
-  {
-   "title": "Experts warn AI may threaten encryption, BoE governor among them",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-  },
-  {
-   "title": "MPs demand unredacted AI safety report on Anthropic",
-   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
   }
  ]
 }
