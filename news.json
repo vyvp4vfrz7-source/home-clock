@@ -1,14 +1,13 @@
 {
- "updated": "2026-11-30T15:34+00:00",
+ "updated": "2026-11-30T16:50+00:00",
  "items": [
   {
    "src": "香港",
    "lang": "zh",
-   "t": "卓健稱部分資料被未經授權查閱不涉健康紀錄 信用卡資料無被查閱",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879828-20261130.htm",
-   "d": "卓健醫療表示，近日發現一宗網絡安全事件，其中一個資料庫內的部分資料曾被未經授權查閱，事件不涉及用作處理病人診症及醫療紀錄的系統，病人健康紀錄、信用卡及付款資料無被查閱；並無發現任何證據顯示，涉事個人資料曾被不當使用或公開。 卓健醫療在網站發表重要通知指，截至目前調查，每名受影響人士涉及的資料不同，包括姓名、出生日期、香港身份證號碼及電話號碼。 卓健說，已就事件向警務處及個人資料私隱專員公署通報，如備有受影響人士有效聯絡，會直接聯絡他們，…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879828_1_M_20261130230123.jpg",
-   "at": "2026-11-30T14:26+00:00",
+   "t": "個人資料私隱專員公署指卓健醫療事故或影響約30萬人個人資料",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
+   "d": "卓健醫療一個資料庫內的部分個人資料遭未經授權查閱。個人資料私隱專員公署回覆查詢時指，初步資料顯示，事故可能影響約30萬人的個人資料，或包括姓名、香港身份證號碼、出生日期、電話號碼、性別、醫療紀錄號碼但不包含健康資料、登記號碼及公司編號。 公署表示，上星期四接獲相關機構的資料外洩事故通報，該機構已封堵未經授權人士存取該伺服器的途徑，全面檢查受影響伺服器，並重設伺服器及資料庫存取憑證。 公署說，已按既定機制調查事故，並提醒相關機構盡快通知受…",
+   "at": "2026-11-30T15:56+00:00",
    "where": [
     22.32,
     114.17,
@@ -32,11 +31,10 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "特朗普：以色列在組成穩定且具明確授權政府前不應對伊發動打擊",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879823-20261130.htm",
-   "d": "美國總統特朗普認為，以色列在組成穩定、而且具明確授權的政府前，不應該對伊朗發動新的打擊。 特朗普接受政治新聞網站阿克西奧斯訪問時說，在對伊朗發動打擊前，必須搞清楚誰才是以色列的執政者。對於以色列看守總理內塔尼亞胡宣稱伊朗正研發化武，特朗普對有關威脅的迫切程度存疑。被問到是否對內塔尼亞胡發動新一波對伊攻擊開綠燈，特朗普予以否認。 報道認為，特朗普的表態，或打擊內塔尼亞胡為保住權力的最後一搏。 獲以色列總統授權組閣的正直黨發表聲明，支持特朗…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879823_1_M_20261130211717.jpg",
-   "at": "2026-11-30T13:17+00:00",
+   "t": "以色列正直黨領導人批評利庫德集團未展現自身所宣揚的團結立場",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879835-20261201.htm",
+   "d": "獲受權組閣的以色列正直黨領導人艾森科特發表視像講話，批評看守總理內塔尼亞胡領導的利庫德集團，在之前的組閣談判中提出的方案是不可接受。 艾森科特說，雖然正直黨一直致力於組建跨陣營大聯合政府，但經過3星期談判後，他認為利庫德集團並未展現出其自身宣揚的團結立場。他呼籲反對派陣營各政黨放棄政治算計，盡快完成新政府組建。 至於正直黨與極端正統派政黨聖經猶太教聯盟的組閣談判，艾森科特說各方在兵役相關問題上都需要作出一定妥協，但仍有機會在正直黨提出的…",
+   "at": "2026-11-30T16:39+00:00",
    "where": [
     31.5,
     34.9,
@@ -46,11 +44,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
-   "d": "卓健醫療其中一個資料庫的部分個人資料遭未經授權查閱，包括姓名、出生日期、香港身份證號碼及電話號碼。卓健醫療會通知受影響人士，亦已通知相關執法及監管機構，調查仍在進行。 醫務衞生局及​衞生署高度關注事件，已即時暫停卓健醫療與「醫健通」系統連接，直至確認該機構系統安全風險已受控。當局說，涉事資料庫與「醫健通」並無直接連接，無證據顯示「醫健通」遭入侵或出現個人資料外洩。 醫衞局轄下電子健康紀錄統籌處接獲卓健醫療通報指，近日發現有關網絡安全事件…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879826_1_M_20261130214540.jpg",
-   "at": "2026-11-30T13:39+00:00",
+   "t": "卓健稱部分資料被未經授權查閱不涉健康紀錄 信用卡資料無被查閱",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879828-20261130.htm",
+   "d": "卓健醫療表示，近日發現一宗網絡安全事件，其中一個資料庫內的部分資料曾被未經授權查閱，事件不涉及用作處理病人診症及醫療紀錄的系統，病人健康紀錄、信用卡及付款資料無被查閱；並無發現任何證據顯示，涉事個人資料曾被不當使用或公開。 卓健醫療在網站發表重要通知指，截至目前調查，每名受影響人士涉及的資料不同，包括姓名、出生日期、香港身份證號碼及電話號碼。 卓健說，已就事件向警務處及個人資料私隱專員公署通報，如備有受影響人士有效聯絡，會直接聯絡他們，…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879828_1_M_20261130230123.jpg",
+   "at": "2026-11-30T14:26+00:00",
    "where": [
     22.32,
     114.17,
@@ -74,11 +72,10 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "中方宣布對部分腿式機械人相關物項實施出口管制",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879820-20261130.htm",
-   "d": "中國商務部和海關總署宣布，對部分腿式機械人相關物項，實施出口管制。 商務部發言人表示，今次措施涉及物項可用於偵察、排爆等軍事領域，軍民兩用屬性明顯，中方依法依規實施出口管制，符合國際通行做法，目的是維護國家安全和利益，履行防擴散等國際義務。與此同時，中方致力維護全球產業鏈和供應鏈安全穩定，依法依規審查相關出口許可申請，對符合規定的申請，將予以批准。 發言人強調，中方願意透過雙邊出口管制對話交流機制，與相關方就出口管制政策和實踐展開溝通對…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879820_1_M_20261130203440.jpg",
-   "at": "2026-11-30T12:34+00:00",
+   "t": "彭麗媛稱世衞及國際社會為防治愛滋病開展大量富成效工作",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879833-20261201.htm",
+   "d": "國家主席習近平夫人、世界衞生組織結核病和愛滋病防治親善大使彭麗媛，向世衞組織2026年世界愛滋病日高級別紀念活動，發表書面致辭。 彭麗媛表示，愛滋病是威脅人類健康的重大傳染病，世衞組織和國際社會為防治愛滋病，開展大量富有成效的工作。中國政府高度重視愛滋病防治，統籌多部門協作，防治體系不斷完善，防治服務可及性、便捷性不斷提高。經過全社會不懈努力，愛滋病在中國持續控制在低流行水平。 彭麗媛指出，中國亦通過南南合作、三方合作及支持開展「小而美…",
+   "at": "2026-11-30T16:27+00:00",
    "where": [
     34.0,
     108.0,
@@ -88,11 +85,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "國務院公布《跨境賭博防治條例》明年實施 司法部稱不適用於港澳",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879822-20261130.htm",
-   "d": "新華社報道，國務院總理李強日前簽署國務院令，明年1月1日起實施《跨境賭博防治條例》，保護中國公民和組織的財產安全，維護國家經濟安全和社會穩定。司法部表示，根據「一國兩制」方針和港澳《基本法》，條例不適用於香港、澳門特區。 條例訂明，中國公民到境外或於境內通過電話、視頻、賭博網站、應用程式等參與境外賭博，均屬跨境賭博。若中國公民在境外進行帶有少量財物輸贏的娛樂活動，則不屬規管範圍。 條例亦規定，任何組織、個人不得參與跨境賭博，亦不得組織、…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879822_1_M_20261130215028.jpg",
-   "at": "2026-11-30T13:09+00:00",
+   "t": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
+   "d": "卓健醫療其中一個資料庫的部分個人資料遭未經授權查閱，包括姓名、出生日期、香港身份證號碼及電話號碼。卓健醫療會通知受影響人士，亦已通知相關執法及監管機構，調查仍在進行。 醫務衞生局及​衞生署高度關注事件，已即時暫停卓健醫療與「醫健通」系統連接，直至確認該機構系統安全風險已受控。當局說，涉事資料庫與「醫健通」並無直接連接，無證據顯示「醫健通」遭入侵或出現個人資料外洩。 醫衞局轄下電子健康紀錄統籌處接獲卓健醫療通報指，近日發現有關網絡安全事件…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879826_1_M_20261130214540.jpg",
+   "at": "2026-11-30T13:39+00:00",
    "where": [
     22.32,
     114.17,
@@ -116,25 +113,24 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "克宮對愛國關閉邊境感遺憾 副外長稱軍事規劃將考慮愛方敵對行動",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879816-20261130.htm",
-   "d": "俄羅斯與愛沙尼亞關係惡化，愛沙尼亞指控俄羅斯安全部門策劃針對愛沙尼亞國防企業的企圖縱火案，宣布從星期二起關閉所有與俄羅斯之間的邊境口岸至少六個月。 俄羅斯克里姆林宮發言人佩斯科夫說，對愛沙尼亞的做法感到遺憾，認為只會為住在邊境兩側的民眾，帶來很多困難和問題。他又說，莫斯科把關閉邊境口岸視為愛沙尼亞不友善政策的延續，由於目前與愛沙尼亞及歐洲方面無聯繫，俄方暫時無力改變現狀。 另外，俄羅斯外交部日前表示，俄方多次記錄到愛沙尼亞暗中容許烏克蘭…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879816_1_M_20261130194927.jpg",
-   "at": "2026-11-30T11:49+00:00",
+   "t": "墨西哥東南部發生6.8級地震 首都有震感",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879832-20261201.htm",
+   "d": "墨西哥國家地震局發布消息，東南部恰帕斯州在當地星期一，發生黎克特制6.8級地震。 根據局方官網，地震發生在上午7時36分，即是香港時間晚上9時半後，震央位於恰帕斯州阿里亞加東北15公里處，震源深度123公里。首都墨西哥城有震感，相關部門正排查震後情況。 墨西哥位於環太平洋地震帶東部，以及太平洋、北美洲、加勒比等多個板塊的交會處，有關區域是地震高發區。 編輯：羅宇光",
+   "at": "2026-11-30T16:20+00:00",
    "where": [
-    49.0,
-    31.4,
-    "烏克蘭"
+    23.6,
+    -102.6,
+    "墨西哥"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "屯門工廈棚網日前起火 勞工處擬控承建商未有確保地盤內無人吸煙",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879821-20261130.htm",
-   "d": "屯門利通工業大廈日前有外牆棚架的棚網起火，勞工處表示，計劃向有關承建商提出檢控，指未有採取所有合理步驟，確保地盤內沒有人吸煙。 處方指出，火警發生後，已即時派員到場調查，並向有關承建商發出「暫時停工通知書」，停止在該地盤外牆棚架進行所有工作，直至處方信納已採取足夠安全措施消除有關危害，才可復工。 處方亦指，針對高火災風險工地的特別執法行動會維持一段時間，如發現火警風險管控措施不到位，定必嚴正執法。 編輯：任順熙",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879821_1_M_20261130205431.jpg",
-   "at": "2026-11-30T12:37+00:00",
+   "t": "國務院公布《跨境賭博防治條例》明年實施 司法部稱不適用於港澳",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879822-20261130.htm",
+   "d": "新華社報道，國務院總理李強日前簽署國務院令，明年1月1日起實施《跨境賭博防治條例》，保護中國公民和組織的財產安全，維護國家經濟安全和社會穩定。司法部表示，根據「一國兩制」方針和港澳《基本法》，條例不適用於香港、澳門特區。 條例訂明，中國公民到境外或於境內通過電話、視頻、賭博網站、應用程式等參與境外賭博，均屬跨境賭博。若中國公民在境外進行帶有少量財物輸贏的娛樂活動，則不屬規管範圍。 條例亦規定，任何組織、個人不得參與跨境賭博，亦不得組織、…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879822_1_M_20261130215028.jpg",
+   "at": "2026-11-30T13:09+00:00",
    "where": [
     22.32,
     114.17,
@@ -158,25 +154,25 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "中俄美元首和平宣言 學者：三方最大公約數各有所得",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879812-20261130.htm",
-   "d": "中俄美元首早前歷史性在深圳舉行會晤並發表《和平宣言》。上海外國語大學上海全球治理與區域國別研究院執行院長楊成接受本台節目《看神州》訪問時說，宣言表達三方在四個具體問題上的最大公約數，每一方都有所得。 楊成指出，首先，和平宣言承諾推動聯合國改革，三國作為二戰期間並肩奮鬥反法西斯的中堅力量，確認國際法中聯合國的核心作用，可視為對戰後國際秩序的再確認，對處於動盪中的世界非常有意義。第二點是回到能源的公共屬性，三國分別是資源大國、製造業大國和消…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879812_1_M_20261130194518.jpg",
-   "at": "2026-11-30T11:36+00:00",
+   "t": "特朗普：以色列在組成穩定且具明確授權政府前不應對伊發動打擊",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879823-20261130.htm",
+   "d": "美國總統特朗普認為，以色列在組成穩定、而且具明確授權的政府前，不應該對伊朗發動新的打擊。 特朗普接受政治新聞網站阿克西奧斯訪問時說，在對伊朗發動打擊前，必須搞清楚誰才是以色列的執政者。對於以色列看守總理內塔尼亞胡宣稱伊朗正研發化武，特朗普對有關威脅的迫切程度存疑。被問到是否對內塔尼亞胡發動新一波對伊攻擊開綠燈，特朗普予以否認。 報道認為，特朗普的表態，或打擊內塔尼亞胡為保住權力的最後一搏。 獲以色列總統授權組閣的正直黨發表聲明，支持特朗…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879823_1_M_20261130211717.jpg",
+   "at": "2026-11-30T13:17+00:00",
    "where": [
-    22.54,
-    114.06,
-    "深圳"
+    31.5,
+    34.9,
+    "以色列"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "九巴和龍運管理層與兩工會會面 就薪酬檢討方案交流",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879819-20261130.htm",
-   "d": "九巴和龍運管理層分別與兩個工會代表會面，就今年薪酬檢討方案進行交流。 九巴和龍運表示，設有恆常機制檢討薪酬，會考慮和平衡營運情況、財政狀況、通脹指數和業務發展預算的因素，並參考政府和其他公營機構指標，制定員工薪酬調整方案。 發言人表示，持續的中東危機已導致國際燃油價格急劇飆升及高位波動，營運成本因而大幅上漲，雖然已經實施多項成本控制措施，但對財務表現仍無可避免產生不利影響，集團已發出盈利警告向外界解釋有關情況。 發言人說，儘管經營環境艱…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879819_1_M_20261130205927.jpg",
-   "at": "2026-11-30T12:09+00:00",
+   "t": "屯門工廈棚網日前起火 勞工處擬控承建商未有確保地盤內無人吸煙",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879821-20261130.htm",
+   "d": "屯門利通工業大廈日前有外牆棚架的棚網起火，勞工處表示，計劃向有關承建商提出檢控，指未有採取所有合理步驟，確保地盤內沒有人吸煙。 處方指出，火警發生後，已即時派員到場調查，並向有關承建商發出「暫時停工通知書」，停止在該地盤外牆棚架進行所有工作，直至處方信納已採取足夠安全措施消除有關危害，才可復工。 處方亦指，針對高火災風險工地的特別執法行動會維持一段時間，如發現火警風險管控措施不到位，定必嚴正執法。 編輯：任順熙",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879821_1_M_20261130205431.jpg",
+   "at": "2026-11-30T12:37+00:00",
    "where": [
     22.32,
     114.17,
@@ -200,25 +196,25 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "桑切斯辭去工人社會黨總書記職務 為大選失利負責",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879810-20261130.htm",
-   "d": "西班牙看守首相桑切斯在國會選舉後，宣布辭去工人社會黨總書記職務，亦不會就任當選議員，為大選失利負責。 桑切斯在電視演說中表示，辭職是基於政治信念，以及對國家及所屬政黨的責任感，希望工人社會黨能夠重新站起來，開啟新的篇章，從現在起，他只是一位普通的黨員。 工人社會黨將會由一個臨時委員會領導，直至明年五月地區和市政選舉結束。 工人社會黨在今次選舉流失五個議席，但左翼盟友失利，加上保守派人民黨和極右呼聲黨合計取得過半議席，令人民黨和呼聲黨有望…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879810_1_M_20261130192606.jpg",
-   "at": "2026-11-30T11:26+00:00",
+   "t": "中方宣布對部分腿式機械人相關物項實施出口管制",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879820-20261130.htm",
+   "d": "中國商務部和海關總署宣布，對部分腿式機械人相關物項，實施出口管制。 商務部發言人表示，今次措施涉及物項可用於偵察、排爆等軍事領域，軍民兩用屬性明顯，中方依法依規實施出口管制，符合國際通行做法，目的是維護國家安全和利益，履行防擴散等國際義務。與此同時，中方致力維護全球產業鏈和供應鏈安全穩定，依法依規審查相關出口許可申請，對符合規定的申請，將予以批准。 發言人強調，中方願意透過雙邊出口管制對話交流機制，與相關方就出口管制政策和實踐展開溝通對…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879820_1_M_20261130203440.jpg",
+   "at": "2026-11-30T12:34+00:00",
    "where": [
-    40.3,
-    -3.7,
-    "西班牙"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "六福：發現有人在「暗網」兜售客戶記錄 正展開調查",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879814-20261130.htm",
-   "d": "六福集團公布，發現一篇由「威脅行為者」在「暗網」發布的帖文，宣稱能夠訪問集團若干客戶記錄，並兜售有關記錄。 六福表示，已立即採取行動以查明情況，正著手委聘一間領先網絡安全顧問公司調查，範圍包括事件的屬實性及根本原因，並全面檢視系統及伺服器的安全性。 集團指，調查仍未結束，未能確定客戶記錄是否外洩，以及一旦外洩的來源、性質、程度和客戶資料類別。調查完成後會採取適當行動。 集團指，已向警方及個人資料私隱專員公署報告，並會協助調查，將繼續加強…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879814_1_M_20261130194832.jpg",
-   "at": "2026-11-30T11:51+00:00",
+   "t": "九巴和龍運管理層與兩工會會面 就薪酬檢討方案交流",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879819-20261130.htm",
+   "d": "九巴和龍運管理層分別與兩個工會代表會面，就今年薪酬檢討方案進行交流。 九巴和龍運表示，設有恆常機制檢討薪酬，會考慮和平衡營運情況、財政狀況、通脹指數和業務發展預算的因素，並參考政府和其他公營機構指標，制定員工薪酬調整方案。 發言人表示，持續的中東危機已導致國際燃油價格急劇飆升及高位波動，營運成本因而大幅上漲，雖然已經實施多項成本控制措施，但對財務表現仍無可避免產生不利影響，集團已發出盈利警告向外界解釋有關情況。 發言人說，儘管經營環境艱…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879819_1_M_20261130205927.jpg",
+   "at": "2026-11-30T12:09+00:00",
    "where": [
     22.32,
     114.17,
@@ -242,24 +238,24 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "菲律賓前總統杜特爾特被控反人類罪案件在國際刑事法院開審",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879790-20261130.htm",
-   "d": "81歲的菲律賓前總統杜特爾特，被控在掃毒戰爭中犯下反人類罪的案件，在荷蘭海牙的國際刑事法院開審，杜特爾特否認全部控罪。 杜特爾特身穿灰色西裝出席審訊，他面臨謀殺及企圖謀殺指控，涉及2013年至2018年之間，即是擔任達沃市市長及總統期間發生的事，一旦罪成面臨終身監禁。 控方指控杜特爾特設立、資助並武裝處決小隊，導致幾千人未經正當法律程序就被殺害。 杜特爾特的律師否認存在全國性政策，認為杜特爾特不應該為警方及武裝組織涉嫌犯下謀殺案負責。杜…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879790_1_M_20261130171309.jpg",
-   "at": "2026-11-30T09:13+00:00",
+   "t": "克宮對愛國關閉邊境感遺憾 副外長稱軍事規劃將考慮愛方敵對行動",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879816-20261130.htm",
+   "d": "俄羅斯與愛沙尼亞關係惡化，愛沙尼亞指控俄羅斯安全部門策劃針對愛沙尼亞國防企業的企圖縱火案，宣布從星期二起關閉所有與俄羅斯之間的邊境口岸至少六個月。 俄羅斯克里姆林宮發言人佩斯科夫說，對愛沙尼亞的做法感到遺憾，認為只會為住在邊境兩側的民眾，帶來很多困難和問題。他又說，莫斯科把關閉邊境口岸視為愛沙尼亞不友善政策的延續，由於目前與愛沙尼亞及歐洲方面無聯繫，俄方暫時無力改變現狀。 另外，俄羅斯外交部日前表示，俄方多次記錄到愛沙尼亞暗中容許烏克蘭…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879816_1_M_20261130194927.jpg",
+   "at": "2026-11-30T11:49+00:00",
    "where": [
-    12.9,
-    121.8,
-    "菲律賓"
+    49.0,
+    31.4,
+    "烏克蘭"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "李家超稱香港要全力落實「一五」規劃 以北都作為發展新引擎",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879815-20261130.htm",
-   "d": "行政長官李家超表示，未來要實現高質量發展，香港要全力落實「一五」規劃，持續推進「四中心、一高地」建設，以北部都會區作為發展的新引擎，並深化粵港澳大灣區合作。 李家超在一個智庫成立十周年慶祝酒會視像致辭時，向智庫提出兩點期望，第一是期望智庫繼續深耕專業，發揮「行動型智庫」優勢，就社會不同挑戰提出破局之策，助力香港破解發展瓶頸。第二是匯聚社會共識，講好國家故事、講好香港故事。智庫是連接政府與社會的重要橋樑。他期望大家繼續以專業客觀的視角，為…",
-   "at": "2026-11-30T11:48+00:00",
+   "t": "六福：發現有人在「暗網」兜售客戶記錄 正展開調查",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879814-20261130.htm",
+   "d": "六福集團公布，發現一篇由「威脅行為者」在「暗網」發布的帖文，宣稱能夠訪問集團若干客戶記錄，並兜售有關記錄。 六福表示，已立即採取行動以查明情況，正著手委聘一間領先網絡安全顧問公司調查，範圍包括事件的屬實性及根本原因，並全面檢視系統及伺服器的安全性。 集團指，調查仍未結束，未能確定客戶記錄是否外洩，以及一旦外洩的來源、性質、程度和客戶資料類別。調查完成後會採取適當行動。 集團指，已向警方及個人資料私隱專員公署報告，並會協助調查，將繼續加強…",
+   "at": "2026-11-30T11:51+00:00",
    "where": [
     22.32,
     114.17,
@@ -283,23 +279,23 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "外交部：習近平將與金正恩就中朝關係及共同關心的問題交換意見",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879783-20261130.htm",
-   "d": "應中共總書記、國家主席習近平邀請，朝鮮勞動黨總書記、國務委員長金正恩將前往中國國事訪問。 在北京，外交部發言人郭嘉昆表示，習近平將會為金正恩舉行歡迎儀式、會談和歡迎宴會，就中朝關係及共同關心的問題交換意見。 郭嘉昆說，中朝是山水相連的社會主義友好鄰邦，近年中朝關係邁入新的歷史時期，各領域交流合作保持良好勢頭，為推動各自社會主義事業發展、維護地區乃至世界和平穩定和發展繁榮，作出積極貢獻。 編輯：許敬軒",
-   "at": "2026-11-30T08:02+00:00",
+   "t": "中俄美元首和平宣言 學者：三方最大公約數各有所得",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879812-20261130.htm",
+   "d": "中俄美元首早前歷史性在深圳舉行會晤並發表《和平宣言》。上海外國語大學上海全球治理與區域國別研究院執行院長楊成接受本台節目《看神州》訪問時說，宣言表達三方在四個具體問題上的最大公約數，每一方都有所得。 楊成指出，首先，和平宣言承諾推動聯合國改革，三國作為二戰期間並肩奮鬥反法西斯的中堅力量，確認國際法中聯合國的核心作用，可視為對戰後國際秩序的再確認，對處於動盪中的世界非常有意義。第二點是回到能源的公共屬性，三國分別是資源大國、製造業大國和消…",
+   "at": "2026-11-30T11:36+00:00",
    "where": [
-    39.03,
-    125.75,
-    "北韓"
+    22.54,
+    114.06,
+    "深圳"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "國際刑警組織第94屆全體大會在香港舉行",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879813-20261130.htm",
-   "d": "國際刑警組織第94屆全體大會，一連四日在香港舉行，行政長官李家超致辭時表示，香港作為「超級聯繫人」和「超級增值人」的角色，在安全方面優勢更加突出，並強調主動瓦解策略必須透過跨地域協作。 國務委員王小洪致辭時就表示，中方願在國際刑警組織框架下繼續秉持共同、綜合、合作可持續的安全觀。 編輯：王濱南",
-   "at": "2026-11-30T11:42+00:00",
+   "t": "李家超稱香港要全力落實「一五」規劃 以北都作為發展新引擎",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879815-20261130.htm",
+   "d": "行政長官李家超表示，未來要實現高質量發展，香港要全力落實「一五」規劃，持續推進「四中心、一高地」建設，以北部都會區作為發展的新引擎，並深化粵港澳大灣區合作。 李家超在一個智庫成立十周年慶祝酒會視像致辭時，向智庫提出兩點期望，第一是期望智庫繼續深耕專業，發揮「行動型智庫」優勢，就社會不同挑戰提出破局之策，助力香港破解發展瓶頸。第二是匯聚社會共識，講好國家故事、講好香港故事。智庫是連接政府與社會的重要橋樑。他期望大家繼續以專業客觀的視角，為…",
+   "at": "2026-11-30T11:48+00:00",
    "where": [
     22.32,
     114.17,
@@ -323,23 +319,23 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "克宮料新一輪俄美烏三方會談將於年底前舉行",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879780-20261130.htm",
-   "d": "俄羅斯克里姆林宮發言人佩斯科夫表示，俄方預計新一輪俄美烏三方會談將於年底前舉行。 佩斯科夫說，目前尚未就會晤的具體時間達成協議，俄方仍然考慮把阿聯酋首都阿布扎比，作為新一輪談判的舉辦地方。 上一輪俄美烏三方會談本月11日在阿布扎比結束，各方就大規模交換被俘虜人員達成協議，但在結束戰事、領土爭議、烏克蘭安全保障，以及歐洲未來安全架構等關鍵問題上，仍然存在重大分歧。 編輯：許敬軒",
-   "at": "2026-11-30T07:37+00:00",
+   "t": "桑切斯辭去工人社會黨總書記職務 為大選失利負責",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879810-20261130.htm",
+   "d": "西班牙看守首相桑切斯在國會選舉後，宣布辭去工人社會黨總書記職務，亦不會就任當選議員，為大選失利負責。 桑切斯在電視演說中表示，辭職是基於政治信念，以及對國家及所屬政黨的責任感，希望工人社會黨能夠重新站起來，開啟新的篇章，從現在起，他只是一位普通的黨員。 工人社會黨將會由一個臨時委員會領導，直至明年五月地區和市政選舉結束。 工人社會黨在今次選舉流失五個議席，但左翼盟友失利，加上保守派人民黨和極右呼聲黨合計取得過半議席，令人民黨和呼聲黨有望…",
+   "at": "2026-11-30T11:26+00:00",
    "where": [
-    49.0,
-    31.4,
-    "烏克蘭"
+    40.3,
+    -3.7,
+    "西班牙"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "【重溫】2026年11月30日新聞天地",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879807-20261130.htm",
-   "d": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-   "at": "2026-11-30T11:36+00:00",
+   "t": "國際刑警組織第94屆全體大會在香港舉行",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879813-20261130.htm",
+   "d": "國際刑警組織第94屆全體大會，一連四日在香港舉行，行政長官李家超致辭時表示，香港作為「超級聯繫人」和「超級增值人」的角色，在安全方面優勢更加突出，並強調主動瓦解策略必須透過跨地域協作。 國務委員王小洪致辭時就表示，中方願在國際刑警組織框架下繼續秉持共同、綜合、合作可持續的安全觀。 編輯：王濱南",
+   "at": "2026-11-30T11:42+00:00",
    "where": [
     22.32,
     114.17,
@@ -363,10 +359,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "西營盤一名中醫涉嫌處方未標示西藥成分的眼藥水被捕",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879811-20261130.htm",
-   "d": "西營盤一名註冊中醫涉嫌因向病人處方含有未標示西藥成分的眼藥水而被捕。 衞生署早前突擊搜查涉事註冊中醫位於西營盤湀昌大廈的診所，檢獲一批沒有標籤成分、名稱或產地來源的眼藥水。政府化驗所檢驗結果指，這款眼藥水的樣本含有未標示西藥「羥甲唑啉」成分。警方以涉嫌非法管有未經註冊藥劑製品拘捕該名註冊中醫。 署方表示「羥甲唑啉」屬非處方藥物，為一種血管收縮劑，用作結膜減充血藥，但可引致眼乾、視力模糊、眼睛刺激及發紅等副作用。署方表示，會繼續調查事件，…",
-   "at": "2026-11-30T11:33+00:00",
+   "t": "【重溫】2026年11月30日新聞天地",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879807-20261130.htm",
+   "d": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
+   "at": "2026-11-30T11:36+00:00",
    "where": [
     22.32,
     114.17,
@@ -418,11 +414,16 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-   "u": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-   "d": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T02:00+00:00"
+   "t": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+   "u": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+   "d": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fae/live/e4226200-eccf-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T15:44+00:00",
+   "where": [
+    12.9,
+    121.8,
+    "菲律賓"
+   ]
   },
   {
    "src": "US & CANADA",
@@ -441,11 +442,11 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
-   "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-   "d": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-11-30T14:00+00:00",
+   "t": "Spain's likely new leader looks to his right as coalition looms",
+   "u": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+   "d": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7cca/live/5c27db10-ecce-11f1-9bde-a990e3a760d4.jpg",
+   "at": "2026-11-30T15:36+00:00",
    "where": [
     40.3,
     -3.7,
@@ -525,16 +526,11 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Will Kim Jong Un's visit to China set up Trump meeting?",
-   "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-   "d": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T09:12+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
+   "t": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+   "u": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+   "d": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T02:00+00:00"
   },
   {
    "src": "US & CANADA",
@@ -553,25 +549,25 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-   "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-   "d": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-30T14:28+00:00",
+   "t": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+   "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+   "d": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-11-30T15:46+00:00",
    "where": [
-    49.0,
-    31.4,
-    "烏克蘭"
+    40.3,
+    -3.7,
+    "西班牙"
    ]
   },
   {
    "src": "AUSTRALIA",
    "lang": "en",
-   "t": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-   "u": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-   "d": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
-   "at": "2026-11-28T07:31+00:00",
+   "t": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+   "u": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+   "d": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg",
+   "at": "2026-11-29T05:44+00:00",
    "where": [
     -25.3,
     133.8,
@@ -623,11 +619,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
+   "t": "Flights resume at Edinburgh Airport after EasyJet plane incident",
    "u": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
    "d": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-11-30T13:27+00:00",
+   "at": "2026-11-30T15:40+00:00",
    "where": [
     56.5,
     -4.2,
@@ -637,11 +633,11 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Kim Jong Un to visit China, says state media",
-   "u": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "d": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-   "at": "2026-11-30T09:53+00:00",
+   "t": "Will Kim Jong Un's visit to China set up Trump meeting?",
+   "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+   "d": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T09:12+00:00",
    "where": [
     34.0,
     108.0,
@@ -665,25 +661,25 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Russian tourist killed in South Africa hippo attack",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-   "d": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
-   "at": "2026-11-30T12:09+00:00",
+   "t": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+   "d": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-30T14:28+00:00",
    "where": [
-    55.75,
-    37.6,
-    "俄羅斯"
+    49.0,
+    31.4,
+    "烏克蘭"
    ]
   },
   {
    "src": "AUSTRALIA",
    "lang": "en",
-   "t": "Ex-media executive admits saying Australian child sex abuse survivor 'looking to be raped again'",
-   "u": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss",
-   "d": "The former Murdoch media executive was overheard at an event referring to the way Grace Tame was dressed.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/88cd/live/81fb0990-ea42-11f1-9fc4-ef897a334b75.jpg",
-   "at": "2026-11-27T11:44+00:00",
+   "t": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "u": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+   "d": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
+   "at": "2026-11-28T07:31+00:00",
    "where": [
     -25.3,
     133.8,
@@ -735,11 +731,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Rail line and roads closed by flooding as heavy rain sweeps in",
-   "u": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-   "d": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0621/live/dd49d0e0-ecc9-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T14:58+00:00",
+   "t": "Man 'panicked' as unconscious wife stirred, drug rape husband tells jury",
+   "u": "https://www.bbc.co.uk/news/articles/cq772zzgyr46o?at_medium=RSS&at_campaign=rss",
+   "d": "Nine men are on trial over their alleged roles in the abuse of a woman at her home in Stockport.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6d54/live/173ff620-eccb-11f1-9bde-a990e3a760d4.png",
+   "at": "2026-11-30T15:28+00:00",
    "where": [
     52.5,
     -1.5,
@@ -749,15 +745,15 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "d": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-30T10:17+00:00",
+   "t": "Kim Jong Un to visit China, says state media",
+   "u": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "d": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+   "at": "2026-11-30T09:53+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
@@ -777,25 +773,25 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Switzerland votes to ease strict arms export rules",
-   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-   "d": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-29T14:09+00:00",
+   "t": "Russian tourist killed in South Africa hippo attack",
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "d": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
+   "at": "2026-11-30T12:09+00:00",
    "where": [
-    46.8,
-    8.2,
-    "瑞士"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
    "src": "AUSTRALIA",
    "lang": "en",
-   "t": "Australia's sandpapergate probe to also include 2017-18 Ashes",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o?at_medium=RSS&at_campaign=rss",
-   "d": "Cricket Australia's fresh independent probe into the sandpapergate scandal has been widened to include the 2017-18 Ashes series against England.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a6d/live/390ab730-e9fc-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-27T07:47+00:00",
+   "t": "Ex-media executive admits saying Australian child sex abuse survivor 'looking to be raped again'",
+   "u": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss",
+   "d": "The former Murdoch media executive was overheard at an event referring to the way Grace Tame was dressed.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/88cd/live/81fb0990-ea42-11f1-9fc4-ef897a334b75.jpg",
+   "at": "2026-11-27T11:44+00:00",
    "where": [
     -25.3,
     133.8,
@@ -861,6 +857,118 @@
   {
    "src": "ASIA",
    "lang": "en",
+   "t": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "d": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-30T10:17+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
+  },
+  {
+   "src": "US & CANADA",
+   "lang": "en",
+   "t": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+   "u": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "d": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+   "at": "2026-11-28T19:54+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
+  },
+  {
+   "src": "EUROPE",
+   "lang": "en",
+   "t": "Switzerland votes to ease strict arms export rules",
+   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "d": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-29T14:09+00:00",
+   "where": [
+    46.8,
+    8.2,
+    "瑞士"
+   ]
+  },
+  {
+   "src": "AUSTRALIA",
+   "lang": "en",
+   "t": "Australia's sandpapergate probe to also include 2017-18 Ashes",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o?at_medium=RSS&at_campaign=rss",
+   "d": "Cricket Australia's fresh independent probe into the sandpapergate scandal has been widened to include the 2017-18 Ashes series against England.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a6d/live/390ab730-e9fc-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-27T07:47+00:00",
+   "where": [
+    -25.3,
+    133.8,
+    "澳洲"
+   ]
+  },
+  {
+   "src": "LATIN AMERICA",
+   "lang": "en",
+   "t": "Argentina's bid to stop Falklands oil drilling rejected",
+   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "d": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+   "at": "2026-11-28T18:01+00:00",
+   "where": [
+    -38.4,
+    -63.6,
+    "阿根廷"
+   ]
+  },
+  {
+   "src": "AFRICA",
+   "lang": "en",
+   "t": "Former UK teacher Iain Wares sentenced for sex attack in South Africa",
+   "u": "https://www.bbc.co.uk/news/articles/cr62pew2l18lo?at_medium=RSS&at_campaign=rss",
+   "d": "Ian Wares, 87, is awaiting extradition to the UK to face charges of abuse at Edinburgh Academy and Fettes College.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c1f/live/969d73e0-ecab-11f1-aefe-a973a49fb758.png",
+   "at": "2026-11-30T16:18+00:00",
+   "where": [
+    52.5,
+    -1.5,
+    "英國"
+   ]
+  },
+  {
+   "src": "HONG KONG",
+   "lang": "en",
+   "t": "Lai Ka-ying 'has blazed trail for HK researchers'",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879757-20261130.htm",
+   "d": "The completion of the mission by the SAR’s first astronaut Lai Ka-ying marks an “inspiring new era for space science and technology” in the city, the University of Hong Kong said on Monday. That came in a congratulatory …",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879757_1_M_20261130130555.jpg",
+   "at": "2026-11-30T05:40+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "UK",
+   "lang": "en",
+   "t": "Crown Jewels custard protest 'caused £3k of damage'",
+   "u": "https://www.bbc.co.uk/news/articles/cvp86y933995o?at_medium=RSS&at_campaign=rss",
+   "d": "The Tower of London had to be evacuated following the stunt last year, a court hears.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/25d6/live/136bdc50-ecce-11f1-99b6-a35a62fa4264.png",
+   "at": "2026-11-30T16:00+00:00",
+   "where": [
+    52.5,
+    -1.5,
+    "英國"
+   ]
+  },
+  {
+   "src": "ASIA",
+   "lang": "en",
    "t": "Why a bottled water scare has exposed India's struggle for safe drinking water",
    "u": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
    "d": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
@@ -875,11 +983,11 @@
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-   "u": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-   "d": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
-   "at": "2026-11-28T19:54+00:00",
+   "t": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+   "u": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+   "d": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+   "at": "2026-11-28T21:24+00:00",
    "where": [
     38.9,
     -77.04,
@@ -908,118 +1016,6 @@
    "d": "Senator Lidia Thorpe kept 6-month-old Aaliyah entertained, as her mum Senator Fatima Payman, participated in an online safety bill debate.",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f1ce/live/37520f50-e97b-11f1-a094-5fdc692f3e33.jpg",
    "at": "2026-11-26T09:49+00:00",
-   "where": [
-    -25.3,
-    133.8,
-    "澳洲"
-   ]
-  },
-  {
-   "src": "LATIN AMERICA",
-   "lang": "en",
-   "t": "Argentina's bid to stop Falklands oil drilling rejected",
-   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "d": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-   "at": "2026-11-28T18:01+00:00",
-   "where": [
-    -38.4,
-    -63.6,
-    "阿根廷"
-   ]
-  },
-  {
-   "src": "AFRICA",
-   "lang": "en",
-   "t": "Former UK teacher Iain Wares sentenced for sex attack in South Africa",
-   "u": "https://www.bbc.co.uk/news/articles/cr62pew2l18lo?at_medium=RSS&at_campaign=rss",
-   "d": "Ian Wares, 87, is awaiting extradition to the UK to face charges of abuse at Edinburgh Academy and Fettes College.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c1f/live/969d73e0-ecab-11f1-aefe-a973a49fb758.png",
-   "at": "2026-11-30T13:44+00:00",
-   "where": [
-    52.5,
-    -1.5,
-    "英國"
-   ]
-  },
-  {
-   "src": "HONG KONG",
-   "lang": "en",
-   "t": "Lai Ka-ying 'has blazed trail for HK researchers'",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879757-20261130.htm",
-   "d": "The completion of the mission by the SAR’s first astronaut Lai Ka-ying marks an “inspiring new era for space science and technology” in the city, the University of Hong Kong said on Monday. That came in a congratulatory …",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879757_1_M_20261130130555.jpg",
-   "at": "2026-11-30T05:40+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "UK",
-   "lang": "en",
-   "t": "Man jailed for murdering former colleague in street",
-   "u": "https://www.bbc.co.uk/news/articles/cv36g4j4x4d0o?at_medium=RSS&at_campaign=rss",
-   "d": "Ahmad Alkozai is convicted of murder for attacking Muhammad Umair in the street in June 2026.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/53d9/live/fd9d5aa0-ecc0-11f1-b324-798a232d0975.png",
-   "at": "2026-11-30T13:32+00:00",
-   "where": [
-    52.5,
-    -1.5,
-    "英國"
-   ]
-  },
-  {
-   "src": "ASIA",
-   "lang": "en",
-   "t": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-   "d": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-   "at": "2026-11-29T23:19+00:00",
-   "where": [
-    39.03,
-    125.75,
-    "北韓"
-   ]
-  },
-  {
-   "src": "US & CANADA",
-   "lang": "en",
-   "t": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-   "u": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-   "d": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
-   "at": "2026-11-28T21:24+00:00",
-   "where": [
-    38.9,
-    -77.04,
-    "美國"
-   ]
-  },
-  {
-   "src": "EUROPE",
-   "lang": "en",
-   "t": "Google halts 'illegal construction' of Belgian AI data centre",
-   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-   "d": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-   "at": "2026-11-29T02:28+00:00",
-   "where": [
-    50.0,
-    10.0,
-    "歐洲"
-   ]
-  },
-  {
-   "src": "AUSTRALIA",
-   "lang": "en",
-   "t": "Khawaja 'disappointed' by Cummins' personal attack",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/c6grexq2jpero?at_medium=RSS&at_campaign=rss",
-   "d": "Former Australia batter Usman Khawaja says it was \"never about me versus Pat\" as the 2018 sandpapergate scandal rumbles on.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5fa7/live/c9ab1150-e8a7-11f1-869a-f96fd5660210.jpg",
-   "at": "2026-11-25T08:37+00:00",
    "where": [
     -25.3,
     133.8,
@@ -1070,11 +1066,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "I saved my own grandchild from dying at scandal-hit maternity unit",
-   "u": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
-   "d": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/08ad/live/d718f040-eca9-11f1-b49d-d3d9eece4b14.jpg",
-   "at": "2026-11-30T06:02+00:00",
+   "t": "Man's death prompts apricot kernel poison warning",
+   "u": "https://www.bbc.co.uk/news/articles/cm2d9rnkn2wlo?at_medium=RSS&at_campaign=rss",
+   "d": "Joseph Robinson dies after eating too many apricot kernels, a seed within the fruit's stone.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/af5f/live/8de4f3d0-ecd4-11f1-9bde-a990e3a760d4.jpg",
+   "at": "2026-11-30T13:21+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1084,15 +1080,15 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Blaze at Hong Kong warehouse triggers probe and inspections",
-   "u": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-   "d": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/46da/live/0f1c8660-ec81-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-11-30T03:06+00:00",
+   "t": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+   "u": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "d": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+   "at": "2026-11-29T23:19+00:00",
    "where": [
-    22.32,
-    114.17,
-    "香港"
+    39.03,
+    125.75,
+    "北韓"
    ]
   },
   {
@@ -1112,11 +1108,11 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-   "d": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
-   "at": "2026-11-28T04:13+00:00",
+   "t": "Google halts 'illegal construction' of Belgian AI data centre",
+   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "d": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+   "at": "2026-11-29T02:28+00:00",
    "where": [
     50.0,
     10.0,
@@ -1126,15 +1122,15 @@
   {
    "src": "AUSTRALIA",
    "lang": "en",
-   "t": "Lies, a disguise and surfboard bags: How a jealous Sydney policeman tried to cover up double murder",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrg749d02do?at_medium=RSS&at_campaign=rss",
-   "d": "Beau Lamarre was on Wednesday found guilty of murdering his ex Jesse Baird, and Baird's new partner Luke Davies.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/92ff/live/1284fd50-e871-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-11-25T01:51+00:00",
+   "t": "Khawaja 'disappointed' by Cummins' personal attack",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/c6grexq2jpero?at_medium=RSS&at_campaign=rss",
+   "d": "Former Australia batter Usman Khawaja says it was \"never about me versus Pat\" as the 2018 sandpapergate scandal rumbles on.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5fa7/live/c9ab1150-e8a7-11f1-869a-f96fd5660210.jpg",
+   "at": "2026-11-25T08:37+00:00",
    "where": [
-    -33.87,
-    151.21,
-    "悉尼"
+    -25.3,
+    133.8,
+    "澳洲"
    ]
   },
   {
@@ -1195,15 +1191,15 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-   "u": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-   "d": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg",
-   "at": "2026-11-29T05:44+00:00",
+   "t": "Blaze at Hong Kong warehouse triggers probe and inspections",
+   "u": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+   "d": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/46da/live/0f1c8660-ec81-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-11-30T03:06+00:00",
    "where": [
-    -25.3,
-    133.8,
-    "澳洲"
+    22.32,
+    114.17,
+    "香港"
    ]
   },
   {
@@ -1223,15 +1219,29 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "u": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "d": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-27T18:00+00:00",
+   "t": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+   "d": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
+   "at": "2026-11-28T04:13+00:00",
    "where": [
-    49.0,
-    31.4,
-    "烏克蘭"
+    50.0,
+    10.0,
+    "歐洲"
+   ]
+  },
+  {
+   "src": "AUSTRALIA",
+   "lang": "en",
+   "t": "Lies, a disguise and surfboard bags: How a jealous Sydney policeman tried to cover up double murder",
+   "u": "https://www.bbc.co.uk/news/articles/cmrrg749d02do?at_medium=RSS&at_campaign=rss",
+   "d": "Beau Lamarre was on Wednesday found guilty of murdering his ex Jesse Baird, and Baird's new partner Luke Davies.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/92ff/live/1284fd50-e871-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-11-25T01:51+00:00",
+   "where": [
+    -33.87,
+    151.21,
+    "悉尼"
    ]
   },
   {
@@ -1264,11 +1274,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-   "u": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-   "d": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg",
-   "at": "2026-11-30T14:05+00:00",
+   "t": "Cold, snow and ice more likely according to Met Office winter forecast",
+   "u": "https://www.bbc.co.uk/weather/articles/cqlyklljpxgvo?at_medium=RSS&at_campaign=rss",
+   "d": "There is a 40% chance that the winter will be colder and drier than normal. Ben Rich and Sarah Keith-Lucas unpack the latest seasonal forecast.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b795/live/a8e0f730-eb51-11f1-9cf7-135cfa88f02c.jpg",
+   "at": "2026-11-30T11:57+00:00",
    "where": [
     52.5,
     -1.5,
