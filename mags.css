@@ -1,0 +1,51 @@
+/* Magazines page (pmag) and UK front pages (pfront). Data: mags.json + fronts.json (tools/build_mags.py, build_fronts.py). */
+#mgGrid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto 1fr auto 1fr; gap: 12px 18px; }
+#mgGrid h3 { grid-column: 1 / -1; margin: 0 6px; font-size: 19px; font-weight: 800; color: #f3c46b; }
+#mgGrid h3 small { color: var(--muted); font-weight: 600; margin-left: 10px; font-size: 15px; }
+.mg { min-width: 0; min-height: 0; display: flex; gap: 16px; padding: 16px; border-radius: 24px; background: var(--tile); border: 1px solid var(--line); overflow: hidden; }
+.mg .cv { position: relative; flex: none; width: 196px; height: 262px; border-radius: 10px; overflow: hidden; background: #222c38 center / cover no-repeat; box-shadow: 0 10px 26px rgba(0,0,0,.55); cursor: pointer; align-self: flex-start; }
+.mg .cv img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mg .cv.drawn img { filter: saturate(1.1) brightness(.82); }
+.mg .cv .mh { position: absolute; left: 0; right: 0; top: 0; padding: 10px 10px 30px; font-weight: 900; font-size: 26px; line-height: .95; letter-spacing: -.02em; color: var(--c); background: linear-gradient(rgba(0,0,0,.7), transparent); text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.mg .cv .mh small { display: block; font-size: 15px; letter-spacing: 0; margin-top: 5px; color: #fff; font-weight: 700; }
+.mg .cv .lt { position: absolute; left: 8px; bottom: 8px; font-size: 12px; font-weight: 800; color: #111; background: var(--c); padding: 3px 8px; border-radius: 6px; }
+.mg .tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.mg .nm { font-size: 20px; font-weight: 800; color: var(--c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mg .nm small { font-size: 15px; color: var(--muted); font-weight: 600; margin-left: 6px; }
+.mg .iss { font-size: 13.5px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+.mg ol { flex: 1; min-height: 0; margin: 0; padding: 0; list-style: none; overflow-y: auto; -webkit-overflow-scrolling: touch; display: flex; flex-direction: column; gap: 2px; }
+.mg li { flex: none; font-size: 16.5px; line-height: 1.28; font-weight: 600; color: #dfe6ee; padding: 7px 8px; border-radius: 10px; cursor: pointer; border-left: 3px solid var(--c); max-height: calc(3 * 1.28em); overflow: hidden; box-sizing: content-box; }   /* 3 lines (no line-clamp: it misbehaves on the old iPad) */
+.mg li:active, .fp:active { background: var(--tile-2); }
+.mgmsg { margin: auto; grid-column: 1 / -1; grid-row: 2; font-size: 22px; color: var(--muted); text-align: center; }
+
+/* pop-up: one story, or a cover / front page shown big */
+.mgPop { position: absolute; inset: 0; z-index: 7; background: rgba(5,8,12,.95); display: flex; align-items: center; justify-content: center; gap: 40px; padding: 40px 60px 56px; box-sizing: border-box; }
+.mgPop[hidden] { display: none; }
+.mgPop .x { position: absolute; right: 26px; top: 22px; font: 700 18px var(--font); background: #2a3646; color: var(--fg); border: 0; border-radius: 999px; padding: 10px 20px; z-index: 2; }
+.mgPop .big { max-height: 100%; max-width: 100%; border-radius: 6px; box-shadow: 0 20px 70px rgba(0,0,0,.8); background: #fff; }
+.mgPop .story { width: 900px; max-height: 880px; display: flex; flex-direction: column; gap: 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.mgPop .story img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 18px; }
+.mgPop .story i { font-style: normal; font-size: 18px; font-weight: 800; color: var(--c); }
+.mgPop .story h2 { margin: 0; font-size: 36px; line-height: 1.15; font-weight: 800; }
+.mgPop .story p { margin: 0; font-size: 21px; line-height: 1.5; color: #c9d3de; }
+.mgPop .go { align-self: flex-start; font: 800 19px var(--font); color: #111; background: var(--c); border: 0; border-radius: 999px; padding: 12px 24px; text-decoration: none; }
+.mgPop .nav { position: absolute; top: 50%; margin-top: -40px; width: 70px; height: 80px; font: 700 40px var(--font); background: rgba(42,54,70,.8); color: var(--fg); border: 0; border-radius: 18px; }
+.mgPop .nav.l { left: 24px; } .mgPop .nav.r { right: 24px; }
+.mgPop .cap { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 18px; font-weight: 700; color: var(--muted); }
+
+/* UK front pages */
+#fpGrid { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; display: flex; flex-wrap: wrap; gap: 18px 16px; align-content: flex-start; padding: 2px 4px; }
+.fp { width: 240px; display: flex; flex-direction: column; gap: 7px; padding: 8px; border-radius: 16px; cursor: pointer; box-sizing: border-box; }
+.fp .im { width: 224px; height: 340px; border-radius: 6px; background: #f2f0ea; overflow: hidden; box-shadow: 0 8px 22px rgba(0,0,0,.5); }
+.fp .im img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.fp b { font-size: 17px; font-weight: 800; color: #e9eef4; line-height: 1.1; }
+.fp small { font-size: 14px; color: var(--muted); font-weight: 600; }
+.fp.miss .im { display: none; }
+
+body.phone #magp, body.phone #frontp { padding: calc(env(safe-area-inset-top) * 1.95 + 24px) 22px calc(env(safe-area-inset-bottom) * 1.95 + 56px); }
+body.phone #mgGrid { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: 300px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+body.phone #mgGrid h3 { margin-top: 8px; }
+body.phone #magp h1 span, body.phone #frontp h1 span { display: block; margin: 4px 0 0; font-size: 22px; }
+body.phone #fpGrid { justify-content: center; }
+body.phone .mgPop { padding: 80px 20px 60px; }
+body.phone .mgPop .story { width: 100%; max-height: 100%; }

@@ -57,7 +57,8 @@ def og(page):
 
 def clean(s):
     s = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", s or "")))
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"The post .* appeared first on .*$", "", s)  # WordPress footer
+    return re.sub(r"\s+", " ", s).replace("[…]", "…").strip()
 
 
 def items(feed):
