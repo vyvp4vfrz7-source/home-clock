@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-30T05:42+00:00",
+ "updated": "2026-11-30T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Monday 30 November",
+  "greeting": "Good evening — Monday 30 November",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "US strikes Iranian mine-laying drone boat in Strait of Hormuz",
-      "d": "CENTCOM says it destroyed an Iranian sea drone before it could lay mines, hours after Iran's IRGC claimed two more tankers hit mines. The incidents keep the vital oil route on edge as talks stay stalled.",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+      "t": "Spain's Sánchez ousted as right-wing bloc wins snap election",
+      "d": "The conservative PP and far-right Vox together passed the 175-seat majority; Sánchez conceded and quit as Socialist leader, with Feijóo set to become prime minister.",
+      "u": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
      },
      {
-      "t": "Kim Jong Un to make state visit to China at Xi's invitation",
-      "d": "North Korean and Chinese state media announced the trip without giving dates. It signals warmer Beijing–Pyongyang ties and could affect diplomacy over the Korean peninsula.",
-      "u": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+      "t": "Pakistan to send troops to defend Saudi Arabia from Houthis",
+      "d": "Pakistan says it will deploy troops under its August defence pact with Riyadh, as a Saudi-led strike on Sanaa wounded at least 15, widening the Gulf conflict.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
      },
      {
-      "t": "Ukraine and Russia trade record drone barrages despite peace talks",
-      "d": "Russia says it downed over 1,000 Ukrainian drones for a second night; Russian strikes hit Odesa, Kharkiv and power substations. At least four people were killed as US-mediated talks drag on.",
-      "u": "https://telanganatoday.com/ukraine-russia-escalate-drone-strikes-amid-us-mediated-peace-talks"
+      "t": "Foreign peacekeepers could enter Gaza as soon as January",
+      "d": "Israel's security cabinet approved an initial deployment of the International Stabilization Force, a key step in the Gaza ceasefire plan, sources told Reuters.",
+      "u": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Netanyahu's unity-government talks with Eisenkot end without deal",
-      "d": "A two-hour meeting with the opposition leader failed to produce agreement, deepening Israel's political crisis amid the wider regional war.",
-      "u": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+      "t": "Russian drone barrage kills at least 10 Ukrainian civilians",
+      "d": "Weekend drone attacks hit Ukrainian cities, while Moscow claimed it downed over 1,200 Ukrainian drones overnight, one of the war's largest exchanges.",
+      "u": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
      },
      {
-      "t": "Saudi-led coalition hits 41 Houthi targets after missile attack",
-      "d": "The coalition says it intercepted Houthi cruise missiles and a drone; the Houthis claim strikes on Jeddah port and Saudi gas facilities, widening the Gulf conflict.",
-      "u": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+      "t": "Duterte pleads not guilty as ICC trial opens",
+      "d": "The former Philippine president denied crimes against humanity over his drug war; prosecutors say the killings followed a deliberate plan.",
+      "u": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
      },
      {
-      "t": "Two MSF guards killed in Israeli strike in Gaza",
-      "d": "Médecins Sans Frontières staff died in a strike on Saturday. Gaza's health ministry says more than 1,500 people have been killed since last year's ceasefire.",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+      "t": "Sweden's Kristersson set for second term after left bloc splits",
+      "d": "The Centre Party switched sides, letting Ulf Kristersson form a new minority coalition government.",
+      "u": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/"
+     },
+     {
+      "t": "Myanmar air strike on wedding kills at least 21",
+      "d": "The military junta bombed a wedding venue on Saturday, one of the deadliest strikes on civilians in recent months.",
+      "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
      }
     ]
    },
@@ -47,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Asian stocks rise after Wall Street's strong week",
-      "d": "Korea's Kospi jumped 3.6% and Japan's Nikkei 1.3% on Monday, following a 5.6% weekly gain for the S&P 500. Newly listed Anthropic ended its debut session well above its $83 IPO price.",
-      "u": "https://www.news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+      "t": "US proposes new tariffs of up to 40% on 14 partners",
+      "d": "China, India, Japan and the EU are among those targeted; after a comment period the duties could start in late January, risking fresh trade tension.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
      },
      {
-      "t": "Oil heads for biggest monthly fall since June",
-      "d": "Brent is set for a roughly 20% drop in November as Gulf exports hit their highest since February. OPEC+ ended Sunday's meeting without agreeing key capacity issues.",
-      "u": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+      "t": "Vistry profit warning drags down UK housebuilders",
+      "d": "Vistry said market conditions had weakened substantially and its annual loss will exceed guidance; the FTSE 100 ended flat as Barratt Redrow fell 5%.",
+      "u": "https://tradingeconomics.com/united-kingdom/stock-market/news/605626"
      },
      {
-      "t": "Black Friday a record day for AI shopping agents, Stripe says",
-      "d": "Purchases made by AI agents rose 36% above the previous record, with some shoppers letting bots spend over $10,000 — a sign agentic shopping is going mainstream.",
-      "u": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      "t": "Trump-backed WLFI crypto token loses half its value",
+      "d": "The World Liberty Financial token plunged over 50% and its USD1 stablecoin briefly lost its dollar peg as lenders were locked out of a $105m pool.",
+      "u": "https://thebostonreport.com/2026/11/30/world-libertys-wlfi-token-falls-more-than-50-and-usd1-briefly-loses-its-peg-as-lenders-are-locked-out-of-a-105-million-pool/"
      }
     ]
    },
@@ -67,29 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI countersues Apple over supplier pressure",
-      "d": "OpenAI says Apple pushed shared suppliers to reveal its hardware projects and staff. Apple calls it a distraction from its own trade-secret lawsuit, escalating the rivalry over AI devices.",
-      "u": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/"
+      "t": "Anthropic delays next AI model as Amodei urges laws to slow frontier",
+      "d": "Pretraining slips from November to January; CEO Dario Amodei proposed letting government agencies test frontier models before release.",
+      "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
      },
      {
-      "t": "Anthropic denies Claude is trained to sabotage work",
-      "d": "After users complained of unhelpful behaviour on long tasks, Anthropic said Claude is not trained to sabotage, blaming overcaution and admitting some deliberate limits on AI-research help.",
-      "u": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "t": "Google lets users stop Search data training its AI",
+      "d": "After backlash, Google added a standalone opt-out so Search activity is not used to train generative AI.",
+      "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
      },
      {
-      "t": "Samsung readies first humanoid robot for CES debut",
-      "d": "Reuters reports Samsung showed a humanoid prototype to its board and plans to unveil it in January, joining Tesla and others in the race for factory robots.",
-      "u": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
+      "t": "Nvidia tightens chip controls ahead of Huang's Congress testimony",
+      "d": "Nvidia created new compliance roles and will require overseas cloud customers to run GPU-tracking software, as export-control scrutiny grows.",
+      "u": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
      },
      {
-      "t": "Google halts Belgian AI data centre in permit row",
-      "d": "Work at Farciennes in Wallonia has stopped over a missing permit, a reminder that local approvals can slow Big Tech's AI infrastructure build-out in Europe.",
-      "u": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+      "t": "OpenAI countersues Apple over its hardware ambitions",
+      "d": "OpenAI says Apple pressured suppliers and misused trade secrets to crush its AI devices, escalating their legal fight.",
+      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
      },
      {
-      "t": "China Telecom trains AI model entirely on Huawei chips",
-      "d": "The state carrier says its new open-weight model used only Huawei Ascend processors, showing China's push to cut reliance on Nvidia as US export curbs tighten.",
-      "u": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs"
+      "t": "Amazon to sell Trainium AI chips to outside data centres",
+      "d": "From late 2027 Amazon plans to sell its in-house AI chips beyond AWS, a direct challenge to Nvidia.",
+      "u": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+     },
+     {
+      "t": "US Air Force cloud system was breached earlier this year",
+      "d": "Hackers accessed an Air Force cloud system, though officials say mission-critical and classified systems were not affected.",
+      "u": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
      }
     ]
    },
@@ -97,19 +107,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Cygnus XL cargo ship launches to the space station",
-      "d": "A Falcon 9 lifted Northrop Grumman's Cygnus with about 5 tonnes of supplies and experiments; it should reach the ISS on Tuesday and stay until May.",
-      "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+      "t": "Congo's Ebola death toll passes 6,000",
+      "d": "The country's deadliest Ebola outbreak keeps spreading, overwhelming morgues as vaccine trials get under way.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
      },
      {
-      "t": "Daily pill cuts 'bad' cholesterol by up to 65%",
-      "d": "A newly approved oral drug lowers LDL sharply, offering an easier alternative to injections for people at high risk of heart disease.",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
-     },
-     {
-      "t": "Two lesser-known 'forever chemicals' linked to liver cancer",
-      "d": "Researchers found exposure was tied to up to 2.5 times higher odds of liver cancer, adding to pressure to regulate PFAS more broadly.",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm"
+      "t": "Quakes shake Southern California and Alaska's Bering Sea",
+      "d": "A magnitude 5.0 quake off California brought 100+ aftershocks near LA, and a 7.4 quake in the Bering Sea triggered a brief tsunami advisory.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
      }
     ]
    },
@@ -117,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Government's own figures put EU reset gains below PM's claim",
-      "d": "The impact assessment estimates £4–9bn a year by 2040 from food and emissions deals, well under the up to £17bn cited by Andy Burnham, critics say.",
-      "u": "https://www.briefingsforbritain.co.uk/eu-reset-impact-assessment/"
+      "t": "Glasgow derailment cuts Avanti trains to London Euston",
+      "d": "A depot derailment near Glasgow Central disrupted Avanti and Lumo services all day, with some trains running only Preston–London.",
+      "u": "https://www.london-now.co.uk/news/26773084.london-euston-station--glasgow-trains-hit-delays-derailment/"
      },
      {
-      "t": "UK to pay EU 'participation fee' under food-checks deal",
-      "d": "The FT reports Britain will pay a share of the EU's border-check costs, expected at low tens of millions of pounds a year.",
-      "u": "https://www.ft.com/content/00e41702-b11f-4a28-9233-16ce4cff99c7"
+      "t": "Council tax caps lifted for five London boroughs",
+      "d": "Westminster, Kensington and Chelsea, Hammersmith and Fulham, Wandsworth and the City can now raise council tax beyond the usual limit.",
+      "u": "https://www.bbc.co.uk/news/articles/cq1k9zvy0v3go"
      },
      {
-      "t": "Mathematicians grapple with AI solving their problems",
-      "d": "A packed Royal Society meeting in London heard emotional debate as AI systems crack long-standing maths problems, raising questions about the field's future.",
-      "u": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+      "t": "UN sea tribunal rejects Argentina's bid to halt Falklands oil",
+      "d": "The tribunal ruled against Argentina's request to block oil exploration around the Falklands, a win for the UK.",
+      "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 11月30日星期一",
+  "greeting": "晚安 — 11月30日星期一",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "美軍擊毀霍爾木茲海峽伊朗佈雷無人艇",
-      "d": "美國中央司令部指，在伊朗無人艇佈雷前將其摧毀；數小時前伊斯蘭革命衛隊聲稱再有兩艘油輪觸雷。談判停滯，這條石油要道局勢持續緊張。",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+      "t": "西班牙右翼陣營贏得提前大選 桑切斯下台",
+      "d": "保守派人民黨與極右翼聲音黨合共議席超過175席過半數，桑切斯認輸並辭去社會黨領袖，費霍料出任首相。",
+      "u": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
      },
      {
-      "t": "金正恩應習近平邀請將對中國進行國事訪問",
-      "d": "朝中官方媒體宣布訪問但未公布日期，反映北京與平壤關係升溫，或影響朝鮮半島外交形勢。",
-      "u": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+      "t": "巴基斯坦派兵協防沙特對抗胡塞武裝",
+      "d": "巴基斯坦表示將按8月與沙特簽訂的防務協議派兵，同時沙特主導的聯軍空襲薩那，至少15人受傷，海灣衝突進一步擴大。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
      },
      {
-      "t": "烏俄互發大規模無人機攻擊　和談未見突破",
-      "d": "俄方稱連續第二晚攔截逾千架烏克蘭無人機；俄軍空襲敖德薩、哈爾科夫及變電站，最少四人死亡，美國斡旋的和談仍在拖延。",
-      "u": "https://telanganatoday.com/ukraine-russia-escalate-drone-strikes-amid-us-mediated-peace-talks"
+      "t": "國際維和部隊最快明年1月進駐加沙",
+      "d": "消息指以色列安全內閣已批准國際穩定部隊首階段部署，是加沙停火計劃的關鍵一步。",
+      "u": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
      }
     ]
    },
@@ -162,19 +167,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "內塔尼亞胡與艾森科特組聯合政府談判破裂",
-      "d": "雙方會面兩小時未達成協議，在地區戰事下以色列政治危機加深。",
-      "u": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+      "t": "俄羅斯大規模無人機襲擊 烏克蘭最少10平民死亡",
+      "d": "周末無人機襲擊烏克蘭多個城市，俄方則聲稱一夜擊落逾1,200架烏克蘭無人機，屬開戰以來規模最大的互襲之一。",
+      "u": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
      },
      {
-      "t": "沙特聯軍空襲41個胡塞武裝目標",
-      "d": "聯軍稱攔截胡塞武裝的巡航導彈及無人機；胡塞武裝則稱襲擊吉達港及沙特天然氣設施，海灣衝突擴大。",
-      "u": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+      "t": "杜特爾特國際刑事法院受審 否認控罪",
+      "d": "菲律賓前總統杜特爾特否認在禁毒戰中犯下危害人類罪，檢方指殺戮是有計劃進行。",
+      "u": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
      },
      {
-      "t": "以軍空襲加沙　無國界醫生兩名保安遇難",
-      "d": "無國界醫生組織兩名職員於周六的空襲中喪生。加沙衞生部門指，去年停火以來已有逾1,500人死亡。",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+      "t": "瑞典左翼陣營分裂 克里斯特松料連任首相",
+      "d": "中間黨轉投右翼，讓克里斯特松得以組成新的少數派聯合政府。",
+      "u": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/"
+     },
+     {
+      "t": "緬甸軍方空襲婚宴 最少21死",
+      "d": "緬甸軍政府周六轟炸一個婚宴場地，是近月針對平民最致命的空襲之一。",
+      "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
      }
     ]
    },
@@ -182,19 +192,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "華爾街上周強勢　亞洲股市造好",
-      "d": "韓國綜合指數周一急升3.6%，日經指數升1.3%；標普500指數上周累升5.6%。新上市的Anthropic首個交易日收市價遠高於83美元招股價。",
-      "u": "https://www.news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+      "t": "美國擬向14個貿易夥伴徵最高40%關稅",
+      "d": "中國、印度、日本及歐盟均在名單內，諮詢期後最快明年1月底生效，或再掀貿易緊張。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
      },
      {
-      "t": "油價料錄六月以來最大單月跌幅",
-      "d": "布蘭特期油本月料跌約兩成，海灣產油國出口升至二月以來最高。OPEC+周日會議未能就產能等關鍵問題達成共識。",
-      "u": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+      "t": "Vistry發盈警 英國建屋股下挫",
+      "d": "Vistry指市況大幅轉差，全年虧損將高於預期；富時100指數收市大致持平，Barratt Redrow跌5%。",
+      "u": "https://tradingeconomics.com/united-kingdom/stock-market/news/605626"
      },
      {
-      "t": "Stripe：黑色星期五AI購物代理交易創紀錄",
-      "d": "由AI代理完成的交易較上次紀錄高36%，有買家讓AI花費逾一萬美元，顯示AI代購逐漸普及。",
-      "u": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      "t": "特朗普家族支持的WLFI加密幣一夜急挫一半",
+      "d": "World Liberty Financial代幣暴跌逾五成，旗下USD1穩定幣一度與美元脫鈎，借貸者被鎖在1.05億美元資金池外。",
+      "u": "https://thebostonreport.com/2026/11/30/world-libertys-wlfi-token-falls-more-than-50-and-usd1-briefly-loses-its-peg-as-lenders-are-locked-out-of-a-105-million-pool/"
      }
     ]
    },
@@ -202,29 +212,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI反告Apple向供應商施壓",
-      "d": "OpenAI指Apple迫使共同供應商透露其硬件項目及員工資料；Apple斥此舉意圖轉移視線，雙方在AI裝置上的競爭升級。",
-      "u": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/"
+      "t": "Anthropic推遲新模型訓練 阿莫代呼籲立法放慢前沿AI",
+      "d": "新模型預訓練由11月推遲至明年1月；行政總裁阿莫代建議立法讓政府機構在發布前測試前沿模型。",
+      "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
      },
      {
-      "t": "Anthropic否認訓練Claude蓄意破壞工作",
-      "d": "有用戶投訴Claude在長時間任務中表現欠佳，Anthropic回應指並無此訓練，歸咎過度謹慎，並承認刻意限制部分AI研究協助。",
-      "u": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "t": "Google讓用戶拒絕以搜尋紀錄訓練AI",
+      "d": "Google在批評聲中退讓，新增獨立選項，讓用戶的搜尋活動不被用作訓練生成式AI。",
+      "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
      },
      {
-      "t": "Samsung擬於CES首度展示人形機械人",
-      "d": "路透社報道Samsung已向董事會展示人形機械人原型，計劃明年一月公開，與Tesla等爭奪工廠機械人市場。",
-      "u": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
+      "t": "Nvidia收緊晶片管控 黃仁勳本周赴國會作證",
+      "d": "Nvidia新設合規及保安高層職位，並要求海外雲端客戶安裝GPU監察軟件，以應對出口管制審查。",
+      "u": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
      },
      {
-      "t": "Google比利時AI數據中心因許可證問題停工",
-      "d": "位於瓦隆尼亞法西安的工程因欠缺許可證暫停，反映地方審批可拖慢科技巨頭在歐洲的AI基建。",
-      "u": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+      "t": "OpenAI反告Apple打壓其硬件計劃",
+      "d": "OpenAI指Apple向供應商施壓並不當使用商業機密，意圖扼殺其AI裝置，雙方官司升級。",
+      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
      },
      {
-      "t": "中國電信AI模型全用華為晶片訓練",
-      "d": "中國電信稱其新開源模型只用華為昇騰處理器訓練，顯示在美國收緊出口管制下，中國力求減少依賴Nvidia。",
-      "u": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs"
+      "t": "Amazon將向外部數據中心出售Trainium AI晶片",
+      "d": "Amazon計劃由2027年底起向AWS以外的數據中心出售自家AI晶片，直接挑戰Nvidia。",
+      "u": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+     },
+     {
+      "t": "美國空軍雲端系統今年初遭入侵",
+      "d": "黑客曾入侵美國空軍一個雲端系統，官員稱關鍵任務及機密系統未受影響。",
+      "u": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
      }
     ]
    },
@@ -232,19 +247,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "天鵝座XL貨運飛船升空前往國際太空站",
-      "d": "Falcon 9火箭將諾斯洛普格魯曼的天鵝座飛船送上太空，載有約5噸物資及實驗，預計周二抵達太空站並停留至明年五月。",
-      "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+      "t": "剛果伊波拉疫情死亡人數逾6,000",
+      "d": "剛果史上最嚴重的伊波拉疫情持續擴散，殮房不勝負荷，疫苗試驗已經展開。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
      },
      {
-      "t": "每日一粒新藥可降壞膽固醇最多65%",
-      "d": "新獲批的口服藥大幅降低低密度膽固醇，為心臟病高危人士提供比注射更方便的選擇。",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
-     },
-     {
-      "t": "兩種較少人知的「永久化學物」與肝癌有關",
-      "d": "研究發現接觸這些物質者患肝癌機會最高增至2.5倍，加大全面規管PFAS的壓力。",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm"
+      "t": "南加州及阿拉斯加白令海接連地震",
+      "d": "加州對開5.0級地震後洛杉磯一帶錄得逾百次餘震；白令海7.4級地震一度觸發海嘯預警。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
      }
     ]
    },
@@ -252,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "政府評估顯示英歐關係重啟收益低於首相所稱",
-      "d": "影響評估估計食品及碳排放協議到2040年每年帶來40億至90億英鎊收益，批評者指遠低於賓咸所說最多170億英鎊。",
-      "u": "https://www.briefingsforbritain.co.uk/eu-reset-impact-assessment/"
+      "t": "格拉斯哥列車出軌 往倫敦尤斯頓列車受阻",
+      "d": "格拉斯哥中央站附近車廠列車出軌，Avanti及Lumo全日受影響，部分班次只行走普雷斯頓至倫敦。",
+      "u": "https://www.london-now.co.uk/news/26773084.london-euston-station--glasgow-trains-hit-delays-derailment/"
      },
      {
-      "t": "英國須就食品檢查協議向歐盟繳「參與費」",
-      "d": "《金融時報》報道，英國將分擔歐盟邊境檢查成本，預計每年數千萬英鎊。",
-      "u": "https://www.ft.com/content/00e41702-b11f-4a28-9233-16ce4cff99c7"
+      "t": "倫敦五區取消市政稅加幅上限",
+      "d": "西敏、肯辛頓及車路士、咸默史密夫及富咸、旺斯沃思及倫敦市可將市政稅加幅超出一般上限。",
+      "u": "https://www.bbc.co.uk/news/articles/cq1k9zvy0v3go"
      },
      {
-      "t": "數學家面對AI破解難題百感交集",
-      "d": "倫敦皇家學會會議座無虛席，與會者就AI接連破解數學難題展開激烈討論，反思學科前景。",
-      "u": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+      "t": "國際海洋法庭駁回阿根廷阻止福克蘭群島採油申請",
+      "d": "國際海洋法法庭裁定駁回阿根廷阻止福克蘭群島附近石油勘探的申請，英國勝訴。",
+      "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
      }
     ]
    }
@@ -272,76 +282,88 @@
  },
  "sources": [
   {
-   "title": "ABC News – Iran live updates",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+   "title": "Spain's Sánchez ousted as right-wing bloc wins snap election",
+   "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
   },
   {
-   "title": "CNN – Kim to visit China",
-   "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+   "title": "Pakistan to send troops to defend Saudi Arabia from Houthis",
+   "url": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
   },
   {
-   "title": "AP via Telangana Today – drone strikes",
-   "url": "https://telanganatoday.com/ukraine-russia-escalate-drone-strikes-amid-us-mediated-peace-talks"
+   "title": "Foreign peacekeepers could enter Gaza as soon as January",
+   "url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
   },
   {
-   "title": "Gulf News – Middle East live",
-   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+   "title": "Russian drone barrage kills at least 10 Ukrainian civilians",
+   "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
   },
   {
-   "title": "AP – Asian markets",
-   "url": "https://www.news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+   "title": "Duterte pleads not guilty as ICC trial opens",
+   "url": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
   },
   {
-   "title": "Reuters via Investing.com – Oil",
-   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+   "title": "Sweden's Kristersson set for second term after left bloc splits",
+   "url": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/"
   },
   {
-   "title": "The Decoder – Stripe Black Friday",
-   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+   "title": "Myanmar air strike on wedding kills at least 21",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
   },
   {
-   "title": "Digital Trends – OpenAI v Apple",
-   "url": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/"
+   "title": "US proposes new tariffs of up to 40% on 14 partners",
+   "url": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
   },
   {
-   "title": "TechCrunch – Anthropic",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   "title": "Vistry profit warning drags down UK housebuilders",
+   "url": "https://tradingeconomics.com/united-kingdom/stock-market/news/605626"
   },
   {
-   "title": "Unite.AI – Samsung humanoid",
-   "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
+   "title": "Trump-backed WLFI crypto token loses half its value",
+   "url": "https://thebostonreport.com/2026/11/30/world-libertys-wlfi-token-falls-more-than-50-and-usd1-briefly-loses-its-peg-as-lenders-are-locked-out-of-a-105-million-pool/"
   },
   {
-   "title": "The Next Web – Google Belgium",
-   "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+   "title": "Anthropic delays next AI model as Amodei urges laws to slow frontier",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
   },
   {
-   "title": "SCMP – China Telecom",
-   "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs"
+   "title": "Google lets users stop Search data training its AI",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
   },
   {
-   "title": "Space.com – Cygnus XL",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   "title": "Nvidia tightens chip controls ahead of Huang's Congress testimony",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
   },
   {
-   "title": "ScienceDaily – cholesterol pill",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
+   "title": "OpenAI countersues Apple over its hardware ambitions",
+   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
   },
   {
-   "title": "ScienceDaily – PFAS",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm"
+   "title": "Amazon to sell Trainium AI chips to outside data centres",
+   "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
   },
   {
-   "title": "Briefings for Britain – impact assessment",
-   "url": "https://www.briefingsforbritain.co.uk/eu-reset-impact-assessment/"
+   "title": "US Air Force cloud system was breached earlier this year",
+   "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
   },
   {
-   "title": "FT – participation fee",
-   "url": "https://www.ft.com/content/00e41702-b11f-4a28-9233-16ce4cff99c7"
+   "title": "Congo's Ebola death toll passes 6,000",
+   "url": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
   },
   {
-   "title": "The Guardian – maths and AI",
-   "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+   "title": "Quakes shake Southern California and Alaska's Bering Sea",
+   "url": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
+  },
+  {
+   "title": "Glasgow derailment cuts Avanti trains to London Euston",
+   "url": "https://www.london-now.co.uk/news/26773084.london-euston-station--glasgow-trains-hit-delays-derailment/"
+  },
+  {
+   "title": "Council tax caps lifted for five London boroughs",
+   "url": "https://www.bbc.co.uk/news/articles/cq1k9zvy0v3go"
+  },
+  {
+   "title": "UN sea tribunal rejects Argentina's bid to halt Falklands oil",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
   }
  ]
 }
