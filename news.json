@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-30T14:19+00:00",
+ "updated": "2026-11-30T15:34+00:00",
  "items": [
   {
    "src": "香港",
    "lang": "zh",
-   "t": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
-   "d": "卓健醫療其中一個資料庫的部分個人資料遭未經授權查閱，包括姓名、出生日期、香港身份證號碼及電話號碼。卓健醫療會通知受影響人士，亦已通知相關執法及監管機構，調查仍在進行。 醫務衞生局及​衞生署高度關注事件，已即時暫停卓健醫療與「醫健通」系統連接，直至確認該機構系統安全風險已受控。當局說，涉事資料庫與「醫健通」並無直接連接，無證據顯示「醫健通」遭入侵或出現個人資料外洩。 醫衞局轄下電子健康紀錄統籌處接獲卓健醫療通報指，近日發現有關網絡安全事件…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879826_1_M_20261130214540.jpg",
-   "at": "2026-11-30T13:39+00:00",
+   "t": "卓健稱部分資料被未經授權查閱不涉健康紀錄 信用卡資料無被查閱",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879828-20261130.htm",
+   "d": "卓健醫療表示，近日發現一宗網絡安全事件，其中一個資料庫內的部分資料曾被未經授權查閱，事件不涉及用作處理病人診症及醫療紀錄的系統，病人健康紀錄、信用卡及付款資料無被查閱；並無發現任何證據顯示，涉事個人資料曾被不當使用或公開。 卓健醫療在網站發表重要通知指，截至目前調查，每名受影響人士涉及的資料不同，包括姓名、出生日期、香港身份證號碼及電話號碼。 卓健說，已就事件向警務處及個人資料私隱專員公署通報，如備有受影響人士有效聯絡，會直接聯絡他們，…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879828_1_M_20261130230123.jpg",
+   "at": "2026-11-30T14:26+00:00",
    "where": [
     22.32,
     114.17,
@@ -46,11 +46,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "國務院公布《跨境賭博防治條例》明年實施 司法部稱不適用於港澳",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879822-20261130.htm",
-   "d": "新華社報道，國務院總理李強日前簽署國務院令，明年1月1日起實施《跨境賭博防治條例》，保護中國公民和組織的財產安全，維護國家經濟安全和社會穩定。司法部表示，根據「一國兩制」方針和港澳《基本法》，條例不適用於香港、澳門特區。 條例訂明，中國公民到境外或於境內通過電話、視頻、賭博網站、應用程式等參與境外賭博，均屬跨境賭博。若中國公民在境外進行帶有少量財物輸贏的娛樂活動，則不屬規管範圍。 條例亦規定，任何組織、個人不得參與跨境賭博，亦不得組織、…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879822_1_M_20261130215028.jpg",
-   "at": "2026-11-30T13:09+00:00",
+   "t": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
+   "d": "卓健醫療其中一個資料庫的部分個人資料遭未經授權查閱，包括姓名、出生日期、香港身份證號碼及電話號碼。卓健醫療會通知受影響人士，亦已通知相關執法及監管機構，調查仍在進行。 醫務衞生局及​衞生署高度關注事件，已即時暫停卓健醫療與「醫健通」系統連接，直至確認該機構系統安全風險已受控。當局說，涉事資料庫與「醫健通」並無直接連接，無證據顯示「醫健通」遭入侵或出現個人資料外洩。 醫衞局轄下電子健康紀錄統籌處接獲卓健醫療通報指，近日發現有關網絡安全事件…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879826_1_M_20261130214540.jpg",
+   "at": "2026-11-30T13:39+00:00",
    "where": [
     22.32,
     114.17,
@@ -88,11 +88,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "屯門工廈棚網日前起火 勞工處擬控承建商未有確保地盤內無人吸煙",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879821-20261130.htm",
-   "d": "屯門利通工業大廈日前有外牆棚架的棚網起火，勞工處表示，計劃向有關承建商提出檢控，指未有採取所有合理步驟，確保地盤內沒有人吸煙。 處方指出，火警發生後，已即時派員到場調查，並向有關承建商發出「暫時停工通知書」，停止在該地盤外牆棚架進行所有工作，直至處方信納已採取足夠安全措施消除有關危害，才可復工。 處方亦指，針對高火災風險工地的特別執法行動會維持一段時間，如發現火警風險管控措施不到位，定必嚴正執法。 編輯：任順熙",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879821_1_M_20261130205431.jpg",
-   "at": "2026-11-30T12:37+00:00",
+   "t": "國務院公布《跨境賭博防治條例》明年實施 司法部稱不適用於港澳",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879822-20261130.htm",
+   "d": "新華社報道，國務院總理李強日前簽署國務院令，明年1月1日起實施《跨境賭博防治條例》，保護中國公民和組織的財產安全，維護國家經濟安全和社會穩定。司法部表示，根據「一國兩制」方針和港澳《基本法》，條例不適用於香港、澳門特區。 條例訂明，中國公民到境外或於境內通過電話、視頻、賭博網站、應用程式等參與境外賭博，均屬跨境賭博。若中國公民在境外進行帶有少量財物輸贏的娛樂活動，則不屬規管範圍。 條例亦規定，任何組織、個人不得參與跨境賭博，亦不得組織、…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879822_1_M_20261130215028.jpg",
+   "at": "2026-11-30T13:09+00:00",
    "where": [
     22.32,
     114.17,
@@ -130,11 +130,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "九巴和龍運管理層與兩工會會面 就薪酬檢討方案交流",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879819-20261130.htm",
-   "d": "九巴和龍運管理層分別與兩個工會代表會面，就今年薪酬檢討方案進行交流。 九巴和龍運表示，設有恆常機制檢討薪酬，會考慮和平衡營運情況、財政狀況、通脹指數和業務發展預算的因素，並參考政府和其他公營機構指標，制定員工薪酬調整方案。 發言人表示，持續的中東危機已導致國際燃油價格急劇飆升及高位波動，營運成本因而大幅上漲，雖然已經實施多項成本控制措施，但對財務表現仍無可避免產生不利影響，集團已發出盈利警告向外界解釋有關情況。 發言人說，儘管經營環境艱…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879819_1_M_20261130205927.jpg",
-   "at": "2026-11-30T12:09+00:00",
+   "t": "屯門工廈棚網日前起火 勞工處擬控承建商未有確保地盤內無人吸煙",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879821-20261130.htm",
+   "d": "屯門利通工業大廈日前有外牆棚架的棚網起火，勞工處表示，計劃向有關承建商提出檢控，指未有採取所有合理步驟，確保地盤內沒有人吸煙。 處方指出，火警發生後，已即時派員到場調查，並向有關承建商發出「暫時停工通知書」，停止在該地盤外牆棚架進行所有工作，直至處方信納已採取足夠安全措施消除有關危害，才可復工。 處方亦指，針對高火災風險工地的特別執法行動會維持一段時間，如發現火警風險管控措施不到位，定必嚴正執法。 編輯：任順熙",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879821_1_M_20261130205431.jpg",
+   "at": "2026-11-30T12:37+00:00",
    "where": [
     22.32,
     114.17,
@@ -148,7 +148,7 @@
    "u": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
    "d": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
    "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e9a0/live/81466c20-ec9e-11f1-b49d-d3d9eece4b14.jpg",
-   "at": "2026-11-30T10:10+00:00",
+   "at": "2026-11-30T14:55+00:00",
    "where": [
     55.75,
     37.6,
@@ -172,11 +172,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "六福：發現有人在「暗網」兜售客戶記錄 正展開調查",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879814-20261130.htm",
-   "d": "六福集團公布，發現一篇由「威脅行為者」在「暗網」發布的帖文，宣稱能夠訪問集團若干客戶記錄，並兜售有關記錄。 六福表示，已立即採取行動以查明情況，正著手委聘一間領先網絡安全顧問公司調查，範圍包括事件的屬實性及根本原因，並全面檢視系統及伺服器的安全性。 集團指，調查仍未結束，未能確定客戶記錄是否外洩，以及一旦外洩的來源、性質、程度和客戶資料類別。調查完成後會採取適當行動。 集團指，已向警方及個人資料私隱專員公署報告，並會協助調查，將繼續加強…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879814_1_M_20261130194832.jpg",
-   "at": "2026-11-30T11:51+00:00",
+   "t": "九巴和龍運管理層與兩工會會面 就薪酬檢討方案交流",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879819-20261130.htm",
+   "d": "九巴和龍運管理層分別與兩個工會代表會面，就今年薪酬檢討方案進行交流。 九巴和龍運表示，設有恆常機制檢討薪酬，會考慮和平衡營運情況、財政狀況、通脹指數和業務發展預算的因素，並參考政府和其他公營機構指標，制定員工薪酬調整方案。 發言人表示，持續的中東危機已導致國際燃油價格急劇飆升及高位波動，營運成本因而大幅上漲，雖然已經實施多項成本控制措施，但對財務表現仍無可避免產生不利影響，集團已發出盈利警告向外界解釋有關情況。 發言人說，儘管經營環境艱…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879819_1_M_20261130205927.jpg",
+   "at": "2026-11-30T12:09+00:00",
    "where": [
     22.32,
     114.17,
@@ -214,11 +214,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "李家超稱香港要全力落實「一五」規劃 以北都作為發展新引擎",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879815-20261130.htm",
-   "d": "行政長官李家超表示，未來要實現高質量發展，香港要全力落實「一五」規劃，持續推進「四中心、一高地」建設，以北部都會區作為發展的新引擎，並深化粵港澳大灣區合作。 李家超在一個智庫成立十周年慶祝酒會視像致辭時，向智庫提出兩點期望，第一是期望智庫繼續深耕專業，發揮「行動型智庫」優勢，就社會不同挑戰提出破局之策，助力香港破解發展瓶頸。第二是匯聚社會共識，講好國家故事、講好香港故事。智庫是連接政府與社會的重要橋樑。他期望大家繼續以專業客觀的視角，為…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879815_1_M_20261130195419.jpg",
-   "at": "2026-11-30T11:48+00:00",
+   "t": "六福：發現有人在「暗網」兜售客戶記錄 正展開調查",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879814-20261130.htm",
+   "d": "六福集團公布，發現一篇由「威脅行為者」在「暗網」發布的帖文，宣稱能夠訪問集團若干客戶記錄，並兜售有關記錄。 六福表示，已立即採取行動以查明情況，正著手委聘一間領先網絡安全顧問公司調查，範圍包括事件的屬實性及根本原因，並全面檢視系統及伺服器的安全性。 集團指，調查仍未結束，未能確定客戶記錄是否外洩，以及一旦外洩的來源、性質、程度和客戶資料類別。調查完成後會採取適當行動。 集團指，已向警方及個人資料私隱專員公署報告，並會協助調查，將繼續加強…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879814_1_M_20261130194832.jpg",
+   "at": "2026-11-30T11:51+00:00",
    "where": [
     22.32,
     114.17,
@@ -256,10 +256,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "國際刑警組織第94屆全體大會在香港舉行",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879813-20261130.htm",
-   "d": "國際刑警組織第94屆全體大會，一連四日在香港舉行，行政長官李家超致辭時表示，香港作為「超級聯繫人」和「超級增值人」的角色，在安全方面優勢更加突出，並強調主動瓦解策略必須透過跨地域協作。 國務委員王小洪致辭時就表示，中方願在國際刑警組織框架下繼續秉持共同、綜合、合作可持續的安全觀。 編輯：王濱南",
-   "at": "2026-11-30T11:42+00:00",
+   "t": "李家超稱香港要全力落實「一五」規劃 以北都作為發展新引擎",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879815-20261130.htm",
+   "d": "行政長官李家超表示，未來要實現高質量發展，香港要全力落實「一五」規劃，持續推進「四中心、一高地」建設，以北部都會區作為發展的新引擎，並深化粵港澳大灣區合作。 李家超在一個智庫成立十周年慶祝酒會視像致辭時，向智庫提出兩點期望，第一是期望智庫繼續深耕專業，發揮「行動型智庫」優勢，就社會不同挑戰提出破局之策，助力香港破解發展瓶頸。第二是匯聚社會共識，講好國家故事、講好香港故事。智庫是連接政府與社會的重要橋樑。他期望大家繼續以專業客觀的視角，為…",
+   "at": "2026-11-30T11:48+00:00",
    "where": [
     22.32,
     114.17,
@@ -296,10 +296,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "【重溫】2026年11月30日新聞天地",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879807-20261130.htm",
-   "d": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-   "at": "2026-11-30T11:36+00:00",
+   "t": "國際刑警組織第94屆全體大會在香港舉行",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879813-20261130.htm",
+   "d": "國際刑警組織第94屆全體大會，一連四日在香港舉行，行政長官李家超致辭時表示，香港作為「超級聯繫人」和「超級增值人」的角色，在安全方面優勢更加突出，並強調主動瓦解策略必須透過跨地域協作。 國務委員王小洪致辭時就表示，中方願在國際刑警組織框架下繼續秉持共同、綜合、合作可持續的安全觀。 編輯：王濱南",
+   "at": "2026-11-30T11:42+00:00",
    "where": [
     22.32,
     114.17,
@@ -336,10 +336,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "西營盤一名中醫涉嫌處方未標示西藥成分的眼藥水被捕",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879811-20261130.htm",
-   "d": "西營盤一名註冊中醫涉嫌因向病人處方含有未標示西藥成分的眼藥水而被捕。 衞生署早前突擊搜查涉事註冊中醫位於西營盤湀昌大廈的診所，檢獲一批沒有標籤成分、名稱或產地來源的眼藥水。政府化驗所檢驗結果指，這款眼藥水的樣本含有未標示西藥「羥甲唑啉」成分。警方以涉嫌非法管有未經註冊藥劑製品拘捕該名註冊中醫。 署方表示「羥甲唑啉」屬非處方藥物，為一種血管收縮劑，用作結膜減充血藥，但可引致眼乾、視力模糊、眼睛刺激及發紅等副作用。署方表示，會繼續調查事件，…",
-   "at": "2026-11-30T11:33+00:00",
+   "t": "【重溫】2026年11月30日新聞天地",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879807-20261130.htm",
+   "d": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
+   "at": "2026-11-30T11:36+00:00",
    "where": [
     22.32,
     114.17,
@@ -363,10 +363,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "發展局：預審名單審批仍在進行 有公司聲稱已具資格似有誤導之嫌",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879809-20261130.htm",
-   "d": "發展局表示，近日有顧問公司致函業主立案法團和物管公司，聲稱已具備樓宇維修預審資格，並邀請法團商討樓宇維修事宜，似有誤導之嫌，呼籲市民須提高警覺。 發展局在社交專頁表示，政府即將成立「樓宇維修支援及服務局」，以推出全新支援服務，包括今年年底陸續備妥「預審名單」。預審申請審批工作仍在進行中，至今未有任何公司獲告知將會或已經取得預審資格。 發展局說，「樓宇維修支援及服務局」成立後會優先處理的個案，包括原「招標妥」下約1800個尚未委聘承建商的…",
-   "at": "2026-11-30T11:20+00:00",
+   "t": "西營盤一名中醫涉嫌處方未標示西藥成分的眼藥水被捕",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1879811-20261130.htm",
+   "d": "西營盤一名註冊中醫涉嫌因向病人處方含有未標示西藥成分的眼藥水而被捕。 衞生署早前突擊搜查涉事註冊中醫位於西營盤湀昌大廈的診所，檢獲一批沒有標籤成分、名稱或產地來源的眼藥水。政府化驗所檢驗結果指，這款眼藥水的樣本含有未標示西藥「羥甲唑啉」成分。警方以涉嫌非法管有未經註冊藥劑製品拘捕該名註冊中醫。 署方表示「羥甲唑啉」屬非處方藥物，為一種血管收縮劑，用作結膜減充血藥，但可引致眼乾、視力模糊、眼睛刺激及發紅等副作用。署方表示，會繼續調查事件，…",
+   "at": "2026-11-30T11:33+00:00",
    "where": [
     22.32,
     114.17,
@@ -390,11 +390,11 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Students' physical activity remains low, study finds",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879800-20261130.htm",
-   "d": "A report released on Monday by the Chinese University of Hong Kong (CUHK) revealed that students' overall physical activity levels have remained low over the past decade, with fewer children and adolescents engaging in i…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879800_1_M_20261130211918.jpg",
-   "at": "2026-11-30T13:19+00:00",
+   "t": "Quality HealthCare reports data breach",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879827-20261130.htm",
+   "d": "Quality HealthCare Medical Services is the latest company to report a data-breach incident relating to one of its databases. Health authorities said they were notified by the private healthcare provider on Monday over un…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879827_1_M_20261130220836.jpg",
+   "at": "2026-11-30T14:22+00:00",
    "where": [
     22.32,
     114.17,
@@ -404,11 +404,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "d": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T12:22+00:00",
+   "t": "Two men plead guilty to burglary at home of William and Catherine",
+   "u": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss",
+   "d": "They admit taking cufflinks and a clock from Anmer Hall on the Sandringham Estate.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9d37/live/36c0f650-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+   "at": "2026-11-30T15:26+00:00",
    "where": [
     52.5,
     -1.5,
@@ -469,6 +469,118 @@
   {
    "src": "LATIN AMERICA",
    "lang": "en",
+   "t": "Guatemala sacks 144 police officers over security concerns",
+   "u": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
+   "d": "Guatemala has been restructuring the force in the wake of the murder of a former anti-corruption prosecutor.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c13/live/52092800-ecba-11f1-8c26-c73f200610dd.jpg",
+   "at": "2026-11-30T14:51+00:00",
+   "where": [
+    14.63,
+    -90.51,
+    "危地馬拉"
+   ]
+  },
+  {
+   "src": "AFRICA",
+   "lang": "en",
+   "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+   "d": "The move follows days of disruption to digital payments through banks and payment platforms.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
+   "at": "2026-11-30T12:45+00:00",
+   "where": [
+    5.6,
+    -0.19,
+    "加納"
+   ]
+  },
+  {
+   "src": "HONG KONG",
+   "lang": "en",
+   "t": "Students' physical activity remains low, study finds",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879800-20261130.htm",
+   "d": "A report released on Monday by the Chinese University of Hong Kong (CUHK) revealed that students' overall physical activity levels have remained low over the past decade, with fewer children and adolescents engaging in i…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879800_1_M_20261130211918.jpg",
+   "at": "2026-11-30T13:19+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "UK",
+   "lang": "en",
+   "t": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+   "u": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+   "d": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+   "at": "2026-11-30T14:36+00:00",
+   "where": [
+    52.5,
+    -1.5,
+    "英國"
+   ]
+  },
+  {
+   "src": "ASIA",
+   "lang": "en",
+   "t": "Will Kim Jong Un's visit to China set up Trump meeting?",
+   "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+   "d": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T09:12+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "US & CANADA",
+   "lang": "en",
+   "t": "Flights delayed across US on one of busiest travel days of the year",
+   "u": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "d": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
+   "at": "2026-11-30T01:28+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
+  },
+  {
+   "src": "EUROPE",
+   "lang": "en",
+   "t": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+   "d": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-30T14:28+00:00",
+   "where": [
+    49.0,
+    31.4,
+    "烏克蘭"
+   ]
+  },
+  {
+   "src": "AUSTRALIA",
+   "lang": "en",
+   "t": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "u": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+   "d": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
+   "at": "2026-11-28T07:31+00:00",
+   "where": [
+    -25.3,
+    133.8,
+    "澳洲"
+   ]
+  },
+  {
+   "src": "LATIN AMERICA",
+   "lang": "en",
    "t": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
    "u": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
    "d": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
@@ -511,127 +623,15 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
-   "u": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
-   "d": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
-   "at": "2026-11-30T14:17+00:00",
+   "t": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
+   "u": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+   "d": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-11-30T13:27+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
-   ]
-  },
-  {
-   "src": "ASIA",
-   "lang": "en",
-   "t": "Will Kim Jong Un's visit to China set up Trump meeting?",
-   "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-   "d": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T09:12+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "US & CANADA",
-   "lang": "en",
-   "t": "Flights delayed across US on one of busiest travel days of the year",
-   "u": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-   "d": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
-   "at": "2026-11-30T01:28+00:00",
-   "where": [
-    38.9,
-    -77.04,
-    "美國"
-   ]
-  },
-  {
-   "src": "EUROPE",
-   "lang": "en",
-   "t": "Switzerland votes to ease strict arms export rules",
-   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-   "d": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-29T14:09+00:00",
-   "where": [
-    46.8,
-    8.2,
-    "瑞士"
-   ]
-  },
-  {
-   "src": "AUSTRALIA",
-   "lang": "en",
-   "t": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-   "u": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-   "d": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
-   "at": "2026-11-28T07:31+00:00",
-   "where": [
-    -25.3,
-    133.8,
-    "澳洲"
-   ]
-  },
-  {
-   "src": "LATIN AMERICA",
-   "lang": "en",
-   "t": "Brazil legend Neymar passes 500 career goals",
-   "u": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-   "d": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
-   "at": "2026-11-30T08:07+00:00",
-   "where": [
-    -14.2,
-    -51.9,
-    "巴西"
-   ]
-  },
-  {
-   "src": "AFRICA",
-   "lang": "en",
-   "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-   "d": "The move follows days of disruption to digital payments through banks and payment platforms.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
-   "at": "2026-11-30T12:45+00:00",
-   "where": [
-    5.6,
-    -0.19,
-    "加納"
-   ]
-  },
-  {
-   "src": "HONG KONG",
-   "lang": "en",
-   "t": "Govt beefs up cybersecurity through 18 new measures",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879804-20261130.htm",
-   "d": "The government has rolled out a raft of cybersecurity measures amid a recent spate of personal data breaches at public and private organisations. The 18 measures include arranging AI-powered scans for government departme…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879804_1_M_20261130184228.jpg",
-   "at": "2026-11-30T10:55+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "UK",
-   "lang": "en",
-   "t": "I saved my own grandchild from dying at scandal-hit maternity unit",
-   "u": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
-   "d": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/08ad/live/d718f040-eca9-11f1-b49d-d3d9eece4b14.jpg",
-   "at": "2026-11-30T06:02+00:00",
-   "where": [
-    52.5,
-    -1.5,
-    "英國"
+    56.5,
+    -4.2,
+    "蘇格蘭"
    ]
   },
   {
@@ -665,15 +665,15 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-   "u": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-   "d": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
-   "at": "2026-11-29T17:36+00:00",
+   "t": "Russian tourist killed in South Africa hippo attack",
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "d": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
+   "at": "2026-11-30T12:09+00:00",
    "where": [
-    37.98,
-    23.73,
-    "希臘"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
@@ -693,39 +693,39 @@
   {
    "src": "LATIN AMERICA",
    "lang": "en",
-   "t": "Insipid Scotland mauled by Argentina in Nations Championship closer",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
-   "d": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1668/live/74bc1810-ec0d-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-29T15:27+00:00",
+   "t": "Brazil legend Neymar passes 500 career goals",
+   "u": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+   "d": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+   "at": "2026-11-30T08:07+00:00",
    "where": [
-    56.5,
-    -4.2,
-    "蘇格蘭"
+    -14.2,
+    -51.9,
+    "巴西"
    ]
   },
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Russian tourist killed in South Africa hippo attack",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-   "d": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
-   "at": "2026-11-30T12:09+00:00",
+   "t": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+   "u": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+   "d": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T05:46+00:00",
    "where": [
-    55.75,
-    37.6,
-    "俄羅斯"
+    5.0,
+    20.0,
+    "非洲"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Officials praise Lai Ka-ying on Shenzhou-23 return",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879782-20261130.htm",
-   "d": "Officials have extended their congratulations to SAR payload specialist Lai Ka-ying on the successful completion of the Shenzhou-23 mission. In a Facebook post, Secretary for Innovation, Technology and Industry Sun Dong …",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879782_1_M_20261130154840.jpg",
-   "at": "2026-11-30T08:18+00:00",
+   "t": "Govt beefs up cybersecurity through 18 new measures",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879804-20261130.htm",
+   "d": "The government has rolled out a raft of cybersecurity measures amid a recent spate of personal data breaches at public and private organisations. The 18 measures include arranging AI-powered scans for government departme…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879804_1_M_20261130184228.jpg",
+   "at": "2026-11-30T10:55+00:00",
    "where": [
     22.32,
     114.17,
@@ -738,8 +738,8 @@
    "t": "Rail line and roads closed by flooding as heavy rain sweeps in",
    "u": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
    "d": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/376d/live/29e53c70-ecb9-11f1-8c26-c73f200610dd.jpg",
-   "at": "2026-11-30T13:49+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0621/live/dd49d0e0-ecc9-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T14:58+00:00",
    "where": [
     52.5,
     -1.5,
@@ -777,15 +777,15 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Google halts 'illegal construction' of Belgian AI data centre",
-   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-   "d": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-   "at": "2026-11-29T02:28+00:00",
+   "t": "Switzerland votes to ease strict arms export rules",
+   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "d": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-29T14:09+00:00",
    "where": [
-    50.0,
-    10.0,
-    "歐洲"
+    46.8,
+    8.2,
+    "瑞士"
    ]
   },
   {
@@ -805,39 +805,39 @@
   {
    "src": "LATIN AMERICA",
    "lang": "en",
-   "t": "Argentina's bid to stop Falklands oil drilling rejected",
-   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "d": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-   "at": "2026-11-28T18:01+00:00",
+   "t": "Insipid Scotland mauled by Argentina in Nations Championship closer",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
+   "d": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1668/live/74bc1810-ec0d-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-29T15:27+00:00",
    "where": [
-    -38.4,
-    -63.6,
-    "阿根廷"
+    56.5,
+    -4.2,
+    "蘇格蘭"
    ]
   },
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-   "u": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-   "d": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T05:46+00:00",
+   "t": "Morocco and Senegal face off again at African football awards",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
+   "d": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png",
+   "at": "2026-11-30T12:40+00:00",
    "where": [
-    5.0,
-    20.0,
-    "非洲"
+    33.97,
+    -6.85,
+    "摩洛哥"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Lai Ka-ying 'has blazed trail for HK researchers'",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879757-20261130.htm",
-   "d": "The completion of the mission by the SAR’s first astronaut Lai Ka-ying marks an “inspiring new era for space science and technology” in the city, the University of Hong Kong said on Monday. That came in a congratulatory …",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879757_1_M_20261130130555.jpg",
-   "at": "2026-11-30T05:40+00:00",
+   "t": "Officials praise Lai Ka-ying on Shenzhou-23 return",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879782-20261130.htm",
+   "d": "Officials have extended their congratulations to SAR payload specialist Lai Ka-ying on the successful completion of the Shenzhou-23 mission. In a Facebook post, Secretary for Innovation, Technology and Industry Sun Dong …",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879782_1_M_20261130154840.jpg",
+   "at": "2026-11-30T08:18+00:00",
    "where": [
     22.32,
     114.17,
@@ -851,7 +851,7 @@
    "u": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss",
    "d": "The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety.",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/700b/live/e9f8e4e0-ecb3-11f1-8c26-c73f200610dd.jpg",
-   "at": "2026-11-30T13:54+00:00",
+   "at": "2026-11-30T14:45+00:00",
    "where": [
     52.5,
     -1.5,
@@ -889,15 +889,15 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-   "d": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
-   "at": "2026-11-28T04:13+00:00",
+   "t": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "u": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "d": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+   "at": "2026-11-29T17:36+00:00",
    "where": [
-    50.0,
-    10.0,
-    "歐洲"
+    37.98,
+    23.73,
+    "希臘"
    ]
   },
   {
@@ -917,43 +917,43 @@
   {
    "src": "LATIN AMERICA",
    "lang": "en",
-   "t": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "u": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-   "d": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
-   "at": "2026-11-28T20:57+00:00",
+   "t": "Argentina's bid to stop Falklands oil drilling rejected",
+   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "d": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+   "at": "2026-11-28T18:01+00:00",
    "where": [
-    -12.0,
-    -60.0,
-    "拉丁美洲"
+    -38.4,
+    -63.6,
+    "阿根廷"
    ]
   },
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Morocco and Senegal face off again at African football awards",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
-   "d": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png",
-   "at": "2026-11-30T12:40+00:00",
+   "t": "Former UK teacher Iain Wares sentenced for sex attack in South Africa",
+   "u": "https://www.bbc.co.uk/news/articles/cr62pew2l18lo?at_medium=RSS&at_campaign=rss",
+   "d": "Ian Wares, 87, is awaiting extradition to the UK to face charges of abuse at Edinburgh Academy and Fettes College.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c1f/live/969d73e0-ecab-11f1-aefe-a973a49fb758.png",
+   "at": "2026-11-30T13:44+00:00",
    "where": [
-    33.97,
-    -6.85,
-    "摩洛哥"
+    52.5,
+    -1.5,
+    "英國"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "'China willing to deepen global policing cooperation'",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879753-20261130.htm",
-   "d": "China is willing to deepen policing and security cooperation with other jurisdictions to uphold a collective, cooperative and sustainable approach under the Interpol framework, State Councillor Wang Xiaohong said. In off…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1879753_1_M_20261130124820.jpg",
-   "at": "2026-11-30T04:48+00:00",
+   "t": "Lai Ka-ying 'has blazed trail for HK researchers'",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879757-20261130.htm",
+   "d": "The completion of the mission by the SAR’s first astronaut Lai Ka-ying marks an “inspiring new era for space science and technology” in the city, the University of Hong Kong said on Monday. That came in a congratulatory …",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1879757_1_M_20261130130555.jpg",
+   "at": "2026-11-30T05:40+00:00",
    "where": [
-    34.0,
-    108.0,
-    "中國"
+    22.32,
+    114.17,
+    "香港"
    ]
   },
   {
@@ -1001,15 +1001,15 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "u": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "d": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-11-27T18:00+00:00",
+   "t": "Google halts 'illegal construction' of Belgian AI data centre",
+   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "d": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+   "at": "2026-11-29T02:28+00:00",
    "where": [
-    49.0,
-    31.4,
-    "烏克蘭"
+    50.0,
+    10.0,
+    "歐洲"
    ]
   },
   {
@@ -1029,11 +1029,11 @@
   {
    "src": "LATIN AMERICA",
    "lang": "en",
-   "t": "Eight killed in Peruvian military helicopter crash",
-   "u": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "d": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
-   "at": "2026-11-28T04:19+00:00",
+   "t": "Costa Rica bars UN Special Rapporteur from entering country for award",
+   "u": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+   "d": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
+   "at": "2026-11-28T20:57+00:00",
    "where": [
     -12.0,
     -60.0,
@@ -1043,42 +1043,42 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Former UK teacher Iain Wares sentenced for sex attack in South Africa",
-   "u": "https://www.bbc.co.uk/news/articles/cr62pew2l18lo?at_medium=RSS&at_campaign=rss",
-   "d": "Ian Wares, 87, is awaiting extradition to the UK to face charges of abuse at Edinburgh Academy and Fettes College.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c1f/live/969d73e0-ecab-11f1-aefe-a973a49fb758.png",
-   "at": "2026-11-30T13:44+00:00",
+   "t": "Can Kenya's rising political star turn popularity into a presidential bid?",
+   "u": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+   "d": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
+   "at": "2026-11-29T00:58+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
+    -0.02,
+    37.9,
+    "肯尼亞"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "'HK ideal place to foster cross-border policing'",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879747-20261130.htm",
-   "d": "Hong Kong is well placed to foster cross-jurisdictional cooperation, Interpol Secretary-General Valdecy Urquiza has said, stressing that policing must evolve to tackle emerging crime threats. Speaking at the opening cere…",
-   "at": "2026-11-30T04:37+00:00",
+   "t": "'China willing to deepen global policing cooperation'",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879753-20261130.htm",
+   "d": "China is willing to deepen policing and security cooperation with other jurisdictions to uphold a collective, cooperative and sustainable approach under the Interpol framework, State Councillor Wang Xiaohong said. In off…",
+   "at": "2026-11-30T04:48+00:00",
    "where": [
-    22.32,
-    114.17,
-    "香港"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
    "src": "UK",
    "lang": "en",
-   "t": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
-   "u": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-   "d": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4650/live/bd08d4d0-ecbe-11f1-8c26-c73f200610dd.png",
-   "at": "2026-11-30T13:27+00:00",
+   "t": "I saved my own grandchild from dying at scandal-hit maternity unit",
+   "u": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+   "d": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/08ad/live/d718f040-eca9-11f1-b49d-d3d9eece4b14.jpg",
+   "at": "2026-11-30T06:02+00:00",
    "where": [
-    56.5,
-    -4.2,
-    "蘇格蘭"
+    52.5,
+    -1.5,
+    "英國"
    ]
   },
   {
@@ -1112,11 +1112,11 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-   "u": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-   "d": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a324/live/235d3bb0-ea97-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-11-27T20:34+00:00",
+   "t": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+   "d": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
+   "at": "2026-11-28T04:13+00:00",
    "where": [
     50.0,
     10.0,
@@ -1140,11 +1140,11 @@
   {
    "src": "LATIN AMERICA",
    "lang": "en",
-   "t": "The Peruvian city that has embraced Pope Leo as one of its own",
-   "u": "https://www.bbc.co.uk/news/articles/cwg7l8n7dx5mo?at_medium=RSS&at_campaign=rss",
-   "d": "Pope Leo XIV is in Peru as part of his Latin America tour, just weeks after having surgery for lung cancer.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/566c/live/8649d9e0-df84-11f1-a8e2-5b59832bb2f1.jpg",
-   "at": "2026-11-13T18:34+00:00",
+   "t": "Eight killed in Peruvian military helicopter crash",
+   "u": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+   "d": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
+   "at": "2026-11-28T04:19+00:00",
    "where": [
     -12.0,
     -60.0,
@@ -1154,24 +1154,24 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Can Kenya's rising political star turn popularity into a presidential bid?",
-   "u": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-   "d": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
-   "at": "2026-11-29T00:58+00:00",
+   "t": "Nigeria's acting legend who was loved across Africa and beyond",
+   "u": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+   "d": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c91e/live/0a998920-ea7a-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-28T01:20+00:00",
    "where": [
-    -0.02,
-    37.9,
-    "肯尼亞"
+    9.1,
+    8.7,
+    "尼日利亞"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "CE opens Interpol meet with call to tackle tech threat",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879744-20261130.htm",
-   "d": "Chief Executive John Lee on Monday called for enhanced cooperation between jurisdictions to tackle rising security threats driven by technological advancements. He made the remarks at the opening ceremony of the Interpol…",
-   "at": "2026-11-30T04:27+00:00",
+   "t": "'HK ideal place to foster cross-border policing'",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879747-20261130.htm",
+   "d": "Hong Kong is well placed to foster cross-jurisdictional cooperation, Interpol Secretary-General Valdecy Urquiza has said, stressing that policing must evolve to tackle emerging crime threats. Speaking at the opening cere…",
+   "at": "2026-11-30T04:37+00:00",
    "where": [
     22.32,
     114.17,
@@ -1181,11 +1181,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "DWP deploys 600 extra staff with services still offline after cyber attack",
-   "u": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-   "d": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-30T09:30+00:00",
+   "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "d": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-11-30T15:11+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1223,38 +1223,38 @@
   {
    "src": "EUROPE",
    "lang": "en",
-   "t": "Brazil pushes back on Macron calling its meat 'doped'",
-   "u": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-   "d": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/23bb/live/01c67d00-ea73-11f1-a828-d384c0290f6b.jpg",
-   "at": "2026-11-27T15:54+00:00",
+   "t": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+   "u": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+   "d": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-11-27T18:00+00:00",
    "where": [
-    46.6,
-    2.4,
-    "法國"
+    49.0,
+    31.4,
+    "烏克蘭"
    ]
   },
   {
-   "src": "AFRICA",
+   "src": "LATIN AMERICA",
    "lang": "en",
-   "t": "Nigeria's acting legend who was loved across Africa and beyond",
-   "u": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-   "d": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c91e/live/0a998920-ea7a-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-11-28T01:20+00:00",
+   "t": "The Peruvian city that has embraced Pope Leo as one of its own",
+   "u": "https://www.bbc.co.uk/news/articles/cwg7l8n7dx5mo?at_medium=RSS&at_campaign=rss",
+   "d": "Pope Leo XIV is in Peru as part of his Latin America tour, just weeks after having surgery for lung cancer.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/566c/live/8649d9e0-df84-11f1-a8e2-5b59832bb2f1.jpg",
+   "at": "2026-11-13T18:34+00:00",
    "where": [
-    9.1,
-    8.7,
-    "尼日利亞"
+    -12.0,
+    -60.0,
+    "拉丁美洲"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "'HK participation in manned space mission a milestone'",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879740-20261130.htm",
-   "d": "A physics expert has described Hong Kong’s first astronaut Lai Ka-ying’s participation in the country's manned space programme as a landmark achievement for the city. His remarks came as Lai returned to Earth on Monday m…",
-   "at": "2026-11-30T03:28+00:00",
+   "t": "CE opens Interpol meet with call to tackle tech threat",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879744-20261130.htm",
+   "d": "Chief Executive John Lee on Monday called for enhanced cooperation between jurisdictions to tackle rising security threats driven by technological advancements. He made the remarks at the opening ceremony of the Interpol…",
+   "at": "2026-11-30T04:27+00:00",
    "where": [
     22.32,
     114.17,
@@ -1278,10 +1278,10 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Taxi driver killed in secondary accident in Kwun Tong",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1879720-20261130.htm",
-   "d": "A series of accidents on Lung Cheung Road in Kwun Tong early on Monday morning has left a taxi driver dead and a motorcyclist injured. Police say the taxi driver, 74, stopped his vehicle on an eastbound lane by Ping Shek…",
-   "at": "2026-11-30T00:56+00:00",
+   "t": "'HK participation in manned space mission a milestone'",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1879740-20261130.htm",
+   "d": "A physics expert has described Hong Kong’s first astronaut Lai Ka-ying’s participation in the country's manned space programme as a landmark achievement for the city. His remarks came as Lai returned to Earth on Monday m…",
+   "at": "2026-11-30T03:28+00:00",
    "where": [
     22.32,
     114.17,
