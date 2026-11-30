@@ -1,0 +1,27 @@
+name: Save magazines and UK front pages
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-87ux6x]
+    paths: [tools/build_mags.py, tools/build_fronts.py]
+permissions:
+  contents: write
+concurrency: site-data
+jobs:
+  mags:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build_fronts.py fronts.json
+      - name: Magazines (every 3 hours)
+        run: |
+          h=$(date -u +%H)
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || [ $((10#$h % 3)) = 0 ] || [ ! -f mags.json ]; then python3 tools/build_mags.py mags.json; fi
+      - name: Commit
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add fronts.json mags.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update magazines and front pages" && git pull --rebase && git push)
