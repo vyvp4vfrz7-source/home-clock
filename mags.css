@@ -14,7 +14,7 @@
 .mg .nm small { font-size: 15px; color: var(--muted); font-weight: 600; margin-left: 6px; }
 .mg .iss { font-size: 13.5px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
 .mg ol { flex: 1; min-height: 0; margin: 0; padding: 0; list-style: none; overflow-y: auto; -webkit-overflow-scrolling: touch; display: flex; flex-direction: column; gap: 2px; }
-.mg li { flex: none; font-size: 16.5px; line-height: 1.28; font-weight: 600; color: #dfe6ee; padding: 7px 8px; border-radius: 10px; cursor: pointer; border-left: 3px solid var(--c); max-height: calc(3 * 1.28em); overflow: hidden; box-sizing: content-box; }   /* 3 lines (no line-clamp: it misbehaves on the old iPad) */
+.mg li { flex: none; font-size: 16.5px; line-height: 1.28; font-weight: 600; color: #dfe6ee; padding: 0 8px; margin: 5px 0; border-radius: 4px; cursor: pointer; border-left: 3px solid var(--c); max-height: calc(3 * 1.28em); overflow: hidden; box-sizing: content-box; }   /* 3 lines (no line-clamp: it misbehaves on the old iPad) */
 .mg li:active, .fp:active { background: var(--tile-2); }
 .mgmsg { margin: auto; grid-column: 1 / -1; grid-row: 2; font-size: 22px; color: var(--muted); text-align: center; }
 
@@ -36,14 +36,15 @@
 /* UK front pages */
 #fpGrid { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; display: flex; flex-wrap: wrap; gap: 18px 16px; align-content: flex-start; padding: 2px 4px; }
 .fp { width: 240px; display: flex; flex-direction: column; gap: 7px; padding: 8px; border-radius: 16px; cursor: pointer; box-sizing: border-box; }
-.fp .im { width: 224px; height: 340px; border-radius: 6px; background: #f2f0ea; overflow: hidden; box-shadow: 0 8px 22px rgba(0,0,0,.5); }
-.fp .im img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.fp .im { width: 224px; height: 340px; display: flex; align-items: flex-start; justify-content: center; }
+.fp .im img { max-width: 100%; max-height: 100%; border-radius: 4px; box-shadow: 0 8px 22px rgba(0,0,0,.5); display: block; }   /* whole page, no cropping */
 .fp b { font-size: 17px; font-weight: 800; color: #e9eef4; line-height: 1.1; }
 .fp small { font-size: 14px; color: var(--muted); font-weight: 600; }
 .fp.miss .im { display: none; }
 
 body.phone #magp, body.phone #frontp { padding: calc(env(safe-area-inset-top) * 1.95 + 24px) 22px calc(env(safe-area-inset-bottom) * 1.95 + 56px); }
-body.phone #mgGrid { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: 300px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+body.phone #mgGrid { display: flex; flex-direction: column; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+body.phone .mg { flex: none; height: 300px; }
 body.phone #mgGrid h3 { margin-top: 8px; }
 body.phone #magp h1 span, body.phone #frontp h1 span { display: block; margin: 4px 0 0; font-size: 22px; }
 body.phone #fpGrid { justify-content: center; }
