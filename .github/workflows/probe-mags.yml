@@ -13,7 +13,7 @@ jobs:
       - run: |
           mkdir out; i=0
           for u in $(cat tools/probe_urls.txt); do i=$((i+1)); curl -sL -m 30 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17.0 Safari/605.1.15' -H 'Accept-Language: en-GB,en;q=0.8' -o out/$i.html -w "PR $i %{http_code} %{size_download} $u\n" "$u" || echo "PR $i fail $u"; done
-          for f in $(grep -o 'src="[^"]*\.js"' out/6.html | cut -d'"' -f2 | head -5); do curl -sL -m 30 "https://www.mpweekly.com$f" -o "out/mpw_$(basename $f)"; done
+          for f in $(grep -o 'src="[^"]*\.js"' out/6.html | cut -d'"' -f2 | head -5); do curl -sL -m 30 "https://www.mpweekly.com$f" -o "out/mpw_$(basename $f)" || curl -sL -m 30 "$f" -o "out/mpw_$(basename $f)" || true; done
           ls -la out
       - run: |
           git config user.name probe-bot; git config user.email probe-bot@users.noreply.github.com
