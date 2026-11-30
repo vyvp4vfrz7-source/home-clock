@@ -22,7 +22,7 @@
 .mgPop { position: absolute; inset: 0; z-index: 7; background: rgba(5,8,12,.95); display: flex; align-items: center; justify-content: center; gap: 40px; padding: 40px 60px 56px; box-sizing: border-box; }
 .mgPop[hidden] { display: none; }
 .mgPop .x { position: absolute; right: 26px; top: 22px; font: 700 18px var(--font); background: #2a3646; color: var(--fg); border: 0; border-radius: 999px; padding: 10px 20px; z-index: 2; }
-.mgPop .big { max-height: 100%; max-width: 100%; border-radius: 6px; box-shadow: 0 20px 70px rgba(0,0,0,.8); background: #fff; }
+.mgPop .big { height: 100%; width: auto; max-width: 100%; object-fit: contain; border-radius: 6px; box-shadow: 0 20px 70px rgba(0,0,0,.8); background: #fff; }
 .mgPop .story { width: 900px; max-height: 880px; display: flex; flex-direction: column; gap: 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
 .mgPop .story img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 18px; }
 .mgPop .story i { font-style: normal; font-size: 18px; font-weight: 800; color: var(--c); }
