@@ -35,7 +35,7 @@ ALIAS = {  # words in the BBC's picture text -> paper
 FEEDS = {
     "the_times": "gn:thetimes.com", "the_guardian": "gn:theguardian.com",
     "daily_telegraph": "https://www.telegraph.co.uk/rss.xml", "financial_times": "https://www.ft.com/world-uk?format=rss",
-    "the_independent": "https://www.independent.co.uk/news/uk/rss", "i": "https://inews.co.uk/feed",
+    "the_independent": "gn:independent.co.uk", "i": "https://inews.co.uk/feed",
     "daily_mail": "https://www.dailymail.co.uk/news/index.rss", "daily_mirror": "https://www.mirror.co.uk/news/?service=rss",
     "the_sun": "https://www.thesun.co.uk/news/feed/", "daily_express": "https://www.express.co.uk/posts/rss/1/news",
     "metro": "https://metro.co.uk/news/feed/", "daily_star": "https://www.dailystar.co.uk/news/?service=rss",
@@ -117,7 +117,7 @@ def bbc_papers():
         if not alt:
             continue
         name = html.unescape(alt.group(2)).strip()
-        slug = next((s for k, s in ALIAS.items() if re.search(r"\b%s\b" % re.escape(k), name)), None)
+        slug = next((s for k, s in sorted(ALIAS.items(), key=lambda a: -len(a[0])) if re.search(r"\b%s\b" % re.escape(k), name)), None)
         if not slug or slug in out:
             continue
         head = re.search(r"reads:?\s*(.*)$", html.unescape(alt.group(1)))
