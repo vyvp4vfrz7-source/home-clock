@@ -1,0 +1,32 @@
+name: Save Sunday article text
+# The "Sunday Articles" iPhone Shortcut sends one repository_dispatch (event "sun-text") per 星期日生活 article:
+# client_payload {"url": "<news.mingpao.com article link>", "text": "<article text from Safari Reader>"}.
+# The text is locked with the calendar passcode (tools/save_sun_text.py). Many runs arrive together, so no
+# concurrency group (it would cancel queued runs); instead each run retries its push.
+on:
+  repository_dispatch:
+    types: [sun-text]
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install cryptography
+      - run: python3 tools/save_sun_text.py lock
+        env:
+          CALENDAR_KEY: ${{ secrets.CALENDAR_KEY }}
+      - name: Commit
+        run: |
+          git config user.name "home-bot"
+          git config user.email "home-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD
+            python3 tools/save_sun_text.py place
+            git add -A suntext
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Save Sunday article text" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((RANDOM % 10 + 3))
+          done
+          exit 1
