@@ -116,14 +116,43 @@
     if (!SUN) { g.innerHTML = '<div class="mgmsg">載入中… Loading</div>'; return; }
     var d = /(\d{4})-(\d\d)-(\d\d)/.exec(SUN.date || '');
     if (d && $('suDate')) $('suDate').textContent = d[1] + '年' + +d[2] + '月' + +d[3] + '日 (星期日)';
-    g.innerHTML = SUN.items.map(function (it) {
-      return '<a class="su" href="' + esc(it.u) + '" target="_blank" rel="noopener">' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') +
+    var all = $('suAll'); if (all) all.hidden = !SUN.section;
+    g.innerHTML = SUN.items.map(function (it, i) {
+      return '<a class="su" data-su="' + i + '" href="' + esc(it.mp || it.u) + '" target="_blank" rel="noopener">' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') +
         '<b>' + esc(it.t) + '</b></a>';
     }).join('');
   }
 
+  /* Reader: a Ming Pao page shown full-screen inside the dashboard. The iPad loads it straight from Ming Pao
+     (nothing is copied). A+ makes it bigger; Safari ↗ opens the same page in Safari if it won't show here. */
+  var RZ = [1, 1.25, 1.5], rz = 1, readerTimer = null;
+  function reader(url, title) {
+    var r = $('mpReader');
+    if (!r) {
+      r = document.createElement('div'); r.id = 'mpReader';
+      r.innerHTML = '<div class="bar"><button class="x">✕ 關閉</button><b></b><button class="zz">A+</button><a class="sf" target="_blank" rel="noopener">Safari ↗</a></div><div class="fr"><iframe referrerpolicy="no-referrer"></iframe></div>';
+      ['touchstart', 'touchmove', 'touchend'].forEach(function (t) { r.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
+      r.querySelector('.x').onclick = function () { r.hidden = true; r.querySelector('iframe').src = 'about:blank'; clearInterval(readerTimer); };
+      r.querySelector('.zz').onclick = function () { rz = (rz + 1) % RZ.length; zoom(); };
+      document.body.appendChild(r);
+    }
+    function zoom() {
+      var f = r.querySelector('iframe'), z = RZ[rz];
+      f.style.width = (100 / z) + '%'; f.style.height = (100 / z) + '%'; f.style.transform = 'scale(' + z + ')';
+      r.querySelector('.zz').textContent = z === 1 ? 'A+' : 'A+ ' + Math.round(z * 100) + '%';
+    }
+    r.querySelector('b').textContent = title || '';
+    r.querySelector('.sf').href = url;
+    r.querySelector('iframe').src = url;
+    zoom(); r.hidden = false; busy();
+    clearInterval(readerTimer); readerTimer = setInterval(busy, 30000);   // reading: the pages don't turn
+  }
+
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null; if (!t) return;
+    var su = t.closest('#suGrid .su');
+    if (su && SUN) { var it = SUN.items[+su.dataset.su]; if (it && it.mp) { e.preventDefault(); reader(it.mp, (it.col ? it.col + '：' : '') + it.t); } return; }
+    if (t.closest('#suAll') && SUN && SUN.section) { e.preventDefault(); reader(SUN.section, '明報 星期日生活 全份'); return; }
     var li = t.closest('#mgGrid li'); if (li) { story(+li.dataset.m, +li.dataset.s); return; }
     var cv = t.closest('#mgGrid .cv'); if (cv) { bigCover(+cv.dataset.c); return; }
     var fp = t.closest('#fpGrid .fp'); if (fp) { bigFront(+fp.dataset.f); return; }
