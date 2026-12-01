@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-01T05:50+00:00",
+ "updated": "2026-12-01T17:40+00:00",
  "en": {
-  "greeting": "Good morning — Tuesday 1 December",
+  "greeting": "Good evening — Tuesday 1 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Spain swings right as Sánchez loses general election",
-      "d": "Feijóo's conservative PP won most seats and, with far-right Vox, passed the 175-seat majority. Vox could enter government for the first time.",
-      "u": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+      "t": "Kim Jong Un meets Xi on first 'state visit' to China",
+      "d": "Xi welcomed Kim with full honours in Beijing and held talks on ties and regional issues. Analysts ask whether China is helping set up another Trump–Kim meeting.",
+      "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o"
      },
      {
-      "t": "Duterte pleads not guilty as ICC drug-war trial opens",
-      "d": "The former Philippine president denied three crimes-against-humanity charges in The Hague over killings in his drug war. The trial is expected to run for months.",
-      "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+      "t": "Spain's Sánchez quits as party leader; right eyes coalition",
+      "d": "After losing Sunday's election, Pedro Sánchez stepped down as Socialist leader. Feijóo's People's Party can only govern with the anti-immigration Vox, a test for Europe's rightward shift.",
+      "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
      },
      {
-      "t": "US plans new tariffs of up to 40% on 14 partners",
-      "d": "Washington targets China, India, Japan and the EU under 1974 trade law, after the Supreme Court struck down earlier tariffs. They could start in late January.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
+      "t": "Russian strike on Kyiv hits UK ambassador's residence",
+      "d": "Shrapnel struck the British ambassador's home in Kyiv during a Tuesday morning attack. PM Andy Burnham said Neil Crompton and staff were unhurt.",
+      "u": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Israeli strike kills two MSF workers at Gaza clinic",
-      "d": "MSF says 17 of its staff have now been killed in Gaza. Over 1,700 Palestinians have died since the October ceasefire.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/msf_says_israeli_strike_killed_two_of_its_workers_at_a_clinic"
+      "t": "Thousands flee to Burundi as Kabila-led rebels advance",
+      "d": "Rebels in eastern DR Congo made their biggest gains since ex-president Joseph Kabila became leader of the new alliance, sending thousands across the border.",
+      "u": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
      },
      {
-      "t": "Pakistan to send troops to Saudi Arabia amid Yemen strikes",
-      "d": "It is the first deployment under an August defence pact, as the Saudi-led coalition reports 100 airstrikes in a day on Houthi areas.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
+      "t": "Estonia shuts Russia border crossings for six months",
+      "d": "Citing national security, Estonia closed road and foot crossings with Russia for at least six months, splitting families who live on both sides.",
+      "u": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
      },
      {
-      "t": "Congo Ebola outbreak death toll passes 6,000",
-      "d": "The outbreak in eastern DRC keeps growing, with families in North Kivu unable to find relatives' bodies.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
+      "t": "Modi revives bill to redraw India's electoral map",
+      "d": "India's government tabled a revised bill to add parliamentary seats and redraw constituencies, a change that could shift power between north and south.",
+      "u": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
      },
      {
-      "t": "Strong quakes hit California coast and Bering Sea",
-      "d": "A magnitude 5.0 quake damaged homes near Los Angeles, and a 7.4 quake off Alaska briefly triggered a tsunami advisory.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
+      "t": "Sarkozy loses appeal in Libya campaign-funding case",
+      "d": "A French court upheld the former president's conviction for trying to obtain Libyan money for his 2007 election campaign.",
+      "u": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Wall Street rallies as AI chip stocks recover",
-      "d": "Nasdaq rose over 1% on Monday, led by Broadcom and cloud names, as the AI trade steadied ahead of Friday's jobs report and next week's Fed meeting.",
-      "u": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+      "t": "Stocks bounce after worst November since 2008",
+      "d": "Wall Street rose on Tuesday, led by AI shares, after a bruising month. Core inflation at 3.3% and 10-year yields above 5% keep a Fed hike on 9 December in play.",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
      },
      {
-      "t": "Amazon takes on Microsoft Office with Quick Docs",
-      "d": "AWS unveiled AI-powered documents, spreadsheets and slides, with a preview in December and the rest in January.",
-      "u": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+      "t": "US issues rare warning on risks of doing business in China",
+      "d": "Washington cautioned companies about legal and security risks in China, despite Trump touting his close ties with Xi Jinping.",
+      "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
      },
      {
-      "t": "Nvidia tightens checks on where its AI chips go",
-      "d": "Overseas cloud providers must verify GPU locations with a new tool, as Nvidia adds a chief compliance officer under US export pressure.",
-      "u": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
+      "t": "Ghana caps bank withdrawals after cyber-attack",
+      "d": "Days of disruption to digital payments led Ghana to limit withdrawals, showing how cyber-attacks can hit a whole financial system.",
+      "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
      }
     ]
    },
@@ -72,34 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic delays next AI model, calls for laws to slow frontier",
-      "d": "Dario Amodei pushed the next model's training back to January and proposed five legislative principles, citing safety work.",
-      "u": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
+      "t": "Anthropic AI finds theoretical weakness in post-quantum encryption",
+      "d": "Anthropic says its AI found mathematical flaws in some quantum-safe encryption schemes. Today's systems are not at risk, but it raises questions about future internet security.",
+      "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
      },
      {
-      "t": "OpenAI proposes evolving limits on superintelligence",
-      "d": "Altman and Brockman suggest labs prove safeguards before each capability step, and disclosed a September training pause, though without enforcement details.",
-      "u": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      "t": "Jensen Huang questioned by Congress over alleged China spy",
+      "d": "Nvidia's boss told lawmakers he does not believe he passed sensitive information to an alleged Chinese spy, as US scrutiny of AI chips and China grows.",
+      "u": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
      },
      {
-      "t": "Apple adds news publishers to Siri AI answers",
-      "d": "Over 20 publishers will feed Siri's AI responses from iOS 27.2, outside the EU.",
-      "u": "https://businesstoday.in/technology/news/story/apple-upgrades-siri-ai-with-news-reporting-from-leading-global-and-regional-publishers-570400-2026-12-01"
+      "t": "Canada may take websites offline over AI cyber threats",
+      "d": "Ottawa detected unauthorised activity on a web system last week and warned some public sites could go offline as a precaution against AI-driven attacks.",
+      "u": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
      },
      {
-      "t": "Cursor coding tool renamed Grok Build",
-      "d": "SpaceX merged its coding products under the Grok Build name with a faster interface; @cursor mentions switch to @build on 7 December.",
-      "u": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
+      "t": "Cerebras soars on Nvidia partnership",
+      "d": "AI chipmaker Cerebras jumped about 25% after announcing a strategic tie-up with Nvidia, leading a rebound in AI stocks.",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
      },
      {
-      "t": "Cyber firms turn away victims as AI attacks surge",
-      "d": "A Reuters survey of 16 firms found breaches up 30-100% on last year, with some unable to take new hack victims.",
-      "u": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
-     },
-     {
-      "t": "Apple escalates trade-secret fight with OpenAI",
-      "d": "Apple's amended complaint says a former hardware executive copied files before joining OpenAI, days after OpenAI countersued.",
-      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+      "t": "Hong Kong plans free AI cyber scans for 3,000 bodies",
+      "d": "After data breaches at Shue Yan University and a volunteer platform, the government plans one-off AI security scans for higher-risk organisations.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1879883-20261201.htm"
      }
     ]
    },
@@ -107,24 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "First cholesterol-lowering PCSK9 pill cuts LDL up to 65%",
-      "d": "A review of the newly approved daily pill offers a needle-free option alongside statins, though heart-attack benefits are not yet proven.",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
+      "t": "Ketamine plus buprenorphine eases suicidal thoughts in trial",
+      "d": "A Stanford-led randomised trial found one ketamine infusion with low-dose buprenorphine cut suicidal thinking more than placebo over four weeks.",
+      "u": "https://doi.org/10.1176/appi.ajp.20250840"
      },
      {
-      "t": "Brain implant lets ALS patient speak 62 words a minute",
-      "d": "Stanford researchers decoded attempted speech into words on a computer, a big step for people who have lost their voice.",
-      "u": "https://www.brightsurf.com/news/1EOMQ53L/als-patient-able-to-speak-through-brain-implant-via-computer.html"
+      "t": "Pakistani astronaut returns from Chinese space mission",
+      "d": "Muhammad Zeeshan Ali, the first foreigner on a Chinese crewed mission, is back on Earth, marking China's growing role in international spaceflight.",
+      "u": "https://www.bbc.co.uk/news/videos/cxdd1r38lz7do"
      },
      {
-      "t": "AI skin-cancer apps fail accuracy tests",
-      "d": "None of 10 popular apps met benchmarks for spotting worrying moles, so they should not replace a doctor.",
-      "u": "https://www.brightsurf.com/news/L7VE5G48/can-you-trust-ai-to-detect-skin-cancer.html"
-     },
-     {
-      "t": "New pill cuts early breast cancer recurrence by 30%",
-      "d": "In a large trial, giredestrant beat standard hormone therapy for ER-positive early breast cancer.",
-      "u": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
+      "t": "Whistleblower: Aberdeen hospital deaths 'tip of the iceberg'",
+      "d": "A surgeon who raised concerns at NHS Grampian accused managers of reckless disregard for patient deaths, adding pressure for a wider inquiry.",
+      "u": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo"
      }
     ]
    },
@@ -132,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham warns AI could outpace human control",
-      "d": "The prime minister called for global safeguards on advanced AI, saying risks are growing faster than controls.",
-      "u": "https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/"
+      "t": "Amber warning as heavy rain threatens floods",
+      "d": "The Met Office warned of flooding and travel disruption on Tuesday and Wednesday, with an amber alert for parts of South Wales.",
+      "u": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo"
      },
      {
-      "t": "Cyberattack disrupts UK benefits services",
-      "d": "An attack on DWP systems hit benefit services, adding urgency to the government's push on AI and cyber security.",
-      "u": "https://www.aiaffairs.com/government/burnham-global-ai-safeguards-dwp-cyber-attack/"
+      "t": "Horizon inquiry turns to 15 suspects",
+      "d": "As police focus on 15 suspects, a wrongly prosecuted sub-postmaster urged faster action; over 900 were convicted due to faulty software.",
+      "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
      },
      {
-      "t": "UK quantum firm Riverlane raises $140m",
-      "d": "The Cambridge company, which builds error correction for quantum computers, is now valued at $1.2bn.",
-      "u": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
+      "t": "Poundstretcher put up for sale after Poundland collapse",
+      "d": "The discount chain's boss told staff it is on the market, days after rival Poundland collapsed, adding to high-street gloom.",
+      "u": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月1日星期二",
+  "greeting": "晚安 — 12月1日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "西班牙大選右翼勝出 桑切斯下台",
-      "d": "人民黨贏得最多議席，連同極右政黨Vox合共過半數175席，費霍料出任首相，Vox或首次入閣。",
-      "u": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+      "t": "金正恩首次以「國事訪問」訪華 與習近平會談",
+      "d": "習近平在北京以隆重儀式歡迎金正恩並舉行會談，討論兩國關係及地區問題。分析關注中方會否為特朗普與金正恩再次會面鋪路。",
+      "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o"
      },
      {
-      "t": "杜特爾特國際刑事法院受審 否認控罪",
-      "d": "菲律賓前總統杜特爾特在海牙否認三項反人類罪，案件涉及其掃毒行動中的殺戮，審訊預計持續數月。",
-      "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+      "t": "西班牙首相桑切斯辭任黨魁 右翼謀組聯合政府",
+      "d": "桑切斯在周日大選落敗後辭去社會黨黨魁。費約奧領導的人民黨須與反移民的Vox合作才能取得多數，被視為歐洲右傾的指標。",
+      "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
      },
      {
-      "t": "美國擬向14個貿易夥伴徵最高40%關稅",
-      "d": "華府擬引用1974年貿易法，向中國、印度、日本及歐盟等徵稅，此前最高法院已推翻舊關稅，新稅最快明年1月底生效。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
+      "t": "俄軍空襲基輔 英國大使官邸被彈片擊中",
+      "d": "英國駐基輔大使官邸周二早上在俄軍襲擊中被彈片擊中。首相賓咸表示，大使簡隆敦及職員均無受傷。",
+      "u": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o"
      }
     ]
    },
@@ -177,24 +167,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "以軍空襲加沙診所 無國界醫生兩職員死亡",
-      "d": "無國界醫生指其在加沙遇難職員增至17人，自10月停火以來已有逾1,700名巴勒斯坦人死亡。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/msf_says_israeli_strike_killed_two_of_its_workers_at_a_clinic"
+      "t": "剛果民主共和國叛軍推進 數千人逃往布隆迪",
+      "d": "剛果民主共和國東部叛軍取得自前總統卡比拉出任新聯盟領袖以來最大進展，數以千計居民越境逃往布隆迪。",
+      "u": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
      },
      {
-      "t": "巴基斯坦派兵沙特 也門空襲加劇",
-      "d": "這是8月防務協定下首次派兵；沙特聯軍稱一日內向胡塞武裝地區發動100次空襲。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
+      "t": "愛沙尼亞關閉對俄邊境口岸半年",
+      "d": "愛沙尼亞以國家安全為由，關閉與俄羅斯的陸路及行人口岸最少六個月，令兩邊的家庭被迫分隔。",
+      "u": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
      },
      {
-      "t": "剛果伊波拉疫情死亡人數逾6,000",
-      "d": "剛果民主共和國東部疫情持續擴大，北基伍省有家屬無法尋回親人遺體。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
+      "t": "莫迪重推法案 重劃印度選區",
+      "d": "印度政府提交修訂法案，增加國會議席並重劃選區，或會改變南北各邦之間的政治權力分佈。",
+      "u": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
      },
      {
-      "t": "加州外海及白令海接連地震",
-      "d": "5.0級地震令洛杉磯一帶房屋受損，阿拉斯加對開7.4級地震一度觸發海嘯警告。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
+      "t": "薩爾科齊利比亞競選資金案上訴被駁回",
+      "d": "法國法院維持前總統薩爾科齊的定罪，裁定他曾試圖為2007年競選取得利比亞資金。",
+      "u": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
      }
     ]
    },
@@ -202,19 +192,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美股回升 AI晶片股領漲",
-      "d": "納指周一升逾1%，Broadcom及雲端股領漲；市場關注周五就業數據及下周議息。",
-      "u": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+      "t": "美股反彈 此前錄得2008年以來最差11月",
+      "d": "美股周二由AI股帶動回升，此前經歷艱難一個月。核心通脹升至3.3%，十年期國債息率突破5厘，市場預期聯儲局12月9日或再加息。",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
      },
      {
-      "t": "Amazon推Quick Docs挑戰微軟Office",
-      "d": "AWS推出結合AI的文件、試算表及簡報工具，12月先推預覽版，其餘1月推出。",
-      "u": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+      "t": "美國罕有發出警告 提醒在華營商風險",
+      "d": "儘管特朗普強調與習近平關係良好，美國政府仍罕有地提醒企業在華營商面對的法律及安全風險。",
+      "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
      },
      {
-      "t": "Nvidia加強監察AI晶片去向",
-      "d": "海外雲端商須以新工具核實GPU位置，Nvidia並增設首席合規官，回應美國出口管制壓力。",
-      "u": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
+      "t": "加納遭網絡攻擊 限制銀行提款",
+      "d": "數日來數碼支付受阻，加納當局限制銀行提款，反映網絡攻擊足以衝擊整個金融體系。",
+      "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
      }
     ]
    },
@@ -222,34 +212,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic推遲新模型 促立法減慢前沿AI",
-      "d": "Dario Amodei以安全為由把下一代模型訓練押後至1月，並提出五項立法原則。",
-      "u": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
+      "t": "Anthropic AI發現後量子加密理論弱點",
+      "d": "Anthropic表示其AI在部分抗量子加密方案中找到數學弱點。現有系統暫無風險，但令人關注未來網絡安全。",
+      "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
      },
      {
-      "t": "OpenAI倡設超級智能上限",
-      "d": "Altman與Brockman建議AI公司每跨一個能力門檻前須先證明有保障措施，並透露9月曾暫停訓練，但未提執行細節。",
-      "u": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      "t": "黃仁勳赴國會 就涉「中國間諜」爭議接受質詢",
+      "d": "Nvidia行政總裁黃仁勳向國會議員表示，相信自己沒有向涉嫌中國間諜透露敏感資料。美國對AI晶片與中國的審查日趨嚴格。",
+      "u": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
      },
      {
-      "t": "Apple Siri AI加入新聞機構內容",
-      "d": "iOS 27.2起，Siri的AI回答將引用逾20家新聞機構內容，歐盟除外。",
-      "u": "https://businesstoday.in/technology/news/story/apple-upgrades-siri-ai-with-news-reporting-from-leading-global-and-regional-publishers-570400-2026-12-01"
+      "t": "加拿大或因AI網絡威脅下架部分政府網站",
+      "d": "加拿大政府上周發現一個網上系統遭未經授權活動，警告或會預防性關閉部分公共網站，以防AI驅動的攻擊。",
+      "u": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
      },
      {
-      "t": "編程工具Cursor易名Grok Build",
-      "d": "SpaceX把旗下編程產品統一為Grok Build，介面更快；12月7日起@cursor改為@build。",
-      "u": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
+      "t": "Cerebras與Nvidia合作 股價急升",
+      "d": "AI晶片商Cerebras宣布與Nvidia建立策略合作，股價急升約25%，帶動AI股反彈。",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
      },
      {
-      "t": "AI攻擊激增 網絡保安公司應接不暇",
-      "d": "路透訪問16間公司，發現入侵事件按年增加30%至100%，部分公司已無法接新個案。",
-      "u": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
-     },
-     {
-      "t": "Apple與OpenAI商業機密官司升級",
-      "d": "Apple修訂訴狀指前硬件高層加入OpenAI前複製檔案，OpenAI數日前已反訴。",
-      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+      "t": "港府擬為三千個機構提供免費AI網絡掃描",
+      "d": "繼樹仁大學及義工平台「社職」資料外洩後，政府計劃為較高風險機構提供一次免費AI保安掃描。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1879883-20261201.htm"
      }
     ]
    },
@@ -257,24 +242,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "首款口服PCSK9藥 降壞膽固醇達65%",
-      "d": "研究回顧指這款新批每日一粒的藥物可配合他汀類藥使用，免打針，但能否減少心臟病發仍待證實。",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
+      "t": "研究：氯胺酮配合丁丙諾啡減輕自殺念頭",
+      "d": "史丹福大學主導的隨機試驗發現，單次氯胺酮輸注配合低劑量丁丙諾啡，在四星期內較安慰劑更能減少自殺念頭。",
+      "u": "https://doi.org/10.1176/appi.ajp.20250840"
      },
      {
-      "t": "腦機接口助漸凍人每分鐘說62字",
-      "d": "史丹福研究把病人嘗試說話的腦電訊號轉成文字，為失語者帶來突破。",
-      "u": "https://www.brightsurf.com/news/1EOMQ53L/als-patient-able-to-speak-through-brain-implant-via-computer.html"
+      "t": "巴基斯坦太空人完成中國太空任務返地球",
+      "d": "首位參與中國載人航天任務的外國人、巴基斯坦太空人阿里已返回地球，顯示中國在國際太空合作角色日增。",
+      "u": "https://www.bbc.co.uk/news/videos/cxdd1r38lz7do"
      },
      {
-      "t": "AI皮膚癌App測試不合格",
-      "d": "10款熱門App全部未達偵測可疑痣的標準，不應取代醫生診斷。",
-      "u": "https://www.brightsurf.com/news/L7VE5G48/can-you-trust-ai-to-detect-skin-cancer.html"
-     },
-     {
-      "t": "新藥減早期乳癌復發風險三成",
-      "d": "大型試驗顯示，giredestrant治療雌激素受體陽性早期乳癌，效果勝標準荷爾蒙療法。",
-      "u": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
+      "t": "吹哨者指鴨巴甸醫院死亡個案只是「冰山一角」",
+      "d": "曾向NHS Grampian提出關注的外科醫生指管理層漠視病人死亡，令外界要求擴大調查的壓力增加。",
+      "u": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo"
      }
     ]
    },
@@ -282,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸警告AI或失控 籲全球行動",
-      "d": "首相賓咸呼籲各國為先進AI訂立保障，指風險增長快過監管。",
-      "u": "https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/"
+      "t": "英國發出琥珀色警告 大雨或致水浸",
+      "d": "氣象局警告周二及周三或出現水浸及交通受阻，南威爾斯部分地區發出琥珀色警告。",
+      "u": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo"
      },
      {
-      "t": "網絡攻擊癱瘓英國福利服務",
-      "d": "針對工作及退休保障部系統的攻擊影響福利服務，令政府加緊處理AI及網絡安全。",
-      "u": "https://www.aiaffairs.com/government/burnham-global-ai-safeguards-dwp-cyber-attack/"
+      "t": "郵局Horizon醜聞調查聚焦15名疑犯",
+      "d": "警方調查聚焦15名疑犯，一名被錯誤檢控的郵政局長促請加快行動；逾900人因系統錯誤被定罪。",
+      "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
      },
      {
-      "t": "英國量子公司Riverlane集資1.4億美元",
-      "d": "這間劍橋公司專做量子電腦糾錯技術，估值達12億美元。",
-      "u": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
+      "t": "Poundland倒閉後 Poundstretcher放售",
+      "d": "折扣連鎖店Poundstretcher老闆通知員工公司放售，距對手Poundland倒閉僅數日，大街零售業前景更見黯淡。",
+      "u": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o"
      }
     ]
    }
@@ -302,96 +282,20 @@
  },
  "sources": [
   {
-   "title": "Spain swings right as Sánchez loses general election",
-   "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+   "title": "BBC News",
+   "url": "https://www.bbc.co.uk/news"
   },
   {
-   "title": "Duterte pleads not guilty as ICC drug-war trial opens",
-   "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+   "title": "RTHK News",
+   "url": "https://news.rthk.hk/rthk/en/"
   },
   {
-   "title": "US plans new tariffs of up to 40% on 14 partners",
-   "url": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
+   "title": "The Motley Fool – market update",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
   },
   {
-   "title": "Israeli strike kills two MSF workers at Gaza clinic",
-   "url": "https://www.democracynow.org/2026/11/30/headlines/msf_says_israeli_strike_killed_two_of_its_workers_at_a_clinic"
-  },
-  {
-   "title": "Pakistan to send troops to Saudi Arabia amid Yemen strikes",
-   "url": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
-  },
-  {
-   "title": "Congo Ebola outbreak death toll passes 6,000",
-   "url": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
-  },
-  {
-   "title": "Strong quakes hit California coast and Bering Sea",
-   "url": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
-  },
-  {
-   "title": "Wall Street rallies as AI chip stocks recover",
-   "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
-  },
-  {
-   "title": "Amazon takes on Microsoft Office with Quick Docs",
-   "url": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-  },
-  {
-   "title": "Nvidia tightens checks on where its AI chips go",
-   "url": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
-  },
-  {
-   "title": "Anthropic delays next AI model, calls for laws to slow frontier",
-   "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
-  },
-  {
-   "title": "OpenAI proposes evolving limits on superintelligence",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-  },
-  {
-   "title": "Apple adds news publishers to Siri AI answers",
-   "url": "https://businesstoday.in/technology/news/story/apple-upgrades-siri-ai-with-news-reporting-from-leading-global-and-regional-publishers-570400-2026-12-01"
-  },
-  {
-   "title": "Cursor coding tool renamed Grok Build",
-   "url": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
-  },
-  {
-   "title": "Cyber firms turn away victims as AI attacks surge",
-   "url": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
-  },
-  {
-   "title": "Apple escalates trade-secret fight with OpenAI",
-   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
-  },
-  {
-   "title": "First cholesterol-lowering PCSK9 pill cuts LDL up to 65%",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
-  },
-  {
-   "title": "Brain implant lets ALS patient speak 62 words a minute",
-   "url": "https://www.brightsurf.com/news/1EOMQ53L/als-patient-able-to-speak-through-brain-implant-via-computer.html"
-  },
-  {
-   "title": "AI skin-cancer apps fail accuracy tests",
-   "url": "https://www.brightsurf.com/news/L7VE5G48/can-you-trust-ai-to-detect-skin-cancer.html"
-  },
-  {
-   "title": "New pill cuts early breast cancer recurrence by 30%",
-   "url": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
-  },
-  {
-   "title": "Burnham warns AI could outpace human control",
-   "url": "https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/"
-  },
-  {
-   "title": "Cyberattack disrupts UK benefits services",
-   "url": "https://www.aiaffairs.com/government/burnham-global-ai-safeguards-dwp-cyber-attack/"
-  },
-  {
-   "title": "UK quantum firm Riverlane raises $140m",
-   "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
+   "title": "American Journal of Psychiatry",
+   "url": "https://doi.org/10.1176/appi.ajp.20250840"
   }
  ]
 }
