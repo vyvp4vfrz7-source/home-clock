@@ -1,0 +1,17 @@
+name: Probe 2 (temporary)
+on:
+  push:
+    branches: [claude/project-thread-87ux6x]
+    paths: [tools/probe_urls.txt]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir probe-out; i=0
+          for u in $(cat tools/probe_urls.txt); do i=$((i+1)); curl -sL -m 30 -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15" -H "Accept-Language: zh-HK,zh;q=0.9" -o probe-out/$i.xml -w "PR $i %{http_code} %{size_download} $u\n" "$u" || echo "PR $i fail $u"; done
+          git config user.name probe-bot; git config user.email probe-bot@users.noreply.github.com
+          git add probe-out; git commit -qm "probe output"; git pull --rebase -q; git push

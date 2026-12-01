@@ -83,7 +83,16 @@
         ((p.top || []).length ? '<div class="al">其他重點 ALSO TODAY</div><ul>' + p.top.slice(0, p.sum ? 3 : 6).map(function (t) { return '<li>' + esc(t.t) + '</li>'; }).join('') + '</ul>' : '') +
         '</div></div>';
     }).join('');
+    setTimeout(trim, 300);
   }
+  function trim() {   // drop story lines that don't fit in their card, so none shows half cut
+    var c = document.querySelectorAll('#fpGrid .fp .tx');
+    for (var i = 0; i < c.length; i++) {
+      var b = c[i].getBoundingClientRect().bottom, li = c[i].querySelectorAll('li');
+      for (var j = li.length - 1; j >= 0; j--) if (li[j].getBoundingClientRect().bottom > b + 1) li[j].parentNode.removeChild(li[j]);
+    }
+  }
+  addEventListener('resize', function () { setTimeout(frontDraw, 400); });
   function bigFront(i) {
     var L = FRONTS.papers, n = L.length; i = (i + n) % n;
     var p = pop('fpBig'), f = L[i]; $('frontp').appendChild(p);
