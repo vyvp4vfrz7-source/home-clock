@@ -74,9 +74,14 @@
       var wk = '日一二三四五六'[dt.getDay()];
       when.textContent = +d[3] + '/' + +d[2] + ' (星期' + wk + ')' + (dt.toDateString() === today.toDateString() ? ' · 今日 Today' : '');
     }
+    var L = FRONTS.lead, ld = $('fpLead');
+    if (ld) ld.innerHTML = L ? '<b>今日焦點 Today:</b> ' + esc(L.d) : '';
     g.innerHTML = FRONTS.papers.map(function (p, i) {
       return '<div class="fp" data-f="' + i + '"><div class="im"><img src="' + esc(p.img) + '" referrerpolicy="no-referrer" loading="lazy" alt="" onerror="this.closest(\'.fp\').classList.add(\'miss\')"></div>' +
-        '<b>' + esc(p.en) + '</b><small>' + esc(p.zh) + '</small></div>';
+        '<div class="tx"><div class="nm">' + esc(p.en) + '<small>' + esc(p.zh) + '</small></div>' +
+        (p.head ? '<div class="hd">“' + esc(p.head) + '”</div>' : '') + (p.sum ? '<div class="sm">' + esc(p.sum) + '</div>' : '') +
+        ((p.top || []).length ? '<div class="al">其他重點 ALSO TODAY</div><ul>' + p.top.slice(0, p.sum ? 3 : 6).map(function (t) { return '<li>' + esc(t.t) + '</li>'; }).join('') + '</ul>' : '') +
+        '</div></div>';
     }).join('');
   }
   function bigFront(i) {
@@ -84,7 +89,11 @@
     var p = pop('fpBig'), f = L[i]; $('frontp').appendChild(p);
     p.innerHTML = '<button class="x">關閉 Close</button><button class="nav l" data-go="' + (i - 1) + '">‹</button>' +
       '<img class="big" src="' + esc(f.img) + '" referrerpolicy="no-referrer" alt="">' +
-      '<button class="nav r" data-go="' + (i + 1) + '">›</button><div class="cap">' + esc(f.en + ' · ' + f.zh) + ' (' + (i + 1) + '/' + n + ')</div>';
+      '<div class="side"><h2>' + esc(f.en) + '<small>' + esc(f.zh) + ' · ' + (i + 1) + '/' + n + '</small></h2>' +
+      (f.head ? '<div class="hd">“' + esc(f.head) + '”</div>' : '') + (f.sum ? '<p>' + esc(f.sum) + '</p>' : '') +
+      ((f.top || []).length ? '<h3>其他重點 ALSO TODAY · 撳開原文 tap to read</h3>' + f.top.map(function (t) { return '<a href="' + esc(t.u) + '" target="_blank" rel="noopener">' + esc(t.t) + '</a>'; }).join('') : '') +
+      (f.sum ? '<div class="src">Summary: BBC News “The Papers”</div>' : '') + '</div>' +
+      '<button class="nav r" data-go="' + (i + 1) + '">›</button>';
     p.hidden = false; busy();
     var x0 = null;   // swipe inside the big view = next / previous paper
     p.ontouchstart = function (e) { x0 = e.touches[0].clientX; };

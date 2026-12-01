@@ -90,7 +90,7 @@ def stories(slug, splash):
         k = re.sub(r"\W+", " ", t.lower())[:50]
         if not t or k in seen or (i["when"] and now - i["when"] > datetime.timedelta(hours=36)):
             continue
-        if re.search(r"(?i)\b(live|quiz|crossword|horoscope|deal|discount|offer|sale|voucher)\b", t):
+        if re.search(r"(?i)\b(live|quiz|crossword|horoscopes?|deals?|discounts?|offers?|sales?|vouchers?|cyber monday|black friday)\b", t):
             continue
         seen.add(k); out.append({"t": t, "u": i["u"]})
         if len(out) >= STORIES:

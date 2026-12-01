@@ -1307,7 +1307,7 @@ body.phone .rrow { flex-direction: column; }
 body.phone #etips .grid { grid-template-columns: 1fr; overflow-y: auto; -webkit-overflow-scrolling: touch; }   /* long list: scroll up/down */
 body.phone #etips .wide { grid-column: 1; }
 </style>
-<link rel="stylesheet" href="mags.css?v=1">
+<link rel="stylesheet" href="mags.css?v=2">
 </head>
 <body>
 <div id="pages"><div id="track">
@@ -1416,6 +1416,7 @@ body.phone #etips .wide { grid-column: 1; }
 <div class="page" id="pfront">
 <div class="stage bkpg" id="frontp">
   <div class="top"><h1>英國報章頭版<span>UK front pages</span></h1><div class="rng"><span class="hint" id="fpDate"></span></div></div>
+  <div id="fpLead"></div>
   <div id="fpGrid"></div>
 </div>
 </div>
@@ -4602,7 +4603,7 @@ setInterval(function () {
   if (Date.now() - TW.hold > 60000) twShow(TW.i + 1);
 }, 8000);
 </script>
-<script src="mags.js?v=1"></script>
+<script src="mags.js?v=2"></script>
 <script src="cute.js?v=3"></script>
 </body>
 </html>
