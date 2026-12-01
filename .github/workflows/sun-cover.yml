@@ -1,6 +1,6 @@
 name: Save Sunday cover
-# The "Sunday Cover" iPhone Shortcut calls the GitHub API (repository_dispatch, event "sun-cover")
-# with client_payload {"cover": "<first picture on Ming Pao's 副刊 page>"}. Test by hand from the Actions tab.
+# The "Weekly Sun Cover" iPhone Shortcut (run with the HK VPN on) calls the GitHub API (repository_dispatch,
+# event "sun-cover") with client_payload {"cover": "<first picture on Ming Pao's 副刊 page>", "photo": "<base64 jpeg>"}.
 on:
   repository_dispatch:
     types: [sun-cover]
@@ -15,9 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install cryptography
       - run: python3 tools/save_sun_cover.py
         env:
-          COVER: ${{ github.event.client_payload.cover || inputs.cover }}
+          CALENDAR_KEY: ${{ secrets.CALENDAR_KEY }}
       - name: Commit
         run: |
           git config user.name "home-bot"
