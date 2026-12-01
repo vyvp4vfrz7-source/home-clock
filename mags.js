@@ -123,9 +123,9 @@
     var all = $('suAll'); if (all) all.hidden = !SUN.section;
     var wd = d ? d[1] + '年' + +d[2] + '月' + +d[3] + '日' : '';
     // The cover photo comes from the "Sunday Cover" iPhone Shortcut (suncover.json); shown only for the same issue.
-    var cv = SUNCV && SUNCV.img && SUNCV.date === SUN.date ? SUNCV : null;
-    g.innerHTML = '<div class="spot" style="--c:#f3c46b"><div class="spCv drawn suCv' + (cv ? ' hasPic' : '') + '" id="suCover">' +
-      (cv ? '<img src="' + esc(cv.img) + '" referrerpolicy="no-referrer" alt="" onerror="this.parentNode.classList.remove(\'hasPic\');this.remove()">' : '') +
+    var cv = SUNCV && SUNCV.date === SUN.date ? SUNCV : null;
+    g.innerHTML = '<div class="spot" style="--c:#f3c46b"><div class="spCv drawn suCv' + (cv && cv.src ? ' hasPic' : '') + '" id="suCover">' +
+      (cv && cv.src ? '<img src="' + cv.src + '" referrerpolicy="no-referrer" alt="" onerror="this.parentNode.classList.remove(\'hasPic\');this.remove()">' : '') +
       '<div class="mh">星期日生活<small>明報 Sunday Life</small></div>' +
       '<div class="suDay">' + wd + '<br>星期日</div><div class="suCols">' + SUN.items.map(function (it) { return it.col; }).filter(function (c, i, a) { return c && a.indexOf(c) === i; }).slice(0, 10).map(esc).join(' · ') + '</div>' +
       (cv && cv.title ? '<div class="suPicT"><small>封面 Cover · ' + wd + '</small>' + esc(cv.title) + '</div>' : '') +
@@ -178,7 +178,11 @@
     var h = Math.floor(Date.now() / 1800000);
     fetch('mags.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { MAGS = d.mags || []; magDraw(); }).catch(function () {});
     fetch('sunlife.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SUN = d; sunDraw(); }).catch(function () {});
-    fetch('suncover.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SUNCV = d; sunDraw(); }).catch(function () {});
+    fetch('suncover.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {   // the photo is locked with the calendar passcode the iPad already remembers
+      SUNCV = d; sunDraw();
+      var k = typeof getKey === 'function' ? getKey() : '';
+      if (d.enc && k && typeof unscramble === 'function') unscramble(d.enc, k).then(function (o) { if (o && /^data:image\/jpeg;base64,/.test(o.img)) { d.src = o.img; sunDraw(); } }, function () {});
+    }).catch(function () {});
     fetch('fronts.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { FRONTS = d; frontDraw(); }).catch(function () {});
   }
   magDraw(); frontDraw(); sunDraw(); load();
