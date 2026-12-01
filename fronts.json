@@ -1,0 +1,60 @@
+{
+ "date": "2026-11-30",
+ "src": "Paperboy",
+ "papers": [
+  {
+   "k": "the_guardian",
+   "en": "The Guardian",
+   "zh": "衞報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/the_guardian.jpg"
+  },
+  {
+   "k": "daily_telegraph",
+   "en": "The Daily Telegraph",
+   "zh": "每日電訊報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_telegraph.jpg"
+  },
+  {
+   "k": "financial_times",
+   "en": "Financial Times",
+   "zh": "金融時報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/financial_times.jpg"
+  },
+  {
+   "k": "the_independent",
+   "en": "The Independent",
+   "zh": "獨立報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/the_independent.jpg"
+  },
+  {
+   "k": "daily_mail",
+   "en": "Daily Mail",
+   "zh": "每日郵報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_mail.jpg"
+  },
+  {
+   "k": "daily_mirror",
+   "en": "Daily Mirror",
+   "zh": "每日鏡報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_mirror.jpg"
+  },
+  {
+   "k": "daily_star",
+   "en": "Daily Star",
+   "zh": "每日星報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_star.jpg"
+  },
+  {
+   "k": "herald",
+   "en": "The Herald",
+   "zh": "先驅報 (蘇格蘭)",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/herald.jpg"
+  },
+  {
+   "k": "daily_record",
+   "en": "Daily Record",
+   "zh": "每日記錄報 (蘇格蘭)",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_record.jpg"
+  }
+ ]
+}
