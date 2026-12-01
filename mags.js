@@ -74,21 +74,52 @@
       var wk = '日一二三四五六'[dt.getDay()];
       when.textContent = +d[3] + '/' + +d[2] + ' (星期' + wk + ')' + (dt.toDateString() === today.toDateString() ? ' · 今日 Today' : '');
     }
+    var L = FRONTS.lead, ld = $('fpLead');
+    if (ld) ld.innerHTML = L ? '<b>今日焦點 Today:</b> ' + esc(L.d) : '';
     g.innerHTML = FRONTS.papers.map(function (p, i) {
       return '<div class="fp" data-f="' + i + '"><div class="im"><img src="' + esc(p.img) + '" referrerpolicy="no-referrer" loading="lazy" alt="" onerror="this.closest(\'.fp\').classList.add(\'miss\')"></div>' +
-        '<b>' + esc(p.en) + '</b><small>' + esc(p.zh) + '</small></div>';
+        '<div class="tx"><div class="nm">' + esc(p.en) + '<small>' + esc(p.zh) + '</small></div>' +
+        (p.head ? '<div class="hd">“' + esc(p.head) + '”</div>' : '') + (p.sum ? '<div class="sm">' + esc(p.sum) + '</div>' : '') +
+        ((p.top || []).length ? '<div class="al">其他重點 ALSO TODAY</div><ul>' + p.top.slice(0, p.sum ? 3 : 6).map(function (t) { return '<li>' + esc(t.t) + '</li>'; }).join('') + '</ul>' : '') +
+        '</div></div>';
     }).join('');
+    setTimeout(trim, 300);
   }
+  function trim() {   // drop story lines that don't fit in their card, so none shows half cut
+    var c = document.querySelectorAll('#fpGrid .fp .tx');
+    for (var i = 0; i < c.length; i++) {
+      var b = c[i].getBoundingClientRect().bottom, li = c[i].querySelectorAll('li');
+      for (var j = li.length - 1; j >= 0; j--) if (li[j].getBoundingClientRect().bottom > b + 1) li[j].parentNode.removeChild(li[j]);
+    }
+  }
+  addEventListener('resize', function () { setTimeout(frontDraw, 400); });
   function bigFront(i) {
     var L = FRONTS.papers, n = L.length; i = (i + n) % n;
     var p = pop('fpBig'), f = L[i]; $('frontp').appendChild(p);
     p.innerHTML = '<button class="x">關閉 Close</button><button class="nav l" data-go="' + (i - 1) + '">‹</button>' +
       '<img class="big" src="' + esc(f.img) + '" referrerpolicy="no-referrer" alt="">' +
-      '<button class="nav r" data-go="' + (i + 1) + '">›</button><div class="cap">' + esc(f.en + ' · ' + f.zh) + ' (' + (i + 1) + '/' + n + ')</div>';
+      '<div class="side"><h2>' + esc(f.en) + '<small>' + esc(f.zh) + ' · ' + (i + 1) + '/' + n + '</small></h2>' +
+      (f.head ? '<div class="hd">“' + esc(f.head) + '”</div>' : '') + (f.sum ? '<p>' + esc(f.sum) + '</p>' : '') +
+      ((f.top || []).length ? '<h3>其他重點 ALSO TODAY · 撳開原文 tap to read</h3>' + f.top.map(function (t) { return '<a href="' + esc(t.u) + '" target="_blank" rel="noopener">' + esc(t.t) + '</a>'; }).join('') : '') +
+      (f.sum ? '<div class="src">Summary: BBC News “The Papers”</div>' : '') + '</div>' +
+      '<button class="nav r" data-go="' + (i + 1) + '">›</button>';
     p.hidden = false; busy();
     var x0 = null;   // swipe inside the big view = next / previous paper
     p.ontouchstart = function (e) { x0 = e.touches[0].clientX; };
     p.ontouchend = function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 60) bigFront(i + (dx < 0 ? 1 : -1)); };
+  }
+
+  /* ---------- 明報 星期日生活 ---------- */
+  var SUN = null;
+  function sunDraw() {
+    var g = $('suGrid'); if (!g) return;
+    if (!SUN) { g.innerHTML = '<div class="mgmsg">載入中… Loading</div>'; return; }
+    var d = /(\d{4})-(\d\d)-(\d\d)/.exec(SUN.date || '');
+    if (d && $('suDate')) $('suDate').textContent = d[1] + '年' + +d[2] + '月' + +d[3] + '日 (星期日)';
+    g.innerHTML = SUN.items.map(function (it) {
+      return '<a class="su" href="' + esc(it.u) + '" target="_blank" rel="noopener">' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') +
+        '<b>' + esc(it.t) + '</b></a>';
+    }).join('');
   }
 
   document.addEventListener('click', function (e) {
@@ -102,9 +133,10 @@
   function load() {
     var h = Math.floor(Date.now() / 1800000);
     fetch('mags.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { MAGS = d.mags || []; magDraw(); }).catch(function () {});
+    fetch('sunlife.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SUN = d; sunDraw(); }).catch(function () {});
     fetch('fronts.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { FRONTS = d; frontDraw(); }).catch(function () {});
   }
-  magDraw(); frontDraw(); load();
+  magDraw(); frontDraw(); sunDraw(); load();
   setInterval(load, 30 * 60000);
   setInterval(function () {   // close pop-ups after 3 minutes untouched
     if (window.pageAt !== undefined && Date.now() - window.pageAt > 180000) ['mgStory', 'mgCover', 'fpBig'].forEach(function (id) { if ($(id)) $(id).hidden = true; });

@@ -1,60 +1,372 @@
 {
- "date": "2026-11-30",
- "src": "Paperboy",
+ "date": "2026-12-01",
+ "src": "Paperboy · BBC News",
+ "lead": {
+  "t": "'Spelling tests axed in schools' and 'World at tipping point on AI'",
+  "d": "Several papers lead on \"the most substantial curriculum reform in more than a decade\".",
+  "u": "https://www.bbc.co.uk/news/articles/cw80839p1135o",
+  "when": "2026-12-01T00:45:50+00:00"
+ },
  "papers": [
+  {
+   "k": "the_times",
+   "en": "The Times",
+   "zh": "泰晤士報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/1002/live/bf38f440-ed0b-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Compulsory spelling and grammar tests ditched",
+   "sum": "Similarly, the Times declares: \"Compulsory spelling and grammar tests ditched\". The changes will also include a grade 3 at GCSE no longer constituting a fail, it reports, which is part of efforts to prevent children from becoming \"demoralised\". The paper says the reforms will \"unpick\" policies that have been credited with driving England into the global top 10 for literacy skills. Former Conservative education secretary Lord Gove told the paper the reforms were a \"retrograde step\".",
+   "top": [
+    {
+     "t": "Soldiers treated like ‘crash test dummies’ in Ajax tests",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDFhUElJSVQ4UGJuMEw4dXp0Wlk2ZzJoRWxXdDJjczcwYUhmZWtHYWdZSFhkdEMzMzNySFFERDJ4LWJBZHhCZmJaSVRlSDJLeEdTMG9hT3lkaDRGdUJfMk5Cdk5aUl9jYldsVHBIdzMxOEJFX3NrR0taVDllR2ZIRWZiSTRuZ2pEcnlNRWo2WUh0MTJ2bXVNNkZTRk1od3l6Wk1VV3RobTZfQmZ3?oc=5"
+    },
+    {
+     "t": "Second council worker investigated for gender-critical posts",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEc1RHVLdlM4bmp6SFVSYUJ0MTgtcW82c1JIR1IzZU95b0t4Nk1BYkFSSXR2bXAyek1zWXBQdjctNjkzei14c0xDdGRIcmRSODZYeVBPLWhfTmkzSXhsR2tuWERNZ3llQV9KUml2eERzTjdyRERqZDZwSHFXV3RDdms5T095SUdYZzJ4eFc0MTJYbTBTVnFzbWk3NldqTzZzTzl1SmFYMHY?oc=5"
+    },
+    {
+     "t": "Mauricio Pochettino: Best player in world wouldn’t fix Man United mess",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTkphX3RzRk5pXzUyUnctNXI0Sjd0XzZ6UlN4TVMyVzZiN3lSTmZuT3ktUEsxS2NpU2kxSm40NFhpYXVDRUl5MHp6ZmRiQnMyaVdlb0lfT2xSMFRqLWRBeEw0b3Y4MDE0djZzbFA1Mlc1bUlVTlNHODUzMmYtUzA0Z2o3VkpBYkV4MU1IMGZYTG16d3NWcEpubjlGZ2NqNlVGdDBfdUJKTWVlLTgzTWhITVpmN2Rya0VoeEktUDluTXpXWkpXMUN2cEh3?oc=5"
+    },
+    {
+     "t": "AI ‘advancing beyond ability to control it’, Andy Burnham is told",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXRKSDFYVHFLZlpXWGtfcUxES1hCbDEtdTdjemVyT2NuTVhyTlN4R2lwQi1oWXJYeGszdzhGdVhpazRnTGVENDA5aWYxVGFLR1oyRUhGSmd5MUdmcU40NWlabDEyQ21pMXdDQzJhV2JqMjdKSlpsenIxQlNTNTN1NXV6VTN6TFg4andweTBuMzQtWVp4OVhj?oc=5"
+    },
+    {
+     "t": "Anthropic shares rise as Dario Amodei says it has delayed new model",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmhrN0gwRzV1VDZnM1JNVkxJTjE2dy1lMTljSE5FYmhhSTN4amhDaV80ZG1RQVVBMk4yTUZKcEtuM19CYk9meDc0OG52SGRINU5lUTIwMkM0R1NoSmpxVlpSQjA1WkZDM05OT3E5ZzlicGJhTkRQNTNPQWJDQThSOFdMR0d0N282LVVJbkFNUEtNWXRwTzQ1WFhaRlRMaFNYYkNjY3h3Slh1SFVtSjJOeXFxME1naHpjd2RYNDV4SFBLcnh4bHVKQWlB?oc=5"
+    }
+   ]
+  },
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/the_guardian.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/777/cpsprodpb/cc2b/live/d8e27920-ed0b-11f1-99a1-253766e7ad8b.jpg",
+   "head": "PM calls for urgent global action on AI to avoid 'significant harm'",
+   "sum": "Andy Burnham has warned that artificial intelligence is reaching a \"tipping point\" where it could cause \"significant harm\", according to the Guardian. The prime minister has called for global action on the technology, it reports, which it says signals a \"new urgency from Downing Street to tackle risks from fast-advancing AI\". The Guardian notes that it comes following confirmation from No 10 that the cyber-attack that brought down parts of the UK welfare system last week was \"AI-enabled\".",
+   "top": [
+    {
+     "t": "Burnham calls for global action on AI to avoid ‘significant harm’",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFVhSExDVm12MzBPOGFmZ1JXV05PX2gtX2s5TlR1Qk00Z3owZEVHV244WUh1M1VxOXBtczNxaW9BNmMzZmZhQnNIbHpmS05EeTZiSVdMcnBTMlhGR3B4R2hvTnpxMV9vTU9ScEo1YVFlMjNiV2ZRcVpiTU5KZElQT2NnR3VheHl2ZXBBV2NYeHRLQlZoUWNFTWZSQ0w1Zzliejlj?oc=5"
+    },
+    {
+     "t": "Assault on women’s rights has reached ‘fever pitch’, leaders warn",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFc4a216U0l4aUptVE5DU3NIMGlUU2RrY3pTNTM0dmljU3hFUXJIbnNqa1dCRTR6eEFITzA1cWU1VFJLa3VUblAxTXFFRHhRVXFVYWczV2tUYlFPUl9GVWUtTUIxbkwtNXVPQkx4VFFjbHh4dGVqdHRRVkNuUHBkX0NuWVN3cGctclJPVTg4NkNJRzE3MWhxSmZtSDVQN1RIM043dC1GZGRGTWlXMGFSY3p0cHBVUHNUbkFlWQ?oc=5"
+    },
+    {
+     "t": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGVCcmFNMGl5a0M3clVpTXlweF92TUpZSHJrQUl4a3gzMV9PWVFZY1hhdlJoTFBkaUtZZ1NmYkl4UUhQT1BFU0RvQjdNRzFLaEFsano3WWJ1T2ZRaVdVUEs3bGtacDFPOVNYUERsWTJQQjlMT2pudmswUDJCajFvZFpHY0V6eWo2b3J2T0ZyS1B6WElrT1JxRTR6clB5b1RyQTF2T1dlLV8?oc=5"
+    },
+    {
+     "t": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5"
+    },
+    {
+     "t": "Hear the eerily human AI bots cold calling Australians about their super",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVZWc0pYVzJPeFJEQm1oQV9QRGNXR2VNU0k1Vll5Y1RIVE9jYWdOM3lOUWdsM3ptLUYzaTBKYW5zeW1kY29rTmcwSEVubEsxSjBMaVgzLVVvbnk4TWpvVC1feGZpRTJmVldUTTdQQTdSaV9BV3hTbkluTk1NV3lNcDk2ZEt1VkJhVFZmdGh1aUtmYzI0LTJZVW1LMDlVNFFGZ2dRb3Z3U1o4S1ZkeWx6MzZnMldpdFpXZUdxVlh3cUVlNzhFUFE?oc=5"
+    }
+   ]
   },
   {
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_telegraph.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/1040/cpsprodpb/378d/live/c67b1640-ed09-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Spelling tests axed in schools shake-up",
+   "sum": "Several papers lead on England's school curriculum changes, with the Telegraph calling it \"the most substantial curriculum reform in more than a decade\". It reports that Lucy Powell, the education secretary, has confirmed that the compulsory spelling, punctuation and grammar exams taken by Year Six will become optional from the 2027-28 academic year. Critics are claiming that the changes are \"dumbing down\" standards for children's education, the paper says.",
+   "top": [
+    {
+     "t": "Hunt for arsonists after man dies following London house fire",
+     "u": "https://www.telegraph.co.uk/news/2026/12/01/hunt-for-arsonists-london-house-fire/"
+    },
+    {
+     "t": "HIV becomes a leading cause of death in working-age Russians, report reveals",
+     "u": "https://www.telegraph.co.uk/global-health/science-and-disease/hiv-a-leading-cause-of-death-in-working-age-russians-report/"
+    },
+    {
+     "t": "Man City robbed by two extraordinary decisions to let Arsenal off the hook",
+     "u": "https://www.telegraph.co.uk/football/2026/11/29/arsenal-vs-man-city-live-score-latest-premier-league-update/"
+    },
+    {
+     "t": "France stun Springboks at the death in chaotic Nations Championship final",
+     "u": "https://www.telegraph.co.uk/rugby-union/2026/11/29/south-africa-v-france-live-score-nations-championship/"
+    },
+    {
+     "t": "George Russell suffers ultimate humiliation as Antonelli wins Qatar GP",
+     "u": "https://www.telegraph.co.uk/formula-1/2026/11/29/qatar-grand-prix-2026-live-latest-updates-russell-result/"
+    }
+   ]
   },
   {
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/financial_times.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/26c6/live/601ecb10-ed0b-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Far-right Vox party puts deportation pledge at core of Spain coalition talks",
+   "sum": "The Spanish elections are the main story for the Financial Times, which reports the conservative People's Party has failed to win a majority and a partnership pact is \"highly likely\". The far-right Vox party has put a pledge to deport immigrants at the \"core\" of coalition talks, the paper reports, noting that if Vox does become the junior coalition partner, it would be the first government in Spain to include the far right since the end of the Franco dictatorship.",
+   "top": [
+    {
+     "t": "Spain’s conservatives need to hold the line against Vox",
+     "u": "https://www.ft.com/content/46322e64-6180-43e6-8c87-72b1d4324887?syn-25a6b1a6=1"
+    },
+    {
+     "t": "GCSE exam time will be cut 10% to reduce students’ stress",
+     "u": "https://www.ft.com/content/31dba5f2-82ea-4745-9cef-d0dd5c77ef46?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system",
+     "u": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Making streaming customers pay BBC licence fee is an option, says Burnham",
+     "u": "https://www.ft.com/content/859c1938-61c3-47f0-bfa3-587c83694060?syn-25a6b1a6=1"
+    },
+    {
+     "t": "UK commits extra £2.2bn to troubled Ajax programme despite damning report",
+     "u": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1"
+    }
+   ]
   },
   {
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/the_independent.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/4fb5/live/f3ad7390-ed0b-11f1-a094-5fdc692f3e33.jpg",
+   "head": "No 10 piles pressure on Channel 4 over Huw Edwards doc",
+   "sum": "\"No 10 piles pressure on Channel 4 over Huw Edwards doc\" reads the front page of the Independent. The paper says Burnham has urged the broadcaster to reconsider airing the controversial interview with the former BBC presenter, warning that the programme risks \"drowning out the voices of victims\". In 2024, Edwards plead guilty to making indecent images of children.",
+   "top": [
+    {
+     "t": "Elon Musk proclaimed he wasn’t MAGA. So he spent Thanksgiving with Trump at Mar-a-Lago",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDlfVzNpbkFkb0VEUFB4Z3ZsTkdPVlF1T1ZSVXNGc3J0RENwbFotNF9CYnY1RzBOTFBLczRCNml6Y2FUdzdaQU5jU0oyTTg2VjBjdW1EcG5rQkVPUmdJb0tEaHhUbkNMNDMtQkpnTHAyb2JENXRlM1NRRF9UdU5fc1FLZTV1MWNWV0JKTUNJcC1ET3U3NXFUOXVRbVptMVVzTGxySGNVYVA5QUNNWEE?oc=5"
+    },
+    {
+     "t": "Mapped: UK areas to be lashed with rain as Met Office issues multiple weather warnings",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUh2a0FKVlRTancwV21mcXNtMVNxTS1tM1BtSHZTMmNpckhqRjdkMjFkeWRXMDl1ZGhITk5tYVRaYzloM3pQQlM1aUFQaUVVZjJLSklOQ201SWdKTVJlQzNqNUpyaGRWaEVWN1Z4QmJfQy03b29zcmdOUnhBWFpJNVNZRVA2MnZmRnlTQmtteGM5T3NnOHlKWDFxZXZFNzJENWVOeg?oc=5"
+    },
+    {
+     "t": "AI superintelligence is about to make gold worthless, former OpenAI researcher says",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTThFWjVOSEJqVUtiU0FCSWg1UFRTRzZURVhvUzBkOTc4cHFrS0dpcjZJU2Q2bk9leGtXNFNsR0I5UlBxMkE0TDZURnJNN01XN3EzWTFCbjBmV1p6MG5SdEJlSXZQY1lwY3NIS2x4SDYxal9uX0NZMDVwQTR5cldObGhUdkRXUUxMZVFFZDNIZUtZS1FIUUVlag?oc=5"
+    },
+    {
+     "t": "Powerful 6.8 earthquake strikes Mexico after big quakes in California and Alaska",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWVOVElmVFgzT3owa1ZzTl84WWdxeG1CX1JEcURoOV91WGltWXRGS2NzampjbVFtZlItclRNVkxGUXNvUVcwVFgxSFpsUXpOMndTdnZfQ0w5emJZZTFZRjUxZ0RiWEozN214U0gtZUFqTFp5NmZfVGlTNThDYjNOZUlfSHdyVk1fUlhZMXpseE5LclhNZEQyc1NQd3MzNFc4R0FLd1hzVjZIMXBiX29qdi05NGo?oc=5"
+    },
+    {
+     "t": "Mike Love: Cause of death revealed after Beach Boys co-founder died aged 85",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lOWXpJcW41ZkFiNkhETkRrU0FhaXg0N1NsbUM0M1o5RjZZRnZqd3ctTzJXWGVHbTlGSDJYY2hPRWFpd3RLVzRlUHUydHhjT2VNREw1MnQzdTlQaUoxaDFYOVBSc0I4bXJkMW1BYXc3aWFNSi0ySmpPVThYWklzMlZNLWo4R0FBVDNrY0JVRHotQUxsZjlDYi1SRUZRckhaTE8tcndoRG5kdw?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "i",
+   "en": "The i Paper",
+   "zh": "i 報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/39bf/live/57f938d0-ed0b-11f1-a094-5fdc692f3e33.jpg",
+   "head": "World at tipping point on AI as a force for good or evil, warns PM",
+   "sum": "Burnham's quotes are also carried by the i Paper, which writes that the government is now \"stepping up capacity\" to deal with the threat posed by AI.",
+   "top": [
+    {
+     "t": "The hard-right victory exposing the flaw in Burnham’s Brexit reset",
+     "u": "https://inews.co.uk/opinion/the-hard-right-victory-exposing-the-flaw-in-burnhams-brexit-reset-4936702"
+    },
+    {
+     "t": "‘Prickly and unpleasant’: Inside Huw Edwards’s vendetta against BBC rivals",
+     "u": "https://inews.co.uk/news/prickly-unpleasant-inside-huw-edwards-vendetta-against-bbc-rivals-4941204"
+    },
+    {
+     "t": "Huw Edwards is not sorry. He is seething",
+     "u": "https://inews.co.uk/culture/television/huw-edwards-not-sorry-seething-4941417"
+    },
+    {
+     "t": "How to means-test your children to ensure their inheritance is fair",
+     "u": "https://inews.co.uk/inews-lifestyle/money/how-to-means-test-your-children-to-ensure-their-inheritance-is-fair-4941294"
+    },
+    {
+     "t": "My England XV to start the Rugby World Cup – Ellis Genge benched and no Henry Slade",
+     "u": "https://inews.co.uk/sport/rugby-union/england-team-world-cup-genge-no-slade-4905326"
+    }
+   ]
   },
   {
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_mail.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/810/cpsprodpb/1d37/live/c61ae2f0-ed0b-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Labour's new dumbed down GCSEs where a fail is now a 'foundational achievemnet'",
+   "sum": "The Daily Mail says the government has been accused of promoting an \"all must have prizes\" culture, lamenting \"Labour's new dumbed down GCSEs\".",
+   "top": [
+    {
+     "t": "Holly Ramsay is a cool mum in a £430 Prada beanie as she heads out on her first stroll with newborn baby Daphne - as sister Tilly assumes auntie duties",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16333133/Holly-Ramsay-cool-mum-430-Prada-beanie-heads-stroll-newborn-baby-Daphne-sister-Tilly-assumes-auntie-duties.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "That's enough! Hilarious moment Prince George puts a stop to Kate and William's PDA after the Three Peaks challenge in new BBC documentary",
+     "u": "https://www.dailymail.com/news/royals/article-16332301/Prince-George-stops-Kate-William-PDA-documentary.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Runner, 25, died during Philadelphia marathon after his calf muscles broke down and poisoned him, weeks after NYC marathon entrant, 24, was killed by same condition",
+     "u": "https://www.dailymail.com/news/article-16332829/philadelphia-marathon-runner-died-muscle-condition.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "DWP cyber-attack was 'AI-enabled' says Burnham as he shares warning that technology could develop out of human control",
+     "u": "https://www.dailymail.com/news/article-16333175/Cyber-attack-took-DWP-services-AI-enabled-says-Burnham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Trump breaks with Netanyahu in explosive phone call over Iran strikes as lame-duck Israeli leader's demand for giving up power is revealed",
+     "u": "https://www.dailymail.com/news/article-16332827/trump-netanyahu-israel-iran-strikes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    }
+   ]
   },
   {
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_mirror.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/42a4/live/e78afc10-ed09-11f1-99b6-a35a62fa4264.jpg",
+   "head": "The first of many",
+   "sum": "The first baby has benefited from a spinal muscular atrophy heel prick test, the Mirror reports, claiming it as a victory of its own campaign. The paper says the test revealed \"little Mason\" has the \"devastating genetic condition\", but the early diagnosis means he could be \"effectively cured\". \"The first of many\" reads the paper's headline.",
+   "top": [
+    {
+     "t": "Russia releasing new 272-page manual on how to 'survive nuclear apocalypse'",
+     "u": "https://www.mirror.co.uk/news/world-news/russia-nuclear-manual-doomsday-war-37931089"
+    },
+    {
+     "t": "Ban on ticket touts to be fast-tracked in boost for millions of fans",
+     "u": "https://www.mirror.co.uk/money/ban-ticket-touts-fast-tracked-37930247"
+    },
+    {
+     "t": "Food prices rise with just weeks to go to Christmas in major blow to families",
+     "u": "https://www.mirror.co.uk/money/food-prices-rise-christmas-families-37928982"
+    },
+    {
+     "t": "Death row inmate’s execution halted by judge at 11th hour with bombshell statement",
+     "u": "https://www.mirror.co.uk/news/us-news/nidal-hasan-execution-stopped-trump-37931080"
+    },
+    {
+     "t": "Chilling moment blood-soaked killer leaves flat after beating 'beautiful' woman to death",
+     "u": "https://www.mirror.co.uk/news/uk-news/moment-southampton-killer-blood-covered-37931069"
+    }
+   ]
+  },
+  {
+   "k": "the_sun",
+   "en": "The Sun",
+   "zh": "太陽報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/064c/live/50fd8090-ed0b-11f1-99b6-a35a62fa4264.jpg",
+   "head": "The digs of war",
+   "sum": "Photographs of students protesting at Essex University are splashed across the front page of the Sun, which says they are trying to block plans to house soldiers in empty university housing. \"The digs of war\", the paper says.",
+   "top": [
+    {
+     "t": "China blocks UK police probe after Beijing’s embassy guards ‘threatened protesters with electro-shock weapons’ in London",
+     "u": "https://www.thesun.co.uk/news/41214991/china-blocks-uk-police-embassy-probe-batons/"
+    },
+    {
+     "t": "At least 15 injured & six missing after huge fireball blast erupts on board boat carrying gas cylinders",
+     "u": "https://www.thesun.co.uk/news/41214892/fireball-explosion-boat-colombia/"
+    },
+    {
+     "t": "Manhunt after priest, 73, ‘kicked and stomped on by e-bike rider’ in brutal attack with victim at risk of losing eye",
+     "u": "https://www.thesun.co.uk/news/41214919/manhunt-priest-attacked-e-bike-rider/"
+    },
+    {
+     "t": "Rapist, 40, who sexually abused man while he was being sick after pair met up on night out is jailed",
+     "u": "https://www.thesun.co.uk/news/41214646/rapist-jailed-night-out-attack/"
+    },
+    {
+     "t": "Four men jailed after teen, 18, stabbed to death by masked attackers on e-bikes outside library after ‘drugs row’",
+     "u": "https://www.thesun.co.uk/news/41214513/four-jailed-teen-stabbed-library-drugs-row/"
+    }
+   ]
+  },
+  {
+   "k": "daily_express",
+   "en": "Daily Express",
+   "zh": "每日快報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/bb60/live/4ad08a00-ed0b-11f1-99b6-a35a62fa4264.jpg",
+   "head": "TV film 'risks drowning out voices of victims'",
+   "sum": "The Daily Express is also dominated by Burnham's warning to Channel 4, adding that he told the broadcaster to \"listen very carefully\" to critics of the documentary ahead of its airing on Tuesday evening.",
+   "top": [
+    {
+     "t": "Horror moment blood-soaked killer leaves flat after beating 'beautiful' woman to death",
+     "u": "https://www.express.co.uk/news/uk/2270624/horror-moment-blood-soaked-killer-leaves"
+    },
+    {
+     "t": "Tesla plunges 30ft off busy motorway and onto UK street 'like an explosion'",
+     "u": "https://www.express.co.uk/news/uk/2270623/tesla-plunges-30ft-off-busy"
+    },
+    {
+     "t": "Missing mum, 56, found dead inside flat nine days after police boarded up the door",
+     "u": "https://www.express.co.uk/news/uk/2270622/missing-mum-found-dead-flat"
+    },
+    {
+     "t": "Home Bargains closing all UK stores for 3 days next month",
+     "u": "https://www.express.co.uk/news/uk/2270356/home-bargains-closing-all-stores"
+    },
+    {
+     "t": "Cancer patient 'humiliated' as he's 'refused toilet' at M&S",
+     "u": "https://www.express.co.uk/news/uk/2270619/cancer-patient-humiliated-hes-refused"
+    }
+   ]
+  },
+  {
+   "k": "metro",
+   "en": "Metro",
+   "zh": "都市報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/827/cpsprodpb/1f6a/live/bffc0810-ed09-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Burglars ask for a Royal pardon",
+   "sum": "\"Burglars ask for a Royal pardon\" says the Metro, after the two men who scaled a drainpipe and broke into a dressing room at the country home of the Prince and Princess of Wales plead guilty to burglary. The paper says they told the court they were \"so sorry\" and asked for \"forgiveness\".",
+   "top": [
+    {
+     "t": "Tourist killed by hippo after ‘trying to pet its calf’",
+     "u": "https://metro.co.uk/2026/11/30/tourist-killed-hippo-trying-pet-calf-29829531/"
+    },
+    {
+     "t": "Railway worker stole cable worth £14,000 from scene of fatal train crash",
+     "u": "https://metro.co.uk/2026/11/30/railway-worker-stole-cable-worth-14-000-scene-fatal-train-crash-29829318/"
+    },
+    {
+     "t": "Putin’s nuke satellite sparks sobering warning: ‘UK must prepare for space war’",
+     "u": "https://metro.co.uk/2026/11/30/putins-nuke-satellite-sparks-sobering-warning-uk-must-prepare-space-war-29828181/"
+    },
+    {
+     "t": "Ancient London market devastated by fire ‘rises from the ashes’ in time for Christmas",
+     "u": "https://metro.co.uk/2026/11/30/ancient-london-market-devastated-fire-rises-ashes-time-christmas-29828761/"
+    },
+    {
+     "t": "Illegal migrants ask for forgiveness after admitting stealing from Kate and William",
+     "u": "https://metro.co.uk/2026/11/30/illegal-migrants-ask-forgiveness-admitting-stealing-kate-william-29828791/"
+    }
+   ]
   },
   {
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_star.jpg"
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/herald.jpg"
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261130/daily_record.jpg"
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/3a56/live/cf88e5a0-ed09-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Luke: I'll nuke Man U problems",
+   "sum": "Darts champion Luke Littler is pictured on the front page of the Daily Star, after he said he wanted to visit Manchester United players to share his winner's mentality and \"help avoid the drop\".",
+   "top": [
+    {
+     "t": "Judge issues dramatic U-turn on execution previously set to be livestreamed",
+     "u": "https://www.dailystar.co.uk/news/latest-news/nidal-hasan-execution-livestreamed-stopped-37931082"
+    },
+    {
+     "t": "Woman in legal battle to get NDA she signed with ex-Premier League star quashed",
+     "u": "https://www.dailystar.co.uk/news/latest-news/woman-legal-battle-nda-signed-37930515"
+    },
+    {
+     "t": "Paramedic 'raped man's unconscious wife' then issued three words, court hears",
+     "u": "https://www.dailystar.co.uk/news/latest-news/paramedic-raped-mans-unconscious-wife-37930935"
+    },
+    {
+     "t": "CIA 'hid truth of JFK killing as they tracked assassin for years before shooting'",
+     "u": "https://www.dailystar.co.uk/news/us-news/breaking-cia-hid-truth-jfk-37930643"
+    },
+    {
+     "t": "Russell Brand accuser waives anonymity and speaks out in bid to end 'rape myths'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/russell-brand-accuser-waives-anonymity-37930409"
+    }
+   ]
   }
  ]
 }
