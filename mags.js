@@ -114,7 +114,9 @@
   }
 
   /* ---------- 明報 星期日生活 ---------- */
-  var SUN = null, SUNCV = null;
+  var SUN = null, SUNCV = null, SUNTX = null;   // SUNTX: article text saved by the "Sunday Articles" Shortcut (suntext/)
+  function sunId(it) { var m = /\/article\/\d{8}\/s\d+\/(\d+)/.exec((it && it.mp) || ''); return m ? m[1] : ''; }
+  function hasTx(it) { var k = typeof getKey === 'function' ? getKey() : ''; return !!(k && SUNTX && SUN && SUNTX.date === SUN.date && SUNTX.ids.indexOf(sunId(it)) >= 0); }
   function sunDraw() {
     var g = $('suGrid'); if (!g) return;
     if (!SUN) { g.innerHTML = '<div class="mgmsg">載入中… Loading</div>'; return; }
@@ -132,18 +134,18 @@
       '<span class="lt">📖 撳睇全份 Whole issue</span></div>' +
       '<div class="spSide"><div class="nm">今期內容<small>' + SUN.items.length + ' 篇文章 articles · 撳文章睇全文 tap to read</small></div><ol>' +
       SUN.items.map(function (it, i) {
-        return '<li class="su" data-su="' + i + '"><b>' + (i + 1) + '</b><span>' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') + esc(it.t) + '</span></li>';
+        return '<li class="su" data-su="' + i + '"><b>' + (i + 1) + '</b><span>' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') + esc(it.t) + (hasTx(it) ? ' <em class="tx">全文</em>' : '') + '</span></li>';
       }).join('') + '</ol></div></div>';
   }
 
   /* Reader: a Ming Pao page shown full-screen inside the dashboard. The iPad loads it straight from Ming Pao
      (nothing is copied). A+ makes it bigger; Safari ↗ opens the same page in Safari if it won't show here. */
   var RZ = [1, 1.25, 1.5], rz = 1, readerTimer = null;
-  function reader(url, title) {
+  function reader(url, title, text) {
     var r = $('mpReader');
     if (!r) {
       r = document.createElement('div'); r.id = 'mpReader';
-      r.innerHTML = '<div class="bar"><button class="x">✕ 關閉</button><b></b><button class="zz">A+</button><a class="sf" target="_blank" rel="noopener">Safari ↗</a></div><div class="fr"><iframe referrerpolicy="no-referrer"></iframe></div>';
+      r.innerHTML = '<div class="bar"><button class="x">✕ 關閉</button><b></b><button class="zz">A+</button><a class="sf" target="_blank" rel="noopener">Safari ↗</a></div><div class="fr"><iframe referrerpolicy="no-referrer"></iframe></div><div class="txt" hidden></div>';
       ['touchstart', 'touchmove', 'touchend'].forEach(function (t) { r.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
       r.querySelector('.x').onclick = function () { r.hidden = true; r.querySelector('iframe').src = 'about:blank'; clearInterval(readerTimer); };
       r.querySelector('.zz').onclick = function () { rz = (rz + 1) % RZ.length; zoom(); };
@@ -151,20 +153,32 @@
     }
     function zoom() {
       var f = r.querySelector('iframe'), z = RZ[rz];
+      r.querySelector('.txt').style.fontSize = (24 * z) + 'px';
       f.style.width = (100 / z) + '%'; f.style.height = (100 / z) + '%'; f.style.transform = 'scale(' + z + ')';
       r.querySelector('.zz').textContent = z === 1 ? 'A+' : 'A+ ' + Math.round(z * 100) + '%';
     }
     r.querySelector('b').textContent = title || '';
     r.querySelector('.sf').href = url;
-    r.querySelector('iframe').src = url;
+    var tx = r.querySelector('.txt');
+    tx.hidden = !text; r.querySelector('.fr').hidden = !!text;
+    if (text) { tx.innerHTML = '<h2>' + esc(title || '') + '</h2>' + text.split(/\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '<p class="end">— 明報 星期日生活 · 撳 Safari ↗ 睇原文同圖片 —</p>'; tx.scrollTop = 0; r.querySelector('iframe').src = 'about:blank'; }
+    else r.querySelector('iframe').src = url;
     zoom(); r.hidden = false; busy();
     clearInterval(readerTimer); readerTimer = setInterval(busy, 30000);   // reading: the pages don't turn
+  }
+
+  // Saved text (locked with the calendar passcode); if it can't be opened, show Ming Pao's page instead.
+  function sunText(it) {
+    var title = (it.col ? it.col + '：' : '') + it.t, gone = function () { reader(it.mp, title); };
+    fetch('suntext/' + sunId(it) + '.json?t=' + Math.floor(Date.now() / 600000)).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (d) { return unscramble(d.enc, getKey()); })
+      .then(function (o) { if (o && o.text) reader(it.mp, title, o.text); else gone(); }, gone);
   }
 
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null; if (!t) return;
     var su = t.closest('#suGrid .su');
-    if (su && SUN) { var it = SUN.items[+su.dataset.su]; if (it && (it.mp || it.u)) { e.preventDefault(); if (it.mp) reader(it.mp, (it.col ? it.col + '：' : '') + it.t); else open(it.u, '_blank'); } return; }
+    if (su && SUN) { var it = SUN.items[+su.dataset.su]; if (it && (it.mp || it.u)) { e.preventDefault(); if (hasTx(it)) sunText(it); else if (it.mp) reader(it.mp, (it.col ? it.col + '：' : '') + it.t); else open(it.u, '_blank'); } return; }
     if ((t.closest('#suAll') || t.closest('#suCover')) && SUN && SUN.section) { e.preventDefault(); reader(SUN.section, '明報 星期日生活 全份'); return; }
     var li = t.closest('#mgGrid li'); if (li) { story(+li.dataset.m, +li.dataset.s); return; }
     var th = t.closest('.spStrip .th');
@@ -183,6 +197,7 @@
       var k = typeof getKey === 'function' ? getKey() : '';
       if (d.enc && k && typeof unscramble === 'function') unscramble(d.enc, k).then(function (o) { if (o && /^data:image\/jpeg;base64,/.test(o.img)) { d.src = o.img; sunDraw(); } }, function () {});
     }).catch(function () {});
+    fetch('suntext/index.json?t=' + Math.floor(Date.now() / 600000)).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SUNTX = d; sunDraw(); }).catch(function () {});
     fetch('fronts.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { FRONTS = d; frontDraw(); }).catch(function () {});
   }
   magDraw(); frontDraw(); sunDraw(); load();

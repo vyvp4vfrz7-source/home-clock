@@ -86,6 +86,13 @@ body.phone .suCv:not(.hasPic) .suCols { display: none; }
 #mpReader .bar b { flex: 1; min-width: 0; font-size: 18px; color: #e9eef4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #mpReader .bar button, #mpReader .bar a { flex: none; font: 700 17px -apple-system, sans-serif; background: #2a3646; color: #e9eef4; border: 0; border-radius: 999px; padding: 9px 16px; text-decoration: none; }
 #mpReader .fr { flex: 1; min-height: 0; position: relative; overflow: hidden; background: #fff; }
+#mpReader .fr[hidden], #mpReader .txt[hidden] { display: none; }
+#mpReader .txt { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 30px max(40px, calc(50% - 460px)) 60px; font-size: 24px; line-height: 1.8; color: #e9eef4; background: #10161e; }
+#mpReader .txt h2 { margin: 0 0 18px; font-size: 1.4em; line-height: 1.3; color: #f3c46b; }
+#mpReader .txt p { margin: 0 0 .9em; }
+#mpReader .txt .end { font-size: .7em; color: #8a97a6; text-align: center; margin-top: 2em; }
+body.phone #mpReader .txt { padding: 18px 18px 40px; }
+.spSide .su em.tx { font-style: normal; font-size: 14px; font-weight: 800; color: #111; background: #f3c46b; border-radius: 6px; padding: 2px 7px; margin-left: 8px; vertical-align: 3px; }
 #mpReader iframe { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; transform-origin: 0 0; background: #fff; }
 
 body.phone #magp, body.phone #frontp, body.phone #sunp { padding: calc(env(safe-area-inset-top) * 1.95 + 24px) 22px calc(env(safe-area-inset-bottom) * 1.95 + 56px); }
