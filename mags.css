@@ -69,6 +69,11 @@
 .suCv { background: linear-gradient(160deg, #3a2c10, #1b1408); }
 .suCv .suDay { position: absolute; left: 18px; right: 18px; top: 190px; font-size: 34px; font-weight: 800; line-height: 1.25; color: #fff; }
 .suCv .suCols { position: absolute; left: 18px; right: 18px; top: 300px; font-size: 19px; line-height: 1.6; color: #e9d9b0; font-weight: 600; }
+.suCv.hasPic .suDay, .suCv.hasPic .suCols { display: none; }
+.suCv.hasPic img { filter: none; }
+.suCv .suPicT { display: none; position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 18px 62px; font-size: 26px; font-weight: 900; line-height: 1.25; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.suCv.hasPic .suPicT { display: block; }
+.suCv .suPicT small { display: block; font-size: 16px; font-weight: 700; color: var(--c); margin-bottom: 6px; }
 .spSide .su span i { font-style: normal; color: #f3c46b; margin-right: 10px; }
 #sunp .note { flex: none; margin: -4px 6px 0; font-size: 17px; color: var(--muted); font-weight: 600; }
 
