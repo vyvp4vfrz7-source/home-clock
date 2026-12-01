@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:51Z",
+ "updated": "2026-12-01T07:27Z",
  "mags": [
   {
    "key": "soho",
@@ -63,67 +63,6 @@
    ]
   },
   {
-   "key": "mpw",
-   "name": "Ming Pao Weekly",
-   "zh": "明周",
-   "where": "HK",
-   "color": "#e8505b",
-   "site": "https://www.mpweekly.com/",
-   "cover": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/hakkaphil-dgwwsjrzecp-20261130181958-scaled.jpg",
-   "issue": "story",
-   "drawn": true,
-   "stories": [
-    {
-     "t": "胡杏兒3個仔一齊參加跆拳道比賽 細細佬第一次出賽3兄弟齊獲佳績",
-     "u": "https://www.mpweekly.com/entertainment/article/%e8%83%a1%e6%9d%8f%e5%85%923%e5%80%8b%e4%bb%94%e4%b8%80%e9%bd%8a%e5%8f%83%e5%8a%a0%e8%b7%86%e6%8b%b3%e9%81%93%e6%af%94%e8%b3%bd%e3%80%80-%e7%b4%b0%e7%b4%b0%e4%bd%ac%e7%ac%ac%e4%b8%80%e6%ac%a1%e5%87%ba",
-     "d": "胡杏兒與老公李乘德（Philip）婚後育有3子，大仔李奕霆（Brendan）已9歲，二仔李奕霖（Ryan）7歲 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/hakkaphil-dgwwsjrzecp-20261130181958-scaled.jpg"
-    },
-    {
-     "t": "林子祥明年80大壽 與葉蒨文紅館開騷 「只要有人想聽就會繼續唱」",
-     "u": "https://www.mpweekly.com/entertainment/article/%e6%9e%97%e5%ad%90%e7%a5%a5%e6%98%8e%e5%b9%b480%e5%a4%a7%e5%a3%bd-%e8%88%87%e8%91%89%e8%92%a8%e6%96%87%e7%b4%85%e9%a4%a8%e9%96%8b%e9%a8%b7-%e3%80%8c%e5%8f%aa%e8%a6%81%e6%9c%89%e4%ba%ba%e6%83%b3",
-     "d": "林子祥與葉蒨文於2025年在紅館啟動《白頭到老WE ARE ONE》演唱會，巡演遍及17個海內外城市，截至年底 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/sak07-20261130173727.jpg"
-    },
-    {
-     "t": "傅嘉莉冇諗過藉興趣彌補遺憾 首戴四方帽：我畢業啦",
-     "u": "https://www.mpweekly.com/entertainment/article/%e5%82%85%e5%98%89%e8%8e%89%e5%86%87%e8%ab%97%e9%81%8e%e8%97%89%e8%88%88%e8%b6%a3%e5%bd%8c%e8%a3%9c%e9%81%ba%e6%86%be%e3%80%80-%e9%a6%96%e6%88%b4%e5%9b%9b%e6%96%b9%e5%b8%bd%ef%bc%9a%e6%88%91%e7%95%a2",
-     "d": "傅嘉莉（Kelly）早前在社交網開心表示收到人生第一個Degree畢業證書，並期待戴上人生第一個四方帽的日子。 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/kelly.fuu-dgwrfxevuvf-frame-at-0m36s-20261130173210.jpg"
-    },
-    {
-     "t": "女神2｜Zico正式宣布退出 不提俞可程名字：真的放棄了",
-     "u": "https://www.mpweekly.com/entertainment/article/%e5%a5%b3%e7%a5%9e2%ef%bd%9czico%e6%ad%a3%e5%bc%8f%e5%ae%a3%e5%b8%83%e9%80%80%e5%87%ba%e3%80%80-%e4%b8%8d%e6%8f%90%e4%bf%9e%e5%8f%af%e7%a8%8b%e5%90%8d%e5%ad%97%ef%bc%9a%e7%9c%9f%e7%9a%84%e6%94%be",
-     "d": "《女神配對計劃2》隨着女神俞可程（Kanis）被傳秘戀TVB導演後主動退出，節目中她的唯一求愛勇者侯建民（Zi …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/909503187-18645584629034994-366255857090317974-n-20261130163843-scaled.jpg"
-    },
-    {
-     "t": "譚詠麟吉隆坡開唱獲陳秋霞捧場 相識52年約定唱到100歲",
-     "u": "https://www.mpweekly.com/entertainment/article/%e8%ad%9a%e8%a9%a0%e9%ba%9f%e5%90%89%e9%9a%86%e5%9d%a1%e9%96%8b%e5%94%b1%e7%8d%b2%e9%99%b3%e7%a7%8b%e9%9c%9e%e6%8d%a7%e5%a0%b4%e3%80%80-%e7%9b%b8%e8%ad%9852%e5%b9%b4%e7%b4%84%e5%ae%9a%e5%94%b1",
-     "d": "譚詠麟剛於周末（28、29日）在吉隆坡完成兩場世巡演唱會終極篇，好友陳秋霞也有到來捧場，並在社交網曬照留言：「 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/925198010-1898562754460015-3253141921805460748-n-20261130152706.jpg"
-    },
-    {
-     "t": "【Shall We Talk】魏秋樺與男友相識十多年昇華友情 曾與豪門訂婚被準家姑嫌棄︱麗的力捧做當家花旦 演活女神與邪花捱路人責罵︱受母親薰陶逢新年演唱 登台重拾演藝人價值︱魏秋樺專訪",
-     "u": "https://www.mpweekly.com/entertainment/article/%e3%80%90shall-we-talk%e3%80%91%e9%ad%8f%e7%a7%8b%e6%a8%ba%e8%88%87%e7%94%b7%e5%8f%8b%e7%9b%b8%e8%ad%98%e5%8d%81%e5%a4%9a%e5%b9%b4%e6%98%87%e8%8f%af%e5%8f%8b%e6%83%85%e3%80%80%e6%9b%be%e8%88%87",
-     "d": "魏秋樺淡出電視圈多年，作為麗的當家花旦，古裝美人的倩影，至今仍深深烙印於觀眾心目中，再見仍舊儀態優雅，風韻猶存 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/b261104a012a-20261127155307.jpg"
-    },
-    {
-     "t": "【當年今周】黎姿首談胞弟車禍詳情｜2007年12月1日",
-     "u": "https://www.mpweekly.com/entertainment/article/%e3%80%90%e7%95%b6%e5%b9%b4%e4%bb%8a%e5%91%a8%e3%80%91%e9%bb%8e%e5%a7%bf%e9%a6%96%e8%ab%87%e8%83%9e%e5%bc%9f%e8%bb%8a%e7%a6%8d%e8%a9%b3%e6%83%85%ef%bd%9c2007%e5%b9%b412%e6%9c%881%e6%97%a5",
-     "d": "2007年12月，黎姿在胞弟黎嬰於五月發生嚴重車禍後，接受本刊獨家專訪，剖白與胞弟共度艱難的心路歷程，成為12 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/2038a-20261105163330.jpg"
-    },
-    {
-     "t": "張曦雯讓愛犬舔食餐廳瓷碟捱批 承認一時疏忽公開致歉",
-     "u": "https://www.mpweekly.com/entertainment/article/%e5%bc%b5%e6%9b%a6%e9%9b%af%e8%ae%93%e6%84%9b%e7%8a%ac%e8%88%94%e9%a3%9f%e9%a4%90%e5%bb%b3%e7%93%b7%e7%a2%9f%e6%8d%b1%e6%89%b9%e3%80%80%e6%89%bf%e8%aa%8d%e4%b8%80%e6%99%82%e7%96%8f%e5%bf%bd%e5%85%ac",
-     "d": "張曦雯日前在社交平台分享和好友周末外出聚會的短片，影片拍攝地點為銅鑼灣一間寵物友善餐廳的露天區，她帶同柴犬愛犬 …",
-     "img": "https://www.mpweekly.com/entertainment/wp-content/uploads/2026/11/happy-8th-birthday-nala--we-love-you-so-much-and-hope-all-your-wishes-come-true--20261129164212.jpg"
-    }
-   ]
-  },
-  {
    "key": "mpwb",
    "name": "MPW Culture · B-side",
    "zh": "明周文化",
@@ -142,7 +81,7 @@
     },
     {
      "t": "大地魚粉、番茄魚湯融入咖啡調酒？香港代表陳浩均（Ricky）勇闖2026年WCIGS世界賽奪第六，憑「港式老火湯」征服歐美評審",
-     "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/%e7%b2%be%e5%93%81%e5%92%96%e5%95%a1-wcigs2026-%e9%99%b3%e6%b5%a9%e9%88%9e-274910",
+     "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/%e9%99%b3%e6%b5%a9%e5%9d%87-%e4%b8%96%e7%95%8c%e5%92%96%e5%95%a1%e8%aa%bf%e9%85%92%e5%a4%a7%e8%b3%bd-%e7%b2%be%e5%93%81%e5%92%96%e5%95%a1-274910",
      "d": "在精品咖啡與酒吧文化交錯的都市日常裏，咖啡與酒精的界線早已模糊。走進街角咖啡館，點一杯手沖單品，享受果酸與花香在舌尖綻放；或是在夜幕低垂時，於酒吧暗淡燈光下輕晃一杯經典調酒，感受微醺與沉醉 ...",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/11/--20261130074853.jpg"
     },
@@ -302,6 +241,67 @@
      "t": "How a fungus that survived Chernobyl could help trap and destroy toxic chemicals",
      "u": "https://www.scientificamerican.com/article/how-a-fungus-that-survived-chernobyl-could-help-trap-and-destroy-toxic-chemicals/",
      "d": "This fungus species is particularly resistant to radiation",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "natgeo",
+   "name": "National Geographic",
+   "zh": "國家地理",
+   "where": "US",
+   "color": "#ffd200",
+   "site": "https://www.nationalgeographic.com/magazine",
+   "cover": "https://i.natgeofe.com/n/78d52142-28b8-4c1a-8a85-f6c29733a7ef/CV1226.jpg",
+   "issue": "2026-12",
+   "drawn": false,
+   "stories": [
+    {
+     "t": "Will the Bayeux Tapestry Finally Give Up Its Secrets?",
+     "u": "https://www.nationalgeographic.com/history/article/bayeux-tapestry-meaning-interpretation",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "Life Inside a Sinking City",
+     "u": "https://www.nationalgeographic.com/environment/article/maceio-brazil-sinking-salt-mining",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "California's Wolves Have Returned After a Century. But at What Cost?",
+     "u": "https://www.nationalgeographic.com/animals/article/wolves-california-comeback",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "Jim Morrison on Grief, Obsession, and Why He Had to Ski Everest",
+     "u": "https://www.nationalgeographic.com/adventure/article/jim-morrison-mount-everest-north-face-skiing",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "How an Antique Camera Sparked an Arctic Obsession",
+     "u": "https://www.nationalgeographic.com/history/article/folding-kodak-camera-arctic",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "The Surprising Upside of Having a Little Neanderthal DNA",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTDVibzU2aVJ2TC1DYnBVSXJGMDdoT2VmWXpVYnNvUEpYT3poakJEUlpUY2Frc3J2aWpuQVQ0LWN1dWUyUEtRcUJjM3F3TS1yV3AzOUFRU2Rxc2FGRUVqbC1CQnNPSGx2VDc0UWdfWTZQMjdFVnhxcm1MWG8xamo4VGJUYWJoUHM?oc=5",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "This Year’s Super El Niño Could Bring Dangerous Landslides to California’s Highway 1",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWd6WkF2WnF6NjlKY2swS09uOHQ4VjZvamk2TkxhS3NZU1FBaktzTmdsOFJCVFJVM2FPZGZmSW5SWHhLTkQwQ1FDNFZtM0JWY0p5R2Nnejk2bnJCUE4wak1ZVG5KemFhcVZBYUlfTXVCZEpwX0hxRTFCSmhZOFpPdVV4ZEFlOGEyZUw2c2Z0Ul9ZU2xib3E1YVpJLVB4VFlUdmRLWg?oc=5",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "What the Heck Happened to London After the Romans Left?",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGk3aHh1VGpDcG5qYVh2ajVNVDVpTzYzOFg3T1VrcFFtbGI1ei1FMndEMnZBcjJKVndFSlI5MTFrdUtmQ3BadlFnZXpwY1YyYVVwNHRjOEx5QWZRdHRDNWc2U1VJUHVLQ1AwOERHbkIwUVQ4a09zR1plRWNaMFkwSFZfbEFYa1VIbGd0M3ByNnM1RERwcHRvTXRiTWtCSXBYS2hJNDBuZmp5UQ?oc=5",
+     "d": "",
      "img": ""
     }
    ]
