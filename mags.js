@@ -26,25 +26,29 @@
     if (s) return '最新一期 ' + s[1] + '年' + +s[2] + '月 issue';
     return '最新一期 Latest issue';
   }
+  /* One magazine at a time: big cover on the left, its stories in big type on the right,
+     small covers along the bottom to pick another. Moves on to the next one every 40 s when nobody touches it. */
+  var MI = 0, FI = 0, touchAt = 0;
+  function seen(id) { var r = $(id) && $(id).getBoundingClientRect(); return r && r.width && r.right > 0 && r.left < innerWidth; }
+  function strip(list, on, kind) {
+    return '<div class="spStrip">' + list.map(function (x, i) {
+      return '<div class="th' + (i === on ? ' on' : '') + '" data-' + kind + '="' + i + '" style="--c:' + (x.color || '#f3c46b') + '">' +
+        '<div class="ti">' + (x.thumb ? '<img src="' + esc(x.thumb) + '" referrerpolicy="no-referrer" loading="lazy" alt="" onerror="this.remove()">' : '') + '</div>' +
+        '<span>' + esc(x.label) + '</span></div>';
+    }).join('') + '</div>';
+  }
   function magDraw() {
     var g = $('mgGrid'); if (!g) return;
     if (!MAGS.length) { g.innerHTML = '<div class="mgmsg">載入中… Loading</div>'; return; }
-    var h = '', last = '';
-    var rows = [MAGS.filter(function (m) { return m.where === 'HK'; }), MAGS.filter(function (m) { return m.where !== 'HK'; })];
-    rows.forEach(function (row, r) {
-      if (!row.length) return;
-      h += '<h3>' + (r ? '🌍 英美 UK &amp; US' : '🇭🇰 香港 Hong Kong') + '</h3>';
-      row.forEach(function (m) {
-        var i = MAGS.indexOf(m);
-        h += '<div class="mg" style="--c:' + m.color + '"><div class="cv' + (m.drawn ? ' drawn' : '') + '" data-c="' + i + '">' +
-          (m.cover ? '<img src="' + esc(m.cover) + '" referrerpolicy="no-referrer" alt="" onerror="this.remove()">' : '') +
-          (m.drawn ? '<div class="mh">' + esc(m.name) + '<small>' + esc(m.zh) + '</small></div><span class="lt">NEW</span>' : '') +
-          '</div><div class="tx"><div class="nm">' + esc(m.zh) + '<small>' + esc(m.name) + '</small></div><div class="iss">' + issueText(m) + '</div><ol>';
-        (m.stories || []).forEach(function (s, j) { h += '<li data-m="' + i + '" data-s="' + j + '">' + esc(s.t) + '</li>'; });
-        h += '</ol></div></div>';
-      });
-    });
-    g.innerHTML = h;
+    var i = MI = (MI + MAGS.length) % MAGS.length, m = MAGS[i];
+    g.innerHTML = '<div class="spot" style="--c:' + m.color + '"><div class="spCv' + (m.drawn ? ' drawn' : '') + '" data-c="' + i + '">' +
+      (m.cover ? '<img src="' + esc(m.cover) + '" referrerpolicy="no-referrer" alt="" onerror="this.remove()">' : '') +
+      (m.drawn ? '<div class="mh">' + esc(m.name) + '<small>' + esc(m.zh) + '</small></div><span class="lt">最新 NEW</span>' : '') +
+      '</div><div class="spSide"><div class="nm">' + esc(m.zh) + '<small>' + esc(m.name) + ' · ' + (WHERE[m.where] || '') + '</small></div>' +
+      '<div class="iss">' + issueText(m) + ' · 今期內容 In this issue</div><ol>' +
+      (m.stories || []).map(function (s, j) { return '<li data-m="' + i + '" data-s="' + j + '"><b>' + (j + 1) + '</b><span>' + esc(s.t) + '</span></li>'; }).join('') +
+      '</ol></div></div>' +
+      strip(MAGS.map(function (x) { return { thumb: x.cover, label: x.zh, color: x.color }; }), i, 'mi');
   }
   function story(i, j) {
     var m = MAGS[i], s = m && m.stories[j]; if (!s) return;
@@ -76,23 +80,21 @@
     }
     var L = FRONTS.lead, ld = $('fpLead');
     if (ld) ld.innerHTML = L ? '<b>今日焦點 Today:</b> ' + esc(L.d) : '';
-    g.innerHTML = FRONTS.papers.map(function (p, i) {
-      return '<div class="fp" data-f="' + i + '"><div class="im"><img src="' + esc(p.img) + '" referrerpolicy="no-referrer" loading="lazy" alt="" onerror="this.closest(\'.fp\').classList.add(\'miss\')"></div>' +
-        '<div class="tx"><div class="nm">' + esc(p.en) + '<small>' + esc(p.zh) + '</small></div>' +
-        (p.head ? '<div class="hd">“' + esc(p.head) + '”</div>' : '') + (p.sum ? '<div class="sm">' + esc(p.sum) + '</div>' : '') +
-        ((p.top || []).length ? '<div class="al">其他重點 ALSO TODAY</div><ul>' + p.top.slice(0, p.sum ? 3 : 6).map(function (t) { return '<li>' + esc(t.t) + '</li>'; }).join('') + '</ul>' : '') +
-        '</div></div>';
-    }).join('');
-    setTimeout(trim, 300);
+    var P = FRONTS.papers, i = FI = (FI + P.length) % P.length, p = P[i];
+    g.innerHTML = '<div class="spot fpSpot"><div class="spCv fpCv" data-f="' + i + '"><img src="' + esc(p.img) + '" referrerpolicy="no-referrer" alt="" onerror="this.remove()"></div>' +
+      '<div class="spSide"><div class="nm">' + esc(p.en) + '<small>' + esc(p.zh) + '</small></div>' +
+      (p.head ? '<div class="hd">“' + esc(p.head) + '”</div>' : '') + (p.sum ? '<p class="sm">' + esc(p.sum) + '</p>' : '') +
+      ((p.top || []).length ? '<div class="al">其他重點 ALSO IN THE PAPER · 撳開原文 tap to read</div><ol>' + p.top.map(function (t, j) {
+        return '<li><a href="' + esc(t.u) + '" target="_blank" rel="noopener"><b>' + (j + 1) + '</b><span>' + esc(t.t) + '</span></a></li>';
+      }).join('') + '</ol>' : '') + (p.sum ? '<div class="src">Summary: BBC News “The Papers”</div>' : '') + '</div></div>' +
+      strip(P.map(function (x) { return { thumb: x.img, label: x.en.replace(/^The /, ''), color: '#f3c46b' }; }), i, 'fi');
   }
-  function trim() {   // drop story lines that don't fit in their card, so none shows half cut
-    var c = document.querySelectorAll('#fpGrid .fp .tx');
-    for (var i = 0; i < c.length; i++) {
-      var b = c[i].getBoundingClientRect().bottom, li = c[i].querySelectorAll('li');
-      for (var j = li.length - 1; j >= 0; j--) if (li[j].getBoundingClientRect().bottom > b + 1) li[j].parentNode.removeChild(li[j]);
-    }
-  }
-  addEventListener('resize', function () { setTimeout(frontDraw, 400); });
+  setInterval(function () {   // next magazine / paper every 40 s while nobody is touching
+    if (Date.now() - touchAt < 40000 || ['mgStory', 'mgCover', 'fpBig'].some(function (id) { return $(id) && !$(id).hidden; })) return;
+    if (seen('magp') && MAGS.length) { MI++; magDraw(); }
+    if (seen('frontp') && FRONTS) { FI++; frontDraw(); }
+  }, 40000);
+  document.addEventListener('touchstart', function () { touchAt = Date.now(); }, { passive: true });
   function bigFront(i) {
     var L = FRONTS.papers, n = L.length; i = (i + n) % n;
     var p = pop('fpBig'), f = L[i]; $('frontp').appendChild(p);
@@ -154,8 +156,10 @@
     if (su && SUN) { var it = SUN.items[+su.dataset.su]; if (it && it.mp) { e.preventDefault(); reader(it.mp, (it.col ? it.col + '：' : '') + it.t); } return; }
     if (t.closest('#suAll') && SUN && SUN.section) { e.preventDefault(); reader(SUN.section, '明報 星期日生活 全份'); return; }
     var li = t.closest('#mgGrid li'); if (li) { story(+li.dataset.m, +li.dataset.s); return; }
-    var cv = t.closest('#mgGrid .cv'); if (cv) { bigCover(+cv.dataset.c); return; }
-    var fp = t.closest('#fpGrid .fp'); if (fp) { bigFront(+fp.dataset.f); return; }
+    var th = t.closest('.spStrip .th');
+    if (th) { touchAt = Date.now(); if (th.dataset.mi !== undefined) { MI = +th.dataset.mi; magDraw(); } else { FI = +th.dataset.fi; frontDraw(); } return; }
+    var cv2 = t.closest('#mgGrid .spCv'); if (cv2) { bigCover(+cv2.dataset.c); return; }
+    var fp = t.closest('#fpGrid .fpCv'); if (fp) { bigFront(+fp.dataset.f); return; }
     var nv = t.closest('#fpBig .nav'); if (nv) bigFront(+nv.dataset.go);
   });
 
