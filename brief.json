@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-30T17:45+00:00",
+ "updated": "2026-12-01T05:50+00:00",
  "en": {
-  "greeting": "Good evening — Monday 30 November",
+  "greeting": "Good morning — Tuesday 1 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Spain's Sánchez ousted as right-wing bloc wins snap election",
-      "d": "The conservative PP and far-right Vox together passed the 175-seat majority; Sánchez conceded and quit as Socialist leader, with Feijóo set to become prime minister.",
-      "u": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
+      "t": "Spain swings right as Sánchez loses general election",
+      "d": "Feijóo's conservative PP won most seats and, with far-right Vox, passed the 175-seat majority. Vox could enter government for the first time.",
+      "u": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
      },
      {
-      "t": "Pakistan to send troops to defend Saudi Arabia from Houthis",
-      "d": "Pakistan says it will deploy troops under its August defence pact with Riyadh, as a Saudi-led strike on Sanaa wounded at least 15, widening the Gulf conflict.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
+      "t": "Duterte pleads not guilty as ICC drug-war trial opens",
+      "d": "The former Philippine president denied three crimes-against-humanity charges in The Hague over killings in his drug war. The trial is expected to run for months.",
+      "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
      },
      {
-      "t": "Foreign peacekeepers could enter Gaza as soon as January",
-      "d": "Israel's security cabinet approved an initial deployment of the International Stabilization Force, a key step in the Gaza ceasefire plan, sources told Reuters.",
-      "u": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
+      "t": "US plans new tariffs of up to 40% on 14 partners",
+      "d": "Washington targets China, India, Japan and the EU under 1974 trade law, after the Supreme Court struck down earlier tariffs. They could start in late January.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Russian drone barrage kills at least 10 Ukrainian civilians",
-      "d": "Weekend drone attacks hit Ukrainian cities, while Moscow claimed it downed over 1,200 Ukrainian drones overnight, one of the war's largest exchanges.",
-      "u": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
+      "t": "Israeli strike kills two MSF workers at Gaza clinic",
+      "d": "MSF says 17 of its staff have now been killed in Gaza. Over 1,700 Palestinians have died since the October ceasefire.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/msf_says_israeli_strike_killed_two_of_its_workers_at_a_clinic"
      },
      {
-      "t": "Duterte pleads not guilty as ICC trial opens",
-      "d": "The former Philippine president denied crimes against humanity over his drug war; prosecutors say the killings followed a deliberate plan.",
-      "u": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
+      "t": "Pakistan to send troops to Saudi Arabia amid Yemen strikes",
+      "d": "It is the first deployment under an August defence pact, as the Saudi-led coalition reports 100 airstrikes in a day on Houthi areas.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
      },
      {
-      "t": "Sweden's Kristersson set for second term after left bloc splits",
-      "d": "The Centre Party switched sides, letting Ulf Kristersson form a new minority coalition government.",
-      "u": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/"
+      "t": "Congo Ebola outbreak death toll passes 6,000",
+      "d": "The outbreak in eastern DRC keeps growing, with families in North Kivu unable to find relatives' bodies.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
      },
      {
-      "t": "Myanmar air strike on wedding kills at least 21",
-      "d": "The military junta bombed a wedding venue on Saturday, one of the deadliest strikes on civilians in recent months.",
-      "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+      "t": "Strong quakes hit California coast and Bering Sea",
+      "d": "A magnitude 5.0 quake damaged homes near Los Angeles, and a 7.4 quake off Alaska briefly triggered a tsunami advisory.",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "US proposes new tariffs of up to 40% on 14 partners",
-      "d": "China, India, Japan and the EU are among those targeted; after a comment period the duties could start in late January, risking fresh trade tension.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
+      "t": "Wall Street rallies as AI chip stocks recover",
+      "d": "Nasdaq rose over 1% on Monday, led by Broadcom and cloud names, as the AI trade steadied ahead of Friday's jobs report and next week's Fed meeting.",
+      "u": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
      },
      {
-      "t": "Vistry profit warning drags down UK housebuilders",
-      "d": "Vistry said market conditions had weakened substantially and its annual loss will exceed guidance; the FTSE 100 ended flat as Barratt Redrow fell 5%.",
-      "u": "https://tradingeconomics.com/united-kingdom/stock-market/news/605626"
+      "t": "Amazon takes on Microsoft Office with Quick Docs",
+      "d": "AWS unveiled AI-powered documents, spreadsheets and slides, with a preview in December and the rest in January.",
+      "u": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
      },
      {
-      "t": "Trump-backed WLFI crypto token loses half its value",
-      "d": "The World Liberty Financial token plunged over 50% and its USD1 stablecoin briefly lost its dollar peg as lenders were locked out of a $105m pool.",
-      "u": "https://thebostonreport.com/2026/11/30/world-libertys-wlfi-token-falls-more-than-50-and-usd1-briefly-loses-its-peg-as-lenders-are-locked-out-of-a-105-million-pool/"
+      "t": "Nvidia tightens checks on where its AI chips go",
+      "d": "Overseas cloud providers must verify GPU locations with a new tool, as Nvidia adds a chief compliance officer under US export pressure.",
+      "u": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
      }
     ]
    },
@@ -72,34 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic delays next AI model as Amodei urges laws to slow frontier",
-      "d": "Pretraining slips from November to January; CEO Dario Amodei proposed letting government agencies test frontier models before release.",
-      "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      "t": "Anthropic delays next AI model, calls for laws to slow frontier",
+      "d": "Dario Amodei pushed the next model's training back to January and proposed five legislative principles, citing safety work.",
+      "u": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
      },
      {
-      "t": "Google lets users stop Search data training its AI",
-      "d": "After backlash, Google added a standalone opt-out so Search activity is not used to train generative AI.",
-      "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      "t": "OpenAI proposes evolving limits on superintelligence",
+      "d": "Altman and Brockman suggest labs prove safeguards before each capability step, and disclosed a September training pause, though without enforcement details.",
+      "u": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
      },
      {
-      "t": "Nvidia tightens chip controls ahead of Huang's Congress testimony",
-      "d": "Nvidia created new compliance roles and will require overseas cloud customers to run GPU-tracking software, as export-control scrutiny grows.",
-      "u": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+      "t": "Apple adds news publishers to Siri AI answers",
+      "d": "Over 20 publishers will feed Siri's AI responses from iOS 27.2, outside the EU.",
+      "u": "https://businesstoday.in/technology/news/story/apple-upgrades-siri-ai-with-news-reporting-from-leading-global-and-regional-publishers-570400-2026-12-01"
      },
      {
-      "t": "OpenAI countersues Apple over its hardware ambitions",
-      "d": "OpenAI says Apple pressured suppliers and misused trade secrets to crush its AI devices, escalating their legal fight.",
-      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+      "t": "Cursor coding tool renamed Grok Build",
+      "d": "SpaceX merged its coding products under the Grok Build name with a faster interface; @cursor mentions switch to @build on 7 December.",
+      "u": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
      },
      {
-      "t": "Amazon to sell Trainium AI chips to outside data centres",
-      "d": "From late 2027 Amazon plans to sell its in-house AI chips beyond AWS, a direct challenge to Nvidia.",
-      "u": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+      "t": "Cyber firms turn away victims as AI attacks surge",
+      "d": "A Reuters survey of 16 firms found breaches up 30-100% on last year, with some unable to take new hack victims.",
+      "u": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
      },
      {
-      "t": "US Air Force cloud system was breached earlier this year",
-      "d": "Hackers accessed an Air Force cloud system, though officials say mission-critical and classified systems were not affected.",
-      "u": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
+      "t": "Apple escalates trade-secret fight with OpenAI",
+      "d": "Apple's amended complaint says a former hardware executive copied files before joining OpenAI, days after OpenAI countersued.",
+      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
      }
     ]
    },
@@ -107,14 +107,24 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Congo's Ebola death toll passes 6,000",
-      "d": "The country's deadliest Ebola outbreak keeps spreading, overwhelming morgues as vaccine trials get under way.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
+      "t": "First cholesterol-lowering PCSK9 pill cuts LDL up to 65%",
+      "d": "A review of the newly approved daily pill offers a needle-free option alongside statins, though heart-attack benefits are not yet proven.",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
      },
      {
-      "t": "Quakes shake Southern California and Alaska's Bering Sea",
-      "d": "A magnitude 5.0 quake off California brought 100+ aftershocks near LA, and a 7.4 quake in the Bering Sea triggered a brief tsunami advisory.",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
+      "t": "Brain implant lets ALS patient speak 62 words a minute",
+      "d": "Stanford researchers decoded attempted speech into words on a computer, a big step for people who have lost their voice.",
+      "u": "https://www.brightsurf.com/news/1EOMQ53L/als-patient-able-to-speak-through-brain-implant-via-computer.html"
+     },
+     {
+      "t": "AI skin-cancer apps fail accuracy tests",
+      "d": "None of 10 popular apps met benchmarks for spotting worrying moles, so they should not replace a doctor.",
+      "u": "https://www.brightsurf.com/news/L7VE5G48/can-you-trust-ai-to-detect-skin-cancer.html"
+     },
+     {
+      "t": "New pill cuts early breast cancer recurrence by 30%",
+      "d": "In a large trial, giredestrant beat standard hormone therapy for ER-positive early breast cancer.",
+      "u": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
      }
     ]
    },
@@ -122,44 +132,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Glasgow derailment cuts Avanti trains to London Euston",
-      "d": "A depot derailment near Glasgow Central disrupted Avanti and Lumo services all day, with some trains running only Preston–London.",
-      "u": "https://www.london-now.co.uk/news/26773084.london-euston-station--glasgow-trains-hit-delays-derailment/"
+      "t": "Burnham warns AI could outpace human control",
+      "d": "The prime minister called for global safeguards on advanced AI, saying risks are growing faster than controls.",
+      "u": "https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/"
      },
      {
-      "t": "Council tax caps lifted for five London boroughs",
-      "d": "Westminster, Kensington and Chelsea, Hammersmith and Fulham, Wandsworth and the City can now raise council tax beyond the usual limit.",
-      "u": "https://www.bbc.co.uk/news/articles/cq1k9zvy0v3go"
+      "t": "Cyberattack disrupts UK benefits services",
+      "d": "An attack on DWP systems hit benefit services, adding urgency to the government's push on AI and cyber security.",
+      "u": "https://www.aiaffairs.com/government/burnham-global-ai-safeguards-dwp-cyber-attack/"
      },
      {
-      "t": "UN sea tribunal rejects Argentina's bid to halt Falklands oil",
-      "d": "The tribunal ruled against Argentina's request to block oil exploration around the Falklands, a win for the UK.",
-      "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+      "t": "UK quantum firm Riverlane raises $140m",
+      "d": "The Cambridge company, which builds error correction for quantum computers, is now valued at $1.2bn.",
+      "u": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 11月30日星期一",
+  "greeting": "早晨 — 12月1日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "西班牙右翼陣營贏得提前大選 桑切斯下台",
-      "d": "保守派人民黨與極右翼聲音黨合共議席超過175席過半數，桑切斯認輸並辭去社會黨領袖，費霍料出任首相。",
-      "u": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
+      "t": "西班牙大選右翼勝出 桑切斯下台",
+      "d": "人民黨贏得最多議席，連同極右政黨Vox合共過半數175席，費霍料出任首相，Vox或首次入閣。",
+      "u": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
      },
      {
-      "t": "巴基斯坦派兵協防沙特對抗胡塞武裝",
-      "d": "巴基斯坦表示將按8月與沙特簽訂的防務協議派兵，同時沙特主導的聯軍空襲薩那，至少15人受傷，海灣衝突進一步擴大。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
+      "t": "杜特爾特國際刑事法院受審 否認控罪",
+      "d": "菲律賓前總統杜特爾特在海牙否認三項反人類罪，案件涉及其掃毒行動中的殺戮，審訊預計持續數月。",
+      "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
      },
      {
-      "t": "國際維和部隊最快明年1月進駐加沙",
-      "d": "消息指以色列安全內閣已批准國際穩定部隊首階段部署，是加沙停火計劃的關鍵一步。",
-      "u": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
+      "t": "美國擬向14個貿易夥伴徵最高40%關稅",
+      "d": "華府擬引用1974年貿易法，向中國、印度、日本及歐盟等徵稅，此前最高法院已推翻舊關稅，新稅最快明年1月底生效。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
      }
     ]
    },
@@ -167,24 +177,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "俄羅斯大規模無人機襲擊 烏克蘭最少10平民死亡",
-      "d": "周末無人機襲擊烏克蘭多個城市，俄方則聲稱一夜擊落逾1,200架烏克蘭無人機，屬開戰以來規模最大的互襲之一。",
-      "u": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
+      "t": "以軍空襲加沙診所 無國界醫生兩職員死亡",
+      "d": "無國界醫生指其在加沙遇難職員增至17人，自10月停火以來已有逾1,700名巴勒斯坦人死亡。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/msf_says_israeli_strike_killed_two_of_its_workers_at_a_clinic"
      },
      {
-      "t": "杜特爾特國際刑事法院受審 否認控罪",
-      "d": "菲律賓前總統杜特爾特否認在禁毒戰中犯下危害人類罪，檢方指殺戮是有計劃進行。",
-      "u": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
+      "t": "巴基斯坦派兵沙特 也門空襲加劇",
+      "d": "這是8月防務協定下首次派兵；沙特聯軍稱一日內向胡塞武裝地區發動100次空襲。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
      },
      {
-      "t": "瑞典左翼陣營分裂 克里斯特松料連任首相",
-      "d": "中間黨轉投右翼，讓克里斯特松得以組成新的少數派聯合政府。",
-      "u": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/"
+      "t": "剛果伊波拉疫情死亡人數逾6,000",
+      "d": "剛果民主共和國東部疫情持續擴大，北基伍省有家屬無法尋回親人遺體。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
      },
      {
-      "t": "緬甸軍方空襲婚宴 最少21死",
-      "d": "緬甸軍政府周六轟炸一個婚宴場地，是近月針對平民最致命的空襲之一。",
-      "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+      "t": "加州外海及白令海接連地震",
+      "d": "5.0級地震令洛杉磯一帶房屋受損，阿拉斯加對開7.4級地震一度觸發海嘯警告。",
+      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
      }
     ]
    },
@@ -192,19 +202,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美國擬向14個貿易夥伴徵最高40%關稅",
-      "d": "中國、印度、日本及歐盟均在名單內，諮詢期後最快明年1月底生效，或再掀貿易緊張。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
+      "t": "美股回升 AI晶片股領漲",
+      "d": "納指周一升逾1%，Broadcom及雲端股領漲；市場關注周五就業數據及下周議息。",
+      "u": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
      },
      {
-      "t": "Vistry發盈警 英國建屋股下挫",
-      "d": "Vistry指市況大幅轉差，全年虧損將高於預期；富時100指數收市大致持平，Barratt Redrow跌5%。",
-      "u": "https://tradingeconomics.com/united-kingdom/stock-market/news/605626"
+      "t": "Amazon推Quick Docs挑戰微軟Office",
+      "d": "AWS推出結合AI的文件、試算表及簡報工具，12月先推預覽版，其餘1月推出。",
+      "u": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
      },
      {
-      "t": "特朗普家族支持的WLFI加密幣一夜急挫一半",
-      "d": "World Liberty Financial代幣暴跌逾五成，旗下USD1穩定幣一度與美元脫鈎，借貸者被鎖在1.05億美元資金池外。",
-      "u": "https://thebostonreport.com/2026/11/30/world-libertys-wlfi-token-falls-more-than-50-and-usd1-briefly-loses-its-peg-as-lenders-are-locked-out-of-a-105-million-pool/"
+      "t": "Nvidia加強監察AI晶片去向",
+      "d": "海外雲端商須以新工具核實GPU位置，Nvidia並增設首席合規官，回應美國出口管制壓力。",
+      "u": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
      }
     ]
    },
@@ -212,34 +222,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic推遲新模型訓練 阿莫代呼籲立法放慢前沿AI",
-      "d": "新模型預訓練由11月推遲至明年1月；行政總裁阿莫代建議立法讓政府機構在發布前測試前沿模型。",
-      "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      "t": "Anthropic推遲新模型 促立法減慢前沿AI",
+      "d": "Dario Amodei以安全為由把下一代模型訓練押後至1月，並提出五項立法原則。",
+      "u": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
      },
      {
-      "t": "Google讓用戶拒絕以搜尋紀錄訓練AI",
-      "d": "Google在批評聲中退讓，新增獨立選項，讓用戶的搜尋活動不被用作訓練生成式AI。",
-      "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      "t": "OpenAI倡設超級智能上限",
+      "d": "Altman與Brockman建議AI公司每跨一個能力門檻前須先證明有保障措施，並透露9月曾暫停訓練，但未提執行細節。",
+      "u": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
      },
      {
-      "t": "Nvidia收緊晶片管控 黃仁勳本周赴國會作證",
-      "d": "Nvidia新設合規及保安高層職位，並要求海外雲端客戶安裝GPU監察軟件，以應對出口管制審查。",
-      "u": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+      "t": "Apple Siri AI加入新聞機構內容",
+      "d": "iOS 27.2起，Siri的AI回答將引用逾20家新聞機構內容，歐盟除外。",
+      "u": "https://businesstoday.in/technology/news/story/apple-upgrades-siri-ai-with-news-reporting-from-leading-global-and-regional-publishers-570400-2026-12-01"
      },
      {
-      "t": "OpenAI反告Apple打壓其硬件計劃",
-      "d": "OpenAI指Apple向供應商施壓並不當使用商業機密，意圖扼殺其AI裝置，雙方官司升級。",
-      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+      "t": "編程工具Cursor易名Grok Build",
+      "d": "SpaceX把旗下編程產品統一為Grok Build，介面更快；12月7日起@cursor改為@build。",
+      "u": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
      },
      {
-      "t": "Amazon將向外部數據中心出售Trainium AI晶片",
-      "d": "Amazon計劃由2027年底起向AWS以外的數據中心出售自家AI晶片，直接挑戰Nvidia。",
-      "u": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+      "t": "AI攻擊激增 網絡保安公司應接不暇",
+      "d": "路透訪問16間公司，發現入侵事件按年增加30%至100%，部分公司已無法接新個案。",
+      "u": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
      },
      {
-      "t": "美國空軍雲端系統今年初遭入侵",
-      "d": "黑客曾入侵美國空軍一個雲端系統，官員稱關鍵任務及機密系統未受影響。",
-      "u": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
+      "t": "Apple與OpenAI商業機密官司升級",
+      "d": "Apple修訂訴狀指前硬件高層加入OpenAI前複製檔案，OpenAI數日前已反訴。",
+      "u": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
      }
     ]
    },
@@ -247,14 +257,24 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "剛果伊波拉疫情死亡人數逾6,000",
-      "d": "剛果史上最嚴重的伊波拉疫情持續擴散，殮房不勝負荷，疫苗試驗已經展開。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
+      "t": "首款口服PCSK9藥 降壞膽固醇達65%",
+      "d": "研究回顧指這款新批每日一粒的藥物可配合他汀類藥使用，免打針，但能否減少心臟病發仍待證實。",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
      },
      {
-      "t": "南加州及阿拉斯加白令海接連地震",
-      "d": "加州對開5.0級地震後洛杉磯一帶錄得逾百次餘震；白令海7.4級地震一度觸發海嘯預警。",
-      "u": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
+      "t": "腦機接口助漸凍人每分鐘說62字",
+      "d": "史丹福研究把病人嘗試說話的腦電訊號轉成文字，為失語者帶來突破。",
+      "u": "https://www.brightsurf.com/news/1EOMQ53L/als-patient-able-to-speak-through-brain-implant-via-computer.html"
+     },
+     {
+      "t": "AI皮膚癌App測試不合格",
+      "d": "10款熱門App全部未達偵測可疑痣的標準，不應取代醫生診斷。",
+      "u": "https://www.brightsurf.com/news/L7VE5G48/can-you-trust-ai-to-detect-skin-cancer.html"
+     },
+     {
+      "t": "新藥減早期乳癌復發風險三成",
+      "d": "大型試驗顯示，giredestrant治療雌激素受體陽性早期乳癌，效果勝標準荷爾蒙療法。",
+      "u": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
      }
     ]
    },
@@ -262,19 +282,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "格拉斯哥列車出軌 往倫敦尤斯頓列車受阻",
-      "d": "格拉斯哥中央站附近車廠列車出軌，Avanti及Lumo全日受影響，部分班次只行走普雷斯頓至倫敦。",
-      "u": "https://www.london-now.co.uk/news/26773084.london-euston-station--glasgow-trains-hit-delays-derailment/"
+      "t": "賓咸警告AI或失控 籲全球行動",
+      "d": "首相賓咸呼籲各國為先進AI訂立保障，指風險增長快過監管。",
+      "u": "https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/"
      },
      {
-      "t": "倫敦五區取消市政稅加幅上限",
-      "d": "西敏、肯辛頓及車路士、咸默史密夫及富咸、旺斯沃思及倫敦市可將市政稅加幅超出一般上限。",
-      "u": "https://www.bbc.co.uk/news/articles/cq1k9zvy0v3go"
+      "t": "網絡攻擊癱瘓英國福利服務",
+      "d": "針對工作及退休保障部系統的攻擊影響福利服務，令政府加緊處理AI及網絡安全。",
+      "u": "https://www.aiaffairs.com/government/burnham-global-ai-safeguards-dwp-cyber-attack/"
      },
      {
-      "t": "國際海洋法庭駁回阿根廷阻止福克蘭群島採油申請",
-      "d": "國際海洋法法庭裁定駁回阿根廷阻止福克蘭群島附近石油勘探的申請，英國勝訴。",
-      "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+      "t": "英國量子公司Riverlane集資1.4億美元",
+      "d": "這間劍橋公司專做量子電腦糾錯技術，估值達12億美元。",
+      "u": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
      }
     ]
    }
@@ -282,88 +302,96 @@
  },
  "sources": [
   {
-   "title": "Spain's Sánchez ousted as right-wing bloc wins snap election",
-   "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
+   "title": "Spain swings right as Sánchez loses general election",
+   "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
   },
   {
-   "title": "Pakistan to send troops to defend Saudi Arabia from Houthis",
-   "url": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
+   "title": "Duterte pleads not guilty as ICC drug-war trial opens",
+   "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
   },
   {
-   "title": "Foreign peacekeepers could enter Gaza as soon as January",
-   "url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
-  },
-  {
-   "title": "Russian drone barrage kills at least 10 Ukrainian civilians",
-   "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
-  },
-  {
-   "title": "Duterte pleads not guilty as ICC trial opens",
-   "url": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
-  },
-  {
-   "title": "Sweden's Kristersson set for second term after left bloc splits",
-   "url": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/"
-  },
-  {
-   "title": "Myanmar air strike on wedding kills at least 21",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
-  },
-  {
-   "title": "US proposes new tariffs of up to 40% on 14 partners",
+   "title": "US plans new tariffs of up to 40% on 14 partners",
    "url": "https://www.democracynow.org/2026/11/30/headlines/trump_admin_announces_new_tariffs_on_china_india_japan_and_the_european_union"
   },
   {
-   "title": "Vistry profit warning drags down UK housebuilders",
-   "url": "https://tradingeconomics.com/united-kingdom/stock-market/news/605626"
+   "title": "Israeli strike kills two MSF workers at Gaza clinic",
+   "url": "https://www.democracynow.org/2026/11/30/headlines/msf_says_israeli_strike_killed_two_of_its_workers_at_a_clinic"
   },
   {
-   "title": "Trump-backed WLFI crypto token loses half its value",
-   "url": "https://thebostonreport.com/2026/11/30/world-libertys-wlfi-token-falls-more-than-50-and-usd1-briefly-loses-its-peg-as-lenders-are-locked-out-of-a-105-million-pool/"
+   "title": "Pakistan to send troops to Saudi Arabia amid Yemen strikes",
+   "url": "https://www.democracynow.org/2026/11/30/headlines/15_people_wounded_in_saudi_led_strike_on_sanaa_as_pakistan_vows_to_send_troops_to_saudi_arabia"
   },
   {
-   "title": "Anthropic delays next AI model as Amodei urges laws to slow frontier",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-  },
-  {
-   "title": "Google lets users stop Search data training its AI",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-  },
-  {
-   "title": "Nvidia tightens chip controls ahead of Huang's Congress testimony",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
-  },
-  {
-   "title": "OpenAI countersues Apple over its hardware ambitions",
-   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
-  },
-  {
-   "title": "Amazon to sell Trainium AI chips to outside data centres",
-   "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
-  },
-  {
-   "title": "US Air Force cloud system was breached earlier this year",
-   "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
-  },
-  {
-   "title": "Congo's Ebola death toll passes 6,000",
+   "title": "Congo Ebola outbreak death toll passes 6,000",
    "url": "https://www.democracynow.org/2026/11/30/headlines/death_toll_from_ebola_outbreak_in_drc_passes_6_000"
   },
   {
-   "title": "Quakes shake Southern California and Alaska's Bering Sea",
+   "title": "Strong quakes hit California coast and Bering Sea",
    "url": "https://www.democracynow.org/2026/11/30/headlines/earthquakes_rattle_southern_california_and_alaskas_bering_sea"
   },
   {
-   "title": "Glasgow derailment cuts Avanti trains to London Euston",
-   "url": "https://www.london-now.co.uk/news/26773084.london-euston-station--glasgow-trains-hit-delays-derailment/"
+   "title": "Wall Street rallies as AI chip stocks recover",
+   "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
   },
   {
-   "title": "Council tax caps lifted for five London boroughs",
-   "url": "https://www.bbc.co.uk/news/articles/cq1k9zvy0v3go"
+   "title": "Amazon takes on Microsoft Office with Quick Docs",
+   "url": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
   },
   {
-   "title": "UN sea tribunal rejects Argentina's bid to halt Falklands oil",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+   "title": "Nvidia tightens checks on where its AI chips go",
+   "url": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
+  },
+  {
+   "title": "Anthropic delays next AI model, calls for laws to slow frontier",
+   "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
+  },
+  {
+   "title": "OpenAI proposes evolving limits on superintelligence",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  },
+  {
+   "title": "Apple adds news publishers to Siri AI answers",
+   "url": "https://businesstoday.in/technology/news/story/apple-upgrades-siri-ai-with-news-reporting-from-leading-global-and-regional-publishers-570400-2026-12-01"
+  },
+  {
+   "title": "Cursor coding tool renamed Grok Build",
+   "url": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
+  },
+  {
+   "title": "Cyber firms turn away victims as AI attacks surge",
+   "url": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
+  },
+  {
+   "title": "Apple escalates trade-secret fight with OpenAI",
+   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+  },
+  {
+   "title": "First cholesterol-lowering PCSK9 pill cuts LDL up to 65%",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
+  },
+  {
+   "title": "Brain implant lets ALS patient speak 62 words a minute",
+   "url": "https://www.brightsurf.com/news/1EOMQ53L/als-patient-able-to-speak-through-brain-implant-via-computer.html"
+  },
+  {
+   "title": "AI skin-cancer apps fail accuracy tests",
+   "url": "https://www.brightsurf.com/news/L7VE5G48/can-you-trust-ai-to-detect-skin-cancer.html"
+  },
+  {
+   "title": "New pill cuts early breast cancer recurrence by 30%",
+   "url": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
+  },
+  {
+   "title": "Burnham warns AI could outpace human control",
+   "url": "https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/"
+  },
+  {
+   "title": "Cyberattack disrupts UK benefits services",
+   "url": "https://www.aiaffairs.com/government/burnham-global-ai-safeguards-dwp-cyber-attack/"
+  },
+  {
+   "title": "UK quantum firm Riverlane raises $140m",
+   "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
   }
  ]
 }
