@@ -15,10 +15,10 @@ jobs:
       - name: Magazines (every 3 hours)
         run: |
           h=$(date -u +%H)
-          if [ "$GITHUB_EVENT_NAME" != schedule ] || [ $((10#$h % 3)) = 0 ] || [ ! -f mags.json ]; then python3 tools/build_mags.py mags.json; fi
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || [ $((10#$h % 3)) = 0 ] || [ ! -f mags.json ]; then python3 tools/build_mags.py mags.json; python3 tools/build_sunlife.py sunlife.json || true; fi
       - name: Commit
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add fronts.json mags.json 2>/dev/null || true
+          git add fronts.json mags.json sunlife.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Update magazines and front pages" && git pull --rebase && git push)

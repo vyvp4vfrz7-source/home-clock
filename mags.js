@@ -109,6 +109,19 @@
     p.ontouchend = function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 60) bigFront(i + (dx < 0 ? 1 : -1)); };
   }
 
+  /* ---------- 明報 星期日生活 ---------- */
+  var SUN = null;
+  function sunDraw() {
+    var g = $('suGrid'); if (!g) return;
+    if (!SUN) { g.innerHTML = '<div class="mgmsg">載入中… Loading</div>'; return; }
+    var d = /(\d{4})-(\d\d)-(\d\d)/.exec(SUN.date || '');
+    if (d && $('suDate')) $('suDate').textContent = d[1] + '年' + +d[2] + '月' + +d[3] + '日 (星期日)';
+    g.innerHTML = SUN.items.map(function (it) {
+      return '<a class="su" href="' + esc(it.u) + '" target="_blank" rel="noopener">' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') +
+        '<b>' + esc(it.t) + '</b></a>';
+    }).join('');
+  }
+
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null; if (!t) return;
     var li = t.closest('#mgGrid li'); if (li) { story(+li.dataset.m, +li.dataset.s); return; }
@@ -120,9 +133,10 @@
   function load() {
     var h = Math.floor(Date.now() / 1800000);
     fetch('mags.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { MAGS = d.mags || []; magDraw(); }).catch(function () {});
+    fetch('sunlife.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SUN = d; sunDraw(); }).catch(function () {});
     fetch('fronts.json?t=' + h).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { FRONTS = d; frontDraw(); }).catch(function () {});
   }
-  magDraw(); frontDraw(); load();
+  magDraw(); frontDraw(); sunDraw(); load();
   setInterval(load, 30 * 60000);
   setInterval(function () {   // close pop-ups after 3 minutes untouched
     if (window.pageAt !== undefined && Date.now() - window.pageAt > 180000) ['mgStory', 'mgCover', 'fpBig'].forEach(function (id) { if ($(id)) $(id).hidden = true; });

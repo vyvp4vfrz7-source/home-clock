@@ -1307,7 +1307,7 @@ body.phone .rrow { flex-direction: column; }
 body.phone #etips .grid { grid-template-columns: 1fr; overflow-y: auto; -webkit-overflow-scrolling: touch; }   /* long list: scroll up/down */
 body.phone #etips .wide { grid-column: 1; }
 </style>
-<link rel="stylesheet" href="mags.css?v=2">
+<link rel="stylesheet" href="mags.css?v=3">
 </head>
 <body>
 <div id="pages"><div id="track">
@@ -1418,6 +1418,13 @@ body.phone #etips .wide { grid-column: 1; }
   <div class="top"><h1>英國報章頭版<span>UK front pages</span></h1><div class="rng"><span class="hint" id="fpDate"></span></div></div>
   <div id="fpLead"></div>
   <div id="fpGrid"></div>
+</div>
+</div>
+<div class="page" id="psun">
+<div class="stage bkpg" id="sunp">
+  <div class="top"><h1>明報 星期日生活<span>Ming Pao Sunday Life</span></h1><div class="rng"><span class="hint" id="suDate"></span></div></div>
+  <div class="note">逢星期日出版 · 撳文章去明報網站睇全文 Tap an article to read it on Ming Pao</div>
+  <div id="suGrid"></div>
 </div>
 </div>
 <div class="page" id="pspace">
@@ -1548,7 +1555,7 @@ var CONFIG = {
     { n: '🚆 TfL', pages: ['ptfl', 'ptfw'] },
     { n: '📺 影片 Videos', pages: ['pyt', 'pytw'] },
     { n: '📚 書 Books', pages: ['pbook', 'pprize', 'pbest'] },
-    { n: '🗞️ 報刊 Press', pages: ['pmag', 'pfront'] },
+    { n: '🗞️ 報刊 Press', pages: ['pmag', 'pfront', 'psun'] },
     { n: '🚀 太空 Space', pages: ['pspace', 'psolar'] },
     { n: '🕰️ 鐘 · 波 Clock & fun', pages: ['p2', 'p3', 'pbday'] },
     { n: '⚡ 能源 Energy', pages: ['penergy', 'preview', 'ptips'] }
@@ -1617,7 +1624,7 @@ function wx(code, isDay) {
 /* ---------- fit the 1366x1024 design to the screen ---------- */
 /* iPhone held upright: the dashboard (page 1) gets a tall one-column layout (body.phone CSS);
    the other pages keep the iPad design, shrunk to fit - turn the phone sideways to see them bigger. */
-var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp'];   /* pages with an upright-phone layout */
+var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp'];   /* pages with an upright-phone layout */
 function fitStage() {
   var k = Math.min(innerWidth / 1366, innerHeight / 1024), st = document.querySelectorAll('.stage');
   var phone = innerWidth < 600 && innerHeight > innerWidth;
@@ -1654,7 +1661,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
     dots.appendChild(b);
   }
   // Top bar tabs, one per page.
-  var NAMES = { pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages' };
+  var NAMES = { pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活' };
   // Groups (CONFIG.groups): GROUP_OF[page index] = group index. Pages left out of every group join a last "More" group.
   var GROUPS = [], GROUP_OF = [], idx = {};
   for (var q = 0; q < n; q++) idx[pages[q].id] = q;
@@ -4603,7 +4610,7 @@ setInterval(function () {
   if (Date.now() - TW.hold > 60000) twShow(TW.i + 1);
 }, 8000);
 </script>
-<script src="mags.js?v=2"></script>
+<script src="mags.js?v=3"></script>
 <script src="cute.js?v=3"></script>
 </body>
 </html>
