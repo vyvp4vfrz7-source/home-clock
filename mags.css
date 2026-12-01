@@ -65,11 +65,11 @@
 #fpBig .src { font-size: 14px; color: var(--muted); }
 
 /* 明報 星期日生活: this Sunday's articles in big type; tap = open on Ming Pao */
-#suGrid { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: minmax(150px, auto); gap: 14px; padding: 2px; align-content: start; }
+#suGrid { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: minmax(170px, auto); gap: 14px; padding: 2px; align-content: start; }
 .su { display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 18px 22px; border-radius: 22px; background: var(--tile); border: 1px solid var(--line); text-decoration: none; }
 .su:active { background: var(--tile-2); }
 .su i { font-style: normal; font-size: 19px; font-weight: 800; color: #f3c46b; letter-spacing: .02em; }
-.su b { font-size: 29px; line-height: 1.3; font-weight: 800; color: #f2f5f8; }
+.su b { font-size: 27px; line-height: 1.3; font-weight: 800; color: #f2f5f8; }
 .su small { font-size: 15px; color: var(--muted); font-weight: 600; }
 #sunp .note { flex: none; margin: -4px 6px 0; font-size: 17px; color: var(--muted); font-weight: 600; }
 
