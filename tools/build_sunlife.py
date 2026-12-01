@@ -20,6 +20,30 @@ def search(q):
         yield (it.findtext("title") or ""), (it.findtext("link") or "")
 
 
+def real_url(gn):
+    """Google News hands out its own redirect links; ask Google News for the real Ming Pao address."""
+    try:
+        aid = urllib.parse.urlparse(gn).path.rstrip("/").split("/")[-1]
+        with urllib.request.urlopen(urllib.request.Request("https://news.google.com/rss/articles/" + aid, headers=UA), timeout=30) as r:
+            page = r.read().decode("utf-8", "replace")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
+        inner = json.dumps(["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                                           "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], aid, int(ts), sg])
+        body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]])}).encode()
+        req = urllib.request.Request("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body,
+                                     headers=dict(UA, **{"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"}))
+        with urllib.request.urlopen(req, timeout=30) as r:
+            out = r.read().decode("utf-8", "replace")
+        for line in out.splitlines():
+            if "garturlres" in line:
+                return json.loads(json.loads(line)[0][2])[1]
+        print("no link in reply:", out[:200], file=sys.stderr)
+    except Exception as e:
+        print("real_url failed:", e, file=sys.stderr)
+    return ""
+
+
 def main(path):
     found = {}
     for q in QUERIES:
@@ -42,7 +66,7 @@ def main(path):
         col, _, rest = t.partition("：")
         if not rest or len(col) > 12:
             col, rest = "", t
-        items.append({"col": col, "t": rest, "u": u})
+        items.append({"col": col, "t": rest, "u": u, "mp": real_url(u)})
     items.sort(key=lambda i: (i["col"] == "", i["col"]))
     try:
         old = json.load(open(path, encoding="utf-8"))
@@ -52,7 +76,7 @@ def main(path):
         pass
     json.dump({"date": "%s-%s-%s" % (day[:4], day[4:6], day[6:]), "items": items},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(day, len(items), [i["col"] + "：" + i["t"] for i in items])
+    print(day, len(items), [(i["col"] + "：" + i["t"])[:20] + " " + i["mp"][:80] for i in items])
 
 
 main(sys.argv[1] if len(sys.argv) > 1 else "sunlife.json")
