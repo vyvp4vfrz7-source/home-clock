@@ -73,6 +73,16 @@
 .su small { font-size: 15px; color: var(--muted); font-weight: 600; }
 #sunp .note { flex: none; margin: -4px 6px 0; font-size: 17px; color: var(--muted); font-weight: 600; }
 
+#suAll { font: 800 17px var(--font); color: #1a1406; background: #f3c46b; border: 0; border-radius: 999px; padding: 9px 18px; margin-left: 14px; }
+#suAll[hidden] { display: none; }
+#mpReader { position: fixed; inset: 0; z-index: 60; background: #0b1016; display: flex; flex-direction: column; }
+#mpReader[hidden] { display: none; }
+#mpReader .bar { flex: none; display: flex; align-items: center; gap: 10px; padding: max(10px, env(safe-area-inset-top)) 14px 10px; background: #141b24; border-bottom: 1px solid #233042; }
+#mpReader .bar b { flex: 1; min-width: 0; font-size: 18px; color: #e9eef4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#mpReader .bar button, #mpReader .bar a { flex: none; font: 700 17px -apple-system, sans-serif; background: #2a3646; color: #e9eef4; border: 0; border-radius: 999px; padding: 9px 16px; text-decoration: none; }
+#mpReader .fr { flex: 1; min-height: 0; position: relative; overflow: hidden; background: #fff; }
+#mpReader iframe { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; transform-origin: 0 0; background: #fff; }
+
 body.phone #magp, body.phone #frontp, body.phone #sunp { padding: calc(env(safe-area-inset-top) * 1.95 + 24px) 22px calc(env(safe-area-inset-bottom) * 1.95 + 56px); }
 body.phone #mgGrid { display: flex; flex-direction: column; overflow-y: auto; -webkit-overflow-scrolling: touch; }
 body.phone .mg { flex: none; height: 300px; }
