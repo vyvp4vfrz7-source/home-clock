@@ -1,0 +1,26 @@
+name: Save Sunday cover
+# The "Sunday Cover" iPhone Shortcut calls the GitHub API (repository_dispatch, event "sun-cover")
+# with client_payload {"cover": "<first picture on Ming Pao's 副刊 page>"}. Test by hand from the Actions tab.
+on:
+  repository_dispatch:
+    types: [sun-cover]
+  workflow_dispatch:
+    inputs:
+      cover: { description: "Ming Pao picture address (fs.mingpao.com/...jpg)", required: true }
+permissions:
+  contents: write
+concurrency: site-data
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/save_sun_cover.py
+        env:
+          COVER: ${{ github.event.client_payload.cover || inputs.cover }}
+      - name: Commit
+        run: |
+          git config user.name "home-bot"
+          git config user.email "home-bot@users.noreply.github.com"
+          git add suncover.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update Sunday cover" && git pull --rebase && git push)
