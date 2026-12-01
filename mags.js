@@ -23,6 +23,8 @@
     if (m.drawn) return '最新文章 Latest stories';
     var d = /(\d{4})-(\d\d)-(\d\d)/.exec(m.issue), s = /\/(\d{4})\/(\d\d)-\d\d\//.exec(m.issue);
     if (d) return '最新一期 ' + +d[3] + '/' + +d[2] + '/' + d[1] + ' issue';
+    var ym = /^(\d{4})-(\d\d)$/.exec(m.issue || '');
+    if (ym) return '最新一期 ' + ym[1] + '年' + +ym[2] + '月 issue';
     if (s) return '最新一期 ' + s[1] + '年' + +s[2] + '月 issue';
     return '最新一期 Latest issue';
   }
@@ -119,10 +121,14 @@
     var d = /(\d{4})-(\d\d)-(\d\d)/.exec(SUN.date || '');
     if (d && $('suDate')) $('suDate').textContent = d[1] + '年' + +d[2] + '月' + +d[3] + '日 (星期日)';
     var all = $('suAll'); if (all) all.hidden = !SUN.section;
-    g.innerHTML = SUN.items.map(function (it, i) {
-      return '<a class="su" data-su="' + i + '" href="' + esc(it.mp || it.u) + '" target="_blank" rel="noopener">' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') +
-        '<b>' + esc(it.t) + '</b></a>';
-    }).join('');
+    var wd = d ? d[1] + '年' + +d[2] + '月' + +d[3] + '日' : '';
+    g.innerHTML = '<div class="spot" style="--c:#f3c46b"><div class="spCv drawn suCv" id="suCover"><div class="mh">星期日生活<small>明報 Sunday Life</small></div>' +
+      '<div class="suDay">' + wd + '<br>星期日</div><div class="suCols">' + SUN.items.map(function (it) { return it.col; }).filter(function (c, i, a) { return c && a.indexOf(c) === i; }).slice(0, 10).map(esc).join(' · ') + '</div>' +
+      '<span class="lt">📖 撳睇全份 Whole issue</span></div>' +
+      '<div class="spSide"><div class="nm">今期內容<small>' + SUN.items.length + ' 篇文章 articles · 撳文章睇全文 tap to read</small></div><ol>' +
+      SUN.items.map(function (it, i) {
+        return '<li class="su" data-su="' + i + '"><b>' + (i + 1) + '</b><span>' + (it.col ? '<i>' + esc(it.col) + '</i>' : '') + esc(it.t) + '</span></li>';
+      }).join('') + '</ol></div></div>';
   }
 
   /* Reader: a Ming Pao page shown full-screen inside the dashboard. The iPad loads it straight from Ming Pao
@@ -153,8 +159,8 @@
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null; if (!t) return;
     var su = t.closest('#suGrid .su');
-    if (su && SUN) { var it = SUN.items[+su.dataset.su]; if (it && it.mp) { e.preventDefault(); reader(it.mp, (it.col ? it.col + '：' : '') + it.t); } return; }
-    if (t.closest('#suAll') && SUN && SUN.section) { e.preventDefault(); reader(SUN.section, '明報 星期日生活 全份'); return; }
+    if (su && SUN) { var it = SUN.items[+su.dataset.su]; if (it && (it.mp || it.u)) { e.preventDefault(); if (it.mp) reader(it.mp, (it.col ? it.col + '：' : '') + it.t); else open(it.u, '_blank'); } return; }
+    if ((t.closest('#suAll') || t.closest('#suCover')) && SUN && SUN.section) { e.preventDefault(); reader(SUN.section, '明報 星期日生活 全份'); return; }
     var li = t.closest('#mgGrid li'); if (li) { story(+li.dataset.m, +li.dataset.s); return; }
     var th = t.closest('.spStrip .th');
     if (th) { touchAt = Date.now(); if (th.dataset.mi !== undefined) { MI = +th.dataset.mi; magDraw(); } else { FI = +th.dataset.fi; frontDraw(); } return; }
