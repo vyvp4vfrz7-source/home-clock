@@ -659,6 +659,26 @@ body:not(.pbday) #bday *, body:not(.pbday) #bday *:before { animation-play-state
 #bkView .msg a { color: #9cc7ff; font-weight: 700; text-decoration: none; }
 #bkRv:empty { display: none; }
 /* prize page (5 UK + 5 Taiwan) + bestsellers page (Eslite, NYT, UK) + the pop-up brief they share */
+/* Morning brief page (pmorn): Top 5 world stories, then UK, US, Europe, HK, Japan, Taiwan; English + HK Chinese. Data: brief.json "morning" */
+#morn { background: #f6f1e7; color: #1d1b18; font-family: Georgia, "Times New Roman", serif; padding: 22px 40px 0; display: flex; flex-direction: column; }
+#morn .mz, #morn .mzs, #morn h1 span, #morn h2 small { font-family: "PingFang HK", "Heiti TC", sans-serif; }
+#morn header { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; border-bottom: 3px double #1d1b18; }
+#morn h1 { margin: 0; font-size: 46px; } #morn h1 span { margin-left: 10px; }
+#morn .d { font-size: 21px; color: #6b6458; text-align: right; line-height: 1.35; }
+#mbScroll { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding-bottom: 60px; }
+#morn h2 { font-size: 30px; margin: 20px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #1d1b18; }
+#morn h2 small { font-size: 24px; color: #6b6458; margin-left: 10px; font-weight: 600; }
+#morn .mg { display: grid; grid-template-columns: 1fr 1fr; column-gap: 34px; }
+#morn .ms { padding: 10px 0 14px; border-bottom: 1px solid #e2d9c6; }
+#morn .me { font-size: 27px; font-weight: bold; line-height: 1.2; } #morn .mes { font-size: 21px; line-height: 1.4; margin-top: 4px; }
+#morn .mz { font-size: 26px; font-weight: 700; margin-top: 10px; color: #3a2f22; } #morn .mzs { font-size: 22px; line-height: 1.55; color: #3a2f22; }
+#morn .mt { display: grid; grid-template-columns: 62px 1fr 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid #e2d9c6; }
+#morn .mt .mz { margin-top: 0; } #morn .mn { font-size: 50px; color: #b3261e; font-weight: bold; line-height: 1; }
+#morn .msg { font-size: 24px; color: #6b6458; padding: 40px 0; }
+body.phone #morn { padding: calc(env(safe-area-inset-top) * 1.95 + 18px) 18px 0; }
+body.phone #morn .me, body.phone #morn .mz { font-size: 23px; } body.phone #morn .mes, body.phone #morn .mzs { font-size: 18px; }
+body.phone #morn header { flex-direction: column; } body.phone #morn h1 { font-size: 34px; } body.phone #morn .d { text-align: left; font-size: 17px; }
+body.phone #morn .mg { grid-template-columns: 1fr; } body.phone #morn .mt { grid-template-columns: 40px 1fr; gap: 10px; } body.phone #morn .mt > :last-child { grid-column: 2; } body.phone #morn .mn { font-size: 36px; }
 .bkpg { padding: 26px 40px 58px; display: flex; flex-direction: column; gap: 14px; }
 .bkpg .top { display: flex; align-items: baseline; justify-content: space-between; padding: 0 6px; }
 .bkpg h1 { margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -.01em; }
@@ -1420,6 +1440,12 @@ body.phone #etips .wide { grid-column: 1; }
   <div id="fpGrid"></div>
 </div>
 </div>
+<div class="page" id="pmorn">
+<div class="stage" id="morn">
+  <header><h1>Morning Brief<span>早晨簡報</span></h1><div class="d" id="mbDate"></div></header>
+  <div id="mbScroll"><div class="msg">簡報每日早上6時更新 · The brief arrives at 6am.</div></div>
+</div>
+</div>
 <div class="page" id="psun">
 <div class="stage bkpg" id="sunp">
   <div class="top"><h1>明報 星期日生活<span>Ming Pao Sunday Life</span></h1><div class="rng"><span class="hint" id="suDate"></span><button id="suAll" hidden>📖 全份 Whole issue</button></div></div>
@@ -1551,7 +1577,7 @@ var CONFIG = {
   // The group marked rotate: true turns by itself, each page for rotate.secs seconds. After a swipe to a page outside it,
   // the screen stays there for rotate.stay seconds, then goes back to the turning pages.
   groups: [
-    { n: '🔄 輪播 Rotating', rotate: true, pages: ['p1', 'pcal', 'pnews', 'phk', 'pcity'] },
+    { n: '🔄 輪播 Rotating', rotate: true, pages: ['p1', 'pmorn', 'pcal', 'pnews', 'phk', 'pcity'] },
     { n: '🚆 TfL', pages: ['ptfl', 'ptfw'] },
     { n: '📺 影片 Videos', pages: ['pyt', 'pytw'] },
     { n: '📚 書 Books', pages: ['pbook', 'pprize', 'pbest'] },
@@ -1561,7 +1587,7 @@ var CONFIG = {
     { n: '⚡ 能源 Energy', pages: ['penergy', 'preview', 'ptips'] }
   ],
   // pages = the turning pages in order (they can come from any group); first = the first page (Home) stays 5 min, the others 2 min each
-  rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'pcal', 'pnews', 'pyt', 'phk', 'pcity', 'pbook', 'pprize', 'pbest'] },
+  rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'pmorn', 'pcal', 'pnews', 'pyt', 'phk', 'pcity', 'pbook', 'pprize', 'pbest'] },
   // Night mode: between these hours (iPad's own clock) a dim, soft clock replaces the pages.
   // A tap shows the dashboard (dimmed) for 'wake' seconds, then the night clock comes back. ?night=1 / ?night=0 to test.
   // Birthday page (page 14): joins the turning pages when the next birthday is this many days away or less.
@@ -1624,7 +1650,7 @@ function wx(code, isDay) {
 /* ---------- fit the 1366x1024 design to the screen ---------- */
 /* iPhone held upright: the dashboard (page 1) gets a tall one-column layout (body.phone CSS);
    the other pages keep the iPad design, shrunk to fit - turn the phone sideways to see them bigger. */
-var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp'];   /* pages with an upright-phone layout */
+var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp', 'morn'];   /* pages with an upright-phone layout */
 function fitStage() {
   var k = Math.min(innerWidth / 1366, innerHeight / 1024), st = document.querySelectorAll('.stage');
   var phone = innerWidth < 600 && innerHeight > innerWidth;
@@ -1661,7 +1687,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
     dots.appendChild(b);
   }
   // Top bar tabs, one per page.
-  var NAMES = { pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活' };
+  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活' };
   // Groups (CONFIG.groups): GROUP_OF[page index] = group index. Pages left out of every group join a last "More" group.
   var GROUPS = [], GROUP_OF = [], idx = {};
   for (var q = 0; q < n; q++) idx[pages[q].id] = q;
@@ -2882,6 +2908,40 @@ setInterval(function () {
 })();
 $('blang').addEventListener('click', function () { briefHandAt = pageAt = Date.now(); if (BRIEF) { bLang = bLang === 'en' ? 'zh' : 'en'; bSec = 0; showBrief(0); } });
 loadBrief(); setInterval(loadBrief, 15 * 60 * 1000);
+
+/* ---------- Morning brief page (pmorn): brief.json "morning" = { top: [5 stories], regions: [{ f, n, nz, s: [stories] }] },
+   each story { f?, en, es, zh, zs, u }, written by the same Claude scheduled task as the news brief. Tap a story to open it. */
+var MORN = null;
+function loadMorn() {
+  BRIEF_URLS.forEach(function (u) {
+    fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      .then(function (d) { if (d && d.morning && d.morning.top && (!MORN || (d.updated || '') > (MORN.updated || ''))) { MORN = d; showMorn(); } });
+  });
+}
+function mEsc(t) { return String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function mLink(x) { return x.u ? ' data-u="' + mEsc(x.u).replace(/"/g, '&quot;') + '"' : ''; }
+function showMorn() {
+  var m = MORN.morning, d = new Date(MORN.updated || Date.now()), h = '';
+  $('mbDate').innerHTML = (m.title_en || d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })) + '<br>' + (m.title_zh || (d.getMonth() + 1) + '月' + d.getDate() + '日') +
+    ' · ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+  h += '<h2>⭐ Top 5 today<small>今日五大新聞</small></h2>';
+  m.top.forEach(function (x, i) {
+    h += '<div class="mt"' + mLink(x) + '><div class="mn">' + (i + 1) + '</div><div><div class="me">' + mEsc((x.f ? x.f + ' ' : '') + x.en) + '</div><div class="mes">' + mEsc(x.es) +
+      '</div></div><div><div class="mz">' + mEsc(x.zh) + '</div><div class="mzs">' + mEsc(x.zs) + '</div></div></div>';
+  });
+  (m.regions || []).forEach(function (r) {
+    if (!r.s || !r.s.length) return;
+    h += '<h2>' + mEsc(r.f + ' ' + r.n) + '<small>' + mEsc(r.nz) + '</small></h2><div class="mg">';
+    r.s.forEach(function (x) { h += '<div class="ms"' + mLink(x) + '><div class="me">' + mEsc(x.en) + '</div><div class="mes">' + mEsc(x.es) + '</div><div class="mz">' + mEsc(x.zh) + '</div><div class="mzs">' + mEsc(x.zs) + '</div></div>'; });
+    h += '</div>';
+  });
+  var box = $('mbScroll'), y = box.scrollTop; box.innerHTML = h; box.scrollTop = y;
+}
+$('mbScroll').addEventListener('click', function (e) {
+  var el = e.target; while (el && el !== this && !el.getAttribute('data-u')) el = el.parentNode;
+  if (el && el !== this) window.open(el.getAttribute('data-u'), '_blank');
+});
+loadMorn(); setInterval(loadMorn, 15 * 60 * 1000);
 $('nfeat').addEventListener('click', function () { showStory(1); });
 
 /* ---------- Cantonese spoken summary ---------- */
