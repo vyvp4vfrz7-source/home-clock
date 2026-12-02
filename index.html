@@ -659,7 +659,7 @@ body:not(.pbday) #bday *, body:not(.pbday) #bday *:before { animation-play-state
 #bkView .msg a { color: #9cc7ff; font-weight: 700; text-decoration: none; }
 #bkRv:empty { display: none; }
 /* prize page (5 UK + 5 Taiwan) + bestsellers page (Eslite, NYT, UK) + the pop-up brief they share */
-/* Morning brief page (pmorn): Top 5 world stories, then UK, US, Europe, HK, Japan, Taiwan; English + HK Chinese. Data: brief.json "morning" */
+/* Morning brief page (pmorn): Top 5 world stories, then UK, US, Europe, HK, Japan, Taiwan; English + HK Chinese. Data: morning.json */
 #morn { background: #f6f1e7; color: #1d1b18; font-family: Georgia, "Times New Roman", serif; padding: 22px 40px 0; display: flex; flex-direction: column; }
 #morn .mz, #morn .mzs, #morn h1 span, #morn h2 small { font-family: "PingFang HK", "Heiti TC", sans-serif; }
 #morn header { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; border-bottom: 3px double #1d1b18; }
@@ -2909,11 +2909,11 @@ setInterval(function () {
 $('blang').addEventListener('click', function () { briefHandAt = pageAt = Date.now(); if (BRIEF) { bLang = bLang === 'en' ? 'zh' : 'en'; bSec = 0; showBrief(0); } });
 loadBrief(); setInterval(loadBrief, 15 * 60 * 1000);
 
-/* ---------- Morning brief page (pmorn): brief.json "morning" = { top: [5 stories], regions: [{ f, n, nz, s: [stories] }] },
-   each story { f?, en, es, zh, zs, u }, written by the same Claude scheduled task as the news brief. Tap a story to open it. */
-var MORN = null;
+/* ---------- Morning brief page (pmorn): morning.json "morning" = { top: [5 stories], regions: [{ f, n, nz, s: [stories] }] },
+   each story { f?, en, es, zh, zs, u }, written at about 5:50am by a Claude scheduled task (Home clock morning brief) on the morning branch; main holds a sample. Tap a story to open it. */
+var MORN = null, MORN_URLS = ['https://raw.githubusercontent.com/vyvp4vfrz7-source/home-clock/morning/morning.json', 'morning.json'];
 function loadMorn() {
-  BRIEF_URLS.forEach(function (u) {
+  MORN_URLS.forEach(function (u) {
     fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
       .then(function (d) { if (d && d.morning && d.morning.top && (!MORN || (d.updated || '') > (MORN.updated || ''))) { MORN = d; showMorn(); } });
   });
