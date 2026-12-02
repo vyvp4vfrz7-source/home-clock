@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-01T17:40+00:00",
+ "updated": "2026-12-02T05:41+00:00",
  "en": {
-  "greeting": "Good evening — Tuesday 1 December",
+  "greeting": "Good morning — Wednesday 2 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Kim Jong Un meets Xi on first 'state visit' to China",
-      "d": "Xi welcomed Kim with full honours in Beijing and held talks on ties and regional issues. Analysts ask whether China is helping set up another Trump–Kim meeting.",
-      "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o"
+      "t": "Warren Buffett dies at 96",
+      "d": "Berkshire Hathaway said its founder died on Tuesday. He turned a failing textile mill into a roughly $500bn conglomerate and pledged over 99% of his fortune to charity; CEO Greg Abel led tributes.",
+      "u": "https://finance.yahoo.com/markets/article/legendary-investor-warren-buffett-dies-at-age-96-231642599.html"
      },
      {
-      "t": "Spain's Sánchez quits as party leader; right eyes coalition",
-      "d": "After losing Sunday's election, Pedro Sánchez stepped down as Socialist leader. Feijóo's People's Party can only govern with the anti-immigration Vox, a test for Europe's rightward shift.",
-      "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+      "t": "Kim Jong Un makes first state visit to China",
+      "d": "North Korea's leader held about two hours of talks with Xi Jinping in Beijing, the first such state visit in over four decades. Neither side mentioned denuclearisation or talks with the US.",
+      "u": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
      },
      {
-      "t": "Russian strike on Kyiv hits UK ambassador's residence",
-      "d": "Shrapnel struck the British ambassador's home in Kyiv during a Tuesday morning attack. PM Andy Burnham said Neil Crompton and staff were unhurt.",
-      "u": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o"
+      "t": "Russian strike on Kyiv hits British ambassador's home",
+      "d": "Shrapnel from an early-morning attack damaged the UK envoy's residence; staff are safe. Foreign Secretary Ed Miliband is summoning Russia's chargé d'affaires.",
+      "u": "https://www.itv.com/news/2026-12-01/uk-ambassadors-residence-hit-by-shrapnel-from-russian-attack-in-ukraine-pm"
      }
     ]
    },
@@ -27,24 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Thousands flee to Burundi as Kabila-led rebels advance",
-      "d": "Rebels in eastern DR Congo made their biggest gains since ex-president Joseph Kabila became leader of the new alliance, sending thousands across the border.",
-      "u": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
+      "t": "Nvidia's Jensen Huang questioned by US lawmakers",
+      "d": "House committees grilled Huang behind closed doors over chip exports and security links to a former Megaspeed executive. A public hearing follows on Thursday; Trump called him sincere.",
+      "u": "https://finance.yahoo.com/technology/article/lawmakers-say-they-want-more-detail-from-huang-as-his-washington-hearing-gets-underway-165433066.html"
      },
      {
-      "t": "Estonia shuts Russia border crossings for six months",
-      "d": "Citing national security, Estonia closed road and foot crossings with Russia for at least six months, splitting families who live on both sides.",
-      "u": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+      "t": "Oil jumps as Hormuz shipping attacks return",
+      "d": "Brent rose over 4% to about $91 a barrel amid renewed US-Iran tension and attacks on ships near the Strait of Hormuz, raising fresh worries for fuel prices.",
+      "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
      },
      {
-      "t": "Modi revives bill to redraw India's electoral map",
-      "d": "India's government tabled a revised bill to add parliamentary seats and redraw constituencies, a change that could shift power between north and south.",
-      "u": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
-     },
-     {
-      "t": "Sarkozy loses appeal in Libya campaign-funding case",
-      "d": "A French court upheld the former president's conviction for trying to obtain Libyan money for his 2007 election campaign.",
-      "u": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
+      "t": "Japan's exports fall after 14 months of growth",
+      "d": "A surprise drop, blamed on weaker semiconductor output, adds pressure on Tokyo as global demand for chips shifts.",
+      "u": "https://www.semafor.com/article/11/30/2026/surprise-fall-in-japans-exports-on-declining-semiconductor-output"
      }
     ]
    },
@@ -52,19 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Stocks bounce after worst November since 2008",
-      "d": "Wall Street rose on Tuesday, led by AI shares, after a bruising month. Core inflation at 3.3% and 10-year yields above 5% keep a Fed hike on 9 December in play.",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+      "t": "Wall Street rises for third day as AI trade rebounds",
+      "d": "The Nasdaq gained 1.3% and Nvidia 2.7%, but the 10-year US Treasury yield climbed above 5%, a sign investors fear higher rates for longer.",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
      },
      {
-      "t": "US issues rare warning on risks of doing business in China",
-      "d": "Washington cautioned companies about legal and security risks in China, despite Trump touting his close ties with Xi Jinping.",
-      "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+      "t": "Fed expected to raise rates next week",
+      "d": "Markets are pricing a hike from Kevin Warsh's Federal Reserve; Apollo economist Torsten Sløk warned it would repeat Europe's 2011 mistake.",
+      "u": "https://finance.yahoo.com/economy/article/feds-warsh-is-about-to-make-a-big-mistake-straight-out-of-europes-2011-playbook-apollos-sl%C3%B8k-warns-183404688.html"
      },
      {
-      "t": "Ghana caps bank withdrawals after cyber-attack",
-      "d": "Days of disruption to digital payments led Ghana to limit withdrawals, showing how cyber-attacks can hit a whole financial system.",
-      "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+      "t": "US factory activity strong in November",
+      "d": "The ISM manufacturing index came in at 55.4, well in expansion territory, while October job openings stood at 7.7 million.",
+      "u": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
      }
     ]
    },
@@ -72,29 +67,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic AI finds theoretical weakness in post-quantum encryption",
-      "d": "Anthropic says its AI found mathematical flaws in some quantum-safe encryption schemes. Today's systems are not at risk, but it raises questions about future internet security.",
-      "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+      "t": "Anthropic delays its next AI model to January",
+      "d": "The company pushed back training by at least six weeks, as chief executive Dario Amodei called for laws to slow frontier AI development.",
+      "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
      },
      {
-      "t": "Jensen Huang questioned by Congress over alleged China spy",
-      "d": "Nvidia's boss told lawmakers he does not believe he passed sensitive information to an alleged Chinese spy, as US scrutiny of AI chips and China grows.",
-      "u": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+      "t": "Meta launches $299 Muse Charm AI wearable",
+      "d": "The pocket-sized AI gadget went on sale in the US, beating OpenAI's first device, expected in 2027. It needs a phone to set up but then works alone.",
+      "u": "https://finance.yahoo.com/technology/article/meta-beats-openai-to-market-with-299-muse-charm-ai-gadget-194649178.html"
      },
      {
-      "t": "Canada may take websites offline over AI cyber threats",
-      "d": "Ottawa detected unauthorised activity on a web system last week and warned some public sites could go offline as a precaution against AI-driven attacks.",
-      "u": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
+      "t": "OpenAI countersues Apple over trade secrets",
+      "d": "OpenAI accuses Apple of stealing secrets and pressuring suppliers, escalating a legal fight after Apple claimed an ex-executive took files to OpenAI.",
+      "u": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
      },
      {
-      "t": "Cerebras soars on Nvidia partnership",
-      "d": "AI chipmaker Cerebras jumped about 25% after announcing a strategic tie-up with Nvidia, leading a rebound in AI stocks.",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+      "t": "Google backtracks on AI training policy",
+      "d": "After a backlash, Google added a control letting users opt out of having their content used to train its AI models.",
+      "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
      },
      {
-      "t": "Hong Kong plans free AI cyber scans for 3,000 bodies",
-      "d": "After data breaches at Shue Yan University and a volunteer platform, the government plans one-off AI security scans for higher-risk organisations.",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1879883-20261201.htm"
+      "t": "Nvidia tightens controls on where its chips go",
+      "d": "New compliance hires and tracking rules for overseas cloud operators aim to stop chips being smuggled to restricted countries.",
+      "u": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+     },
+     {
+      "t": "FBI launches drive against AI-powered cyberattacks",
+      "d": "The 'Countershift' programme targets hackers using AI tools, as security firms report being overwhelmed by a surge of breaches.",
+      "u": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
      }
     ]
    },
@@ -102,19 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Ketamine plus buprenorphine eases suicidal thoughts in trial",
-      "d": "A Stanford-led randomised trial found one ketamine infusion with low-dose buprenorphine cut suicidal thinking more than placebo over four weeks.",
-      "u": "https://doi.org/10.1176/appi.ajp.20250840"
+      "t": "AI-found encryption flaws pose no immediate threat",
+      "d": "Experts reviewing Anthropic research on weaknesses in lattice cryptography, used in post-quantum security, said current systems remain safe for now.",
+      "u": "https://finance.yahoo.com/technology/ai/articles/anthropic-finds-cryptography-weaknesses-no-002436891.html"
      },
      {
-      "t": "Pakistani astronaut returns from Chinese space mission",
-      "d": "Muhammad Zeeshan Ali, the first foreigner on a Chinese crewed mission, is back on Earth, marking China's growing role in international spaceflight.",
-      "u": "https://www.bbc.co.uk/news/videos/cxdd1r38lz7do"
+      "t": "Ketamine combo eases suicidal thoughts for longer",
+      "d": "In a randomised trial, low-dose buprenorphine plus ketamine gave longer-lasting relief than standard antidepressants for people with severe depression.",
+      "u": "https://www.brightsurf.com/news/8X5R26P1/brazilian-physician-scientist-seeks-faster-longer-lasting-relief-for-people-with-depression-and-suicidal-thoughts.html"
      },
      {
-      "t": "Whistleblower: Aberdeen hospital deaths 'tip of the iceberg'",
-      "d": "A surgeon who raised concerns at NHS Grampian accused managers of reckless disregard for patient deaths, adding pressure for a wider inquiry.",
-      "u": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo"
+      "t": "MDMA reverses 'helplessness' in traumatised mice",
+      "d": "Given during exposure sessions, the drug restored motivation in mice, supporting research into MDMA-assisted therapy for PTSD.",
+      "u": "https://www.brightsurf.com/news/14743QJ1/the-mice-that-stopped-trying-and-then-started-running-again-mdma-given-during-exposure-sessions-reversed-lasting-helplessness.html"
      }
     ]
    },
@@ -122,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Amber warning as heavy rain threatens floods",
-      "d": "The Met Office warned of flooding and travel disruption on Tuesday and Wednesday, with an amber alert for parts of South Wales.",
-      "u": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo"
+      "t": "Burnham vows trans-inclusive conversion therapy ban",
+      "d": "At a World AIDS Day event in Downing Street, the PM promised the ban, with jail terms up to five years, despite concerns from clinicians.",
+      "u": "https://www.itv.com/news/2026-12-01/burnham-promises-trans-inclusive-conversion-therapy-ban-at-world-aids-day-event"
      },
      {
-      "t": "Horizon inquiry turns to 15 suspects",
-      "d": "As police focus on 15 suspects, a wrongly prosecuted sub-postmaster urged faster action; over 900 were convicted due to faulty software.",
-      "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
+      "t": "GCSE shake-up: grade 3 'fail' to be renamed",
+      "d": "Education plans rename the lowest pass, scrap primary spelling and grammar tests, cut exam time by 10% and add technical GCSEs from 14.",
+      "u": "https://www.dailymail.co.uk/news/article-16334371/A-lesson-dumb-Labours-new-GCSEs-fail.html"
      },
      {
-      "t": "Poundstretcher put up for sale after Poundland collapse",
-      "d": "The discount chain's boss told staff it is on the market, days after rival Poundland collapsed, adding to high-street gloom.",
-      "u": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o"
+      "t": "PM's ten-year plan due on 17 December",
+      "d": "Andy Burnham's long-term vision will be published as Parliament breaks for Christmas; he also said no decision has been made on a Heathrow third runway.",
+      "u": "https://www.dailymail.co.uk/news/article-16334419/Burnham-sneak-10-year-plan-day-MPs-head-home-Christmas.html"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月1日星期二",
+  "greeting": "早晨 — 12月2日星期三",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "金正恩首次以「國事訪問」訪華 與習近平會談",
-      "d": "習近平在北京以隆重儀式歡迎金正恩並舉行會談，討論兩國關係及地區問題。分析關注中方會否為特朗普與金正恩再次會面鋪路。",
-      "u": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o"
+      "t": "「股神」巴菲特逝世，終年96歲",
+      "d": "巴郡（Berkshire Hathaway）宣布創辦人周二離世。他將瀕臨倒閉的紡織廠打造成約5,000億美元的企業集團，並承諾捐出逾99%財富；行政總裁阿貝爾帶頭致敬。",
+      "u": "https://finance.yahoo.com/markets/article/legendary-investor-warren-buffett-dies-at-age-96-231642599.html"
      },
      {
-      "t": "西班牙首相桑切斯辭任黨魁 右翼謀組聯合政府",
-      "d": "桑切斯在周日大選落敗後辭去社會黨黨魁。費約奧領導的人民黨須與反移民的Vox合作才能取得多數，被視為歐洲右傾的指標。",
-      "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+      "t": "金正恩首次以國事訪問身分訪華",
+      "d": "北韓領導人在北京與習近平會談約兩小時，是四十多年來首次北韓領袖國事訪華。雙方均未提及無核化或與美國對話。",
+      "u": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
      },
      {
-      "t": "俄軍空襲基輔 英國大使官邸被彈片擊中",
-      "d": "英國駐基輔大使官邸周二早上在俄軍襲擊中被彈片擊中。首相賓咸表示，大使簡隆敦及職員均無受傷。",
-      "u": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o"
+      "t": "俄軍空襲基輔　英國大使官邸被彈片擊中",
+      "d": "清晨襲擊的彈片損毀英國駐烏克蘭大使官邸，職員安全。外相文禮彬召見俄羅斯代辦。",
+      "u": "https://www.itv.com/news/2026-12-01/uk-ambassadors-residence-hit-by-shrapnel-from-russian-attack-in-ukraine-pm"
      }
     ]
    },
@@ -167,24 +167,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "剛果民主共和國叛軍推進 數千人逃往布隆迪",
-      "d": "剛果民主共和國東部叛軍取得自前總統卡比拉出任新聯盟領袖以來最大進展，數以千計居民越境逃往布隆迪。",
-      "u": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
+      "t": "Nvidia行政總裁黃仁勳接受美國國會質詢",
+      "d": "眾議院委員會閉門質詢黃仁勳，涉及晶片出口及與一名前Megaspeed高層的保安問題。周四將舉行公開聽證；特朗普稱他態度真誠。",
+      "u": "https://finance.yahoo.com/technology/article/lawmakers-say-they-want-more-detail-from-huang-as-his-washington-hearing-gets-underway-165433066.html"
      },
      {
-      "t": "愛沙尼亞關閉對俄邊境口岸半年",
-      "d": "愛沙尼亞以國家安全為由，關閉與俄羅斯的陸路及行人口岸最少六個月，令兩邊的家庭被迫分隔。",
-      "u": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+      "t": "荷姆茲海峽再現襲船　油價急升",
+      "d": "美伊局勢再度緊張，荷姆茲海峽附近船隻遇襲，布蘭特期油升逾4%至每桶約91美元，燃油價格憂慮再現。",
+      "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
      },
      {
-      "t": "莫迪重推法案 重劃印度選區",
-      "d": "印度政府提交修訂法案，增加國會議席並重劃選區，或會改變南北各邦之間的政治權力分佈。",
-      "u": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
-     },
-     {
-      "t": "薩爾科齊利比亞競選資金案上訴被駁回",
-      "d": "法國法院維持前總統薩爾科齊的定罪，裁定他曾試圖為2007年競選取得利比亞資金。",
-      "u": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
+      "t": "日本出口連升14個月後回落",
+      "d": "出口意外下跌，主因半導體產量減少，全球晶片需求轉變令東京壓力增加。",
+      "u": "https://www.semafor.com/article/11/30/2026/surprise-fall-in-japans-exports-on-declining-semiconductor-output"
      }
     ]
    },
@@ -192,19 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美股反彈 此前錄得2008年以來最差11月",
-      "d": "美股周二由AI股帶動回升，此前經歷艱難一個月。核心通脹升至3.3%，十年期國債息率突破5厘，市場預期聯儲局12月9日或再加息。",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+      "t": "美股連升三日　人工智能股反彈",
+      "d": "納指升1.3%，Nvidia升2.7%；但美國10年期國債息率升穿5厘，反映投資者憂慮高息持續。",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
      },
      {
-      "t": "美國罕有發出警告 提醒在華營商風險",
-      "d": "儘管特朗普強調與習近平關係良好，美國政府仍罕有地提醒企業在華營商面對的法律及安全風險。",
-      "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+      "t": "市場預期聯儲局下周加息",
+      "d": "市場預期華殊領導的聯儲局加息；Apollo經濟師Torsten Sløk警告此舉將重蹈歐洲2011年覆轍。",
+      "u": "https://finance.yahoo.com/economy/article/feds-warsh-is-about-to-make-a-big-mistake-straight-out-of-europes-2011-playbook-apollos-sl%C3%B8k-warns-183404688.html"
      },
      {
-      "t": "加納遭網絡攻擊 限制銀行提款",
-      "d": "數日來數碼支付受阻，加納當局限制銀行提款，反映網絡攻擊足以衝擊整個金融體系。",
-      "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+      "t": "美國11月製造業表現強勁",
+      "d": "ISM製造業指數報55.4，處於擴張水平；10月職位空缺為770萬個。",
+      "u": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
      }
     ]
    },
@@ -212,29 +207,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic AI發現後量子加密理論弱點",
-      "d": "Anthropic表示其AI在部分抗量子加密方案中找到數學弱點。現有系統暫無風險，但令人關注未來網絡安全。",
-      "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+      "t": "Anthropic新人工智能模型延至明年1月",
+      "d": "公司將訓練推遲至少六星期，行政總裁Dario Amodei同時呼籲立法減慢前沿人工智能發展。",
+      "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
      },
      {
-      "t": "黃仁勳赴國會 就涉「中國間諜」爭議接受質詢",
-      "d": "Nvidia行政總裁黃仁勳向國會議員表示，相信自己沒有向涉嫌中國間諜透露敏感資料。美國對AI晶片與中國的審查日趨嚴格。",
-      "u": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+      "t": "Meta推出299美元Muse Charm人工智能穿戴裝置",
+      "d": "這款袖珍裝置在美國開售，搶先於預計2027年推出的OpenAI首款硬件。設定時需配合手機，之後可獨立運作。",
+      "u": "https://finance.yahoo.com/technology/article/meta-beats-openai-to-market-with-299-muse-charm-ai-gadget-194649178.html"
      },
      {
-      "t": "加拿大或因AI網絡威脅下架部分政府網站",
-      "d": "加拿大政府上周發現一個網上系統遭未經授權活動，警告或會預防性關閉部分公共網站，以防AI驅動的攻擊。",
-      "u": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
+      "t": "OpenAI反告Apple竊取商業機密",
+      "d": "OpenAI指控Apple竊取機密及向供應商施壓，此前Apple指一名前高層將文件帶到OpenAI，法律戰升級。",
+      "u": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
      },
      {
-      "t": "Cerebras與Nvidia合作 股價急升",
-      "d": "AI晶片商Cerebras宣布與Nvidia建立策略合作，股價急升約25%，帶動AI股反彈。",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+      "t": "Google收回具爭議人工智能訓練政策",
+      "d": "在反對聲音下，Google加入選項，讓用戶拒絕其內容被用作訓練人工智能模型。",
+      "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
      },
      {
-      "t": "港府擬為三千個機構提供免費AI網絡掃描",
-      "d": "繼樹仁大學及義工平台「社職」資料外洩後，政府計劃為較高風險機構提供一次免費AI保安掃描。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1879883-20261201.htm"
+      "t": "Nvidia收緊晶片去向管控",
+      "d": "新增合規人員，並要求海外雲端營運商使用追蹤系統，防止晶片被走私到受限制國家。",
+      "u": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+     },
+     {
+      "t": "FBI打擊人工智能網絡攻擊",
+      "d": "「Countershift」計劃針對利用人工智能工具的黑客，網絡保安公司則表示入侵事件激增，應接不暇。",
+      "u": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
      }
     ]
    },
@@ -242,19 +242,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "研究：氯胺酮配合丁丙諾啡減輕自殺念頭",
-      "d": "史丹福大學主導的隨機試驗發現，單次氯胺酮輸注配合低劑量丁丙諾啡，在四星期內較安慰劑更能減少自殺念頭。",
-      "u": "https://doi.org/10.1176/appi.ajp.20250840"
+      "t": "人工智能發現的加密漏洞暫無即時威脅",
+      "d": "專家審視Anthropic有關後量子保安所用格密碼弱點的研究後表示，現有系統暫時仍然安全。",
+      "u": "https://finance.yahoo.com/technology/ai/articles/anthropic-finds-cryptography-weaknesses-no-002436891.html"
      },
      {
-      "t": "巴基斯坦太空人完成中國太空任務返地球",
-      "d": "首位參與中國載人航天任務的外國人、巴基斯坦太空人阿里已返回地球，顯示中國在國際太空合作角色日增。",
-      "u": "https://www.bbc.co.uk/news/videos/cxdd1r38lz7do"
+      "t": "氯胺酮組合療法紓緩自殺念頭更持久",
+      "d": "隨機對照試驗顯示，低劑量丁丙諾啡加氯胺酮對嚴重抑鬱患者的紓緩效果，比一般抗抑鬱藥更持久。",
+      "u": "https://www.brightsurf.com/news/8X5R26P1/brazilian-physician-scientist-seeks-faster-longer-lasting-relief-for-people-with-depression-and-suicidal-thoughts.html"
      },
      {
-      "t": "吹哨者指鴨巴甸醫院死亡個案只是「冰山一角」",
-      "d": "曾向NHS Grampian提出關注的外科醫生指管理層漠視病人死亡，令外界要求擴大調查的壓力增加。",
-      "u": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo"
+      "t": "搖頭丸逆轉創傷老鼠的「無助感」",
+      "d": "在暴露治療期間給予MDMA，令老鼠恢復動力，支持以MDMA輔助治療創傷後壓力症的研究。",
+      "u": "https://www.brightsurf.com/news/14743QJ1/the-mice-that-stopped-trying-and-then-started-running-again-mdma-given-during-exposure-sessions-reversed-lasting-helplessness.html"
      }
     ]
    },
@@ -262,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國發出琥珀色警告 大雨或致水浸",
-      "d": "氣象局警告周二及周三或出現水浸及交通受阻，南威爾斯部分地區發出琥珀色警告。",
-      "u": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo"
+      "t": "賓咸承諾禁止涵蓋跨性別人士的「矯正治療」",
+      "d": "首相在唐寧街世界愛滋病日活動上承諾立法禁止，違者最高可判監五年，但有醫護界人士表示憂慮。",
+      "u": "https://www.itv.com/news/2026-12-01/burnham-promises-trans-inclusive-conversion-therapy-ban-at-world-aids-day-event"
      },
      {
-      "t": "郵局Horizon醜聞調查聚焦15名疑犯",
-      "d": "警方調查聚焦15名疑犯，一名被錯誤檢控的郵政局長促請加快行動；逾900人因系統錯誤被定罪。",
-      "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
+      "t": "GCSE改革：3級「不合格」將改名",
+      "d": "教育改革計劃為最低等級改名、取消小學串字及文法測驗、考試時間減少一成，並由14歲起增設技術科GCSE。",
+      "u": "https://www.dailymail.co.uk/news/article-16334371/A-lesson-dumb-Labours-new-GCSEs-fail.html"
      },
      {
-      "t": "Poundland倒閉後 Poundstretcher放售",
-      "d": "折扣連鎖店Poundstretcher老闆通知員工公司放售，距對手Poundland倒閉僅數日，大街零售業前景更見黯淡。",
-      "u": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o"
+      "t": "首相十年大計12月17日公布",
+      "d": "賓咸的長遠願景將於國會聖誕休會當日發表；他亦表示希斯路機場第三條跑道尚未有決定。",
+      "u": "https://www.dailymail.co.uk/news/article-16334419/Burnham-sneak-10-year-plan-day-MPs-head-home-Christmas.html"
      }
     ]
    }
@@ -282,20 +282,44 @@
  },
  "sources": [
   {
-   "title": "BBC News",
-   "url": "https://www.bbc.co.uk/news"
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com"
   },
   {
-   "title": "RTHK News",
-   "url": "https://news.rthk.hk/rthk/en/"
+   "title": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
   },
   {
-   "title": "The Motley Fool – market update",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+   "title": "ITV News",
+   "url": "https://www.itv.com/news"
   },
   {
-   "title": "American Journal of Psychiatry",
-   "url": "https://doi.org/10.1176/appi.ajp.20250840"
+   "title": "TechCrunch",
+   "url": "https://techcrunch.com"
+  },
+  {
+   "title": "Semafor",
+   "url": "https://www.semafor.com/article/11/30/2026/surprise-fall-in-japans-exports-on-declining-semiconductor-output"
+  },
+  {
+   "title": "Axios",
+   "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+  },
+  {
+   "title": "Quartz",
+   "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
+  },
+  {
+   "title": "PR Newswire / ISM",
+   "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+  },
+  {
+   "title": "BrightSurf",
+   "url": "https://www.brightsurf.com/news/8X5R26P1/brazilian-physician-scientist-seeks-faster-longer-lasting-relief-for-people-with-depression-and-suicidal-thoughts.html"
+  },
+  {
+   "title": "Daily Mail",
+   "url": "https://www.dailymail.co.uk/news/article-16334371/A-lesson-dumb-Labours-new-GCSEs-fail.html"
   }
  ]
 }
