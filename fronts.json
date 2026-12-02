@@ -1,24 +1,28 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'Spelling tests axed in schools' and 'World at tipping point on AI'",
-  "d": "Several papers lead on \"the most substantial curriculum reform in more than a decade\".",
-  "u": "https://www.bbc.co.uk/news/articles/cw80839p1135o",
-  "when": "2026-12-01T00:45:50+00:00"
+  "t": "'The Cockney who conquered Hollywood' and 'Edwards film axed'",
+  "d": "Wednesday's papers are dominated by the death of actor Sir Michael Caine, who has died aged 93.",
+  "u": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro",
+  "when": "2026-12-02T00:45:16+00:00"
  },
  "papers": [
   {
    "k": "the_times",
    "en": "The Times",
    "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/1002/live/bf38f440-ed0b-11f1-99a1-253766e7ad8b.jpg",
-   "head": "Compulsory spelling and grammar tests ditched",
-   "sum": "Similarly, the Times declares: \"Compulsory spelling and grammar tests ditched\". The changes will also include a grade 3 at GCSE no longer constituting a fail, it reports, which is part of efforts to prevent children from becoming \"demoralised\". The paper says the reforms will \"unpick\" policies that have been credited with driving England into the global top 10 for literacy skills. Former Conservative education secretary Lord Gove told the paper the reforms were a \"retrograde step\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/c1ab/live/a7b96c80-edd5-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Public pay soars ahead of private sector rates",
+   "sum": "\"Public pay soars ahead of private sector rates\" reads the Times, reporting that the pay discrepancy is due to \"successive above-inflation settlements\" in the public sector. The Treasury has \"recommended real-terms pay cuts for millions of public sector workers\" next year, suggesting they should receive pay rises that are less than the current rate of inflation. Unions have described the offer as a \"digrace\", the paper says.",
    "top": [
     {
-     "t": "Sir Michael Caine obituary: actor who shot to fame in Swinging Sixties",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2VlUWNvY3k1MldoQnBYSllaX3N5T1dNVWxBckIyaW16cWZRVi01ZGFxMTFLRGNhSEFOa0MybTNBQzdCc2tISEg4d2k1ZERjU1gwSlVFTURMMGtSaWZKVnhocXhQVE5vRlB3MG9jUDNsZmxPNXdtUS1Kc3hWR2kyZTc1OGtpR21EbGFfWllB?oc=5"
+     "t": "Meredith Kercher’s killer strips naked and ‘attacks police’",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnd0Z2d3eXJkdXl3aEVKN0xRc0phTDd2X3B1eXFuSXYyUlVoU1lsU3FyMnBJSm9pNDFIdGRFbXNjNW1CeE54NkN2TkNzcVV1cGdVTWtiTVktNWR2cXdzYy1JTTBIQU9ZbnBwRVBjbk0xUlpKQmJ5cFZJdDY3dGY0a2FZbmhKUmtaaEoyeVhMZExzSWJuemY3MTNB?oc=5"
+    },
+    {
+     "t": "Emma Barnett accuses The Guardian of ‘erasing her Jewish identity’",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSVppSFFjVklxaTlNOEYzMWdMUjdfVTF6dV9XbGFreF9qSXpkNmlTSUEyRGVzQzRNbW1uOHBGWWQ4Y0pjR3hiZDc3S09CSnlkcy1sLV9zMDhYQmpFbi16Z3N4TnJyVWh6R05uWnVQM1liODEwdXg1NUVpenRxbl9SeWZXaU4yLVg2bjR2ZzI2NGZvLVJlMGVGZERTS2ZTOVEzZTRqMmNKdVppUHh0UjkydQ?oc=5"
     },
     {
      "t": "Two thirds of public say licence fee plans are ‘unfair’",
@@ -29,12 +33,8 @@
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUFROVW9tV2xlRUVmVXprYnNzYWVwUUdaR0t0cmNuNFVlSjFFUDJrQzRrZmQyMHoxalBEeW1jVVdsanlmVHh4OEhxUWNRUHZRU3QxLWlFaVByZUJHZEd6ek5RdGdteWhWRzRVM3Z6aGhabFRuQVF3dkl2OGQyaGRvN1ZjcEFMV2tia1RXeFA2b1VKVnp2S19FczlXTmJKc3J2YmF1a0FNZTczZU5naXhUWGVmbzJZQkcxNXlqdHNKNkpVd2VkbkllaExYUQ?oc=5"
     },
     {
-     "t": "Ireland aren’t far off France — can improving England join them?",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUZHS3BfTGpEektoLTVJQTlRWFFlSVNLcWMtNGppV1Buc2xXeDBScF81M1Z1VTlwTUJGTGZYeHAyZW9tWlV6T01kX1BoT09kTVduOVpSNEdfdlNhNlktSE51eEJERXBpMDdLMHozV1NYb0ZUbWZ2SGxhM3RWMG9IQlJGNzBfOTg4NC1vajZ0MDNKV21pQklvWXo2c2tnTnZLUlB0NDkydmtPaktLbTZBaUlNV3FPRjNKREp0cndtWkljeUU?oc=5"
-    },
-    {
-     "t": "Michael Caine, legend of British film, dies aged 93",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYV9CQmd0VFBHZnl5VWp5UThBQ0hBSTBWbW85OHBZajJRSmhhcEVSNm1IX2N0a3czaklleDZYbHlJRDlQaWhIUTZxWVdCUVNCM0xDYlFaRWFvNVVYQUJWOW52RWhjcGIxbmJmd2lHUWNtNi1DOHN2WDh1VTAtTFJndEdLWWZEcTlESlNxWU0zN1RqZw?oc=5"
+     "t": "Has Anthropic really cracked online encryption? What you need to know",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSGhHTWZhZkd3VkFQU2ZUWS1mWGxtWG14YU9jT0Y2UnFiazRiRkw5R1BCcDhQbzYzN2VUeWpIQVpmcmQwazRrV01PZ1k0aXhpWllIRnRCVzdQTHVKSC1YLXJaOHFrT25KTkpPY1BVcmxlSWI1dS1zZjJfNEVlWW1jWU1lcnpVSkVDVDVvRUZLWE5zYWZQUXRMaUE2RjZ3aUc4S2c?oc=5"
     }
    ]
   },
@@ -42,29 +42,29 @@
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/the_guardian.jpg",
-   "head": "PM calls for urgent global action on AI to avoid 'significant harm'",
-   "sum": "Andy Burnham has warned that artificial intelligence is reaching a \"tipping point\" where it could cause \"significant harm\", according to the Guardian. The prime minister has called for global action on the technology, it reports, which it says signals a \"new urgency from Downing Street to tackle risks from fast-advancing AI\". The Guardian notes that it comes following confirmation from No 10 that the cyber-attack that brought down parts of the UK welfare system last week was \"AI-enabled\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/f925/live/40ccf5a0-eddf-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Channel 4 in crisis after late U-turn to withdraw Edwards documentary",
+   "sum": "The Guardian carries a photograph of Sir Michael, dated 1965, alongside the caption: \"A titan of British cinema\". In its main story, the paper suggests that the decision to pull the Huw Edwards documentary will see Channel 4 face claims of \"bowing to political pressure\". Culture Secretary Lisa Nandy has said it is the \"right decision\" by Channel 4, the paper reports.",
    "top": [
     {
-     "t": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazU3eFBTNFFUajh2eENKNTZhYTRvUWNXdDFnTHBPY05MNzZQc2xMOURRZV83UUhySXRjTWxkY0x1UnNjd0V5LXBsZTltNkRPOVpoZkFSb2dOWTlNbEp2d09fdWlsc2tNUTJTZTFCUGJRYi1NZXNCWFRBUFhzWVh0eXZhNWg0Y0pWR1ZxN3hzVC1KLTM3eXJjQklkWGRqUWZ4a1c2R2hFTVJlRE8zdHc?oc=5"
-    },
-    {
-     "t": "How the west’s ‘anti-gender’ movement was able to take hold in Africa",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTm12ZzltMGdURnd1MkdUbTFlUFNTUnJLc0Q0a293d0FDdS05MzAydlhlWUVfVUNRSVRHVkthc0hvWGh2RGNLc184RWN4WWRRV3ctQm1BWU9XcXhVREx0ejBPVDM0elVpcDVFbEkyUXRVaTFXZllPQUZiYlFYcWc2QkMtVUs2MmdMdXhFVV9wX3BrNS1QYWRzN1MwbUZGWUJodHJJT28za1h4a08zLVhmaGd4UVQzeUxjbGxGb0E2enpiY0VGaGtpdWQzSDFZQWFZYVltQ3VHSQ?oc=5"
+     "t": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlptLXBzUnI3Y0tCS0c3UUxpRU1NUE4xQ2NKaE0ydGRlODBzdjFpMXdQeTE5MUdSR3M1cUw4bmpaQnR4RUI4X0k3VWhWUU0welJTRHpSd1g4QTdyVDBTMUdYREZIXzVqUXRSbGMzamw1SmExbGtvVzNpSFFMY2dKNGxfZlI0NGc3VEFxcFBLelpVM09xTGZ3ekRJS2Y0eW9RclZjNUJHb0Y?oc=5"
     },
     {
      "t": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0JKS3hFY3VFZUhMcXhHdEdPek51Q21YLXpfT3d6NmhQTXJ2MWdkSmEwR1Bld0txbVJwWGE5cl9fSWRiZ3N6aUlIc3doaElxYTNhVktUclNfQ0VsZTloQUo3LTJMOHl6VXMyWVdiYm8xLWVvZXQ1UUNWVWZQc2ZyUDEtTGIycFFITy00alpMTDVMWWdvSUd5WTI0MWctM284?oc=5"
     },
     {
-     "t": "Assault on women’s rights has reached ‘fever pitch’, leaders warn",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFc4a216U0l4aUptVE5DU3NIMGlUU2RrY3pTNTM0dmljU3hFUXJIbnNqa1dCRTR6eEFITzA1cWU1VFJLa3VUblAxTXFFRHhRVXFVYWczV2tUYlFPUl9GVWUtTUIxbkwtNXVPQkx4VFFjbHh4dGVqdHRRVkNuUHBkX0NuWVN3cGctclJPVTg4NkNJRzE3MWhxSmZtSDVQN1RIM043dC1GZGRGTWlXMGFSY3p0cHBVUHNUbkFlWQ?oc=5"
+     "t": "Most new mums and dads agree they should share parenting equally. So why are many still struggling?",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0dZaC1pUUo1M1BlWmxIVzFhaW9UcmJ2QVc1TUZwMWJNX3J0UExIVGU1WGYtVVNJT1kySXNFOHJfa1A3dW5WVm1JTjctYzdnTktGd0tUOVZiX001ZjRSUF9CcWdlT1NZTjNmN2pTRU8ydi1VbnRvVmlTNnVvV3F6N1hraGpaQVpjaG1xYnphMFBUNUlKMllzV0ZGZkE3UkEyRXkwT1NEV1c2ZlZI?oc=5"
     },
     {
-     "t": "Clubs could receive vital windfalls for developing Champions League stars",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3A0RTJMT1E5VEg5VVV3SXFFd0ZpUkVadWprWU1jZjFlMi1JMlNEN0FVUDViY0NJN3U5WDJlUGxOZ01EcjVmRWYwRmFzWFhBMWNoNTdyak56UDJUMmhXQVNuU3pja19WRFlvLTdFUEZjN2tfdWxhOENlS0pRVWgtVGxNZTVPZkNZQmluVDNMVHJxTUUwSVQ5OGp5TUNHRTRCd2R2OXk2ZlhQVFJwRW1zTmZjNUhKRnVrZTVKeFpWRQ?oc=5"
+     "t": "How the west’s ‘anti-gender’ movement was able to take hold in Africa",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTm12ZzltMGdURnd1MkdUbTFlUFNTUnJLc0Q0a293d0FDdS05MzAydlhlWUVfVUNRSVRHVkthc0hvWGh2RGNLc184RWN4WWRRV3ctQm1BWU9XcXhVREx0ejBPVDM0elVpcDVFbEkyUXRVaTFXZllPQUZiYlFYcWc2QkMtVUs2MmdMdXhFVV9wX3BrNS1QYWRzN1MwbUZGWUJodHJJT28za1h4a08zLVhmaGd4UVQzeUxjbGxGb0E2enpiY0VGaGtpdWQzSDFZQWFZYVltQ3VHSQ?oc=5"
+    },
+    {
+     "t": "AI experts to be embedded around England to link up public services",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFVDWDlSNUF3MjZJYWV4S2N3SzRBNE51RUZmS0JxbTVIOUdfZnd1Z1dKR2VHb00wTjA5Q2dBX3dpd3cwelIteTFQSlpmT3F1Q0dBbHp4V3hOaHhUUGZxeG5TWUo5Nkl3OTlNYmEwMEhCRnFnd0hUT1NQS21oc2Foc0Z1S2xqYm5GRkQ3bE5rbm42NGFPb2I3XzZnRHM0ekNYVXc?oc=5"
     }
    ]
   },
@@ -72,9 +72,9 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/daily_telegraph.jpg",
-   "head": "Spelling tests axed in schools shake-up",
-   "sum": "Several papers lead on England's school curriculum changes, with the Telegraph calling it \"the most substantial curriculum reform in more than a decade\". It reports that Lucy Powell, the education secretary, has confirmed that the compulsory spelling, punctuation and grammar exams taken by Year Six will become optional from the 2027-28 academic year. Critics are claiming that the changes are \"dumbing down\" standards for children's education, the paper says.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1040/cpsprodpb/aa27/live/4f69f920-edd8-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Edwards film axed at 11th hour",
+   "sum": "The Daily Telegraph reports Channel 4 has pulled its Huw Edwards documentary \"at the 11th hour\", which it says comes after mounting backlash from victims' groups. Executives cancelled the programme's broadcast just two hours before it was due to go to air, the paper says, releasing a statement that said Channel 4 stood by its journalism but believed it was \"right that we exercise our duty of care around that public interest with sensitivity and thought\".",
    "top": [
     {
      "t": "Lionesses put one foot in World Cup finals but still need to be more ruthless",
@@ -94,29 +94,29 @@
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/financial_times.jpg",
-   "head": "Far-right Vox party puts deportation pledge at core of Spain coalition talks",
-   "sum": "The Spanish elections are the main story for the Financial Times, which reports the conservative People's Party has failed to win a majority and a partnership pact is \"highly likely\". The far-right Vox party has put a pledge to deport immigrants at the \"core\" of coalition talks, the paper reports, noting that if Vox does become the junior coalition partner, it would be the first government in Spain to include the far right since the end of the Franco dictatorship.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/df77/live/59e7fe80-edd1-11f1-a094-5fdc692f3e33.jpg",
+   "head": "OpenAI faces rising doubts over funding and valuation",
+   "sum": "Artificial intelligence dominates the Financial Times, which says OpenAi is facing \"rising doubts over funding and valuation\". Reinstated Nvidia CEO Jensen Huang is also pictured on the front page, under the caption \"Capitol charge\", after he denied giving sensitive information to a suspected Chinese spy.",
    "top": [
     {
-     "t": "Streeting says UK military procurement relies too much on ‘defence giants’",
-     "u": "https://www.ft.com/content/69d3423d-c26c-4805-8f5e-c15bdad1bbf6?syn-25a6b1a6=1"
+     "t": "BoE needs a broader range of experience on rate-setting panel, say economists",
+     "u": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Investigators probe ‘unknown substance’ found at UK-US military base",
+     "u": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1"
     },
     {
      "t": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
      "u": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1"
     },
     {
-     "t": "The Tories must remember that London doesn’t always lean Labour",
-     "u": "https://www.ft.com/content/6bc44e04-7418-48b3-9a69-8bbf65facb57"
-    },
-    {
      "t": "UK summons Chinese ambassador over guards’ apparent use of stun guns",
      "u": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1"
     },
     {
-     "t": "How Burnham learnt to start worrying about AI",
-     "u": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1"
+     "t": "Streeting says UK military procurement relies too much on ‘defence giants’",
+     "u": "https://www.ft.com/content/69d3423d-c26c-4805-8f5e-c15bdad1bbf6?syn-25a6b1a6=1"
     }
    ]
   },
@@ -124,18 +124,39 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/the_independent.jpg",
-   "head": "No 10 piles pressure on Channel 4 over Huw Edwards doc",
-   "sum": "\"No 10 piles pressure on Channel 4 over Huw Edwards doc\" reads the front page of the Independent. The paper says Burnham has urged the broadcaster to reconsider airing the controversial interview with the former BBC presenter, warning that the programme risks \"drowning out the voices of victims\". In 2024, Edwards plead guilty to making indecent images of children.",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/017f/live/0f021e10-edd5-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Channel 4 pulls Huw Edwards doc at eleventh hour",
+   "sum": "\"Channel 4 pulls Huw Edwards doc at eleventh hour\" declares the Independent, describing the documentary as \"wildly controversial\" and drawing \"unprecedented criticism\". A tribute to Sir Michael is also front and centre of the paper, which writes that the \"world famous Cockney actor\" passed away at home after a \"lifetime as a British cultural icon\".",
+   "top": [
+    {
+     "t": "Warren Buffett, billionaire and legendary investor, dies at age 96",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUo3MDR6X1pKb2o5SWFxOVFVbWU0cENlQXk1dzZvaHVscjlJMGkyWGs1UXNzVGYyVi1xRElxLTNEcEZ5UmNaMW1iSEkxWGpsY2tIYi0ySzNxUThZUEdHU2FONXlrdmktZUtjd1ZZdU83WjdkSy1sXzM3V3g5ekUwRmNSbWo0UWVVMXNMZXF0QnFRWmhybjZ1cXlUZ1FNb2VTemxFUw?oc=5"
+    },
+    {
+     "t": "Michael Caine death: Movie legend dies aged 93",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQy1UUlJJTGdtcUZXTGN5WnFYaTZOeEk1ODJ2SC1GRlo2Z3VoWXlXZWNhTVRPdnpIVnltQml0ZTI0YW92UThwLU04N1hUWTVQWTNSYW9LMDhHQmFYLWh3eUJnWlg0eEFPT25DSDFNd2RUQWFmTXBmMnA4Yl81ajRTRjJiaXNfWDkzaHZ5LXllRHBVRjNvUXNSdlE0UENIcUpYVGlEZFp3?oc=5"
+    },
+    {
+     "t": "Why Channel 4’s Huw Edwards documentary fails completely",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2hTcmtCSHYtTjFDc3RKNEdjX0lKcWg2aDVyN1RXQUpwN09xblFkTE1tQTRYSEd6ajd1SmwwWjduNGg0UTVjY1BGY2VKcmtSSmppcHprZ3o1NDVuTVl4dXZCWldrai1fUEZxZzBvRmVESk91NmNOdmd6Qjh2WlhDZkx4RHZIaGJ3dTBJUUR3Y3lWcVd6WnBqM1VKMWFpSWtwb3BNaHJVQ1d0QjFyOThaeGZjTXk5UQ?oc=5"
+    },
+    {
+     "t": "Burnham promises trans-inclusive ban on conversion therapy",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlpBcmFqY0JfX1ZRUWVjMkk0VHZWc2hvVkxFOEdkbFZMOUN0OFB5MktzUjJuX0pSNktPdE1GRnhmejhfZmw0TWpEemtBeWQwQXVYZEtmeFIwTDdfSWVVaW9wTWx0R3dYTGpPRmgzYkxScWJFMEdaVXVTYW5zUHFPSnhoRk1hVnVNUjR6NkZxckRmNXpnbXR1Tg?oc=5"
+    },
+    {
+     "t": "Trump’s statue of George Washington gets a striking facelift",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHlSd295eGpmQUUzNkJPMkFzSjI3eXJTYTh2M0RwV080WTZoQnpOb21JX3lkSzc1aVNKbmUydWRFNGdKZUdVOTRNNFFtVDlOMFUyVmgtOHBnakd0eWlhVTktS0pSbkZIOV9GSlVQa1hiTzc4dFBEa2xERDVPU3Rwa0lpZzdQY0FldlV3ZFRrbDJpZmhsQjBHdXFTeUlGRG5TanQ3MnFzNFFGNHFNQU1iVzJzQjViN2k3Wnh1REVtZjc?oc=5"
+    }
+   ]
   },
   {
    "k": "i",
    "en": "The i Paper",
    "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/39bf/live/57f938d0-ed0b-11f1-a094-5fdc692f3e33.jpg",
-   "head": "World at tipping point on AI as a force for good or evil, warns PM",
-   "sum": "Burnham's quotes are also carried by the i Paper, which writes that the government is now \"stepping up capacity\" to deal with the threat posed by AI.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/2a91/live/6016f0e0-edd1-11f1-99a1-253766e7ad8b.jpg",
+   "head": "The Cockney who conquered Hollywood",
+   "sum": "The papers are dominated by the death of actor Sir Michael Caine, aged 93. The i Paper has dedicated its front to a full-page photograph of the Oscar-winning actor, declaring Sir Michael \"The Cockney who conquered Hollywood\".",
    "top": [
     {
      "t": "Why Michael Caine’s The Muppet Christmas Carol was ‘the hardest film I ever worked on’",
@@ -163,29 +184,29 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/daily_mail.jpg",
-   "head": "Labour's new dumbed down GCSEs where a fail is now a 'foundational achievemnet'",
-   "sum": "The Daily Mail says the government has been accused of promoting an \"all must have prizes\" culture, lamenting \"Labour's new dumbed down GCSEs\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/810/cpsprodpb/b507/live/60808b50-edd5-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Meltdown at Channel 4 as Huw Edwards show pulled",
+   "sum": "Like many front pages, the Daily Mail is split between tributes to Sir Michael and what it has called the \"meltdown at Channel 4\" over the Edwards programme. It says the broadcaster \"bowed to pressure\" after board member Alex Burford quit in protest, sparking a crisis that the paper says will result in \"recriminations\".",
    "top": [
     {
-     "t": "British ambassador's residence in Kyiv is hit by drone - Andy Burnham slams 'reckless Russian attack'",
-     "u": "https://www.dailymail.com/news/article-16335837/British-ambassadors-residence-Kyiv-hit-drone-fragment-Russian-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Residents win battle against mega warehouses that dwarfed their homes",
+     "u": "https://www.dailymail.com/news/article-16335365/Homeowners-blighted-monster-warehouses-win-victory-dozens-lorries.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "t": "Police 'actively working' on Kyle Kennedy's death, after medical examiner said RFK's paralyzed granddaughter died of injuries caused by blunt force trauma",
      "u": "https://www.dailymail.com/news/article-16336361/kyle-kennedy-cause-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
+     "t": "CIA hid the truth about JFK assassination for more than 60 years says bombshell report",
+     "u": "https://www.dailymail.com/news/article-16333231/CIA-JFK-assassination-60-years-report.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "British ambassador's residence in Kyiv is hit by drone - Andy Burnham slams 'reckless Russian attack'",
+     "u": "https://www.dailymail.com/news/article-16335837/British-ambassadors-residence-Kyiv-hit-drone-fragment-Russian-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
      "t": "Warning over outbreak of lethal meningitis in London - officials urge locals to watch out for symptoms",
      "u": "https://www.dailymail.com/health/article-16336343/meningitis-London-locals-symptoms.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Jensen Huang denies spilling sensitive secrets to suspected Chinese spy lover and insists he had no idea she was an alleged agent as Nvidia boss faces Capitol Hill grilling",
-     "u": "https://www.dailymail.com/news/article-16335969/Jensen-Huang-grins-arrives-Capitol-Hill-intense-grilling-spy-fears-honeypot-scandal-Trump-keeps-close-eye.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Pictured: Former church leader and his wife appear in court charged with eight counts of rape",
-     "u": "https://www.dailymail.com/news/article-16335585/Pictured-Former-church-leader-wife-appear-court-charged-eight-counts-rape.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -193,29 +214,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/daily_mirror.jpg",
-   "head": "The first of many",
-   "sum": "The first baby has benefited from a spinal muscular atrophy heel prick test, the Mirror reports, claiming it as a victory of its own campaign. The paper says the test revealed \"little Mason\" has the \"devastating genetic condition\", but the early diagnosis means he could be \"effectively cured\". \"The first of many\" reads the paper's headline.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/200a/live/e2fffc00-edd5-11f1-99a1-253766e7ad8b.jpg",
+   "head": "You only went and blew the doors off life",
+   "sum": "A line from the Royal Family's tribute to the late actor is front and centre of the Mirror's front page. \"Sir Michael, you only went and blew the doors off life,\" it wrote in a statement to X, in a reference to his famous line from The Italian Job.",
    "top": [
     {
-     "t": "'Beautiful' teen dies weeks after West Yorkshire crash as man, 18, is arrested",
-     "u": "https://www.mirror.co.uk/news/uk-news/amelia-khan-calderdale-crash-police-37935095"
+     "t": "Warren Buffett’s huge net worth revealed and where it will go after death",
+     "u": "https://www.mirror.co.uk/news/us-news/warren-buffett-net-worth-death-37935346"
     },
     {
-     "t": "Princess Kate joins William at glittering royal reception for first time in 3 years",
-     "u": "https://www.mirror.co.uk/news/royals/kate-william-king-queen-reception-37935057"
+     "t": "Warren Buffett’s incredible life drinking five Coca-Colas a day and living in £25,000 home bought in 1958",
+     "u": "https://www.mirror.co.uk/news/us-news/warren-buffett-dead-mcdonalds-cola-37935315"
     },
     {
-     "t": "Father who abducted and dismembered albino toddler, 2, among 5 facing execution",
-     "u": "https://www.mirror.co.uk/news/world-news/albino-murder-girl-death-penalty-37934668"
+     "t": "Winston Churchill’s 'wartime onesie' goes on display at new War Rooms exhibition",
+     "u": "https://www.mirror.co.uk/news/uk-news/winston-churchill-wartime-siren-suit-37934268"
     },
     {
-     "t": "Shocking Cardiff City fans' video sparks uproar as police investigate after Swansea game",
-     "u": "https://www.mirror.co.uk/sport/football/news/cardiff-fans-video-swansea-derby-37934818"
+     "t": "'One minute he had a temperature' - Mum backs NHS flu trial for 3,000 babies after her son left in coma",
+     "u": "https://www.mirror.co.uk/news/health/book-flu-vaccine-toddler-symptoms-37931820"
     },
     {
-     "t": "Earliest flu season in 20 years as patients must wear face masks at dozens of hospitals",
-     "u": "https://www.mirror.co.uk/news/health/earliest-flu-season-20-years-37934100"
+     "t": "Legendary investor Warren Buffett dies age 96 with huge £120bn fortune",
+     "u": "https://www.mirror.co.uk/news/world-news/warren-buffet-dead-aged-96-37935296"
     }
    ]
   },
@@ -223,29 +244,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/064c/live/50fd8090-ed0b-11f1-99b6-a35a62fa4264.jpg",
-   "head": "The digs of war",
-   "sum": "Photographs of students protesting at Essex University are splashed across the front page of the Sun, which says they are trying to block plans to house soldiers in empty university housing. \"The digs of war\", the paper says.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/96ba/live/68a493c0-edd1-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Our greatest movie star",
+   "sum": "Tributes to Sir Michael also lead the Sun, which writes he was \"our greatest movie star\".",
    "top": [
     {
-     "t": "Hitman who murdered taxi driver for £20,000 given second life term for another contract killing",
-     "u": "https://www.thesun.co.uk/news/41224846/hitman-gets-whole-life-term-for-taxi-murder/"
+     "t": "Kemi has ample ammunition for PMQs bust-up amid C4 and licence fee backlash – and it could be pure theatre",
+     "u": "https://www.thesun.co.uk/news/41233636/kemi-pmqs-bust-up-licence-fee-backlash/"
     },
     {
-     "t": "Couple told to demolish TWO ‘overwhelming’ Grand Designs-style extensions built without permission at UK beauty spot",
-     "u": "https://www.thesun.co.uk/news/41225108/couple-must-demolish-grand-designs-extensions-beauty-spot/"
+     "t": "Hotel owner dubbed ‘Goldfinger’, 82, in fiery court row as he denies dodging £160k bills for 9 years to fund lavish life",
+     "u": "https://www.thesun.co.uk/news/41233836/hotel-owner-goldfinger-denies-dodging-bills/"
     },
     {
-     "t": "EuroMillions results and numbers: National Lottery draw tonight, December 1",
-     "u": "https://www.thesun.co.uk/news/41224930/euromillions-results-national-lottery-draw-december-1-2026/"
+     "t": "Fury as Lisa Nandy bizarrely claims Netflix users should pay £180 licence fee as BBC ‘trained’ its staff",
+     "u": "https://www.thesun.co.uk/news/41233662/culture-secretary-defends-bbc-licence-fee-hike/"
     },
     {
-     "t": "Our woefully porous borders exposed again by Kate & Wills’ break-in – but PM too interested in TikTok nonsense to care",
-     "u": "https://www.thesun.co.uk/news/41224511/andy-burnham-purous-borders-kate-wills-raid-jane-moore/"
+     "t": "Education Secretary left red faced after mistakenly claiming British playwright William Shakespeare wrote novels",
+     "u": "https://www.thesun.co.uk/news/41233506/education-secretary-claims-shakespeare-wrote-novels/"
     },
     {
-     "t": "Bizarre moment bumbling thief records himself stealing smart glasses & ‘documents his own crime’",
-     "u": "https://www.thesun.co.uk/news/41227553/bizarre-moment-bumbling-thief-films-self/"
+     "t": "Teen girl’s hanging death ruled a homicide after horrific ‘psychological manipulation’ by member of Brit’s cult",
+     "u": "https://www.thesun.co.uk/news/41233771/cult-member-manipulated-teens-hanging-death-homicide/"
     }
    ]
   },
@@ -253,18 +274,39 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/bb60/live/4ad08a00-ed0b-11f1-99b6-a35a62fa4264.jpg",
-   "head": "TV film 'risks drowning out voices of victims'",
-   "sum": "The Daily Express is also dominated by Burnham's warning to Channel 4, adding that he told the broadcaster to \"listen very carefully\" to critics of the documentary ahead of its airing on Tuesday evening.",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/22c0/live/6e749d40-edd1-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Farage: Harry should resume Royal work",
+   "sum": "Nigel Farage says the Duke of Sussex should \"resume royal work\", the Express reports, despite the Reform UK leader's allegation that Harry has said \"some terrible things\" about the Royal Family.",
+   "top": [
+    {
+     "t": "Royal Mail warns of delivery delays as 66 UK postcodes affected today — full list",
+     "u": "https://www.express.co.uk/news/uk/2270690/royal-mail-latest-delivery-delays"
+    },
+    {
+     "t": "British boiler and radiator manufacturer collapses into administration after 15 years",
+     "u": "https://www.express.co.uk/life-style/life/2270533/british-boiler-radiator-manufacturer-collapses"
+    },
+    {
+     "t": "RAF Molesworth RECAP: Military base on lockdown after 'suspicious package' found",
+     "u": "https://www.express.co.uk/news/uk/2270896/raf-molesworth-live-suspicious-package"
+    },
+    {
+     "t": "POLL: Should GCSEs be ‘dumbed down’ by Labour?",
+     "u": "https://www.express.co.uk/news/uk/2270854/poll-should-gcses-be-dumbed"
+    },
+    {
+     "t": "Experts reveal 10 tricks to stretch your weekly food shop last longer as prices soar",
+     "u": "https://www.express.co.uk/news/uk/2270848/experts-reveal-10-tricks-stretch"
+    }
+   ]
   },
   {
    "k": "metro",
    "en": "Metro",
    "zh": "都市報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/827/cpsprodpb/1f6a/live/bffc0810-ed09-11f1-99b6-a35a62fa4264.jpg",
-   "head": "Burglars ask for a Royal pardon",
-   "sum": "\"Burglars ask for a Royal pardon\" says the Metro, after the two men who scaled a drainpipe and broke into a dressing room at the country home of the Prince and Princess of Wales plead guilty to burglary. The paper says they told the court they were \"so sorry\" and asked for \"forgiveness\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/828/cpsprodpb/ed70/live/4ee64e60-edd1-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Michael Caine: 1933 - 2026",
+   "sum": "The Metro's obituary for Sir Michael describes him as a \"British icon famed for his distinctive Cockney accent\". The actor appeared in 176 films and won two Academy Awards, the paper reports, adding that his family said he had \"died peacefully in his sleep\" in their statement announcing his death.",
    "top": [
     {
      "t": "Man sent £40,000 in unpaid fines because drivers use his ‘generic’ address",
@@ -285,96 +327,6 @@
     {
      "t": "Drunk passenger who squatted and exposed herself on flight jailed for 10 months",
      "u": "https://metro.co.uk/2026/12/01/drunk-passenger-squatted-exposed-flight-jailed-10-months-29830850/"
-    }
-   ]
-  },
-  {
-   "k": "daily_star",
-   "en": "Daily Star",
-   "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/daily_star.jpg",
-   "head": "Luke: I'll nuke Man U problems",
-   "sum": "Darts champion Luke Littler is pictured on the front page of the Daily Star, after he said he wanted to visit Manchester United players to share his winner's mentality and \"help avoid the drop\".",
-   "top": [
-    {
-     "t": "Huw Edwards claims Channel 4 'caved to mob' and 'destroyed its reputation' by cancelling doc",
-     "u": "https://www.dailystar.co.uk/news/latest-news/huw-edwards-slams-lust-blood-37935045"
-    },
-    {
-     "t": "Mum who exposed vagina on TUI flight violent past emerges after she's jailed",
-     "u": "https://www.dailystar.co.uk/news/latest-news/mum-who-exposed-vagina-tui-37934905"
-    },
-    {
-     "t": "Shameless Huw Edwards claims he has been demonised like tragic TV star Caroline Flack",
-     "u": "https://www.dailystar.co.uk/news/latest-news/shameless-huw-edwards-claims-been-37934861"
-    },
-    {
-     "t": "Sir Michael Caine's family life – coffee ad wife, two kids and long lost brother",
-     "u": "https://www.dailystar.co.uk/showbiz/sir-michael-caines-family-life-37934730"
-    },
-    {
-     "t": "Sir Michael Caine's most iconic film roles as tributes paid to Hollywood giant",
-     "u": "https://www.dailystar.co.uk/showbiz/sir-michael-caines-most-iconic-37934514"
-    }
-   ]
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/herald.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Reform UK MSP Graham Simpson has party whip withdrawn at Holyrood",
-     "u": "https://www.heraldscotland.com/news/26780304.reform-uk-msp-graham-simpson-whip-withdrawn/?ref=rss"
-    },
-    {
-     "t": "Sturgeon and Yousaf could face questions as MSPs back Aberdeen deaths inquiry",
-     "u": "https://www.heraldscotland.com/news/26780274.nhs-grampian-deaths-inquiry-report-summer/?ref=rss"
-    },
-    {
-     "t": "112 affordable rental homes to be built on long-vacant Glasgow site",
-     "u": "https://www.heraldscotland.com/news/26780216.construction-begins-112-affordable-homes-glasgow/?ref=rss"
-    },
-    {
-     "t": "Sir Michael Caine dies aged 93 after decades of film classics",
-     "u": "https://www.heraldscotland.com/news/26779927.sir-michael-caine-dies-aged-93-acclaimed-film-career/?ref=rss"
-    },
-    {
-     "t": "Glasgow to Motherwell train passengers end up in England after disruption",
-     "u": "https://www.heraldscotland.com/news/26780132.glasgow-motherwell-train-passengers-diverted-england/?ref=rss"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261201/daily_record.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Woman who vanished over a month ago last seen on ferry to Scots island",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/woman-who-vanished-over-month-37934953"
-    },
-    {
-     "t": "NHS Grampian review 'to be delivered in six months'",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/nhs-grampian-review-to-delivered-37934998"
-    },
-    {
-     "t": "Woman dies after horror two-vehicle crash in Aberdeenshire",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/woman-dies-after-horror-two-37934986"
-    },
-    {
-     "t": "Michael Caine’s lifelong friendship with Sean Connery that started after cheeky move from 007",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/michael-caines-lifelong-friendship-sean-37934907"
-    },
-    {
-     "t": "Tributes flood in for Michael Caine after 'one of the all time greats' dies aged 93",
-     "u": "https://www.dailyrecord.co.uk/entertainment/tributes-flood-michael-caine-after-37934906"
     }
    ]
   }
