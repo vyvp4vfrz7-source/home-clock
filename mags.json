@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:55Z",
+ "updated": "2026-12-02T12:34Z",
  "mags": [
   {
    "key": "soho",
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "The physicist Marvel calls to help build its cinematic universe",
+     "u": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/",
+     "d": "How a scientist helps build Hollywood’s quantum realm",
+     "img": ""
+    },
+    {
      "t": "Gaia’s latest, greatest data release is a gold mine of galactic discovery",
      "u": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/",
      "d": "Although this European mission to map the Milky Way ended last year, it’s set to shape astronomy for generations to come with newfound exoplanets, black holes, and much more from its vast catalog",
@@ -235,12 +241,6 @@
      "t": "NASA’s moon rover PROMISE marks a new era for lunar exploration",
      "u": "https://www.scientificamerican.com/article/nasas-moon-rover-promise-marks-a-new-era-for-lunar-exploration/",
      "d": "The space agency is going all in on “opportunistic science” with a moon rover originally designed for Mars",
-     "img": ""
-    },
-    {
-     "t": "Extraordinary missions in science",
-     "u": "https://www.scientificamerican.com/article/extraordinary-missions-in-science/",
-     "d": "These were the biggest science stories of 2026—from AI’s upending of math to the true cause of heart disease",
      "img": ""
     }
    ]
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "6 Night Sky Events to See in December, From Colorful Meteors to the Decade’s Biggest Full Moon",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVQ2cFNvRFhCX2hVenc1STVXZmNfX2c5SHZEdGY1Wm1ISGgya1oyM0NZbF8yTGFCeWpMVTNhMUdhYmFDb3FoSGV5NkNSTmw5NkdvSEVBRERyLXlVdVpVUHFxcVZGZ3U0OXFPa2NUU0trQm9NV2tSNFg0UjVEb1dPdHhBenYyVXZR?oc=5",
+     "t": "The Mystery of the Falling Tree Limbs",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0E3S2N1RVNwdjN2cHZFQXN3b2VjZDF5RzdDQmVlcWhjWnppS0IzZXo5TzZMU3ctU3FqUHZfOXZqSVB6aWJQVWRBQlVWVV9KQnNRT0hla3BOVldPYUMxZGpNeUFpMWJETWFWenNnb0xqRjIzOUw0RFRuMGlwWkMtc3BDRXFDbWs0NlE?oc=5",
      "d": "",
      "img": ""
     }
