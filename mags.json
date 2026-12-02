@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:36Z",
+ "updated": "2026-12-02T18:14Z",
  "mags": [
   {
    "key": "soho",
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
+     "u": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
+     "d": "Soaring numbers of satellites are already causing major problems for space science, but some experts say a newly approved proposal for a million more poses an existential threat",
+     "img": ""
+    },
+    {
      "t": "The physicist Marvel calls to help build its cinematic universe",
      "u": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/",
      "d": "How a scientist helps build Hollywood’s quantum realm",
@@ -235,12 +241,6 @@
      "t": "OpenAI’s new math breakthrough might yield better AI—someday",
      "u": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
      "d": "Mathematicians have struggled for generations to set bounds on a fundamental operation called matrix multiplication. Artificial intelligence has now delivered a surprisingly elegant answer",
-     "img": ""
-    },
-    {
-     "t": "NASA’s moon rover PROMISE marks a new era for lunar exploration",
-     "u": "https://www.scientificamerican.com/article/nasas-moon-rover-promise-marks-a-new-era-for-lunar-exploration/",
-     "d": "The space agency is going all in on “opportunistic science” with a moon rover originally designed for Mars",
      "img": ""
     }
    ]
