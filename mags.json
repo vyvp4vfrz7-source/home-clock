@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:21Z",
+ "updated": "2026-12-02T03:40Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,16 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-630676-disaya-6--819x1024.jpg",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/dsc01800-5-20261201110734-scaled.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "隱形健康守門員：在社區裏，誰可以成為連結的起點？",
+     "u": "https://www.mpweekly.com/culture/%e5%b0%88%e6%ac%84/%e9%9a%b1%e5%bd%a2%e5%81%a5%e5%ba%b7%e5%ae%88%e9%96%80%e5%93%a1%ef%bc%9a%e5%9c%a8%e7%a4%be%e5%8d%80%e8%a3%8f%ef%bc%8c%e8%aa%b0%e5%8f%af%e4%bb%a5%e6%88%90%e7%82%ba%e9%80%a3%e7%b5%90%e7%9a%84%e8%b5%b7",
+     "d": "最近讀社會學著作《人類最後的工作：在AI浪潮下，最難被取代也最受威脅的工作能力》，一直想着我們正在推動的社會處方。",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/dsc01800-5-20261201110734-scaled.jpg"
+    },
     {
      "t": "當代亞洲時裝設計師的自白 | 全球化下還需販賣異國情調嗎？",
      "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/fashion-asia-disaya-leje-275072",
@@ -114,12 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/%e6%89%93%e7%a0%b4%e8%a5%bf%e6%96%b9%e5%82%b3%e7%b5%b1%e5%a3%81%e5%a3%98%e7%9a%84%e4%ba%9e%e6%b4%b2%e8%a8%ad%e8%a8%88%e5%b8%ab%ef%bd%9c%e4%bd%a0%e4%b8%80%e5%ae%9a%e7%9c%8b%e9%81%8e%e4%bb%96-%e5%a5%b9",
      "d": "現代時裝工業的遊戲規則，在過去一個多世紀被歐美體系掌控。然而在這個由西方標準作主導的時裝舞台上，仍然有不少作為先鋒的亞洲設計師突圍而出，以無畏的勇氣與顛覆性的美學，走入西方時裝世界，甚至創 ...",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/11/inner-971902-whatsapp-image-2026-11-30-at-3.23.55-pm-3-1024x637.jpeg"
-    },
-    {
-     "t": "【極致香港】時裝設計師鏡頭下的香港 破邊洲藍眼淚閃爍、山野暮靄浮動、城市沒入雲濤 極致視覺美學 定格香港絢麗色彩",
-     "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e4%b8%80%e7%9e%ac%e9%96%93%c2%b2-%e5%9c%96%e8%bc%af-%e5%9f%8e%e6%99%af-274814",
-     "d": "香港極致的絢麗，凝於此刻。 羣嶽之下光影明滅、城市幾何與流光溢彩交融、我城地標幾乎淹沒於霧靄。這些畫面由時裝設計師TC Chan打造。 蛻變成風景攝影師的他，手握鏡頭把這個城市的視覺美學及色彩濃度 ...",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/11/-1-20261125133112.jpg"
     }
    ]
   },
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "Climate change is driving an explosion in dengue fever cases",
+     "u": "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/",
+     "d": "Dengue is the only major infectious disease that has seen rates of death and disability rise since 2000",
+     "img": ""
+    },
+    {
      "t": "The mathematical paradox of “Gabriel’s horn,” an infinite shape with finite volume",
      "u": "https://www.scientificamerican.com/article/the-mathematical-paradox-of-gabriels-horn-an-infinite-shape-with-finite-volume/",
      "d": "It is impossible to paint “Gabriel’s horn” because its surface is infinite, but its volume is finite. Could you cover its surface by filling it with paint?",
@@ -235,12 +241,6 @@
      "t": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit",
      "u": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
      "d": "After days of speculation about AI breaking encryption, Anthropic has revealed a breakthrough—albeit one whose implications are more theoretical than practical",
-     "img": ""
-    },
-    {
-     "t": "Expect more aftershocks in California after this weekend’s earthquake, experts say",
-     "u": "https://www.scientificamerican.com/article/expect-more-aftershocks-in-california-after-this-weekends-earthquake-experts-say/",
-     "d": "A magnitude 5.0 earthquake that hit last Saturday has set off dozens of aftershocks in the days since",
      "img": ""
     }
    ]
@@ -313,57 +313,57 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61114/mummifed-crocodile-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61116/t-rex-triceratops-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "A T. rex Hunting Strategy Compared to \"Cow Tipping\" May Not Have Held Up Against Triceratops",
+     "u": "https://www.discovermagazine.com/a-t-rex-hunting-strategy-compared-to-cow-tipping-may-not-have-held-up-against-triceratops-50042",
+     "d": "Learn more about the T. rex 's common \"cow-tipping\" hunting strategy and why it may not have worked well on Triceratops .",
+     "img": "https://cdn.discovermagazine.com/assets/image/61116/t-rex-triceratops-t.jpg"
+    },
+    {
+     "t": "Two Rare 1,000-Year-Old \"Magic Bowls\" May Have Been Meant to Ward Off Illness, Bad Luck, and the Evil Eye",
+     "u": "https://www.discovermagazine.com/two-rare-1-000-year-old-magic-bowls-may-have-been-meant-to-ward-off-illness-bad-luck-and-the-evil-eye-50038",
+     "d": "Learn more about the first incantation bowls found at an archaeological site in Israel that were likely used for a household protection spell.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61121/abbasid-magic-incantation-bowl-ramla-israel-t.jpg"
+    },
+    {
+     "t": "Madagascar’s Extinct Dwarf Hippos Crossed 250 Miles of Open Ocean, and They May Have Floated the Whole Way",
+     "u": "https://www.discovermagazine.com/madagascar-s-extinct-dwarf-hippos-crossed-250-miles-of-open-ocean-and-they-may-have-floated-the-whole-way-50041",
+     "d": "Learn how ancient DNA points to a single arrival of Madagascar’s dwarf hippos somewhere between 4.2 million and 1 million years ago, and why no land mammal has reached Madagascar on its own.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61125/hippo-t.jpg"
+    },
+    {
+     "t": "BepiColombo Finally Reaches Mercury After an 8-Year-Long Journey and Many Flybys",
+     "u": "https://www.discovermagazine.com/bepicolombo-finally-reaches-mercury-after-an-8-year-long-journey-and-many-flybys-50044",
+     "d": "Learn how on Nov. 21, 2026, after traveling 6 billion miles, the spacecraft will become the second-ever mission to orbit Mercury.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61124/planet-mercury-t.jpg"
+    },
+    {
+     "t": "Newly Discovered Spider Covers Itself in Mud to Stay Hidden on the Forest Floor",
+     "u": "https://www.discovermagazine.com/newly-discovered-spider-covers-itself-in-mud-to-stay-hidden-on-the-forest-floor-50037",
+     "d": "Learn how a newly described spider from a Thai forest floor spends its entire life under a coat of soil that nobody can explain, and why researchers had to wash it before they could tell which species it was.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61119/mud-spider-t.jpg"
+    },
+    {
+     "t": "Peanut-Sized Octopuses Hitch Rides on Jellyfish During the World's Largest Daily Migration",
+     "u": "https://www.discovermagazine.com/peanut-sized-octopuses-hitch-rides-on-jellyfish-during-the-world-s-largest-daily-migration-50043",
+     "d": "Learn what the Blue Planet III team say about some of the argonaut stars of episode five, “The Deep.”",
+     "img": "https://cdn.discovermagazine.com/assets/image/61117/argonaut-male-on-top-of-jellyfish-t.jpg"
+    },
+    {
+     "t": "When It Comes to Good Sleep, Consistency Is an Often Overlooked but Vital Factor",
+     "u": "https://www.discovermagazine.com/when-it-comes-to-good-sleep-consistency-is-an-often-overlooked-but-vital-factor-50040",
+     "d": "Many people focus on the number of hours they sleep, but sleep regularity is an increasingly powerful predictor of overall health.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61115/consistent-sleep-t.jpg"
+    },
     {
      "t": "Ancient Egyptian Crocodile Mummies Were Embalmed With the Same Pine Tar and Beeswax Recipe For Centuries",
      "u": "https://www.discovermagazine.com/ancient-egyptian-crocodile-mummies-were-embalmed-with-the-same-pine-tar-and-beeswax-recipe-for-centuries-50039",
      "d": "Discover how researchers tested seven crocodile mummies from sites across Egypt and found that those from one location were embalmed with the same materials, despite being separated by centuries.",
      "img": "https://cdn.discovermagazine.com/assets/image/61114/mummifed-crocodile-t.jpg"
-    },
-    {
-     "t": "45,000 Years Ago, Ancient Humans in Australia Had a Diverse Diet of Wallabies, Flying Foxes, and Snakes",
-     "u": "https://www.discovermagazine.com/45-000-years-ago-ancient-humans-in-australia-had-a-diverse-diet-of-wallabies-flying-foxes-and-snakes-50034",
-     "d": "Learn about new fossil findings in Australia that challenge a long-held idea about ancient human diets and hunting strategies.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61096/boodie-cave-barrow-island-research-team-t.jpg"
-    },
-    {
-     "t": "Mammals' Ancient Ancestors Reverted to a Lizard-Like Stance Before Evolving Modern Posture",
-     "u": "https://www.discovermagazine.com/mammals-ancient-ancestors-reverted-to-a-lizard-like-stance-before-evolving-modern-posture-50036",
-     "d": "Learn about the evolutionary path that led mammals to embrace their modern posture, abandoning the lizard-like posture of their ancient ancestors.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61103/virginia-opossum-t.jpg"
-    },
-    {
-     "t": "A Stone Tool May Have Cracked This Giant Deer Bone Open for Marrow 13,500 Years Ago",
-     "u": "https://www.discovermagazine.com/a-stone-tool-may-have-cracked-this-giant-deer-bone-open-for-marrow-13-500-years-ago-50035",
-     "d": "Learn how two deer leg bones dug out of a Waterford cave in 1879, and written off a century later as untouched by human hands, may hold the oldest trace of people in Ireland.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61102/deer-cave-man-t.jpg"
-    },
-    {
-     "t": "A 180-Million-Year-Old Rift is Reawakening Inside One of Africa’s Oldest Landmasses",
-     "u": "https://www.discovermagazine.com/a-180-million-year-old-rift-is-reawakening-inside-one-of-africa-s-oldest-landmasses-50031",
-     "d": "Learn how trenches, underground scans, and desert sands helped researchers trace renewed movement along an ancient fault in Botswana.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61101/rock-near-kalahari-t.jpg"
-    },
-    {
-     "t": "Ohio Zoo Welcomes Two Rare White Rhino Calves, Including the First Sixth-Generation Calf Born Outside Africa",
-     "u": "https://www.discovermagazine.com/ohio-zoo-welcomes-two-rare-white-rhino-calves-including-the-first-sixth-generation-calf-born-outside-africa-50030",
-     "d": "Learn how decades of carefully planned breeding helped an Ohio conservation center reach a milestone for southern white rhinos, whose zoo-born females often struggle to reproduce.",
-     "img": "https://cdn.discovermagazine.com/undefined"
-    },
-    {
-     "t": "Newly Discovered Deep-Sea Clam Lives Inside a Sea Urchin's Throat",
-     "u": "https://www.discovermagazine.com/newly-discovered-deep-sea-clam-lives-inside-a-sea-urchin-s-throat-50029",
-     "d": "Learn how researchers identified a new clam species living inside a sea urchin’s throat and found its relatives hidden in a 150-year-old Challenger expedition specimen.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61089/vaticinaria-gulicola-deep-sea-clam-t.jpg"
-    },
-    {
-     "t": "Science on Mars Paused as NASA Investigates Mysterious Issue With the Perseverance Rover",
-     "u": "https://www.discovermagazine.com/science-on-mars-paused-as-nasa-investigates-mysterious-issue-with-the-perseverance-rover-50033",
-     "d": "Learn more about the latest technical difficulties for Perseverance and Mars Odyssey.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61094/perseverance-rover-nasa-t.jpg"
     }
    ]
   }
