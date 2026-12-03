@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 API = "https://api.octopus.energy/v1/"
 TZ = ZoneInfo("Europe/London")
 DAYS = 31                      # half-hours fetched (a month: peak hours, always-on power, tariff check)
-KEEP = 15                      # days kept on the main energy page (two weeks + today)
+KEEP = 31                      # days kept on the main energy page, each with its 48 half-hours (pick any day)
 HIST = 760                     # daily history for the review page: this year vs last year
 LAT, LON = 51.611, -0.424      # Northwood, for heating vs outdoor temperature
 KEY = os.environ.get("OCTOPUS_API_KEY", "").strip()
@@ -150,8 +150,6 @@ def fuel_block(fuel, point, since, until, now):
     base = [[d["d"], round(min(d["hh"]) * 2000)] for d in full]      # lowest half-hour of the day, in watts
     month = {d["d"]: (d["hh"], d["p"]) for d in full}
     out_days = out_days[-KEEP:]
-    for d in out_days[:-3]:                  # keep the half-hours only for the latest days (smaller file)
-        del d["hh"]
     upcoming = []                            # today's and tomorrow's prices on time-of-use tariffs (Agile, Go...)
     if unit and len(set(r["value_inc_vat"] for r in unit if parse(r["valid_from"]) and parse(r["valid_from"]) >= now - timedelta(hours=24))) > 2:
         for r in sorted(unit, key=lambda r: r["valid_from"]):
