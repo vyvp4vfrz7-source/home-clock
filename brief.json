@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-02T17:45+00:00",
+ "updated": "2026-12-03T05:41+00:00",
  "en": {
-  "greeting": "Good evening — Wednesday 2 December",
+  "greeting": "Good morning — Thursday 3 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
       "t": "Warren Buffett dies at 96",
-      "d": "Berkshire Hathaway said its legendary investor died on Tuesday. Greg Abel already runs the conglomerate Buffett built over six decades.",
-      "u": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+      "d": "The investor who built Berkshire Hathaway into a $1.2 trillion giant died on Tuesday. His folksy letters and value-investing style shaped generations of investors.",
+      "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
      },
      {
-      "t": "Russian strike on Kharkiv bus station kills at least six",
-      "d": "Russia also hit a bridge in Cherkasy in a large missile and drone attack, Zelensky said, even as US envoys talk up peace prospects.",
-      "u": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"
+      "t": "Russian strikes on Kyiv hit British ambassador's residence",
+      "d": "Around 40 missiles and nearly 100 drones killed six people across Ukraine; Britain summoned Russia's envoy after its Kyiv residence was damaged.",
+      "u": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
      },
      {
-      "t": "Kim Jong Un begins state visit to Beijing",
-      "d": "Xi Jinping pledged closer economic and strategic ties with North Korea, a show of unity watched closely in Seoul, Tokyo and Washington.",
-      "u": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+      "t": "Iran threatens Gulf oil exports as Trump rules out a deal",
+      "d": "Tehran warned it could disrupt Gulf oil shipments after Trump said he was not seeking an agreement, raising fears of an energy shock.",
+      "u": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Eisenkot says he is days from forming Israeli government",
-      "d": "The former army chief says coalition deals with his main allies are in place, which would end the Netanyahu era.",
+      "t": "Race for next UN chief deadlocked after tenth ballot",
+      "d": "Ecuador's Espinosa quit after another Security Council straw poll; Rebeca Grynspan leads, but no one is clear of a veto with Guterres leaving at month's end.",
+      "u": "https://www.reuters.com/world/china/ecuadors-espinosa-quits-contest-become-next-un-chief-2026-12-01/"
+     },
+     {
+      "t": "Eisenkot moves to form Israeli minority government",
+      "d": "Gadi Eisenkot announced coalition deals giving him 48 of 120 seats against Netanyahu's 46, ahead of a 6 December deadline.",
       "u": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
      },
      {
-      "t": "Poland urges NATO to shoot down Russian missiles earlier",
-      "d": "After Russian missiles struck Polish territory, Foreign Minister Sikorski said NATO must intercept missiles and drones before they land.",
-      "u": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
+      "t": "Kim Jong Un meets Xi Jinping in Beijing",
+      "d": "Kim called ties with China his top foreign-policy priority; neither side's readout mentioned North Korea's nuclear programme.",
+      "u": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
      },
      {
-      "t": "UAE quits four-nation Sudan peace group",
-      "d": "Egypt, Saudi Arabia and the US remain in the 'Quad' trying to end Sudan's war, a blow to mediation efforts.",
-      "u": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
-     },
-     {
-      "t": "Kushner says Russia signals it wants lasting peace",
-      "d": "The US envoy said Moscow wants a durable end to the Ukraine war, while Rubio warned the conflict could spill over.",
-      "u": "https://apnews.com/article/kushner-witkoff-russia-ukraine-war-talks-aa7684a961364bdc64522beede7dcbb6"
+      "t": "India votes to expand parliament, reserve a third for women",
+      "d": "The lower house backed raising seats from 543 to up to 850, redrawing the political map; the upper house must still approve.",
+      "u": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Oil jumps after ship attacks in Strait of Hormuz",
-      "d": "Brent rose almost 5% to about $95 a barrel on Monday and climbed again on Wednesday. Stocks wavered as AI shares slipped.",
-      "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+      "t": "Dow rises as investors flee tech; Nasdaq slips",
+      "d": "The Dow gained about 0.6% while the Nasdaq fell as chip stocks slid; gold jumped and the 10-year yield sat near 5%, with a Fed decision due 9 December.",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
      },
      {
-      "t": "US Treasury says Iran's oil trade has been halted",
-      "d": "Scott Bessent says sanctions isolating Iran's economy have stopped its oil exports and hit its currency hard.",
-      "u": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/"
+      "t": "China curbs robot exports in tariff row",
+      "d": "Beijing restricted exports of robots in response to Trump's tariff threats, widening the trade fight into advanced manufacturing.",
+      "u": "https://www.japantimes.co.jp/business/2026/12/02/tech/xi-robot-curbs-trump-china/"
      },
      {
-      "t": "Strong US data lifts bets on another Fed rate rise",
-      "d": "Bond yields and the dollar rose, while Bitcoin sits near $60,000 after a 27% fall in a month.",
-      "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+      "t": "Ford recalls nearly 800,000 SUVs over carbon monoxide",
+      "d": "The carmaker is recalling the vehicles over a carbon-monoxide risk linked to at least two deaths.",
+      "u": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
      }
     ]
    },
@@ -72,34 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Apple accuses OpenAI of stealing 481 trade secrets",
-      "d": "An amended lawsuit says ex-Apple staff, including OpenAI hardware chief Tang Tan, took confidential files. OpenAI has countersued Apple.",
-      "u": "https://dataconomy.com/2026/12/02/apple-alleges-openai-stole-481-trade-secrets-through/"
-     },
-     {
-      "t": "Nvidia and SpaceX plan AI supercomputer in orbit",
-      "d": "Nvidia unveiled 'Kyber Galaxy', a compact AI computing system due to launch on SpaceX in 2027.",
+      "t": "Nvidia and SpaceX unveil AI supercomputer for space",
+      "d": "Kyber Galaxy packs 72 Rubin GPUs and 36 Vera CPUs into a space-qualified system, with a first launch planned for 2027.",
       "u": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
      },
      {
-      "t": "Nvidia's Huang grilled by Congress over China chips",
-      "d": "Jensen Huang gave about 12 hours of closed-door testimony and denied knowingly breaking the law; prosecutors have also subpoenaed Nvidia.",
-      "u": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+      "t": "Jensen Huang grilled by Congress over China spy affair",
+      "d": "The Nvidia chief faced nearly 12 hours of questions about a former executive suspected of spying for China; chip stocks fell.",
+      "u": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
      },
      {
-      "t": "Amazon releases Ergo, a huge open-weight AI model",
-      "d": "The 1.1-trillion-parameter model targets coding and AI agents and is Amazon's most capable to date.",
-      "u": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      "t": "Apple says OpenAI took 481 trade secrets",
+      "d": "An amended lawsuit escalates a hiring war between the two firms; OpenAI has not been found liable and the claims are unproven.",
+      "u": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
      },
      {
-      "t": "AI finds 18-year-old flaw that bypasses Secure Boot",
-      "d": "A critical firmware bug in PC boot code was found by an Anthropic model and separately by Google, showing AI's growing role in security research.",
-      "u": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+      "t": "Google plans Search agent that shops and calls for you",
+      "d": "Reports say Google wants Search to act as a personal AI agent from 2027, sending emails, buying things and calling businesses.",
+      "u": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
      },
      {
-      "t": "Canada says AI-driven hackers breached export system",
-      "d": "About 125,000 documents were affected and thousands of firms notified, a sign of attackers using AI tools.",
-      "u": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"
+      "t": "Amazon releases cheap open coding model Ergo",
+      "d": "The open-weights model costs $1 per million input tokens, adding price pressure in the AI coding market.",
+      "u": "https://www.aboutamazon.com/amazon-ergo"
+     },
+     {
+      "t": "Meta's Muse Charm AI gadget to cost $299",
+      "d": "Meta confirmed the price of its AI-agent hardware, which comes bundled with a Verizon 5G plan.",
+      "u": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
      }
     ]
    },
@@ -107,19 +107,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Congo Ebola outbreak passes 6,000 deaths",
-      "d": "The Bundibugyo strain has no approved vaccine and has spread to eight provinces; a candidate vaccine is now in efficacy trials.",
-      "u": "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+      "t": "AI spots lung problems radiologists missed",
+      "d": "In an interim trial of nearly 50,000 patients, AI flagged 370 missed cases, including nodules and one early lung cancer.",
+      "u": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
      },
      {
-      "t": "Pentagon confirms China tested a space-based weapon",
-      "d": "The test adds to worries about an arms race in orbit and the safety of satellites.",
-      "u": "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa"
+      "t": "Google opens CellGemma model for drug research",
+      "d": "The open model predicts how cells respond to drugs; early cancer findings are still preclinical.",
+      "u": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research"
      },
      {
-      "t": "UK AI institute warns progress may outpace safeguards",
-      "d": "In a letter to the Prime Minister, it said AI-assisted research could speed up sharply in 2027.",
-      "u": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+      "t": "Proteins hold clues to Earth's oxygen history",
+      "d": "A NASA-funded study found traces of when oxygen rose on early Earth preserved in the structure of modern proteins.",
+      "u": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins"
      }
     ]
    },
@@ -127,44 +127,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "UK summons China's ambassador over stun gun threats",
-      "d": "Reports say embassy guards threatened protesters with stun guns; police are investigating two incidents.",
-      "u": "https://apnews.com/article/britain-china-embassy-protests-stun-weapons-ambassador-1d60e77399b2339b066fcde713a86575"
+      "t": "NHS approves AI tool to predict heart attacks",
+      "d": "CaRi-Heart, from Oxford spinout Caristo, reads inflammation around heart arteries on scans to flag patients at risk years ahead.",
+      "u": "https://www.bbc.com/news/articles/cmpw4k8ve8z8o"
      },
      {
-      "t": "UK sanctions Russia's rival to Starlink",
-      "d": "The Foreign Office announced 17 sanctions targeting Russia's satellite internet network, the first NATO country to do so.",
-      "u": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+      "t": "Burnham admits EU's rightward shift complicates closer ties",
+      "d": "The prime minister acknowledged a wave of right-wing governments in Europe makes his plan to deepen UK-EU links harder.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-02/burnham-acknowledges-the-eu-s-right-wing-wave-complicates-his-plan"
      },
      {
-      "t": "Berkeley Homes warns of 'unprecedented' London property slump",
-      "d": "The developer blamed taxes and red tape, and its shares fell sharply.",
-      "u": "https://www.thisismoney.co.uk/money/markets/article-16338433/London-property-unprecedented-decline-taxes-red-tape-warns-Berkeley-Homes-shares-plunge.html"
+      "t": "Britain steps up war readiness and defence spending",
+      "d": "The government set out a strategy to prepare the country for possible conflict, amid Russian strikes that hit its Kyiv residence.",
+      "u": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月2日星期三",
+  "greeting": "早晨 — 12月3日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "「股神」巴菲特逝世 終年96歲",
-      "d": "Berkshire Hathaway宣布傳奇投資者巴菲特周二離世。他花六十年建立的集團現已由阿貝爾掌舵。",
-      "u": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+      "t": "巴菲特辭世 終年96歲",
+      "d": "股神巴菲特周二離世，他把Berkshire Hathaway打造成市值1.2萬億美元的企業，其價值投資理念和致股東信影響幾代投資者。",
+      "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
      },
      {
-      "t": "俄軍空襲哈爾科夫巴士站 最少六死",
-      "d": "澤連斯基指俄羅斯亦以大批導彈及無人機襲擊切爾卡瑟一條橋，而美方特使仍稱和談有進展。",
-      "u": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"
+      "t": "俄軍空襲基輔 英國大使官邸受損",
+      "d": "俄羅斯發射約40枚導彈及近100架無人機，烏克蘭多地六人死亡；英國大使官邸受損，英方召見俄國代辦。",
+      "u": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
      },
      {
-      "t": "金正恩展開訪華國事訪問",
-      "d": "習近平承諾加強與北韓的經濟及戰略關係，南韓、日本及美國密切關注兩國展示團結。",
-      "u": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+      "t": "伊朗威脅海灣石油出口 特朗普稱無意談判",
+      "d": "特朗普表示無意與伊朗達成協議後，德黑蘭警告或干擾海灣石油運輸，市場憂慮能源價格急升。",
+      "u": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
      }
     ]
    },
@@ -172,24 +172,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "艾森科特稱數日內可組成以色列新政府",
-      "d": "前軍隊參謀長表示已與主要盟友達成聯合執政協議，若成事將結束內塔尼亞胡時代。",
+      "t": "聯合國秘書長選舉陷僵局",
+      "d": "厄瓜多爾候選人埃斯皮諾薩在安理會第十輪非正式投票後退選，格林斯潘暫時領先，古特雷斯月底卸任。",
+      "u": "https://www.reuters.com/world/china/ecuadors-espinosa-quits-contest-become-next-un-chief-2026-12-01/"
+     },
+     {
+      "t": "艾森科特擬組以色列少數派政府",
+      "d": "艾森科特宣布聯盟協議，掌120席中的48席，對比內塔尼亞胡陣營46席，須於12月6日前組閣。",
       "u": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
      },
      {
-      "t": "波蘭促北約及早擊落俄導彈",
-      "d": "俄羅斯導彈落入波蘭境內後，外長西科爾斯基要求北約在導彈及無人機落地前攔截。",
-      "u": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
+      "t": "金正恩訪京晤習近平",
+      "d": "金正恩稱對華關係是外交首要任務，雙方新聞稿均未提及北韓核問題。",
+      "u": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
      },
      {
-      "t": "阿聯酋退出蘇丹和平四國小組",
-      "d": "埃及、沙特及美國仍留在致力結束蘇丹戰爭的「四方」小組，調停工作受挫。",
-      "u": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
-     },
-     {
-      "t": "庫什納稱俄方表示想持久停戰",
-      "d": "美國特使表示莫斯科希望持久結束烏克蘭戰爭，但盧比奧警告戰火或會蔓延。",
-      "u": "https://apnews.com/article/kushner-witkoff-russia-ukraine-war-talks-aa7684a961364bdc64522beede7dcbb6"
+      "t": "印度下議院通過擴大議會 三分一議席保留予女性",
+      "d": "印度下議院通過把議席由543席增至最多850席，並預留三分一予女性，仍須上議院通過。",
+      "u": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
      }
     ]
    },
@@ -197,19 +197,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "荷姆茲海峽船隻遇襲 油價急升",
-      "d": "布蘭特期油周一升近5%至每桶約95美元，周三再升；股市反覆，AI股回落。",
-      "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+      "t": "道指升 資金撤出科技股 納指跌",
+      "d": "道指升約0.6%，晶片股拖累納指下跌；金價急升，十年期美債息約5厘，聯儲局12月9日議息。",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
      },
      {
-      "t": "美財政部稱已截斷伊朗石油貿易",
-      "d": "貝森特表示孤立伊朗經濟的制裁已令其石油出口停頓，並重創伊朗貨幣。",
-      "u": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/"
+      "t": "中國限制機械人出口反制關稅",
+      "d": "北京限制機械人出口，回應特朗普的關稅威脅，貿易戰擴展至先進製造業。",
+      "u": "https://www.japantimes.co.jp/business/2026/12/02/tech/xi-robot-curbs-trump-china/"
      },
      {
-      "t": "美國數據強勁 加息預期升溫",
-      "d": "債息及美元上升，比特幣一個月內跌27%後徘徊約6萬美元。",
-      "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+      "t": "福特回收近80萬輛SUV 涉一氧化碳風險",
+      "d": "福特因一氧化碳洩漏風險回收近80萬輛SUV，事件涉及至少兩宗死亡。",
+      "u": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
      }
     ]
    },
@@ -217,34 +217,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Apple指控OpenAI盜取481項商業機密",
-      "d": "修訂後的訴狀指前Apple員工，包括OpenAI硬件主管Tang Tan，帶走機密文件；OpenAI已反告Apple。",
-      "u": "https://dataconomy.com/2026/12/02/apple-alleges-openai-stole-481-trade-secrets-through/"
-     },
-     {
-      "t": "Nvidia聯手SpaceX 送AI超級電腦上太空",
-      "d": "Nvidia發表小型AI運算系統「Kyber Galaxy」，計劃2027年由SpaceX送上軌道。",
+      "t": "Nvidia與SpaceX推太空AI系統",
+      "d": "Kyber Galaxy配備72枚Rubin GPU及36枚Vera CPU，可在太空運作，計劃2027年首次發射。",
       "u": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
      },
      {
-      "t": "Nvidia黃仁勳就晶片流入中國接受國會盤問",
-      "d": "黃仁勳閉門作供約12小時，否認明知違法；檢方亦已向Nvidia發出傳票。",
-      "u": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+      "t": "黃仁勳就中國間諜案接受國會質詢",
+      "d": "Nvidia行政總裁接受近12小時質詢，涉及一名懷疑為中國從事間諜活動的前高層，晶片股下跌。",
+      "u": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
      },
      {
-      "t": "Amazon推出開放權重大模型Ergo",
-      "d": "這個1.1萬億參數模型主打編程及AI代理，是Amazon至今最強模型。",
-      "u": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      "t": "Apple指OpenAI竊取481項商業秘密",
+      "d": "Apple修訂訴訟，指控OpenAI挖角時取得至少481項商業秘密，指控未經證實。",
+      "u": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
      },
      {
-      "t": "AI揪出潛藏18年可繞過安全開機的漏洞",
-      "d": "電腦開機韌體的嚴重漏洞先後被Anthropic模型及Google發現，反映AI在保安研究的角色日增。",
-      "u": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+      "t": "Google擬推可代購物致電的搜尋助理",
+      "d": "據報Google計劃由2027年起把搜尋變成個人AI助理，可代用戶發電郵、購物及致電商戶。",
+      "u": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
      },
      {
-      "t": "加拿大指AI黑客入侵出口許可系統",
-      "d": "約12.5萬份文件受影響，數千家公司已獲通知，顯示攻擊者正使用AI工具。",
-      "u": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"
+      "t": "Amazon推平價開源編程模型Ergo",
+      "d": "開放權重模型Ergo每百萬輸入token收費1美元，加劇AI編程市場的價格競爭。",
+      "u": "https://www.aboutamazon.com/amazon-ergo"
+     },
+     {
+      "t": "Meta AI裝置Muse Charm定價299美元",
+      "d": "Meta確認AI助理裝置Muse Charm售299美元，並捆綁Verizon 5G計劃。",
+      "u": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
      }
     ]
    },
@@ -252,19 +252,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "剛果伊波拉疫情死亡逾6,000人",
-      "d": "本迪布焦型病毒並無認可疫苗，已擴散至八個省份；一款候選疫苗正進行效力測試。",
-      "u": "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+      "t": "AI分析胸肺X光 找出醫生漏看個案",
+      "d": "近五萬名病人的中期試驗中，AI找出370宗放射科醫生漏看的個案，包括肺結節及一宗早期肺癌。",
+      "u": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
      },
      {
-      "t": "五角大樓證實中國測試太空武器",
-      "d": "測試加劇外界對太空軍備競賽及衛星安全的憂慮。",
-      "u": "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa"
+      "t": "Google開放CellGemma模型助藥物研究",
+      "d": "開源模型可預測細胞對藥物的反應，癌症相關發現仍屬臨床前階段。",
+      "u": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research"
      },
      {
-      "t": "英國AI安全研究所警告發展或快過防護",
-      "d": "研究所致函首相，指AI輔助研究可能在2027年大幅加速。",
-      "u": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+      "t": "蛋白質藏地球含氧歷史線索",
+      "d": "NASA資助的研究發現，現代蛋白質結構保留了早期地球氧氣上升時期的痕跡。",
+      "u": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins"
      }
     ]
    },
@@ -272,19 +272,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國召見中國大使 涉使館保安以電槍威嚇",
-      "d": "有報道指使館保安以電槍威嚇示威者，警方正調查兩宗事件。",
-      "u": "https://apnews.com/article/britain-china-embassy-protests-stun-weapons-ambassador-1d60e77399b2339b066fcde713a86575"
+      "t": "NHS批准AI工具預測心臟病",
+      "d": "牛津大學初創Caristo研發的CaRi-Heart分析心臟血管周圍炎症，可提早數年找出高風險病人。",
+      "u": "https://www.bbc.com/news/articles/cmpw4k8ve8z8o"
      },
      {
-      "t": "英國制裁俄羅斯版Starlink",
-      "d": "外交部宣布17項制裁針對俄羅斯衛星互聯網網絡，是首個這樣做的北約國家。",
-      "u": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+      "t": "賓咸承認歐盟右轉令英歐修好更難",
+      "d": "首相賓咸承認歐洲右翼政府抬頭，令他深化英歐關係的計劃更添難度。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-02/burnham-acknowledges-the-eu-s-right-wing-wave-complicates-his-plan"
      },
      {
-      "t": "Berkeley Homes警告倫敦樓市「前所未有」下滑",
-      "d": "發展商歸咎稅項及繁文縟節，股價應聲急跌。",
-      "u": "https://www.thisismoney.co.uk/money/markets/article-16338433/London-property-unprecedented-decline-taxes-red-tape-warns-Berkeley-Homes-shares-plunge.html"
+      "t": "英國加強備戰及國防投資",
+      "d": "政府公布加強備戰及國防投資策略，俄軍空襲亦波及英國駐基輔大使官邸。",
+      "u": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means"
      }
     ]
    }
@@ -293,87 +293,91 @@
  "sources": [
   {
    "title": "Warren Buffett dies at 96",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
   },
   {
-   "title": "Russian strike on Kharkiv bus station kills at least six",
-   "url": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"
+   "title": "Russian strikes on Kyiv hit British ambassador's residence",
+   "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
   },
   {
-   "title": "Kim Jong Un begins state visit to Beijing",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+   "title": "Iran threatens Gulf oil exports as Trump rules out a deal",
+   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
   },
   {
-   "title": "Eisenkot says he is days from forming Israeli government",
+   "title": "Race for next UN chief deadlocked after tenth ballot",
+   "url": "https://www.reuters.com/world/china/ecuadors-espinosa-quits-contest-become-next-un-chief-2026-12-01/"
+  },
+  {
+   "title": "Eisenkot moves to form Israeli minority government",
    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
   },
   {
-   "title": "Poland urges NATO to shoot down Russian missiles earlier",
-   "url": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
+   "title": "Kim Jong Un meets Xi Jinping in Beijing",
+   "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
   },
   {
-   "title": "UAE quits four-nation Sudan peace group",
-   "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
+   "title": "India votes to expand parliament, reserve a third for women",
+   "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
   },
   {
-   "title": "Kushner says Russia signals it wants lasting peace",
-   "url": "https://apnews.com/article/kushner-witkoff-russia-ukraine-war-talks-aa7684a961364bdc64522beede7dcbb6"
+   "title": "Dow rises as investors flee tech; Nasdaq slips",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
   },
   {
-   "title": "Oil jumps after ship attacks in Strait of Hormuz",
-   "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+   "title": "China curbs robot exports in tariff row",
+   "url": "https://www.japantimes.co.jp/business/2026/12/02/tech/xi-robot-curbs-trump-china/"
   },
   {
-   "title": "US Treasury says Iran's oil trade has been halted",
-   "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/"
+   "title": "Ford recalls nearly 800,000 SUVs over carbon monoxide",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
   },
   {
-   "title": "Apple accuses OpenAI of stealing 481 trade secrets",
-   "url": "https://dataconomy.com/2026/12/02/apple-alleges-openai-stole-481-trade-secrets-through/"
-  },
-  {
-   "title": "Nvidia and SpaceX plan AI supercomputer in orbit",
+   "title": "Nvidia and SpaceX unveil AI supercomputer for space",
    "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
   },
   {
-   "title": "Nvidia's Huang grilled by Congress over China chips",
-   "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+   "title": "Jensen Huang grilled by Congress over China spy affair",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
   },
   {
-   "title": "Amazon releases Ergo, a huge open-weight AI model",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+   "title": "Apple says OpenAI took 481 trade secrets",
+   "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
   },
   {
-   "title": "AI finds 18-year-old flaw that bypasses Secure Boot",
-   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+   "title": "Google plans Search agent that shops and calls for you",
+   "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
   },
   {
-   "title": "Canada says AI-driven hackers breached export system",
-   "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"
+   "title": "Amazon releases cheap open coding model Ergo",
+   "url": "https://www.aboutamazon.com/amazon-ergo"
   },
   {
-   "title": "Congo Ebola outbreak passes 6,000 deaths",
-   "url": "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+   "title": "Meta's Muse Charm AI gadget to cost $299",
+   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
   },
   {
-   "title": "Pentagon confirms China tested a space-based weapon",
-   "url": "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa"
+   "title": "AI spots lung problems radiologists missed",
+   "url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
   },
   {
-   "title": "UK AI institute warns progress may outpace safeguards",
-   "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+   "title": "Google opens CellGemma model for drug research",
+   "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research"
   },
   {
-   "title": "UK summons China's ambassador over stun gun threats",
-   "url": "https://apnews.com/article/britain-china-embassy-protests-stun-weapons-ambassador-1d60e77399b2339b066fcde713a86575"
+   "title": "Proteins hold clues to Earth's oxygen history",
+   "url": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins"
   },
   {
-   "title": "UK sanctions Russia's rival to Starlink",
-   "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+   "title": "NHS approves AI tool to predict heart attacks",
+   "url": "https://www.bbc.com/news/articles/cmpw4k8ve8z8o"
   },
   {
-   "title": "Berkeley Homes warns of 'unprecedented' London property slump",
-   "url": "https://www.thisismoney.co.uk/money/markets/article-16338433/London-property-unprecedented-decline-taxes-red-tape-warns-Berkeley-Homes-shares-plunge.html"
+   "title": "Burnham admits EU's rightward shift complicates closer ties",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/burnham-acknowledges-the-eu-s-right-wing-wave-complicates-his-plan"
+  },
+  {
+   "title": "Britain steps up war readiness and defence spending",
+   "url": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means"
   }
  ]
 }
