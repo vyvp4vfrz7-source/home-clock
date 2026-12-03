@@ -1,0 +1,298 @@
+{
+ "updated": "2026-12-03T05:53+00:00",
+ "morning": {
+  "title_en": "Thursday 3 December",
+  "title_zh": "12月3日 星期四",
+  "top": [
+   {
+    "f": "🇺🇦",
+    "en": "Russian strikes hit Kyiv, damaging German embassy",
+    "es": "A large Russian drone and missile attack killed civilians in Kyiv and damaged the German embassy, raising pressure on Europe's response.",
+    "zh": "俄軍空襲基輔 德使館受損",
+    "zs": "俄羅斯大規模空襲基輔，造成平民死傷，德國駐烏克蘭大使館亦受損。",
+    "u": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+   },
+   {
+    "f": "🇪🇺",
+    "en": "NATO split over shooting down Russian missiles",
+    "es": "At NATO talks, Poland urged allies to destroy Russian missiles before they land; Rubio warned the war could spill over.",
+    "zh": "北約分歧 波蘭促攔截俄導彈",
+    "zs": "北約外長會上，波蘭要求盟友擊落俄導彈，魯比奧警告戰火或會蔓延。",
+    "u": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
+   },
+   {
+    "f": "🇺🇸",
+    "en": "Warren Buffett dies aged 96",
+    "es": "The legendary investor who built Berkshire Hathaway has died, marking the end of an era for world markets.",
+    "zh": "股神巴菲特逝世 終年96歲",
+    "zs": "一手建立巴郡嘅傳奇投資者巴菲特離世，終年96歲。",
+    "u": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+   },
+   {
+    "f": "🇨🇳",
+    "en": "Kim Jong Un meets Xi in China",
+    "es": "North Korea's leader held two days of talks with Xi Jinping, reaching a 'new consensus', then toured Tianjin before heading home.",
+    "zh": "金正恩訪華 與習近平會談",
+    "zs": "北韓領袖金正恩訪華，與習近平連續兩日會談達成「新共識」，其後參觀天津。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm?spTabChangeable=0"
+   },
+   {
+    "f": "🇺🇸",
+    "en": "US Senate passes Epstein files bill",
+    "es": "After the House vote, the Senate unanimously passed a bill to release more Epstein files; it now goes to Trump.",
+    "zh": "美參院通過愛潑斯坦法案",
+    "zs": "眾議院之後，參議院一致通過公開更多愛潑斯坦檔案嘅法案，交特朗普簽署。",
+    "u": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+   }
+  ],
+  "regions": [
+   {
+    "f": "🇬🇧",
+    "n": "UK",
+    "nz": "英國",
+    "s": [
+     {
+      "en": "Petrol prices fall record 16p a litre",
+      "es": "Petrol fell a record 16p per litre in November, saving drivers about £9 a tank.",
+      "zh": "油價急跌 每公升減16便士",
+      "zs": "11月汽油每公升跌16便士創紀錄，司機每次入滿缸慳約9鎊。",
+      "u": "https://dailydigest.com/story/petrol-prices-registered-a-record-16p-per-litre-decline-in-november-880188/"
+     },
+     {
+      "en": "Asylum overhaul could cost £1bn, charity says",
+      "es": "A refugee charity says Home Secretary Shabana Mahmood's asylum shake-up may cost about £1bn.",
+      "zh": "慈善團體：庇護改革或耗10億鎊",
+      "zs": "難民慈善團體指，內政大臣馬曉德嘅庇護制度改革可能要花約10億英鎊。",
+      "u": "https://dailydigest.com/story/refugee-charity-says-shabana-mahmoods-asylum-overhaul-may-cost-ps1bn-880179/"
+     },
+     {
+      "en": "Wegovy approved on NHS for liver disease",
+      "es": "The weight-loss jab Wegovy can be offered on the NHS in England for serious fatty liver disease.",
+      "zh": "NHS批Wegovy治脂肪肝",
+      "zs": "減肥針Wegovy獲准喺英格蘭NHS用嚟治療嚴重脂肪肝。",
+      "u": "https://dailydigest.com/story/new-era-as-wegovy-is-approved-for-nhs-liver-disease-patients-880184/"
+     }
+    ]
+   },
+   {
+    "f": "🇺🇸",
+    "n": "US",
+    "nz": "美國",
+    "s": [
+     {
+      "en": "Epstein files bill heads to Trump",
+      "es": "Congress has passed a bill to release more Epstein files; Trump must now decide whether to sign it.",
+      "zh": "愛潑斯坦法案交特朗普",
+      "zs": "國會通過公開更多愛潑斯坦檔案，特朗普需決定是否簽署。",
+      "u": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+     },
+     {
+      "en": "Nvidia grilled over AI chips reaching China",
+      "es": "Nvidia's boss met lawmakers as prosecutors sent subpoenas in probes into chips smuggled to China.",
+      "zh": "Nvidia晶片流入中國受查",
+      "zs": "Nvidia總裁到國會解畫，司法部亦就晶片走私中國發出傳票。",
+      "u": "https://www.thestandard.com.hk/world/article/350297/Nvidia-CEO-back-on-Capitol-Hill-as-company's-top-lawyer-is-grilled-by-lawmakers"
+     },
+     {
+      "en": "US flu cases climb to 4.6 million",
+      "es": "This flu season has caused at least 4.6 million illnesses, 61,000 hospital stays and 3,400 deaths so far.",
+      "zh": "美國流感460萬人染病",
+      "zs": "今季流感已有至少460萬人患病、6.1萬人入院、3400人死亡。",
+      "u": "https://www.thestandard.com.hk/world/article/350308/US-flu-cases-climb-to-4.6-million-with-3400-deaths-reported-this-season"
+     }
+    ]
+   },
+   {
+    "f": "🇪🇺",
+    "n": "Europe",
+    "nz": "歐洲",
+    "s": [
+     {
+      "en": "NATO ministers clash over Ukraine air defence",
+      "es": "Allies disagreed over Poland's call for NATO to shoot down Russian missiles over western Ukraine.",
+      "zh": "北約外長就防空爭拗",
+      "zs": "北約外長就波蘭提議喺烏克蘭西部上空攔截俄導彈出現分歧。",
+      "u": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+     },
+     {
+      "en": "Cyprus cleared to join Schengen",
+      "es": "The European Commission says Cyprus is ready to become the 30th Schengen member, though steps remain.",
+      "zh": "塞浦路斯獲准加入申根",
+      "zs": "歐盟委員會指塞浦路斯已準備好成為第30個申根成員國，仲有手續未完成。",
+      "u": "https://www.euronews.com/2026/12/01/eu-commission-gives-cyprus-green-light-to-join-schengen-area"
+     },
+     {
+      "en": "EU paid €10bn for Russian LNG before ban",
+      "es": "The EU spent about €10.3bn on Russian Arctic gas before its import ban takes effect.",
+      "zh": "歐盟買俄天然氣逾百億歐元",
+      "zs": "歐盟喺禁令生效前，花咗約103億歐元購買俄羅斯北極液化天然氣。",
+      "u": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+     }
+    ]
+   },
+   {
+    "f": "🇭🇰",
+    "n": "Hong Kong",
+    "nz": "香港",
+    "s": [
+     {
+      "en": "Octopus hack exposed 600,000 payee records",
+      "es": "A cyberattack via Octopus's FPS link exposed payee names and phone numbers; no money was lost, it says.",
+      "zh": "八達通遭入侵 60萬紀錄外洩",
+      "zs": "八達通轉數快連接遭黑客入侵，約60萬收款人姓名電話外洩，暫無金錢損失。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880094-20261202.htm?spTabChangeable=0"
+     },
+     {
+      "en": "Lee plans incentives for Northern Metropolis firms",
+      "es": "John Lee says the government is drafting financial incentives to draw promising industries to the Northern Metropolis.",
+      "zh": "李家超：推優惠吸企業落北都",
+      "zs": "特首李家超表示，政府正制定財政優惠，吸引新興產業進駐北部都會區。",
+      "u": "https://www.thestandard.com.hk/news/article/350322/John-Lee-says-government-crafting-incentives-for-Northern-Metropolis-industries"
+     }
+    ]
+   },
+   {
+    "f": "🇯🇵",
+    "n": "Japan",
+    "nz": "日本",
+    "s": [
+     {
+      "en": "China patrols East China Sea in response to Japan",
+      "es": "China held combat readiness patrols in the East China Sea, saying it was responding to Japan, as tensions stay high.",
+      "zh": "中國東海戰備巡航針對日本",
+      "zs": "中國喺東海進行戰備巡航，稱係回應日本，中日關係持續緊張。",
+      "u": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/"
+     },
+     {
+      "en": "Tokyo train-push suspect had psychiatric history",
+      "es": "Reports say the Chinese student accused of pushing a 19-year-old onto Tokyo rail tracks had been treated in a psychiatric hospital.",
+      "zh": "東京推人落路軌疑犯有精神病史",
+      "zs": "涉嫌將19歲女子推落東京路軌嘅中國留學生，據報曾入住精神病院。",
+      "u": "https://www.thestandard.com.hk/world/article/350304/Chinese-student-in-Tokyo-fatal-train-push-had-antidepressants-psychiatric-hospital-history"
+     },
+     {
+      "en": "Tax breaks eyed for disaster waste sites",
+      "es": "Japan is considering tax breaks for land used to dispose of waste after disasters, to speed up recovery.",
+      "zh": "日本研稅務優惠處理災後垃圾",
+      "zs": "日本考慮為災後廢物處理用地提供稅務優惠，加快重建。",
+      "u": "https://www.japantimes.co.jp/news/2026/12/03/japan/japan-disaster-waste-disposal-tax-incentive/"
+     }
+    ]
+   },
+   {
+    "f": "🇹🇼",
+    "n": "Taiwan",
+    "nz": "台灣",
+    "s": [
+     {
+      "en": "Pro-nuclear referendum clears approval threshold",
+      "es": "A vote to scrap the 'nuclear-free homeland' policy passed; Premier Cho says expansion needs wider consensus.",
+      "zh": "擁核公投過門檻",
+      "zs": "廢除「非核家園」公投過門檻，行政院長卓榮泰指擴大核電需更多共識。",
+      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868735"
+     },
+     {
+      "en": "US congratulates Taiwan, denies election meddling",
+      "es": "Washington welcomed Taiwan's 28 November local elections and rejected claims it had interfered.",
+      "zh": "美國賀台選舉 否認干預",
+      "zs": "美國祝賀台灣11月28日地方選舉順利，並否認干預選舉。",
+      "u": "https://focustaiwan.tw/politics/202612020004"
+     },
+     {
+      "en": "No sign of big PLA drills after coast guard patrol",
+      "es": "Taiwan's military saw no immediate large-scale drills after China's coast guard patrolled east of Taiwan.",
+      "zh": "海警巡台東 未見大型演習",
+      "zs": "中國海警喺台灣以東巡邏後，國軍暫未見解放軍大規模演習跡象。",
+      "u": "https://focustaiwan.tw/politics/202612010012"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "euronews.com",
+   "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+  },
+  {
+   "title": "apnews.com",
+   "url": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
+  },
+  {
+   "title": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+  },
+  {
+   "title": "news.rthk.hk",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm?spTabChangeable=0"
+  },
+  {
+   "title": "japantimes.co.jp",
+   "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+  },
+  {
+   "title": "dailydigest.com",
+   "url": "https://dailydigest.com/story/petrol-prices-registered-a-record-16p-per-litre-decline-in-november-880188/"
+  },
+  {
+   "title": "dailydigest.com",
+   "url": "https://dailydigest.com/story/refugee-charity-says-shabana-mahmoods-asylum-overhaul-may-cost-ps1bn-880179/"
+  },
+  {
+   "title": "dailydigest.com",
+   "url": "https://dailydigest.com/story/new-era-as-wegovy-is-approved-for-nhs-liver-disease-patients-880184/"
+  },
+  {
+   "title": "thestandard.com.hk",
+   "url": "https://www.thestandard.com.hk/world/article/350297/Nvidia-CEO-back-on-Capitol-Hill-as-company's-top-lawyer-is-grilled-by-lawmakers"
+  },
+  {
+   "title": "thestandard.com.hk",
+   "url": "https://www.thestandard.com.hk/world/article/350308/US-flu-cases-climb-to-4.6-million-with-3400-deaths-reported-this-season"
+  },
+  {
+   "title": "euronews.com",
+   "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+  },
+  {
+   "title": "euronews.com",
+   "url": "https://www.euronews.com/2026/12/01/eu-commission-gives-cyprus-green-light-to-join-schengen-area"
+  },
+  {
+   "title": "euronews.com",
+   "url": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+  },
+  {
+   "title": "news.rthk.hk",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880094-20261202.htm?spTabChangeable=0"
+  },
+  {
+   "title": "thestandard.com.hk",
+   "url": "https://www.thestandard.com.hk/news/article/350322/John-Lee-says-government-crafting-incentives-for-Northern-Metropolis-industries"
+  },
+  {
+   "title": "japantimes.co.jp",
+   "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/"
+  },
+  {
+   "title": "thestandard.com.hk",
+   "url": "https://www.thestandard.com.hk/world/article/350304/Chinese-student-in-Tokyo-fatal-train-push-had-antidepressants-psychiatric-hospital-history"
+  },
+  {
+   "title": "japantimes.co.jp",
+   "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/japan-disaster-waste-disposal-tax-incentive/"
+  },
+  {
+   "title": "taipeitimes.com",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868735"
+  },
+  {
+   "title": "focustaiwan.tw",
+   "url": "https://focustaiwan.tw/politics/202612020004"
+  },
+  {
+   "title": "focustaiwan.tw",
+   "url": "https://focustaiwan.tw/politics/202612010012"
+  }
+ ]
+}
