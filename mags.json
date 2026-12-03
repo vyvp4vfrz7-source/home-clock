@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:52Z",
+ "updated": "2026-12-03T18:20Z",
  "mags": [
   {
    "key": "soho",
@@ -147,8 +147,8 @@
      "img": ""
     },
     {
-     "t": "The world must wake up the risks of AI and war",
-     "u": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-the-risks-of-ai-and-war",
+     "t": "The world must wake up to the risks of AI and war",
+     "u": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
      "d": "When everything moves faster, catastrophic errors are harder to avoid",
      "img": ""
     },
@@ -196,9 +196,27 @@
    "drawn": false,
    "stories": [
     {
-     "t": "November just 'shattered' another dire temperature record—the first month above 2 degrees C of warming",
+     "t": "Nuclear power, clean energy and endangered species are all affected by the BAAJA bill—here’s what to know",
+     "u": "https://www.scientificamerican.com/article/nuclear-power-clean-energy-and-endangered-species-are-all-affected-by-the-baaja-bill-heres-what-to-know/",
+     "d": "Trump is signing a massive permitting bill that has proved controversial among environmental and tribal advocates",
+     "img": ""
+    },
+    {
+     "t": "NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa",
+     "u": "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/",
+     "d": "The spacecraft is flying within roughly 2,000 miles of the planet’s surface to pick up speed for its two-billion-mile voyage",
+     "img": ""
+    },
+    {
+     "t": "A new ‘ultracold’ competition is heating up between the U.S. and China in space",
+     "u": "https://www.scientificamerican.com/article/a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space/",
+     "d": "The looming retirement of the International Space Station could make the U.S. fall further behind China in ultracold atomic physics",
+     "img": ""
+    },
+    {
+     "t": "November just ‘shattered’ another dire temperature record—the first month above 2 degrees C of warming",
      "u": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/",
-     "d": "The planet surpassed 2 degrees Celsius above preindustrial levels for the first time on record, driven by El Niño",
+     "d": "The planet has surpassed two degrees Celsius above preindustrial levels for the first time on record, a milestone driven by El Niño",
      "img": ""
     },
     {
@@ -223,24 +241,6 @@
      "t": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
      "u": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
      "d": "Soaring numbers of satellites are already causing major problems for space science, but some experts say a newly approved proposal for a million more poses an existential threat",
-     "img": ""
-    },
-    {
-     "t": "The physicist Marvel calls to help build its cinematic universe",
-     "u": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/",
-     "d": "How a scientist helps build Hollywood’s quantum realm",
-     "img": ""
-    },
-    {
-     "t": "Gaia’s latest, greatest data release is a gold mine of galactic discovery",
-     "u": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/",
-     "d": "Although this European mission to map the Milky Way ended last year, it’s set to shape astronomy for generations to come with newfound exoplanets, black holes, and much more from its vast catalog",
-     "img": ""
-    },
-    {
-     "t": "Climate change is driving an explosion in dengue fever cases",
-     "u": "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/",
-     "d": "Dengue is the only major infectious disease that has seen rates of death and disability rise since 2000",
      "img": ""
     }
    ]
@@ -313,10 +313,16 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61133/milky-way-galaxy-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61135/covid-2-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "A New COVID-19 Variant PJ.2.1 Is Spreading Across the U.S. and 17 Other Countries — Here's What We Know So Far",
+     "u": "https://www.discovermagazine.com/a-new-covid-19-variant-pj-2-1-is-spreading-across-the-u-s-and-17-other-countries-here-s-what-we-know-so-far-50052",
+     "d": "Learn more about the PJ.2.1, a new COVID-19 variant that health experts are keeping an eye on.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61135/covid-2-t.jpg"
+    },
     {
      "t": "Gaia's New Milky Way Map Charts Nearly 2 Billion Stars and Reveals 23 Dormant Black Holes",
      "u": "https://www.discovermagazine.com/gaia-s-new-milky-way-map-charts-nearly-2-billion-stars-and-reveals-23-dormant-black-holes-50048",
@@ -358,12 +364,6 @@
      "u": "https://www.discovermagazine.com/a-t-rex-hunting-strategy-compared-to-cow-tipping-may-not-have-held-up-against-triceratops-50042",
      "d": "Learn more about the T. rex 's common \"cow-tipping\" hunting strategy and why it may not have worked well on Triceratops .",
      "img": "https://cdn.discovermagazine.com/assets/image/61116/t-rex-triceratops-t.jpg"
-    },
-    {
-     "t": "Two Rare 1,000-Year-Old \"Magic Bowls\" May Have Been Meant to Ward Off Illness, Bad Luck, and the Evil Eye",
-     "u": "https://www.discovermagazine.com/two-rare-1-000-year-old-magic-bowls-may-have-been-meant-to-ward-off-illness-bad-luck-and-the-evil-eye-50038",
-     "d": "Learn more about the first incantation bowls found at an archaeological site in Israel that were likely used for a household protection spell.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61121/abbasid-magic-incantation-bowl-ramla-israel-t.jpg"
     }
    ]
   }
