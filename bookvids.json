@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:45:31Z",
+ "updated": "2026-12-03T08:50:41Z",
  "books": {
   "the-end-of-everything-harrison": [
    {
@@ -9,16 +9,16 @@
     "len": "14:46"
    },
    {
+    "v": "nPef2vYosdc",
+    "t": "What to Read Next by M. John Harrison, Winner of the 2026 Booker Prize for \"The End of Everything\"",
+    "ch": "Speculative Reader",
+    "len": "14:45"
+   },
+   {
     "v": "F_s_svq5tn8",
     "t": "How To Read The 2026 Booker Prize Winner 'The End of Everything' by M John Harrison #literature",
     "ch": "Outlaw Bookseller",
     "len": "10:55"
-   },
-   {
-    "v": "LvZ9GoMuOjo",
-    "t": "Review: The End of Everything by M. John Harrison",
-    "ch": "Haste Ye Books",
-    "len": "3:02"
    }
   ],
   "taiwan-travelogue-yang": [
@@ -49,16 +49,16 @@
     "len": "6:36"
    },
    {
+    "v": "W5DuWy8Qjuo",
+    "t": "The Correspondent Summary | Virginia Evans Book Review",
+    "ch": "URSummary (Your Summary) - Audio Book Summaries",
+    "len": "15:02"
+   },
+   {
     "v": "lR5qmHKv3Nw",
     "t": "THE CORRESPONDENT | book review",
     "ch": "lyndsayreads",
     "len": "8:08"
-   },
-   {
-    "v": "kwPkEtxFdr4",
-    "t": "The Correspondent: The Story Behind the Unexpected Bestseller Everyone Is Reading",
-    "ch": "Oprah",
-    "len": "44:30"
    }
   ],
   "flesh-szalay": [
@@ -92,16 +92,16 @@
   ],
   "the-rouse-mieville": [
    {
-    "v": "tVY2r8vyUqA",
-    "t": "The Rouse by China Miéville · Audiobook preview",
-    "ch": "Google Play Books",
-    "len": "10:40"
-   },
-   {
     "v": "dBWI8mHkpQE",
     "t": "China Miéville : The Rouse",
     "ch": "Between the Covers Podcast",
     "len": "2:41:08"
+   },
+   {
+    "v": "tVY2r8vyUqA",
+    "t": "The Rouse by China Miéville · Audiobook preview",
+    "ch": "Google Play Books",
+    "len": "10:40"
    },
    {
     "v": "fyCnb83gKDY",
@@ -132,6 +132,12 @@
   ],
   "zaisheng-liu-tzu-chieh": [
    {
+    "v": "HMOJGvXw5oY",
+    "t": "S3 EP.166 寫給活人的安魂曲：當死亡成為日常，我們如何好好《再生》？  ft. 作家、編劇 劉梓潔",
+    "ch": "Podcast人間動物園",
+    "len": "1:01:53"
+   },
+   {
     "v": "xNVLN0VqnL8",
     "t": "【#102完整版】Podcast #給我一個故事的時間｜晚安再見，我正在前往check in的路上 ──#劉梓潔《#再生》──#華文小說#文學小說#世界上最完美的死法#晚安#再見",
     "ch": "Podcast 給我一個故事的時間",
@@ -142,12 +148,6 @@
     "t": "Taiwan Literature Awards: Liu Tzu-chieh's \"Rebirth\" Wins Grand Prize | Central News Agency Video ...",
     "ch": "中央社",
     "len": "4:41"
-   },
-   {
-    "v": "HMOJGvXw5oY",
-    "t": "S3 EP.166 寫給活人的安魂曲：當死亡成為日常，我們如何好好《再生》？  ft. 作家、編劇 劉梓潔",
-    "ch": "Podcast人間動物園",
-    "len": "1:01:53"
    }
   ],
   "snaliq-kao-jun-honn": [],
@@ -165,10 +165,10 @@
     "len": "9:44"
    },
    {
-    "v": "UvirHm6ePzk",
-    "t": "如何不靠運氣致富？《納瓦爾寶典》原始Podcast（中文精譯完整版）｜How to Get Rich",
-    "ch": "言究院",
-    "len": "4:15:48"
+    "v": "q53gW1Qbjh8",
+    "t": "像《納瓦爾寶典》那樣思考人生，這集一定令你有所收穫。｜千芸說書",
+    "ch": "千芸說書book review",
+    "len": "14:47"
    }
   ],
   "bs-rewire": [
@@ -193,22 +193,22 @@
   ],
   "bs-nordic-time": [
    {
-    "v": "JnYxKMEw1Mc",
-    "t": "【書籍分享EP04】北歐時間：世界第一幸福國度教會我的事",
-    "ch": "艾瑞克李-艾分享",
-    "len": "25:00"
-   },
-   {
-    "v": "4eyzNDw8n54",
-    "t": "用了 AI 更忙？《北歐時間》教你把時間換回來，找回真正的作息 #北歐時間 #閱讀 #聽書",
-    "ch": "操作一下",
-    "len": "16:52"
-   },
-   {
     "v": "yQ-vfIo1S8k",
     "t": "在Threads上爆紅、網友讀到熱淚盈匡的療癒小書！掌握生活中的「這三種時間」，就能讓人生過得更幸福？！｜《北歐時間》",
     "ch": "下一本讀什麼?",
     "len": "16:46"
+   },
+   {
+    "v": "5DQSBA2nu0w",
+    "t": "閱讀人專題讀書會《北歐時間》閱讀人直播導讀(AI字幕)",
+    "ch": "閱讀人 鄭俊德",
+    "len": "55:09"
+   },
+   {
+    "v": "ZSXR68h50jo",
+    "t": "每天忙著照顧別人，誰來照顧你？｜五種時間，讓人生過得更幸福｜《北歐時間》｜睡前聽書",
+    "ch": "留一點時間 讀懂一本書   Booked Studio",
+    "len": "24:31"
    }
   ],
   "bs-toad": [
@@ -225,10 +225,10 @@
     "len": "9:35"
    },
    {
-    "v": "C0wbeRgJUFE",
-    "t": "《蛤蟆先生去看心理師》真正困住你的，往往不是別人，而是你心中的那個小孩",
-    "ch": "郝聲音",
-    "len": "8:16"
+    "v": "Naz1HRGARiY",
+    "t": "📖 好書推薦｜蛤蟆先生去看心理師：是你自己選擇要生氣的！所有情緒都是自己的選擇",
+    "ch": "MissCrazy Apple",
+    "len": "14:18"
    }
   ],
   "bs-atomic-habits": [
@@ -265,30 +265,30 @@
     "len": "17:40"
    },
    {
-    "v": "mU_eJXYFsmo",
-    "t": "《隨他們去》（Let Them）有些人、有些事，你愈想控制，反而活得愈累",
-    "ch": "郝聲音",
-    "len": "10:33"
+    "v": "_1_raVfwuKA",
+    "t": "真正毀掉你的，不是豬隊友，而是你的控制欲《隨他們去》 梅爾．羅賓斯｜NeKo嗚喵．說書",
+    "ch": "NeKo嗚喵",
+    "len": "11:30"
    }
   ],
   "bs-diamond-sutra": [
+   {
+    "v": "H3NboQs8tC4",
+    "t": "2000 年前就寫好的《顯化攻略》｜金剛經白話講座",
+    "ch": "罌粟花 Heroin-E",
+    "len": "13:23"
+   },
+   {
+    "v": "LTYX4h-XeFs",
+    "t": "【青春作伴 單元】專訪《金剛經白話講座：放下的人生修行》作者 王思迅｜蘭萱時間 2025.09.18",
+    "ch": "中廣流行網 i like radio",
+    "len": "43:15"
+   },
    {
     "v": "FE95cNB_Bnk",
     "t": "【金剛經白話講座】金剛經教我們的三件事｜完整版【王思迅】",
     "ch": "大雁文化",
     "len": "34:48"
-   },
-   {
-    "v": "TSwa4cF9mlc",
-    "t": "「金剛經白話講座」新書分享會－王思迅｜誠品松菸Forum 2025.9.7 ｜與金剛經結緣｜放下不容易",
-    "ch": "樂易講堂-王思迅官方頻道",
-    "len": "45:18"
-   },
-   {
-    "v": "PjL4znvZEA0",
-    "t": "【金剛經白話講座】2026/08/22 王思迅 香港暢銷書分享會【完整版】",
-    "ch": "大雁文化",
-    "len": "1:04:53"
    }
   ],
   "bs-cafe-end-world": [
@@ -305,24 +305,24 @@
     "len": "53:53"
    },
    {
-    "v": "jaQNRqMZT2c",
-    "t": "生活過得還不錯，卻莫名空虛？《世界盡頭的咖啡館》3個思考，活成自己想要的樣子！｜經理人讀書會《世界盡頭的咖啡館》《重返世界盡頭的咖啡館》",
-    "ch": "經理人",
-    "len": "28:53"
+    "v": "sb3eACfvVjY",
+    "t": "人生中最重要的5件事(獲得幸福和滿足的秘方) | 暢銷書解讀《世界盡頭的咖啡館》(聽書,個人成長,有聲書,心靈,心理學,人生智慧)",
+    "ch": "天天讀書會 DailyReading",
+    "len": "19:51"
    }
   ],
   "bs-mind-your-own": [
-   {
-    "v": "vBRCBMdqSZg",
-    "t": "《人生只有兩件事，關你屁事和關我屁事》｜停止內耗，不再討好任何人，活出真正的自己｜睡前聽書",
-    "ch": "缘圆",
-    "len": "2:07:09"
-   },
    {
     "v": "Jl-buM5-2eE",
     "t": "睡前讀《人生只有兩件事，關你屁事和關我屁事》：藉由課題分離釐清責任歸屬，收回對他人情緒的過度承擔。#精神內耗 #心理成長 #心靈成長 #自我照顧 #課題分離 #阿德勒 #人際關係 #情緒勒索",
     "ch": "静夜书话",
     "len": "29:18"
+   },
+   {
+    "v": "vBRCBMdqSZg",
+    "t": "《人生只有兩件事，關你屁事和關我屁事》｜停止內耗，不再討好任何人，活出真正的自己｜睡前聽書",
+    "ch": "缘圆",
+    "len": "2:07:09"
    },
    {
     "v": "v--m2-HS_Io",
@@ -331,7 +331,73 @@
     "len": "29:18"
    }
   ],
+  "nyt-dungeon-crawler-carl": [
+   {
+    "v": "0HcMIsmKOs8",
+    "t": "wtf is Dungeon Crawler Carl",
+    "ch": "Bookborn",
+    "len": "12:14"
+   },
+   {
+    "v": "vlIua6LSHN0",
+    "t": "Dungeon Crawler Carl - Bad or Brilliant?",
+    "ch": "The Book Guy",
+    "len": "36:17"
+   },
+   {
+    "v": "tiAiH3rxjrw",
+    "t": "Dungeon Crawler Carl by Matt Dinniman Isn't What I Expected...And That's a Good Thing | Book Review",
+    "ch": "Mike's Book Reviews",
+    "len": "18:25"
+   }
+  ],
+  "nyt-birth-of-the-witch": [
+   {
+    "v": "FgT1cmsVkTk",
+    "t": "BIRTH OF THE WITCH: Nora Roberts' New Witch Trilogy Begins | Fantasy Book Review",
+    "ch": "Hot Off The Press - Book Reviews",
+    "len": "6:14"
+   },
+   {
+    "v": "_TMgu9nCXec",
+    "t": "BIRTH OF THE WITCH by Nora Roberts  Full Book Review & Story Breakdown",
+    "ch": "The Reading Nook Studio",
+    "len": "20:37"
+   },
+   {
+    "v": "ygGt9ptotHI",
+    "t": "Birth of the Witch By Nora Roberts | Full Audiobook Summary Free & Review",
+    "ch": "Audiobook Free",
+    "len": "2:31"
+   }
+  ],
+  "nyt-peculiar-stars": [
+   {
+    "v": "rElfNeJ4IeA",
+    "t": "peculiar stars review (spoiler free): is it worth it?",
+    "ch": "Ashley Hearts Reading",
+    "len": "2:35"
+   },
+   {
+    "v": "wkNDG86AlWU",
+    "t": "PECULIAR STARS has a CRAZY plot - my review of the new book from Rebecca Yarros",
+    "ch": "timetravelreader",
+    "len": "4:30"
+   },
+   {
+    "v": "FuzzLu2-_1E",
+    "t": "Peculiar Stars, part 1",
+    "ch": "Liisa Underwood",
+    "len": "24:14"
+   }
+  ],
   "nyt-a-court-of-splintered-harmony": [
+   {
+    "v": "dsMu8XXj9TI",
+    "t": "A Complete Summary of A Court Of Splintered Harmony",
+    "ch": "Steven’s Book Reviews",
+    "len": "10:26"
+   },
    {
     "v": "Pyg6oRUMhyk",
     "t": "A Court Of Splintered Harmony - A Spoiler Free Review",
@@ -343,52 +409,26 @@
     "t": "1⭐️ — A Court Of Splintered Harmony is one gigantic miss *SPOILERS*",
     "ch": "The Petite Reader",
     "len": "32:16"
-   },
-   {
-    "v": "aBpmwlZCBp0",
-    "t": "Was A Court of Splintered Harmony Worth The Wait? 🔥 Sarah J Maas Spoiler Reading Vlog & Discussion",
-    "ch": "Becca and The Books",
-    "len": "49:38"
    }
   ],
-  "nyt-split-second": [
+  "nyt-the-wrath-gods-reap": [
    {
-    "v": "9P6cOEfFvCg",
-    "t": "📦 Split Second by Janet Evanovich | A Bounty Hunter Becomes the Target | Audiobook | Book 32",
-    "ch": "TaBoo Audio_ATC",
-    "len": "7:32:57"
+    "v": "iuEnuZDqGUo",
+    "t": "From Games to Wrath: The Finale to an Epic Trilogy | The Wrath Gods Reap by Abigail Owen [Book Chat]",
+    "ch": "Reading After Bedtime Podcast",
+    "len": "49:12"
    },
    {
-    "v": "lBps2c8zhpo",
-    "t": "Split second by Janet Evanovich book review ",
-    "ch": "jael&Belle",
-    "len": "17:57"
+    "v": "OQVOQctBdFI",
+    "t": "The Wrath Gods Reap By Abigail Owen | Full Audiobook Summary Free & Review",
+    "ch": "Audiobook Free",
+    "len": "2:33"
    },
    {
-    "v": "XN71BhLLF3k",
-    "t": "Split Second: Thirty-Two Switcheroo | Spoiler-Free Summary & Review",
-    "ch": "Latest Book Summaries",
-    "len": "3:41"
-   }
-  ],
-  "nyt-all-in": [
-   {
-    "v": "weGeDNemZ70",
-    "t": "Reviewing ALL IN by David Baldacci",
-    "ch": "Shelf Life Book Reviews",
-    "len": "4:56"
-   },
-   {
-    "v": "CfOqhqbAwk0",
-    "t": "All In by David Baldacci | Spoiler-Free Summary & Review",
-    "ch": "Latest Book Summaries",
-    "len": "5:06"
-   },
-   {
-    "v": "gCimt_wOus8",
-    "t": "ALL IN: David Baldacci Takes Travis Devine to Australia | Thriller Book Review",
+    "v": "JajMxhCz_JM",
+    "t": "THE WRATH GODS REAP: Did the Crucible Finale Deliver? | Fantasy Book Reviewfull video eng",
     "ch": "Hot Off The Press - Book Reviews",
-    "len": "4:54"
+    "len": "5:40"
    }
   ],
   "nyt-the-calamity-club": [
@@ -411,44 +451,24 @@
     "len": "27:26"
    }
   ],
-  "nyt-threshing-day": [
+  "nyt-whale-harbor": [
    {
-    "v": "WUZOb4BFPNQ",
-    "t": "Threshing Day Book Review",
-    "ch": "Steven’s Book Reviews",
-    "len": "17:57"
+    "v": "Dfz_V-8hfXA",
+    "t": "Mary Beth Keane talks new book, 'Whale Harbor'",
+    "ch": "Good Morning America",
+    "len": "4:28"
    },
    {
-    "v": "YltqAVuw3mI",
-    "t": "Ep 1: Threshing Day Theories & Easter Eggs (First Six POVs) | Fantasy Fangirls Podcast",
-    "ch": "Fantasy Fangirls",
-    "len": "2:56:36"
+    "v": "Rftkx-3ndXc",
+    "t": "Behind the Stack with Mary Beth Keane, 'Whale Harbor'",
+    "ch": "Brett's Book Stack",
+    "len": "30:08"
    },
    {
-    "v": "B9t4hmK9wPY",
-    "t": "Everything We Learned in THRESHING DAY 🐉 📖 Recap, Theories, & Easter Eggs! (the dragons are LYING)",
-    "ch": "Genevieve Nguyen",
-    "len": "27:53"
-   }
-  ],
-  "nyt-the-witch": [
-   {
-    "v": "JS9wp_FNNPI",
-    "t": "Freida McFadden's Most Boring Book Yet 🧙‍♀️ | The Witch RANT REVIEW",
-    "ch": "AuroraInTheArchives",
-    "len": "3:19:42"
-   },
-   {
-    "v": "w37gQ4sHpyw",
-    "t": "The Witch by Freida McFadden Was NOT What I Expected | Book Review",
-    "ch": "Shelf Made Stories",
-    "len": "13:17"
-   },
-   {
-    "v": "y4M8prDbaRE",
-    "t": "The Witch by Freida McFadden - Book Review",
-    "ch": "Peter Likes Books",
-    "len": "16:23"
+    "v": "T-WVCNnh3E4",
+    "t": "Whale Harbor By Mary Beth Keane | Full Audiobook Summary Free & Review",
+    "ch": "Audiobook Free",
+    "len": "2:26"
    }
   ],
   "nyt-the-french-illusion": [
@@ -465,70 +485,70 @@
     "len": "10:14"
    },
    {
-    "v": "0BgP8d-o2qc",
-    "t": "Brief Book Review - The French Illusion by John Grisham",
-    "ch": "Brief Book Reviews",
-    "len": "11:03"
+    "v": "4CGTlbrS830",
+    "t": "The French Illusion - John Grisham",
+    "ch": "Brandon’s Books",
+    "len": "23:52"
    }
   ],
-  "nyt-a-married-little-christmas": [
+  "nyt-threshing-day": [
    {
-    "v": "hO5liEGTtkg",
-    "t": "A Married Little Christmas by Abby Jimenez | The Ex Who Brought Pancakes | THE WHOLE BOOK",
-    "ch": "Amanursahib Network",
-    "len": "40:19"
+    "v": "WUZOb4BFPNQ",
+    "t": "Threshing Day Book Review",
+    "ch": "Steven’s Book Reviews",
+    "len": "17:57"
    },
    {
-    "v": "_SePqx3gLP4",
-    "t": "A Married Little Christmas Review: Abby Jimenez's Holiday Hit?",
-    "ch": "Open Books Studio",
-    "len": "4:56"
+    "v": "B9t4hmK9wPY",
+    "t": "Everything We Learned in THRESHING DAY 🐉 📖 Recap, Theories, & Easter Eggs! (the dragons are LYING)",
+    "ch": "Genevieve Nguyen",
+    "len": "27:53"
    },
    {
-    "v": "YcYLJOrGfiE",
-    "t": "A Married Little Christmas Abby Jimenez: Full Summary",
-    "ch": "Book Explained",
-    "len": "9:45"
+    "v": "itejrL2U5WM",
+    "t": "I read threshing day so you don't have to!!! #fourthwing #booktok #booktube #threshingday",
+    "ch": "madikayreads",
+    "len": "4:23:13"
    }
   ],
-  "nyt-the-hollow": [
+  "nyt-the-witch": [
    {
-    "v": "GmuMzzYMLRE",
-    "t": "THE HOLLOW / Michael Connelly / Book Review / Brian Lee Durfee (spoiler free)",
-    "ch": "BRIAN LEE DURFEE Reviews",
-    "len": "10:04"
+    "v": "y4M8prDbaRE",
+    "t": "The Witch by Freida McFadden - Book Review",
+    "ch": "Peter Likes Books",
+    "len": "16:23"
    },
    {
-    "v": "VUDb0b3CBu0",
-    "t": "Brief Book Review of The Hollow by Michael Connelly",
-    "ch": "Brief Book Reviews",
-    "len": "7:32"
+    "v": "xyb-VIR_3S0",
+    "t": "What Did We Think Of The Witch As Freida Fans?",
+    "ch": "Fiction Addictions",
+    "len": "12:15"
    },
    {
-    "v": "gU8hpui84lY",
-    "t": "Author Michael Connelly on his new Harry Bosch novel, \"The Hollow\"",
-    "ch": "CBS New York",
-    "len": "4:01"
+    "v": "LRuHlp3fUYI",
+    "t": "THE WITCH by FREIDA McFADDEN — Has She Just Written a Horror Novel? | Book Review",
+    "ch": "Harry's Book cafe",
+    "len": "10:40"
    }
   ],
-  "nyt-the-pirate-queen": [
+  "ib-9781954118812": [
    {
-    "v": "LD6tAK2Qfk8",
-    "t": "Why You Should Read The Pirate Queen",
-    "ch": "Topher's Library",
-    "len": "15:42"
+    "v": "j7MJYZRdRfk",
+    "t": "The Calamity Club: Unpopular Honest Take",
+    "ch": "Dixie Sparkles ",
+    "len": "12:40"
    },
    {
-    "v": "6p14LTIK4PQ",
-    "t": "Why this book matters. The Pirate Queen by Ariel Lawhon #bookreview #books",
-    "ch": "AmeliaReadsBooks1",
-    "len": "2:54"
+    "v": "-F6dB9ZQSVc",
+    "t": "The Calamity Club by Kathryn Stockett | Spoiler-Free Review",
+    "ch": "SofiaReads",
+    "len": "6:47"
    },
    {
-    "v": "xk8DJUZ0_lU",
-    "t": "📚The Pirate Queen by Ariel Lawhon #booktok #bookreview #historicalfiction #thepiratequeen",
-    "ch": "Lori Wild",
-    "len": "2:29"
+    "v": "LpJzz53AjLU",
+    "t": "The Calamity Club by  Kathryn Stockett#booktube#books ",
+    "ch": "Alex’s life and thoughts ",
+    "len": "4:48"
    }
   ],
   "ib-9781639739134": [
@@ -539,16 +559,16 @@
     "len": "10:26"
    },
    {
-    "v": "2rYOEu2bUaA",
-    "t": "here's the entire plot of ACOSH so you don't have to read it (a court of splintered harmony)",
-    "ch": "cari can read",
-    "len": "2:37:41"
-   },
-   {
     "v": "Pyg6oRUMhyk",
     "t": "A Court Of Splintered Harmony - A Spoiler Free Review",
     "ch": "Steven’s Book Reviews",
     "len": "13:28"
+   },
+   {
+    "v": "2rYOEu2bUaA",
+    "t": "here's the entire plot of ACOSH so you don't have to read it (a court of splintered harmony)",
+    "ch": "cari can read",
+    "len": "2:37:33"
    }
   ],
   "ib-9780385550345": [
@@ -559,36 +579,16 @@
     "len": "15:42"
    },
    {
-    "v": "6p14LTIK4PQ",
-    "t": "Why this book matters. The Pirate Queen by Ariel Lawhon #bookreview #books",
-    "ch": "AmeliaReadsBooks1",
-    "len": "2:54"
+    "v": "xk8DJUZ0_lU",
+    "t": "📚The Pirate Queen by Ariel Lawhon #booktok #bookreview #historicalfiction #thepiratequeen",
+    "ch": "Lori Wild",
+    "len": "2:29"
    },
    {
     "v": "qVNT1yibqQA",
     "t": "Author Ariel Lawhon on her new novel \"The Pirate Queen\"",
     "ch": "CBS New York",
     "len": "4:15"
-   }
-  ],
-  "ib-9781954118812": [
-   {
-    "v": "-F6dB9ZQSVc",
-    "t": "The Calamity Club by Kathryn Stockett | Spoiler-Free Review",
-    "ch": "SofiaReads",
-    "len": "6:47"
-   },
-   {
-    "v": "MScVeiHonW4",
-    "t": "Kathryn Stockett for The Calamity Club",
-    "ch": "Square Books",
-    "len": "44:58"
-   },
-   {
-    "v": "zJ7iXD36lqs",
-    "t": "The Calamity Club by Kathryn Stockett | Book Summery",
-    "ch": "Bookology",
-    "len": "7:41"
    }
   ],
   "ib-9780063577541": [
@@ -599,10 +599,10 @@
     "len": "5:41"
    },
    {
-    "v": "8nqR5yERc24",
-    "t": "Barbara Kingsolver New Book: Is Partita Worth It?",
-    "ch": "Book Explained",
-    "len": "9:20"
+    "v": "QPPu69AINto",
+    "t": "Barbara Kingsolver Reveals the Inspiration Behind Her New Novel, Partita",
+    "ch": "TODAY",
+    "len": "53:10"
    },
    {
     "v": "Fx5oh6s_u8M",
@@ -625,70 +625,10 @@
     "len": "13:00"
    },
    {
-    "v": "90s3_CqxrbY",
-    "t": "The Great New Novel: American Hagwon — with Min Jin Lee",
-    "ch": "Timothy Snyder",
-    "len": "51:39"
-   }
-  ],
-  "ib-9781250462428": [
-   {
-    "v": "V0NBZ5iSteA",
-    "t": "Murmuration By T.J. Klune | Full Audiobook Summary Free & Review",
-    "ch": "Audiobook Free",
-    "len": "2:32"
-   },
-   {
-    "v": "8OPhycGqoM4",
-    "t": "BGFP #55 - TJ Klune talks “Murmuration” & More",
-    "ch": "Big Gay Fiction Podcast",
-    "len": "59:03"
-   },
-   {
-    "v": "8Qsm-Alsyd0",
-    "t": "Murmuration by T.J. Klune Audiobook Free Listening Guide",
-    "ch": "BoiWala",
-    "len": "2:39"
-   }
-  ],
-  "ib-9781668251065": [
-   {
-    "v": "_AnMn4aJZ4M",
-    "t": "'Lessons in Chemistry' author Bonnie Garmus on her new novel 'Peck & Peck' | Book of the Day",
-    "ch": "NPR Podcasts",
-    "len": "12:48"
-   },
-   {
-    "v": "Psrq760ssSo",
-    "t": "\"Lessons in Chemistry\" author Bonnie Garmus discusses new book \"Peck & Peck\"",
-    "ch": "CBS New York",
-    "len": "4:30"
-   },
-   {
-    "v": "uEkauR3FQ7Q",
-    "t": "Behind The Stack with Bonnie Garmus, Peck & Peck",
-    "ch": "Brett's Book Stack",
-    "len": "38:40"
-   }
-  ],
-  "ib-9798217192199": [
-   {
-    "v": "tiAiH3rxjrw",
-    "t": "Dungeon Crawler Carl by Matt Dinniman Isn't What I Expected...And That's a Good Thing | Book Review",
-    "ch": "Mike's Book Reviews",
-    "len": "18:25"
-   },
-   {
-    "v": "UOi05ACUKE8",
-    "t": "Recommending Dungeon Crawler Carl in 3 Minutes",
-    "ch": "Captured in Words",
-    "len": "3:38"
-   },
-   {
-    "v": "0HcMIsmKOs8",
-    "t": "wtf is Dungeon Crawler Carl",
-    "ch": "Bookborn",
-    "len": "12:14"
+    "v": "p9P_s0SEVqo",
+    "t": "Min Jin Lee - Family, Education & Sacrifice in “American Hagwon” | The Daily Show",
+    "ch": "The Daily Show",
+    "len": "21:46"
    }
   ],
   "ib-9780063511637": [
@@ -705,12 +645,53 @@
     "len": "4:37"
    },
    {
-    "v": "QfaWXmI_BQY",
-    "t": "Whistler by Ann Patchett | Book Review | Is It Worth Reading?",
-    "ch": "Brooke's Books",
-    "len": "11:19"
+    "v": "bqDUcvU9gC4",
+    "t": "Whistler by Ann Patchett - Your next FEEL GOOD read!",
+    "ch": "Spineless Books",
+    "len": "9:56"
    }
   ],
-  "ib-9781538780046": []
+  "ib-9781668251065": [
+   {
+    "v": "_AnMn4aJZ4M",
+    "t": "'Lessons in Chemistry' author Bonnie Garmus on her new novel 'Peck & Peck' | Book of the Day",
+    "ch": "NPR Podcasts",
+    "len": "12:48"
+   },
+   {
+    "v": "uEkauR3FQ7Q",
+    "t": "Behind The Stack with Bonnie Garmus, Peck & Peck",
+    "ch": "Brett's Book Stack",
+    "len": "38:40"
+   },
+   {
+    "v": "Psrq760ssSo",
+    "t": "\"Lessons in Chemistry\" author Bonnie Garmus discusses new book \"Peck & Peck\"",
+    "ch": "CBS New York",
+    "len": "4:30"
+   }
+  ],
+  "ib-9781538780046": [],
+  "ib-9780593804216": [],
+  "ib-9781250462428": [
+   {
+    "v": "V0NBZ5iSteA",
+    "t": "Murmuration By T.J. Klune | Full Audiobook Summary Free & Review",
+    "ch": "Audiobook Free",
+    "len": "2:32"
+   },
+   {
+    "v": "8OPhycGqoM4",
+    "t": "BGFP #55 - TJ Klune talks “Murmuration” & More",
+    "ch": "Big Gay Fiction Podcast",
+    "len": "59:03"
+   },
+   {
+    "v": "QtQ72xaEqeo",
+    "t": "Murmuration by T.J. Klune [Audiobook Free Listening Guide]",
+    "ch": "AudioLore",
+    "len": "2:35"
+   }
+  ]
  }
 }
