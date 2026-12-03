@@ -1,54 +1,55 @@
 {
- "date": "2026-12-02",
- "updated": "2026-12-02T05:09:40+00:00",
- "id": "the-peacock-throne-zeba-shahnaz",
- "t": "The Peacock Throne",
- "tz": "孔雀王座",
+ "date": "2026-12-03",
+ "updated": "2026-12-03T05:10:32+00:00",
+ "id": "the-silver-kingdom-radiya-hafiza",
+ "t": "The Silver Kingdom",
+ "tz": "銀之王國",
  "tz_note": "暫譯",
- "a": "Zeba Shahnaz",
- "published": "24 Nov 2026",
- "publisher": "Delacorte Press (US; available in the UK as import and audiobook)",
- "pages": 480,
+ "a": "Radiya Hafiza",
+ "published": "3 Nov 2026 (US); UK edition 2026",
+ "publisher": "Simon & Schuster Children's (UK); Salaam Reads / Simon & Schuster (US)",
+ "pages": 400,
  "age": "14+",
  "isbn": [
-  "9780593806494"
+  "9781398546257",
+  "9798347116126"
  ],
- "cover_url": "https://images4.penguinrandomhouse.com/smedia/9780593806494",
+ "cover_url": "https://images-us.bookshop.org/ingram/9798347116126.jpg?v=4a127b194f84be2bfe1366b137b76b15&width=600",
  "tag": "小說",
- "en": "Seventeen-year-old Eshaal Bibi is an orphan who survived a magical fever that marked her life. When she is swept into a marriage with Imran Mirza, she is pulled into his powerful family and their ties to the shattered Peacock Throne, the broken seat of a fallen dynasty. Slowly Eshaal begins to suspect a secret about her own past: she may be the last Damadi princess and the rightful heir. But being chosen comes at a price. This lush, South Asian-inspired epic fantasy, the first in a series, explores power, empire, grief and fate. Ideal for readers 14 and up who love court intrigue and rich, Mughal-flavoured worlds.",
- "zh": "十七歲嘅 Eshaal Bibi 係個孤女，細個捱過一場神秘嘅魔法熱病。佢突然被安排嫁畀 Imran Mirza，從此捲入呢個權勢家族，同埋沒落王朝碎裂咗嘅「孔雀王座」。慢慢地，Eshaal 開始懷疑自己嘅身世：佢可能就係 Damadi 王朝最後一位公主，王位嘅真正繼承人。不過被命運揀中，係要付出代價嘅。呢本以南亞、蒙兀兒風情做背景嘅史詩奇幻小說係系列第一集，講權力、帝國、喪親之痛同命運點樣拉扯。啱十四歲以上、鍾意宮廷鬥爭同華麗世界觀嘅讀者。",
+ "en": "Prince Zayd is suddenly heir to Dakaria, the Silver Kingdom, and spends his days fighting off pirates who want its silver. Princess Layla of Sawan longs to escape her cruel, power-hungry mother, who is pushing her into marriage with a prince of the empire that once colonised her people. When the two meet, sparks fly, but each is promised to someone else and their kingdoms are close to war. Magic has been banned for a hundred years, yet an old prophecy is stirring. A South Asian-inspired romantasy drawing on Bangladeshi history and Mughal palaces, and the start of a series, for readers who like palace intrigue with a slow-burn romance.",
+ "zh": "Zayd王子突然要接手「銀之王國」Dakaria，日日同搶銀礦嘅海盜周旋。鄰國Sawan嘅Layla公主就想逃離佢冷酷又貪權嘅母親，因為母親逼佢嫁俾當年殖民佢哋嘅帝國王子。兩人一見就擦出火花，但各自已有婚約，兩國又劍拔弩張。魔法被禁咗一百年，一個古老預言卻開始應驗。故事參考孟加拉歷史同蒙兀兒宮廷，係南亞風奇幻愛情小說系列第一集，啱鍾意宮廷權謀加慢熱愛情嘅讀者。",
  "reviews": [
   {
-   "src": "Kirkus Reviews",
-   "d": "A haunting, ambitious tale of grief and rebellion with a vivid South Asian atmosphere; the pacing dips when the mythology outruns the emotions.",
-   "dz": "氣氛濃烈、野心十足，講喪親同反抗；神話設定偶爾蓋過感情。",
-   "url": "https://www.kirkusreviews.com/book-reviews/zeba-shahnaz/the-peacock-throne/"
+   "src": "Kirkus (starred)",
+   "d": "Swashbuckling, swoony and full of intrigue; a confident YA debut balancing palace plots, battle tension and slow-burn romance.",
+   "dz": "刀光劍影又浪漫，充滿權謀；宮廷、戰事同慢熱愛情處理得好有把握。",
+   "url": "https://www.kirkusreviews.com/book-reviews/radiya-hafiza/the-silver-kingdom/"
   },
   {
-   "src": "School Library Journal (via Penguin Random House)",
-   "d": "An intense opening to a magical fantasy series, grounded in questions of power, imperialism and relationships.",
-   "dz": "緊湊有張力嘅奇幻系列開篇，探討權力、帝國主義同人際關係。",
-   "url": "https://www.penguinrandomhouse.com/books/740756/the-peacock-throne-by-zeba-shahnaz/"
+   "src": "Books for Keeps (UK)",
+   "d": "A clever, well-plotted romance and political thriller echoing the rise and fall of empires; the romance drags a little at times.",
+   "dz": "聰明、佈局嚴密嘅愛情兼政治驚慄，呼應帝國興衰；愛情線間中略拖。",
+   "url": "https://booksforkeeps.co.uk/review/the-silver-kingdom/"
   }
  ],
- "ken": "A secret princess, a dangerous marriage and a broken throne: court intrigue in a gorgeous South Asian-inspired world.",
- "kzh": "隱藏公主、危險婚姻、碎裂王座——南亞風情宮廷奇幻，華麗又緊張。",
+ "ken": "Pirates, forbidden magic and a prince and princess who can't stop clashing, in a kingdom that feels fresh.",
+ "kzh": "海盜、禁忌魔法，加一對鬥嘴王子公主，世界觀好新鮮。",
  "sources": [
   {
-   "title": "Kirkus Reviews: The Peacock Throne",
-   "url": "https://www.kirkusreviews.com/book-reviews/zeba-shahnaz/the-peacock-throne/"
+   "title": "Kirkus Reviews: The Silver Kingdom",
+   "url": "https://www.kirkusreviews.com/book-reviews/radiya-hafiza/the-silver-kingdom/"
   },
   {
-   "title": "Penguin Random House: The Peacock Throne",
-   "url": "https://www.penguinrandomhouse.com/books/740756/the-peacock-throne-by-zeba-shahnaz/"
+   "title": "Books for Keeps review",
+   "url": "https://booksforkeeps.co.uk/review/the-silver-kingdom/"
   },
   {
-   "title": "Brightly: The Peacock Throne",
-   "url": "https://www.readbrightly.com/books/9780593806494/the-peacock-throne-by-zeba-shahnaz/"
+   "title": "Bookshop.org listing",
+   "url": "https://bookshop.org/p/books/the-silver-kingdom-radiya-hafiza/358b0b4ef3ced33f"
   },
   {
-   "title": "Audible UK: The Peacock Throne",
-   "url": "https://www.audible.co.uk/pd/The-Peacock-Throne-Audiobook/B0GQD4MBW6"
+   "title": "Kirkus: 20 best November books for young readers",
+   "url": "https://www.kirkusreviews.com/book-lists/20-best-november-books-young-readers-2026/"
   }
  ]
 }
