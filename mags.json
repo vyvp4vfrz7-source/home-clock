@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:41Z",
+ "updated": "2026-12-03T15:52Z",
  "mags": [
   {
    "key": "soho",
@@ -74,6 +74,12 @@
    "drawn": true,
    "stories": [
     {
+     "t": "【here&now】61個攤檔！太古白色聖誕市集，今年玩得更豐富！",
+     "u": "https://www.mpweekly.com/culture/movies/%e7%99%bd%e8%89%b2%e8%81%96%e8%aa%95%e5%b8%82%e9%9b%86-whitechristmasstreetfair-thepresentofmoments-275139",
+     "d": "作為東區之友，當然又要來朝聖。今年以 The Present of Moments 為主題，將糖廠街及太古中央廣場打造成「時間聖誕小鎮」，一共有61個零售及餐飲攤檔，係歷年最多！ 除咗有各式聖誕精品同美食，今年仲多 ...",
+     "img": ""
+    },
+    {
      "t": "INNER和你看秀，DIOR 2027春夏系列現場直擊",
      "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/inner%e5%92%8c%e4%bd%a0%e7%9c%8b%e7%a7%80%ef%bc%8cdior-2027%e6%98%a5%e5%a4%8f%e7%b3%bb%e5%88%97%e7%8f%be%e5%a0%b4%e7%9b%b4%e6%93%8a",
      "d": "每一季，Jonathan Anderson 總能為 Dior 的經典設計語言，找出全新的詮釋方式。而這一次，他選擇把品牌帶回「家」。Dior將於明天12 月 4 日（週五）香港時間凌晨12：15am 正式發布2027秋季系列大秀。",
@@ -114,12 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/axis-connects-chip-wilson-lululemon-275047",
      "d": "加拿大運動服飾品牌Lululemon創辦人威爾遜（Chip Wilson）日前出席一場女性領導力論壇，言論涉及女性生育、職涯發展及婚姻選擇。據與會者轉述，威爾遜提及一些加拿大男性需要向泰國等國家「引進新娘」。 ...",
      "img": ""
-    },
-    {
-     "t": "比「廢水」早20年的情緒避風港！由90年代旺角仙跡岩說起，香港手搖飲品如何見證三代人成長？",
-     "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/%e5%bb%a2%e6%b0%b4-%e4%bb%99%e8%b7%a1%e5%b2%a9-%e4%bd%95%e5%9c%8b%e5%81%89-274564",
-     "d": "香港人借一杯甜飲在高壓日子裏喘一口氣，比「廢水」這個名字早了二十多年。這份能撫慰情感的小奢華，在香港最先由一間小茶館提供。",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/11/gemini-generated-image-q1x3a8q1x3a8q1x3-20261201033624.jpg"
     }
    ]
   },
@@ -134,6 +134,12 @@
    "issue": "2026-12-05",
    "drawn": false,
    "stories": [
+    {
+     "t": "If Europe does not treat startups better, it will lose more to America",
+     "u": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
+     "d": "Watering down wise reforms is an act of self-harm",
+     "img": ""
+    },
     {
      "t": "When China makes everything",
      "u": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
@@ -175,12 +181,6 @@
      "u": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
      "d": "Workable humanoids do not look far off",
      "img": ""
-    },
-    {
-     "t": "Britain needs to cut its mental-health benefits bill",
-     "u": "https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
-     "d": "Too many people are getting cash intended for the most disabled",
-     "img": ""
     }
    ]
   },
@@ -195,6 +195,12 @@
    "issue": "/issue/sa/2026/12-01/",
    "drawn": false,
    "stories": [
+    {
+     "t": "November just 'shattered' another dire temperature record—the first month above 2 degrees C of warming",
+     "u": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/",
+     "d": "The planet surpassed 2 degrees Celsius above preindustrial levels for the first time on record, driven by El Niño",
+     "img": ""
+    },
     {
      "t": "The Scientific American staff’s 62 favorite books of 2026",
      "u": "https://www.scientificamerican.com/article/the-scientific-american-staffs-62-favorite-books-of-2026/",
@@ -235,12 +241,6 @@
      "t": "Climate change is driving an explosion in dengue fever cases",
      "u": "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/",
      "d": "Dengue is the only major infectious disease that has seen rates of death and disability rise since 2000",
-     "img": ""
-    },
-    {
-     "t": "The mathematical paradox of ‘Gabriel’s horn,’ an infinite shape with finite volume",
-     "u": "https://www.scientificamerican.com/article/the-mathematical-paradox-of-gabriels-horn-an-infinite-shape-with-finite-volume/",
-     "d": "It is impossible to paint “Gabriel’s horn” because its surface is infinite, but its volume is finite. Could you cover its surface by filling it with paint?",
      "img": ""
     }
    ]
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "World's Largest Wildlife Crossing Opens in Los Angeles",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHFNMFZHX09UTUI3RVpfSE9pVDBVcWg3dlRNY1NuVlZub1k4a00tWlZyYnZSdlhiMDhtYmtGWmt6ZnF3YTVwbHhwRWN5Q2dYbXl6b09XWF9vWnpfRUdSSktMMzlOQW1jeEtEYlJiekxEdnItREFjWTFUNDBiRmNnVE1kblZBN0RyQTdLbmNzVnRoYlFoVy1NY0NWNWc5M19lY2Yta1lOeUpxUUt4eXJEQWRaeTk1Y2wxT2E2di0wSlA?oc=5",
+     "t": "The Mystery of the Falling Tree Limbs",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0E3S2N1RVNwdjN2cHZFQXN3b2VjZDF5RzdDQmVlcWhjWnppS0IzZXo5TzZMU3ctU3FqUHZfOXZqSVB6aWJQVWRBQlVWVV9KQnNRT0hla3BOVldPYUMxZGpNeUFpMWJETWFWenNnb0xqRjIzOUw0RFRuMGlwWkMtc3BDRXFDbWs0NlE?oc=5",
      "d": "",
      "img": ""
     }
