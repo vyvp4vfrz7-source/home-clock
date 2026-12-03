@@ -963,7 +963,14 @@ body:not(.penergy) #energy * { animation-play-state: paused !important; }
 .ecard .hd { display: flex; align-items: baseline; justify-content: space-between; }
 .ecard .nm { font-size: 24px; font-weight: 700; }
 .ecard .nm em { font-style: normal; font-weight: 500; color: var(--muted); font-size: 18px; margin-left: 8px; }
-.ecard .dt { font-size: 17px; color: var(--muted); font-weight: 600; }
+.ecard .dt { font-size: 17px; color: var(--muted); font-weight: 600; display: flex; align-items: center; gap: 4px; }
+.ecard .dt i { font-style: normal; color: #ff9d5c; }
+.ecard .enav { display: inline-block; padding: 6px 12px; margin: -6px 0; border-radius: 10px; background: #1b2636; color: #c9d3df; font-size: 15px; cursor: pointer; }
+.ecard .enav.off { opacity: .25; }
+.ecard .ch { cursor: pointer; }
+#eweek .bar { cursor: pointer; }
+#eweek .bar.sel .st { outline: 3px solid #fff; outline-offset: 3px; }
+#eweek .bar.sel .d { color: #fff; }
 .ecard .big { display: flex; align-items: baseline; gap: 22px; margin-top: 8px; }
 .ecard .gbp { font-size: 76px; font-weight: 300; letter-spacing: -.03em; line-height: 1; }
 .ecard .kwh { font-size: 26px; font-weight: 500; color: #c9d3df; }
@@ -3288,19 +3295,53 @@ function enChart(hh, color) {
   }
   return '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none">' + s + '</svg>';
 }
+function enSlot(ch, ev) {   // tap a chart: show that half-hour's use under it
+  var f = ch.getAttribute('data-f'), k = ch.getAttribute('data-d'), x = null;
+  ((EN[f] && EN[f].days) || []).forEach(function (r) { if (r.d === k) x = r; });
+  if (!x || !x.hh) return;
+  var b = ch.getBoundingClientRect(), i = Math.max(0, Math.min(47, Math.floor((ev.clientX - b.left) / b.width * 48)));
+  function hm(j) { return pad(Math.floor(j / 2) % 24) + ':' + (j % 2 ? '30' : '00'); }
+  var v = x.hh[i] || 0, u = EN[f].unit, nt = ch.parentNode.querySelector('.nt');
+  enSelT = Date.now();
+  var rs = ch.querySelectorAll('rect'); for (var j = 0; j < rs.length; j++) rs[j].style.opacity = j === i ? 1 : .45;
+  if (nt) nt.innerHTML = '🕒 <b>' + hm(i) + '–' + hm(i + 1) + '</b> · ' + v.toFixed(2) + ' kWh' + (u ? ' · 約 ≈ ' + Math.round(v * u) + 'p' : '');
+}
 function enPeak(hh) {   // the busiest two hours of the day, e.g. "18:00–20:00"
   var best = -1, at = 0, i;
   for (i = 0; i + 4 <= hh.length; i++) { var t = hh[i] + hh[i + 1] + hh[i + 2] + hh[i + 3]; if (t > best) { best = t; at = i; } }
   function hm(k) { return pad(Math.floor(k / 2) % 24) + ':' + (k % 2 ? '30' : '00'); }
   return hm(at) + '–' + hm(at + 4);
 }
+/* Pick a day: ◀ ▶ on the cards or tap a bar in "Last 7 days". Both cards follow the picked day;
+   it goes back to the newest full day after 3 minutes. Tap a chart to read one half-hour. */
+var enSel = null, enSelT = 0;
+function enDays() {   // every day that has half-hours, oldest first
+  var ks = {};
+  ['elec', 'gas'].forEach(function (f) { ((EN && EN[f] && EN[f].days) || []).forEach(function (x) { if (x.hh && x.kwh > 0) ks[x.d] = 1; }); });
+  return Object.keys(ks).sort();
+}
+function enPick(k) { enSel = k; enSelT = Date.now(); showEnergy(); }
+function enStep(n) {
+  var ks = enDays(), cur = enSel, i;
+  if (!cur) { var f = ((EN.elec && EN.elec.days) || []).filter(function (x) { return x.full; }); cur = f.length ? f[f.length - 1].d : ks[ks.length - 1]; }
+  i = ks.indexOf(cur); if (i < 0) i = ks.length - 1;
+  i = Math.max(0, Math.min(ks.length - 1, i + n));
+  if (ks[i]) enPick(ks[i]);
+}
 function enCard(f, cls, name, color) {
   var days = (f && f.days) || [], full = days.filter(function (x) { return x.full; }), d = full[full.length - 1];
+  if (enSel && Date.now() - enSelT > 18e4) enSel = null;
+  if (enSel) { var pk = null; days.forEach(function (x) { if (x.d === enSel) pk = x; }); d = pk; }
+  var ks = enDays(), at = ks.indexOf(enSel || (d && d.d));
+  var nav = function (lbl) {
+    return '<div class="dt"><b class="enav' + (at <= 0 ? ' off' : '') + '" data-n="-1">◀</b>' + lbl +
+      '<b class="enav' + (at < 0 || at >= ks.length - 1 ? ' off' : '') + '" data-n="1">▶</b></div>';
+  };
   var head = '<div class="hd"><div class="nm">' + name + '</div>';
-  if (!d) return '<div class="ecard ' + cls + '">' + head + '</div><div class="none">未有讀數<br>No readings yet</div></div>';
+  if (!d) return '<div class="ecard ' + cls + '">' + head + (enSel ? nav(enSel.slice(8) + '/' + enSel.slice(5, 7)) : '') + '</div><div class="none">未有讀數<br>No readings yet</div></div>';
   var dt = enDate(d.d), t = new Date(), y = new Date(t.getFullYear(), t.getMonth(), t.getDate() - 1);
   var label = d.d === enKey(y) ? '琴日 Yesterday' : d.d === enKey(t) ? '今日 Today' : '星期' + WD_ZH[dt.getDay()] + ' ' + WD[dt.getDay()];
-  head += '<div class="dt">' + label + ' · ' + dt.getDate() + ' ' + MONTHS[dt.getMonth()].slice(0, 3) + '</div></div>';
+  head += nav(label + ' · ' + dt.getDate() + ' ' + MONTHS[dt.getMonth()].slice(0, 3) + (d.full ? '' : ' <i>未齊 partial</i>')) + '</div>';
   var wk = enKey(new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() - 7)), prev = null;
   days.forEach(function (x) { if (x.d === wk && x.full) prev = x; });
   var cmp = '';
@@ -3309,12 +3350,12 @@ function enCard(f, cls, name, color) {
     cmp = '比上星期' + WD_ZH[dt.getDay()] + ' vs last ' + WD[dt.getDay()] + ' ' + gbp(prev.p) + ' · ' +
       (pc === 0 ? '<b>一樣 same</b>' : '<b class="' + (pc > 0 ? 'up' : 'dn') + '">' + (pc > 0 ? '▲ ' : '▼ ') + Math.abs(pc) + '%</b>');
   }
-  var today = days[days.length - 1], so = today && today.d === enKey(t) && !today.full ? ' · 今日暫時 Today so far ' + today.kwh.toFixed(1) + ' kWh' : '';
+  var today = days[days.length - 1], so = !enSel && today && today.d === enKey(t) && !today.full ? ' · 今日暫時 Today so far ' + today.kwh.toFixed(1) + ' kWh' : '';
   var nt = (cls === 'gs' ? '🔥 暖氣最勁 Heating peak ' : '⚡ 用電最多 Busiest ') + enPeak(d.hh || []) + so;
   return '<div class="ecard ' + cls + '">' + head +
     '<div class="big"><div class="gbp num">' + gbp(d.p) + '</div><div class="kwh num">' + d.kwh.toFixed(1) + ' kWh</div></div>' +
     '<div class="cmp">' + cmp + '</div>' +
-    '<div class="ch">' + enChart(d.hh || [], color) + '</div><div class="ax"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>' +
+    '<div class="ch" data-f="' + (cls === 'gs' ? 'gas' : 'elec') + '" data-d="' + d.d + '">' + enChart(d.hh || [], color) + '</div><div class="ax"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>' +
     '<div class="nt">' + nt + '</div></div>';
 }
 function enWeek(d) {
@@ -3332,7 +3373,8 @@ function enWeek(d) {
   if (prevTot) { var pc = Math.round((prevN - prevTot) / prevTot * 100); cmp = '<br>比之前一星期 vs week before ' + (pc === 0 ? '<b>一樣 same</b>' : '<b class="' + (pc > 0 ? 'up' : 'dn') + '">' + (pc > 0 ? '▲ ' : '▼ ') + Math.abs(pc) + '%</b>'); }
   var bars = rows.map(function (r) {
     var H = 150, s = r.e + r.g;
-    return '<div class="bar' + (r.part ? ' part' : '') + '"><div class="p num">' + (r.none ? '–' : gbp(s).replace('.00', '')) + '</div>' +
+    var rk = enKey(r.day);
+    return '<div class="bar' + (r.part ? ' part' : '') + (rk === enSel ? ' sel' : '') + '" data-d="' + rk + '"><div class="p num">' + (r.none ? '–' : gbp(s).replace('.00', '')) + '</div>' +
       '<div class="st" style="height:' + Math.max(4, s / mx * H) + 'px"><i class="g" style="height:' + (s ? r.g / s * 100 : 0) + '%"></i><i class="e" style="height:' + (s ? r.e / s * 100 : 0) + '%"></i></div>' +
       '<div class="d">' + WD_ZH[r.day.getDay()] + ' ' + WD[r.day.getDay()] + '</div></div>';
   }).join('');
@@ -3371,7 +3413,14 @@ function lockEnergy(msg) {
   $('rtag').hidden = true;
   $('rbody').innerHTML = '<div class="lock" style="flex:1;display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--muted)">🔒 喺上一頁輸入密碼 · Enter the passcode on the energy page</div>';
 }
-$('ebody').addEventListener('click', function () {
+$('ebody').addEventListener('click', function (ev) {
+  var el = ev.target.closest ? ev.target : null;
+  if (el && EN) {
+    var nv = el.closest('.enav'), bar = el.closest('#eweek .bar'), ch = el.closest('.ecard .ch');
+    if (nv) { ev.stopPropagation(); if (!nv.classList.contains('off')) enStep(+nv.getAttribute('data-n')); return; }
+    if (bar && bar.getAttribute('data-d')) { var bk = bar.getAttribute('data-d'); enPick(bk === enSel ? null : bk); return; }
+    if (ch) { enSlot(ch, ev); return; }
+  }
   if (!enLocked) return;
   var k = prompt('密碼 Passcode'); if (!k) return;
   setKey(k.trim()); useEnergy(enLocked);
