@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:49Z",
+ "updated": "2026-12-03T12:41Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,16 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-808551-inner-ig-feed-haley-4-819x1024.png",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-380081-dior-fall-27-invitation-image--dior-169-1024x576.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "INNER和你看秀，DIOR 2027春夏系列現場直擊",
+     "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/inner%e5%92%8c%e4%bd%a0%e7%9c%8b%e7%a7%80%ef%bc%8cdior-2027%e6%98%a5%e5%a4%8f%e7%b3%bb%e5%88%97%e7%8f%be%e5%a0%b4%e7%9b%b4%e6%93%8a",
+     "d": "每一季，Jonathan Anderson 總能為 Dior 的經典設計語言，找出全新的詮釋方式。而這一次，他選擇把品牌帶回「家」。Dior將於明天12 月 4 日（週五）香港時間凌晨12：15am 正式發布2027秋季系列大秀。",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-380081-dior-fall-27-invitation-image--dior-169-1024x576.jpg"
+    },
     {
      "t": "拒絕被「香港情懷」標籤 ｜四位風格自成一派的本地設計師",
      "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/%e6%8b%92%e7%b5%95%e8%a2%ab%e3%80%8c%e9%a6%99%e6%b8%af%e6%83%85%e6%87%b7%e3%80%8d%e6%a8%99%e7%b1%a4-%ef%bd%9c%e5%9b%9b%e4%bd%8d%e9%a2%a8%e6%a0%bc%e8%87%aa%e6%88%90%e4%b8%80%e6%b4%be%e7%9a%84%e6%9c%ac",
@@ -81,7 +87,7 @@
     },
     {
      "t": "光州吶喊 韓國藝術雙年展 改變生活可以點？",
-     "u": "https://www.mpweekly.com/culture/%e8%97%9d%e6%96%87/%e5%85%89%e5%b7%9e%e5%90%b6%e5%96%8a-%e9%9f%93%e5%9c%8b%e8%97%9d%e8%a1%93%e9%9b%99%e5%b9%b4%e5%b1%95-%e6%94%b9%e8%ae%8a%e7%94%9f%e6%b4%bb%e5%8f%af%e4%bb%a5%e9%bb%9e%ef%bc%9f",
+     "u": "https://www.mpweekly.com/culture/%e8%97%9d%e6%96%87/gahee-park-sohrab-hura-you-must-change-your-life-275110",
      "d": "將近年尾，許多人開始回顧這一年。你過得怎樣？一直以來的模式至壞習慣，有所鬆動嗎？",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/01-20261202081951-scaled.jpeg"
     },
@@ -114,12 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/%e5%bb%a2%e6%b0%b4-%e4%bb%99%e8%b7%a1%e5%b2%a9-%e4%bd%95%e5%9c%8b%e5%81%89-274564",
      "d": "香港人借一杯甜飲在高壓日子裏喘一口氣，比「廢水」這個名字早了二十多年。這份能撫慰情感的小奢華，在香港最先由一間小茶館提供。",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/11/gemini-generated-image-q1x3a8q1x3a8q1x3-20261201033624.jpg"
-    },
-    {
-     "t": "【here&now】40+人氣烘焙店集結！麵包、貝果、酸種麵包一次過品嚐",
-     "u": "https://www.mpweekly.com/culture/movies/hereandnow-%e5%b8%82%e9%9b%86-%e7%83%98%e7%84%99-274970",
-     "d": "本地烘焙文化愈來愈多元，麵包款式亦不斷推陳出新。今次有超過40間人氣烘焙店集結，帶來各式麵包、貝果及酸種麵包，讓大家一次過品嚐不同烘焙品牌的特色。",
-     "img": ""
     }
    ]
   },
@@ -134,6 +134,18 @@
    "issue": "2026-12-05",
    "drawn": false,
    "stories": [
+    {
+     "t": "When China makes everything",
+     "u": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
+     "d": "Other countries must reduce the risks of dependency on an adversary",
+     "img": ""
+    },
+    {
+     "t": "The world must wake up the risks of AI and war",
+     "u": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-the-risks-of-ai-and-war",
+     "d": "When everything moves faster, catastrophic errors are harder to avoid",
+     "img": ""
+    },
     {
      "t": "Get a move on, Gadi Eisenkot",
      "u": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
@@ -169,18 +181,6 @@
      "u": "https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
      "d": "Too many people are getting cash intended for the most disabled",
      "img": ""
-    },
-    {
-     "t": "Jensen Huang and the age of impunity",
-     "u": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
-     "d": "Silicon Valley and Donald Trump share a disturbing view of power",
-     "img": ""
-    },
-    {
-     "t": "America’s neglect of global science is backfiring",
-     "u": "https://www.economist.com/leaders/2026/11/19/americas-neglect-of-global-science-is-backfiring",
-     "d": "The Trump administration’s reforms have overcorrected for past mistakes",
-     "img": ""
     }
    ]
   },
@@ -195,6 +195,18 @@
    "issue": "/issue/sa/2026/12-01/",
    "drawn": false,
    "stories": [
+    {
+     "t": "The Scientific American staff’s 62 favorite books of 2026",
+     "u": "https://www.scientificamerican.com/article/the-scientific-american-staffs-62-favorite-books-of-2026/",
+     "d": "Here are the 62 books Scientific American staffers couldn’t put down this year, from the history of science to the future of AI and space exploration",
+     "img": ""
+    },
+    {
+     "t": "Global warming is raising the risk of shark bites on the U.S. East Coast",
+     "u": "https://www.scientificamerican.com/article/global-warming-is-raising-the-risk-of-shark-bites-on-the-u-s-east-coast/",
+     "d": "Warming waters are disrupting blacktip sharks’ migration patterns",
+     "img": ""
+    },
     {
      "t": "The NSA wants everyone handling vital data to get ready for a postquantum encryption world",
      "u": "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/",
@@ -229,18 +241,6 @@
      "t": "The mathematical paradox of ‘Gabriel’s horn,’ an infinite shape with finite volume",
      "u": "https://www.scientificamerican.com/article/the-mathematical-paradox-of-gabriels-horn-an-infinite-shape-with-finite-volume/",
      "d": "It is impossible to paint “Gabriel’s horn” because its surface is infinite, but its volume is finite. Could you cover its surface by filling it with paint?",
-     "img": ""
-    },
-    {
-     "t": "RFK, Jr., names ‘MAHA mom’ Sara Brenner to lead FDA on interim basis once again",
-     "u": "https://www.scientificamerican.com/article/rfk-jr-names-maha-mom-sara-brenner-to-lead-fda-on-interim-basis-once-again/",
-     "d": "The FDA has not had a confirmed leader since the resignation of Marty Makary in May",
-     "img": ""
-    },
-    {
-     "t": "First-of-its-kind menstrual migraine drug shows promise in late-stage clinical trial",
-     "u": "https://www.scientificamerican.com/article/first-of-its-kind-menstrual-migraine-drug-shows-promise-in-late-stage-clinical-trial/",
-     "d": "In a study of 535 women, the medication reduced participants’ days with migraine compared with a placebo",
      "img": ""
     }
    ]
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "The Mystery of the Falling Tree Limbs",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0E3S2N1RVNwdjN2cHZFQXN3b2VjZDF5RzdDQmVlcWhjWnppS0IzZXo5TzZMU3ctU3FqUHZfOXZqSVB6aWJQVWRBQlVWVV9KQnNRT0hla3BOVldPYUMxZGpNeUFpMWJETWFWenNnb0xqRjIzOUw0RFRuMGlwWkMtc3BDRXFDbWs0NlE?oc=5",
+     "t": "World's Largest Wildlife Crossing Opens in Los Angeles",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHFNMFZHX09UTUI3RVpfSE9pVDBVcWg3dlRNY1NuVlZub1k4a00tWlZyYnZSdlhiMDhtYmtGWmt6ZnF3YTVwbHhwRWN5Q2dYbXl6b09XWF9vWnpfRUdSSktMMzlOQW1jeEtEYlJiekxEdnItREFjWTFUNDBiRmNnVE1kblZBN0RyQTdLbmNzVnRoYlFoVy1NY0NWNWc5M19lY2Yta1lOeUpxUUt4eXJEQWRaeTk1Y2wxT2E2di0wSlA?oc=5",
      "d": "",
      "img": ""
     }
