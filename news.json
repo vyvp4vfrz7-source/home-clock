@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:18+00:00",
+ "updated": "2026-12-03T18:25+00:00",
  "items": [
   {
    "src": "香港",
@@ -32,15 +32,15 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "特朗普否認計劃撤換防長 指報道毫無根據",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880240-20261203.htm",
-   "d": "美國總統特朗普在社交平台表示，有關他打算撤換國防部長赫格塞思的報道是虛假和「毫無根據」。他表示，對赫格塞思的工作表現非常滿意。 《華盛頓郵報》引述知情人士報道，特朗普正考慮撤換赫格塞思，認為他不受國會歡迎，可能成為自己未來兩年任期的阻礙。 報道稱，特朗普在佛羅里達州海湖莊園度過的5日感恩節假期期間，曾向朋友和顧問徵詢赫格塞思的潛在接替人選。 編輯：方潤南",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880240_1_M_20261203225356.jpg",
-   "at": "2026-12-03T14:52+00:00",
+   "t": "俄羅斯要求美方立即釋放被扣俄記者並道歉",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880247-20261204.htm",
+   "d": "俄羅斯要求美國釋放俄羅斯第一頻道電視台記者阿金琴科，並向阿金琴科道歉，否則將被迫依據對等原則採取反制措施。 俄羅斯駐美國大使館表示，阿金琴科當地星期三在華盛頓遭美國國土安全部人員扣押，使館正在調查，並向美國國務院發出正式照會。 外交部發言人扎哈羅娃翌日表示，扣押發生在阿金琴科住所附近，他的汽車被沒收，妻子被威脅驅逐出境。阿金琴科從美國國務院取得記者資格，美方尚未向俄方正式通報扣押他的依據。俄方認為，美方所謂阿金琴科違反美國移民法的指控不…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880247_1_M_20261204001747.jpg",
+   "at": "2026-12-03T17:47+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
@@ -74,15 +74,15 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "多間科企籲機構更新加密系統應對AI威脅",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880234-20261203.htm",
-   "d": "多間大型科技公司呼籲機構盡快更新安全系統。 包括OpenAI、Anthropic、微軟、蘋果和谷歌等科企，敦促各機構採用更強大的加密科技，保障像銀行交易和即時通訊軟件的安全和私隱。 有份簽署的Cloudflare說，當務之急是將加密系統升級至後量子標準，或者稱這為後人工智能時代，它們的功能是抵禦未來量子計算系統的攻擊。 富商馬斯克也說，升級加密技術至關重要，舊有的保安協定已不再安全。 Anthropic在星期一表示，旗下一個最先進的AI…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880234_1_M_20261203212258.jpg",
-   "at": "2026-12-03T13:22+00:00",
+   "t": "黃仁勳出席美參議院聽證會 稱受限制晶片無售予據信會輸華的客戶",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880251-20261204.htm",
+   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，就維護美國在人工智能領域的優勢及遵守晶片出口管制等議題接受質詢。 黃仁勳在開場發言中先回顧自己在美國的成長經歷，指出美國必須贏得全球人工智能領域的競爭，因為這對美國的國家安全和經濟繁榮至關重要。他重申日前在眾議院閉門聽證會上的表態，表示相信公司沒有把受限制晶片出售給據信會轉移至中國的客戶，又否認曾與婚外情對象分享敏感或機密信息，承諾會加強公司…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880251_1_M_20261204005039.jpg",
+   "at": "2026-12-03T16:46+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
@@ -116,11 +116,16 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "世界氣象組織：破紀錄的厄爾尼諾至少持續至明年3月",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880203-20261203.htm",
-   "d": "世界氣象組織表示，破紀錄的厄爾尼諾已對世界許多地區的天氣和氣候產生重大影響，將至少持續至明年3月。 組織的通報顯示，今次厄爾尼諾預計將於本月至明年1月達到峰值，但影響將在很長一段時間內持續。2026年有可能成為有記錄以來最熱年份之一，預計明年氣溫進一步被推高，顯著加劇世界許多地區雨量、氣溫和大氣環流發生重大變化的風險。 秘書長紹洛說，今次的厄爾尼諾是自1950年現代數據集建立以來最強的一次。在世界氣象組織的等級劃分中「極強」已是最高，但…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880203_1_M_20261203171143.jpg",
-   "at": "2026-12-03T09:11+00:00"
+   "t": "德國宣布召見俄羅斯大使 抗議駐烏克蘭使館受損",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880250-20261204.htm",
+   "d": "德國外長瓦德富爾表示，針對德國駐烏克蘭大使館受損一事，下令召見俄羅斯駐德國大使。 烏克蘭表示，一架俄羅斯無人機當地星期三襲擊位於基輔市中心的德國大使館入口。在瑞士盧加諾出席歐洲安全與合作組織會議的瓦德富爾接受傳媒訪問時表示，一枚飛行物在使館附近墜落，造成使館嚴重財產損失，未有造成使館人員傷亡，批評俄方的行為無法接受，將向俄方明確闡述立場。 瓦德富爾又說，目前未清楚有關飛行物的具體類型，以及事件是否具針對性，但認為事件表明俄方企圖升級局勢…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880250_1_M_20261204003603.jpg",
+   "at": "2026-12-03T16:36+00:00",
+   "where": [
+    51.2,
+    10.4,
+    "德國"
+   ]
   },
   {
    "src": "香港",
@@ -153,15 +158,15 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "王毅：中歐定位是伙伴不是對手 應該相互尊重、共同發展",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880194-20261203.htm",
-   "d": "中共中央政治局委員、外長王毅在北京，同盧森堡副首相兼外交大臣貝泰爾會談。 王毅表示，中國和盧森堡政治互信不斷鞏固，務實合作扎實推進。特別是共同打造的「空中絲綢之路」已成為中歐互聯互通、合作共贏的亮麗品牌。 王毅說，中國正在推動高質量發展，擴大高水平開放。歡迎盧方抓住「中國機遇2.0」，在持續深化傳統領域合作的同時，積極拓展新興領域合作，更好實現優勢互補，服務各自發展。中歐關係的定位是伙伴而不是對手，雙方應該相互尊重，開放合作，共同發展，…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880194_1_M_20261203155546.jpg",
-   "at": "2026-12-03T07:55+00:00",
+   "t": "特朗普否認計劃撤換防長 指報道毫無根據",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880240-20261203.htm",
+   "d": "美國總統特朗普在社交平台表示，有關他打算撤換國防部長赫格塞思的報道是虛假和「毫無根據」。他表示，對赫格塞思的工作表現非常滿意。 《華盛頓郵報》引述知情人士報道，特朗普正考慮撤換赫格塞思，認為他不受國會歡迎，可能成為自己未來兩年任期的阻礙。 報道稱，特朗普在佛羅里達州海湖莊園度過的5日感恩節假期期間，曾向朋友和顧問徵詢赫格塞思的潛在接替人選。 編輯：方潤南",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880240_1_M_20261203225356.jpg",
+   "at": "2026-12-03T14:52+00:00",
    "where": [
-    39.9,
-    116.4,
-    "北京"
+    38.9,
+    -77.04,
+    "美國"
    ]
   },
   {
@@ -195,15 +200,15 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "外交部：金正恩訪問中國取得圓滿成功",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880192-20261203.htm",
-   "d": "在北京，外交部發言人毛寧表示，據她了解朝鮮勞動黨總書記、國務委員長金正恩對中國的國事訪問已經結束，訪問取得圓滿成功。 毛寧表示，訪問期間，兩黨兩國最高領導人進行長時間的深入交流，共同為中朝關係作出頂層設計和戰略指引。中方願意同朝方加強戰略協作和務實合作，推動兩國關係邁向更高水平。 編輯：方潤南",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880192_1_M_20261203153807.jpg",
-   "at": "2026-12-03T07:26+00:00",
+   "t": "多間科企籲機構更新加密系統應對AI威脅",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880234-20261203.htm",
+   "d": "多間大型科技公司呼籲機構盡快更新安全系統。 包括OpenAI、Anthropic、微軟、蘋果和谷歌等科企，敦促各機構採用更強大的加密科技，保障像銀行交易和即時通訊軟件的安全和私隱。 有份簽署的Cloudflare說，當務之急是將加密系統升級至後量子標準，或者稱這為後人工智能時代，它們的功能是抵禦未來量子計算系統的攻擊。 富商馬斯克也說，升級加密技術至關重要，舊有的保安協定已不再安全。 Anthropic在星期一表示，旗下一個最先進的AI…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880234_1_M_20261203212258.jpg",
+   "at": "2026-12-03T13:22+00:00",
    "where": [
-    39.03,
-    125.75,
-    "北韓"
+    38.9,
+    -77.04,
+    "美國"
    ]
   },
   {
@@ -237,16 +242,11 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "韓統一部認為朝中藉金正恩訪華進一步鞏固戰略關係",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880185-20261203.htm",
-   "d": "韓國統一部認為，朝中藉朝鮮領袖金正恩訪華，進一步鞏固戰略關係。 統一部向國會一個委員會匯報，指朝中領導人「最特殊、最真誠、最鞏固的戰略關係」「充分彰顯中朝關係的高水平與戰略性」等發言，凸顯朝中將通過戰略合作攜手應對國際不確定性。 統一部報告稱，中方以國事訪問規格接待金正恩。金正恩隨行人員主要由勞動黨和外交部門核心高層組成，朝中首腦會談會場首次部署黨旗，雙方刻意凸顯黨際關係，進一步加強黨際高層交流等合作機制。 編輯：方潤南",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880185_1_M_20261203145725.jpg",
-   "at": "2026-12-03T06:50+00:00",
-   "where": [
-    39.03,
-    125.75,
-    "北韓"
-   ]
+   "t": "世界氣象組織：破紀錄的厄爾尼諾至少持續至明年3月",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880203-20261203.htm",
+   "d": "世界氣象組織表示，破紀錄的厄爾尼諾已對世界許多地區的天氣和氣候產生重大影響，將至少持續至明年3月。 組織的通報顯示，今次厄爾尼諾預計將於本月至明年1月達到峰值，但影響將在很長一段時間內持續。2026年有可能成為有記錄以來最熱年份之一，預計明年氣溫進一步被推高，顯著加劇世界許多地區雨量、氣溫和大氣環流發生重大變化的風險。 秘書長紹洛說，今次的厄爾尼諾是自1950年現代數據集建立以來最強的一次。在世界氣象組織的等級劃分中「極強」已是最高，但…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880203_1_M_20261203171143.jpg",
+   "at": "2026-12-03T09:11+00:00"
   },
   {
    "src": "香港",
@@ -278,14 +278,14 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "金正恩在王滬寧陪同下訪問天津 稱中國發展為朝方提供典範",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880181-20261203.htm",
-   "d": "朝鮮勞動黨總書記、國務委員長金正恩，昨日及今日在中共中央政治局常委、全國政協主席王滬寧陪同下，訪問天津。 金正恩參觀考察了天津市規劃展覽館、天津港、古文化街及有關企業，聽取介紹，實地了解中國在基礎設施建設、城市規劃、公共文化設施、民生產業發展等方面的做法和經驗。新華社報道，金正恩說中國的發展為朝方提供了值得學習的典範，朝方希望與中方加強各層級交往，推動兩國關係取得更大發展。 王滬寧說中共中央總書記、國家主席習近平在金正恩今次訪問期間，長…",
-   "at": "2026-12-03T06:15+00:00",
+   "t": "王毅：中歐定位是伙伴不是對手 應該相互尊重、共同發展",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880194-20261203.htm",
+   "d": "中共中央政治局委員、外長王毅在北京，同盧森堡副首相兼外交大臣貝泰爾會談。 王毅表示，中國和盧森堡政治互信不斷鞏固，務實合作扎實推進。特別是共同打造的「空中絲綢之路」已成為中歐互聯互通、合作共贏的亮麗品牌。 王毅說，中國正在推動高質量發展，擴大高水平開放。歡迎盧方抓住「中國機遇2.0」，在持續深化傳統領域合作的同時，積極拓展新興領域合作，更好實現優勢互補，服務各自發展。中歐關係的定位是伙伴而不是對手，雙方應該相互尊重，開放合作，共同發展，…",
+   "at": "2026-12-03T07:55+00:00",
    "where": [
-    39.03,
-    125.75,
-    "北韓"
+    39.9,
+    116.4,
+    "北京"
    ]
   },
   {
@@ -318,14 +318,14 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "Nvidia總法律顧問接受美國會質詢 有議員稱比黃仁勳坦白",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880175-20261203.htm",
-   "d": "Nvidia總法律顧問泰特，當地星期三到美國國會接受兩個委員會的閉門質詢。路透社報道，多名議員讚揚泰特相比前一日接受質詢的行政總裁黃仁勳，更坦白回答問題，但指仍未能完全釋除有關Nvidia有否遵守先進人工智能晶片出口限制的疑慮。 眾議院外交事務委員會主席馬斯特是參與質詢的四位委員會領導人之一。他在聽證會後向記者表示，泰特在很多情況下，詳細說明了Nvidia客戶，以及他與中國政府的關係。馬斯特指泰特對委員會提出的問題都有答案，雖然這些回應…",
-   "at": "2026-12-03T05:06+00:00",
+   "t": "外交部：金正恩訪問中國取得圓滿成功",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880192-20261203.htm",
+   "d": "在北京，外交部發言人毛寧表示，據她了解朝鮮勞動黨總書記、國務委員長金正恩對中國的國事訪問已經結束，訪問取得圓滿成功。 毛寧表示，訪問期間，兩黨兩國最高領導人進行長時間的深入交流，共同為中朝關係作出頂層設計和戰略指引。中方願意同朝方加強戰略協作和務實合作，推動兩國關係邁向更高水平。 編輯：方潤南",
+   "at": "2026-12-03T07:26+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    39.03,
+    125.75,
+    "北韓"
    ]
   },
   {
@@ -399,11 +399,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "d": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
-   "at": "2026-12-03T14:53+00:00",
+   "t": "David Jason says online allegations of being a 'sexual predator' are 'nasty and false'",
+   "u": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+   "d": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg",
+   "at": "2026-12-03T18:02+00:00",
    "where": [
     52.5,
     -1.5,
@@ -422,15 +422,15 @@
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-   "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-   "d": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T10:18+00:00",
+   "t": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+   "u": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+   "d": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4c0a/live/f7845180-ef42-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-12-03T17:17+00:00",
    "where": [
-    34.0,
-    108.0,
-    "中國"
+    38.9,
+    -77.04,
+    "美國"
    ]
   },
   {
@@ -440,7 +440,7 @@
    "u": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
    "d": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-   "at": "2026-12-03T15:10+00:00",
+   "at": "2026-12-03T16:49+00:00",
    "where": [
     49.0,
     31.4,
@@ -482,7 +482,7 @@
    "u": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
    "d": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg",
-   "at": "2026-12-03T07:16+00:00",
+   "at": "2026-12-03T16:46+00:00",
    "where": [
     14.7,
     -17.44,
@@ -506,11 +506,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Burnham says government 'not dragging our feet' over Rosebank decision",
-   "u": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
-   "d": "There are splits in the Labour ranks over whether to give the green light to the project.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/36a3/live/6fcd6110-ef32-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T15:53+00:00",
+   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "d": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+   "at": "2026-12-03T17:49+00:00",
    "where": [
     52.5,
     -1.5,
@@ -590,11 +590,11 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-   "u": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-   "d": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d79e/live/c9a76d10-ef24-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-03T13:58+00:00",
+   "t": "What we know about the Senegal migrant boat tragedy",
+   "u": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+   "d": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-03T16:26+00:00",
    "where": [
     14.7,
     -17.44,
@@ -618,11 +618,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Dad died after being discharged from hospital with no shoes, coat or phone",
-   "u": "https://www.bbc.co.uk/news/articles/cw987n0j7g03o?at_medium=RSS&at_campaign=rss",
-   "d": "Mark James Pullin was found dead five days after he was discharged from hospital in the middle of the night, an inquest hears.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dd7a/live/5abe0ac0-eea3-11f1-99e5-ed5e82b27a6a.jpg",
-   "at": "2026-12-03T10:34+00:00",
+   "t": "Co-op Live substance likely to have been CS spray, police say",
+   "u": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss",
+   "d": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7d1d/live/2fc49820-ef3e-11f1-8877-c55f6d31b950.jpg",
+   "at": "2026-12-03T17:47+00:00",
    "where": [
     52.5,
     -1.5,
@@ -730,15 +730,15 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Palestine Action group guilty of £1m factory damage",
-   "u": "https://www.bbc.co.uk/news/articles/cr894yx2yqj2o?at_medium=RSS&at_campaign=rss",
-   "d": "The group were convicted of criminal damage relating to a raid at the Instro Precision site in Kent.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1400/live/3b3f17b0-e43b-11f1-8346-933d3547e297.jpg",
-   "at": "2026-12-03T14:57+00:00",
+   "t": "Failures around baby's birth contributed to death, inquest finds",
+   "u": "https://www.bbc.co.uk/news/articles/c9rkgr05r6r2o?at_medium=RSS&at_campaign=rss",
+   "d": "Kallie Hope Watson was born on 2 August 2020 and died on 20 January 2021.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/368f/live/99d7a100-ef00-11f1-a5b4-fff2d6983830.jpg",
+   "at": "2026-12-03T17:40+00:00",
    "where": [
-    31.4,
-    34.4,
-    "加沙"
+    52.5,
+    -1.5,
+    "英國"
    ]
   },
   {
@@ -842,15 +842,15 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Andrew stripped of Freedom of City of London",
-   "u": "https://www.bbc.co.uk/news/articles/cmx20wpg5xezo?at_medium=RSS&at_campaign=rss",
-   "d": "Andrew Mountbatten-Windsor is stripped of the Freedom of the City of London over his association with Jeffrey Epstein.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ff8/live/2997ed90-39c1-11f1-ae0f-b9a8d6dfceb4.jpg",
-   "at": "2026-12-03T15:39+00:00",
+   "t": "Palestine Action group guilty of £1m factory damage",
+   "u": "https://www.bbc.co.uk/news/articles/cr894yx2yqj2o?at_medium=RSS&at_campaign=rss",
+   "d": "The group were convicted of criminal damage relating to a raid at the Instro Precision site in Kent.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8063/live/e3abba20-ef3a-11f1-a094-5fdc692f3e33.png",
+   "at": "2026-12-03T17:01+00:00",
    "where": [
-    51.51,
-    -0.13,
-    "倫敦"
+    31.4,
+    34.4,
+    "加沙"
    ]
   },
   {
@@ -954,15 +954,15 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Early flu surge sees record number of patients in hospital for this time of year",
-   "u": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
-   "d": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ceac/live/465c0000-ef07-11f1-bd44-5519a705eaf5.jpg",
-   "at": "2026-12-03T10:39+00:00",
+   "t": "UK helicopters chosen by Norway's navy to deter Russia",
+   "u": "https://www.bbc.co.uk/news/articles/cwvg2je0d23ko?at_medium=RSS&at_campaign=rss",
+   "d": "Thousands of Somerset jobs receive a boost after Norway selects British-built helicopters to \"bolster\" its naval fleet against Russian submarines.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3447/live/9fc0bd50-15a2-11f1-9810-01d8125acd46.jpg",
+   "at": "2026-12-03T17:36+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
@@ -1065,11 +1065,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Boy watched Lee Rigby killing before stabbings",
-   "u": "https://www.bbc.co.uk/news/articles/cm9q8pwnve10o?at_medium=RSS&at_campaign=rss",
-   "d": "The boy has admitted stabbing two pupils at Kingsbury High School but denies attempted murder.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3559/live/cd44e9b0-ef25-11f1-9997-39ed46de714d.png",
-   "at": "2026-12-03T15:16+00:00",
+   "t": "Dad died after being discharged from hospital with no shoes, coat or phone",
+   "u": "https://www.bbc.co.uk/news/articles/cw987n0j7g03o?at_medium=RSS&at_campaign=rss",
+   "d": "Mark James Pullin was found dead five days after he was discharged from hospital in the middle of the night, an inquest hears.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dd7a/live/5abe0ac0-eea3-11f1-99e5-ed5e82b27a6a.jpg",
+   "at": "2026-12-03T10:34+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1088,15 +1088,15 @@
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Trump condemns decision to strip John Wayne's name from California airport",
-   "u": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-   "d": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
-   "at": "2026-12-03T03:46+00:00",
+   "t": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+   "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+   "d": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-03T10:18+00:00",
    "where": [
-    37.0,
-    -120.0,
-    "加州"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
@@ -1171,11 +1171,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Victim says rapist's unpaid work sentence sends 'dangerous message'",
-   "u": "https://www.bbc.co.uk/news/articles/cqj3k8mg25r7o?at_medium=RSS&at_campaign=rss",
-   "d": "A teenager speaks out over their fury at the sentence given to their rapist.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3efb/live/e8d488f0-eeff-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-12-03T06:06+00:00",
+   "t": "England and Wales saw record number of abortions in 2024, latest data shows",
+   "u": "https://www.bbc.co.uk/news/articles/c6evrnepp21mo?at_medium=RSS&at_campaign=rss",
+   "d": "It is the highest rate per women aged 15 to 44 since the Abortion Act came into effect in 1968.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a16b/live/d50bd8a0-ef0e-11f1-bd44-5519a705eaf5.jpg",
+   "at": "2026-12-03T16:19+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1254,11 +1254,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Man, 93, who killed wife told he must spend rest of life in care home",
-   "u": "https://www.bbc.co.uk/news/articles/cmge3z7v10qzo?at_medium=RSS&at_campaign=rss",
-   "d": "Court told \"devoted husband\" will spend the rest of his life in a care home.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d49f/live/65e20e80-ef28-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T15:19+00:00",
+   "t": "Burnham says government 'not dragging our feet' over Rosebank decision",
+   "u": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+   "d": "There are splits in the Labour ranks over whether to give the green light to the project.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/36a3/live/6fcd6110-ef32-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-03T17:21+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1281,11 +1281,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "u": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "d": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
-   "at": "2026-12-03T07:12+00:00",
+   "t": "Boy watched Lee Rigby killing before stabbings",
+   "u": "https://www.bbc.co.uk/news/articles/cm9q8pwnve10o?at_medium=RSS&at_campaign=rss",
+   "d": "The boy has admitted stabbing two pupils at Kingsbury High School but denies attempted murder.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3559/live/cd44e9b0-ef25-11f1-9997-39ed46de714d.png",
+   "at": "2026-12-03T15:16+00:00",
    "where": [
     52.5,
     -1.5,
