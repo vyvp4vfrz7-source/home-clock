@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:55Z",
+ "updated": "2026-12-03T06:49Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,16 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/01-20261202081951-scaled.jpeg",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-808551-inner-ig-feed-haley-4-819x1024.png",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "拒絕被「香港情懷」標籤 ｜四位風格自成一派的本地設計師",
+     "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/%e6%8b%92%e7%b5%95%e8%a2%ab%e3%80%8c%e9%a6%99%e6%b8%af%e6%83%85%e6%87%b7%e3%80%8d%e6%a8%99%e7%b1%a4-%ef%bd%9c%e5%9b%9b%e4%bd%8d%e9%a2%a8%e6%a0%bc%e8%87%aa%e6%88%90%e4%b8%80%e6%b4%be%e7%9a%84%e6%9c%ac",
+     "d": "從亞洲縮窄範圍至香港，有一班一直默默耕耘的本地時裝師，沒有刻意販賣香港情懷，卻深深被本地文化滋養，等待你發掘他們的特色設計。",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-808551-inner-ig-feed-haley-4-819x1024.png"
+    },
     {
      "t": "光州吶喊 韓國藝術雙年展 改變生活可以點？",
      "u": "https://www.mpweekly.com/culture/%e8%97%9d%e6%96%87/%e5%85%89%e5%b7%9e%e5%90%b6%e5%96%8a-%e9%9f%93%e5%9c%8b%e8%97%9d%e8%a1%93%e9%9b%99%e5%b9%b4%e5%b1%95-%e6%94%b9%e8%ae%8a%e7%94%9f%e6%b4%bb%e5%8f%af%e4%bb%a5%e9%bb%9e%ef%bc%9f",
@@ -114,12 +120,6 @@
      "u": "https://www.mpweekly.com/culture/movies/hereandnow-%e5%b8%82%e9%9b%86-%e7%83%98%e7%84%99-274970",
      "d": "本地烘焙文化愈來愈多元，麵包款式亦不斷推陳出新。今次有超過40間人氣烘焙店集結，帶來各式麵包、貝果及酸種麵包，讓大家一次過品嚐不同烘焙品牌的特色。",
      "img": ""
-    },
-    {
-     "t": "【藝術家女王】丹麥傳奇女王瑪格麗特二世 在位五十二年 藝術、政治兩不誤 曾匿名投畫稿給《魔戒》作者托爾金",
-     "u": "https://www.mpweekly.com/culture/%e8%a8%ad%e8%a8%88/j-r-r-tolkien-%e4%b8%b9%e9%ba%a5-%e4%b8%b9%e9%ba%a5%e5%a5%b3%e7%8e%8b-275020",
-     "d": "一位迷上《魔戒》的讀者，把心目中的中土世界畫了下來，用筆名寄給作者托爾金。署名背後的畫者，是一位王儲——日後的丹麥女王瑪格麗特二世（Margrethe II）。",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/11/-44-20261130093323.png"
     }
    ]
   },
