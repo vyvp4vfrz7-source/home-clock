@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:14Z",
+ "updated": "2026-12-03T03:55Z",
  "mags": [
   {
    "key": "soho",
@@ -130,10 +130,16 @@
    "where": "UK",
    "color": "#e3120b",
    "site": "https://www.economist.com/weeklyedition",
-   "cover": "https://www.economist.com/content-assets/images/20261128_DE_UK.jpg",
-   "issue": "2026-11-28",
+   "cover": "https://www.economist.com/content-assets/images/20261205_DE_UK.jpg",
+   "issue": "2026-12-05",
    "drawn": false,
    "stories": [
+    {
+     "t": "Get a move on, Gadi Eisenkot",
+     "u": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
+     "d": "Israel needs a new government—and fast",
+     "img": ""
+    },
     {
      "t": "Spain’s election shows how bad housing policy poisons politics",
      "u": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
@@ -175,12 +181,6 @@
      "u": "https://www.economist.com/leaders/2026/11/19/americas-neglect-of-global-science-is-backfiring",
      "d": "The Trump administration’s reforms have overcorrected for past mistakes",
      "img": ""
-    },
-    {
-     "t": "Can Britannia rule the waves again?",
-     "u": "https://www.economist.com/leaders/2026/11/19/can-britannia-rule-the-waves-again",
-     "d": "A risky bet that could transform the nature of sea power",
-     "img": ""
     }
    ]
   },
@@ -195,6 +195,12 @@
    "issue": "/issue/sa/2026/12-01/",
    "drawn": false,
    "stories": [
+    {
+     "t": "The NSA wants everyone handling vital data to get ready for a postquantum encryption world",
+     "u": "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/",
+     "d": "While the agency doesn’t cite a specific incident in a new advisory, the statement comes just days after Anthropic claimed it found an algorithm that could threaten even the most powerful cybersecurity",
+     "img": ""
+    },
     {
      "t": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
      "u": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
@@ -235,12 +241,6 @@
      "t": "First-of-its-kind menstrual migraine drug shows promise in late-stage clinical trial",
      "u": "https://www.scientificamerican.com/article/first-of-its-kind-menstrual-migraine-drug-shows-promise-in-late-stage-clinical-trial/",
      "d": "In a study of 535 women, the medication reduced participants’ days with migraine compared with a placebo",
-     "img": ""
-    },
-    {
-     "t": "OpenAI’s new math breakthrough might yield better AI—someday",
-     "u": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
-     "d": "Mathematicians have struggled for generations to set bounds on a fundamental operation called matrix multiplication. Artificial intelligence has now delivered a surprisingly elegant answer",
      "img": ""
     }
    ]
@@ -313,10 +313,46 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61116/t-rex-triceratops-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61133/milky-way-galaxy-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "Gaia's New Milky Way Map Charts Nearly 2 Billion Stars and Reveals 23 Dormant Black Holes",
+     "u": "https://www.discovermagazine.com/gaia-s-new-milky-way-map-charts-nearly-2-billion-stars-and-reveals-23-dormant-black-holes-50048",
+     "d": "Learn about the latest data release of the Gaia mission, a monumental feat that has revealed black holes, possible exoplanets, and 2.8 billion stars.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61133/milky-way-galaxy-t.jpg"
+    },
+    {
+     "t": "Part of a 115-Mile Stretch of the Great Wall of China Is Sinking, and One Watchtower Has Dropped Two Inches",
+     "u": "https://www.discovermagazine.com/part-of-a-115-mile-stretch-of-the-great-wall-of-china-is-sinking-and-one-watchtower-has-dropped-two-inches-50051",
+     "d": "Learn how three and a half years of satellite radar traced the sinking of the Great Wall of China to mined-out ground below, and why packed earth cracks when one side drops faster than the other.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61134/great-wall-of-china-t.jpg"
+    },
+    {
+     "t": "A 19,000-Year-Old Woman's DNA Reveals How Waves of Newcomers May Have Transformed an Ice Age Refuge in France",
+     "u": "https://www.discovermagazine.com/a-19-000-year-old-woman-s-dna-reveals-how-waves-of-newcomers-may-have-transformed-an-ice-age-refuge-in-france-50045",
+     "d": "Learn how six genomes from southwestern France document repeated arrivals of newcomers as the climate shifted, complicating the region's reputation as a sealed Ice Age refuge.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61132/cap-blanc-t.jpg"
+    },
+    {
+     "t": "Why Mars Rovers Move So Slowly, With NASA's Perseverance Traveling Just Under 0.1 Miles Per Hour",
+     "u": "https://www.discovermagazine.com/why-mars-rovers-move-so-slowly-with-nasa-s-perseverance-traveling-just-under-0-1-miles-per-hour-50049",
+     "d": "Learn why Martian rovers like Curiosity move at such a slow pace and the future missions planned to help the possibly move faster.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61129/mars-rover-t.jpg"
+    },
+    {
+     "t": "Extremely Tiny X-Ray Pulses Lasting a Billionth of a Billionth of a Second Could Reveal Electron Motion",
+     "u": "https://www.discovermagazine.com/extremely-tiny-x-ray-pulses-lasting-a-billionth-of-a-billionth-of-a-second-could-reveal-electron-motion-50050",
+     "d": "Learn how researchers at SLAC National Accelerator Laboratory measured just how short these X-ray laser pulses really are.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61131/laser-pulses-t.jpg"
+    },
+    {
+     "t": "A Global Pledge to Combat the Environmental Impact of AI Has Attracted Only 11 Countries",
+     "u": "https://www.discovermagazine.com/a-global-pledge-to-combat-the-environmental-impact-of-ai-has-attracted-only-11-countries-50047",
+     "d": "Learn why big tech companies forcing the push for AI weren't keen on signing the pledge.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61128/view-of-data-center-t.jpg"
+    },
     {
      "t": "A T. rex Hunting Strategy Compared to \"Cow Tipping\" May Not Have Held Up Against Triceratops",
      "u": "https://www.discovermagazine.com/a-t-rex-hunting-strategy-compared-to-cow-tipping-may-not-have-held-up-against-triceratops-50042",
@@ -328,42 +364,6 @@
      "u": "https://www.discovermagazine.com/two-rare-1-000-year-old-magic-bowls-may-have-been-meant-to-ward-off-illness-bad-luck-and-the-evil-eye-50038",
      "d": "Learn more about the first incantation bowls found at an archaeological site in Israel that were likely used for a household protection spell.",
      "img": "https://cdn.discovermagazine.com/assets/image/61121/abbasid-magic-incantation-bowl-ramla-israel-t.jpg"
-    },
-    {
-     "t": "Madagascar’s Extinct Dwarf Hippos Crossed 250 Miles of Open Ocean, and They May Have Floated the Whole Way",
-     "u": "https://www.discovermagazine.com/madagascar-s-extinct-dwarf-hippos-crossed-250-miles-of-open-ocean-and-they-may-have-floated-the-whole-way-50041",
-     "d": "Learn how ancient DNA points to a single arrival of Madagascar’s dwarf hippos somewhere between 4.2 million and 1 million years ago, and why no land mammal has reached Madagascar on its own.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61125/hippo-t.jpg"
-    },
-    {
-     "t": "BepiColombo Finally Reaches Mercury After an 8-Year-Long Journey and Many Flybys",
-     "u": "https://www.discovermagazine.com/bepicolombo-finally-reaches-mercury-after-an-8-year-long-journey-and-many-flybys-50044",
-     "d": "Learn how on Nov. 21, 2026, after traveling 6 billion miles, the spacecraft will become the second-ever mission to orbit Mercury.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61124/planet-mercury-t.jpg"
-    },
-    {
-     "t": "Newly Discovered Spider Covers Itself in Mud to Stay Hidden on the Forest Floor",
-     "u": "https://www.discovermagazine.com/newly-discovered-spider-covers-itself-in-mud-to-stay-hidden-on-the-forest-floor-50037",
-     "d": "Learn how a newly described spider from a Thai forest floor spends its entire life under a coat of soil that nobody can explain, and why researchers had to wash it before they could tell which species it was.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61119/mud-spider-t.jpg"
-    },
-    {
-     "t": "Peanut-Sized Octopuses Hitch Rides on Jellyfish During the World's Largest Daily Migration",
-     "u": "https://www.discovermagazine.com/peanut-sized-octopuses-hitch-rides-on-jellyfish-during-the-world-s-largest-daily-migration-50043",
-     "d": "Learn what the Blue Planet III team say about some of the argonaut stars of episode five, “The Deep.”",
-     "img": "https://cdn.discovermagazine.com/assets/image/61117/argonaut-male-on-top-of-jellyfish-t.jpg"
-    },
-    {
-     "t": "When It Comes to Good Sleep, Consistency Is an Often Overlooked but Vital Factor",
-     "u": "https://www.discovermagazine.com/when-it-comes-to-good-sleep-consistency-is-an-often-overlooked-but-vital-factor-50040",
-     "d": "Many people focus on the number of hours they sleep, but sleep regularity is an increasingly powerful predictor of overall health.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61115/consistent-sleep-t.jpg"
-    },
-    {
-     "t": "Ancient Egyptian Crocodile Mummies Were Embalmed With the Same Pine Tar and Beeswax Recipe For Centuries",
-     "u": "https://www.discovermagazine.com/ancient-egyptian-crocodile-mummies-were-embalmed-with-the-same-pine-tar-and-beeswax-recipe-for-centuries-50039",
-     "d": "Discover how researchers tested seven crocodile mummies from sites across Egypt and found that those from one location were embalmed with the same materials, despite being separated by centuries.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61114/mummifed-crocodile-t.jpg"
     }
    ]
   }

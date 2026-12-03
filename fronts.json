@@ -1,32 +1,24 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'The Cockney who conquered Hollywood' and 'Edwards film axed'",
-  "d": "Wednesday's papers are dominated by the death of actor Sir Michael Caine, who has died aged 93.",
-  "u": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro",
-  "when": "2026-12-02T00:45:16+00:00"
+  "t": "'Harry denied police guard' and 'Bank on a hack'",
+  "d": "Thursday's front pages carry stories on the Duke of Sussex's security arrangements and an AI minister's warning over bank accounts.",
+  "u": "https://www.bbc.co.uk/news/articles/cqzr5kd7p138o",
+  "when": "2026-12-03T01:30:42+00:00"
  },
  "papers": [
   {
    "k": "the_times",
    "en": "The Times",
    "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/c1ab/live/a7b96c80-edd5-11f1-99a1-253766e7ad8b.jpg",
-   "head": "Public pay soars ahead of private sector rates",
-   "sum": "\"Public pay soars ahead of private sector rates\" reads the Times, reporting that the pay discrepancy is due to \"successive above-inflation settlements\" in the public sector. The Treasury has \"recommended real-terms pay cuts for millions of public sector workers\" next year, suggesting they should receive pay rises that are less than the current rate of inflation. Unions have described the offer as a \"digrace\", the paper says.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/5dbd/live/06970f90-ee9f-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Licence fee may be cut if extended to Netflix",
+   "sum": "Potential changes to the BBC license fee are the main story for the Times, which says the prime minister is considering cutting it by £30 if he follows through on making it mandatory for users of all major streaming platforms. It says the government is expected to announce plans next week, in what it says is an effort to \"safeguard the future\" of the broadcaster. The paper adds there are \"mounting concerns\" that the move will backfire amid a cost of living crisis.",
    "top": [
     {
-     "t": "RAF Molesworth alert triggered by ‘suspicious substance in post room’",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX0RzbGNRZHZYSlNiWHFqV3RTQUhfWmpFeEl1SDRPcUFKU3k1OHhkTTkyd1RpY1RVSjBMZWtfNF9BQmZfTElTYnJiVmRnMUItNGlaeTZOM2NnclNlckpMbW5KWmpqN09yd0xhODJQU2wxb0FnTWRNQjgxYnF1SnVUUkdSaUpVVThYd24xV0ZyLTM?oc=5"
-    },
-    {
-     "t": "Springboks the antagonist France need to end their World Cup agony",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlNYaDZJZ2VlMXZhdHc5WFFFRXU5eE1NellFRWRSTzJVRVJFM01WeXFWUERkR2ItNUpQRUJOTF9yUFdGUENmSW9KeU1tVkM1d2dXbUI4dzYwbGtIQTlKbEdfQWdUTUNlOTNOdnA0NXhnU0xqb1UwTmtTSVdVRzNuQzJxUnlrNGQxMU0tTm84OU94NTVxV2xBSkgyaHg?oc=5"
-    },
-    {
-     "t": "I was suicidal, failed by the NHS. One place saved my life",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMk9JeERZeEZWelhTWkF6Zjhia0tPZzZuRGxSU0ZKRGhhT2Z4MUtzX3cweFh3TmlVMlVzWUVnblUzU1FIRUNsUXZ0NDROT2dVT3Jid0VoRUZpZVk1U1lPTVZjMFFRM29fa2VPc2RFdkhtSHhzbHdMZ2pvdkVaZzZpT2RSUUc2NnpoNEJ3SFVWTFVGd0t2OVlrdVBVNXo5T0xIRTJmNlFMeU50cFZkdDdhMkRXbm03STdoRC1ianVsUkpUdWc?oc=5"
+     "t": "Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEozSGFOQ1VNOEt4aEVtRDdUcDJoSU9POU9UaFRoeDNjeDIzLUZIS1hJRGFHQ2x2a3hoZXBIUW5hLWtuZVdHMDRwcHY3UWtzUGI0TEVQa184Q3c3Tk5NNDVKMDZCWk5naTNqUkFNMFZ4dWdvQVcxQWhNcHl6UkhvcTY1OHlVbmQwNGFZOGg4SVpEaEZYWWdSTFMySWQ4Rl9EMFE?oc=5"
     },
     {
      "t": "My autistic son, 30, is happy living with me — why should he move out?",
@@ -35,6 +27,14 @@
     {
      "t": "Tony Bloom and Matthew Benham end 22-year feud",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamVSTmVfQlNoWi1HQUZUU0xMbEEzR1pzNDYzOUs4Mm5DRG1CUXR5OHlQOENjWDJpQ1JtZW4xeFlGNFBzbXZ3eHBNT0JXSjNpUm1qbW9IMFhiSk1OVlFxNlMzc1pONDQwSnBOd0pQYS1aeGtiV18xRzRTQndhOWx6MVNzRkF3OThjVmFkR2Y1b2FxU0JLR3phU2lvUG5hX0d2OGxuNjVDSQ?oc=5"
+    },
+    {
+     "t": "Former major general stripped of MBE after disgraceful conduct",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakNZbzdYeE1lckladzFzUHluT3gxVWM1NjN2NGRsZTg0Nk1qTlA2ZTBrdHVzRjZsakRaM2xMbkI1aEhkNDNTdDBBSTRJV2tSTkdzaEx3bjAzNXBRZWNoOUZPeEFLS1dGSlhsbE5hc2Vza19mTmlDVE5ZYUxlVmdsaEtRUWQtQjFYNVhYUmx3?oc=5"
+    },
+    {
+     "t": "The Crimes of Huw Edwards review — titanically self-pitying and unrepentant",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazRiOFVsV0xqRFNyNGk4Nm9JZ1ZLYkZ5NUdVZ3hPV1k3ZjhyX0R3Q2tEdnE2Zlh6QnNBVnBoa3hadkdUWVhaZEdiS3k3cEN0dU9oZ2VqenJRR2dfS2JJeGVzYW5LS2lOVU9XeVFxRi1fMmltX1JVLWdsVno5MGMtaXk3emphQUc5S1E0c1NPQUZvSWRmZGtRQklfYmYyMURpdGc?oc=5"
     }
    ]
   },
@@ -42,9 +42,9 @@
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/the_guardian.jpg",
-   "head": "Channel 4 in crisis after late U-turn to withdraw Edwards documentary",
-   "sum": "The Guardian carries a photograph of Sir Michael, dated 1965, alongside the caption: \"A titan of British cinema\". In its main story, the paper suggests that the decision to pull the Huw Edwards documentary will see Channel 4 face claims of \"bowing to political pressure\". Culture Secretary Lisa Nandy has said it is the \"right decision\" by Channel 4, the paper reports.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/778/cpsprodpb/f343/live/e1d02720-ee9c-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Prison crisis may force new early release scheme, warns watchdog",
+   "sum": "Ukrainian fire fighters are pictured front and centre of the Guardian, seen rushing to control a blaze at the scene of a Russian strike in Kyiv. In its leading story the paper focuses on the \"prisons crisis\". It reports Burnham may be forced to consider another early prisoner release scheme in the next two years, in order to avert a \"full-on prison population crisis\". The prediction will \"dismay many in the government\", the paper says.",
    "top": [
     {
      "t": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
@@ -59,11 +59,11 @@
      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2t6NzZYeHk4WjJ4NlYwTXQ0U3Ffc2ZwYno3Smp2M0FuVFZBSEhVX0hUZzFaUlk1RjgzaXB0RHAwRTlRRzRMSW9JRFdNZ0ZLS3p4WE9fOU53bWhFXzBpSVZ4NzBidDdOMkdKTFBKRnJmREVUWHlIQkEzTkdQMno3bUE0Sy12TnVncy1hV3VmQXNoMmc0YWVNQjVmV2g0WWZ6?oc=5"
     },
     {
-     "t": "Did Anthropic just break encryption? – podcast",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1lOclZCTHJ4V2syN1ZVR0ExVzFmdFpaRHlSLWZGcUE2dUVPbUF3SHNJOTJYTnM5dU43MmdRcmpVdS1WOXM1b2otVWhuU0t3WVZEa2pJZ001RnduMjZQdU1TT0loV2R2RFZObTBZZFd4dFhTMHdVM3VlcExEdGNsRUwtVkNodVpxaW9pU1JYZUtvQWEtejJ1S1o0SWFCUQ?oc=5"
+     "t": "Just Look Up review – Climate Defiance channels thrilling 60s-style idealism as it takes on corporate bullies",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU5tdGNDS0lueks5VGVTNmVmUnRoQmFFV1RaY2YyZ3JjSTFzMHVybUpLRmxhTFp1X0hiMlAxVTd3LTBHT1d3UWFRUUp1WmJqMWdQM2VLUm81T1hoVDJNM0lma0wtMGpYM01yZFloZDRsVmhMcGg3Z1NPSWRGci1ONnZKU1Y3SjZjSm9KMjlydUZONXhvNHpJdQ?oc=5"
     },
     {
-     "t": "Dumbing down – or the best schools plan in over a century? Our panel examines Labour’s education reforms",
+     "t": "Dumbing down – or the best schools plan in more than a century? Our panel examines Labour’s education reforms",
      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUt5OTVTeFZoNlFOc0RCSUxZRTNubHNlX3JwbUJMN18xYUJjSGRKR1BsLXRkdzc4SWFJaV9Ta0pCN0J1QXgyNXZoSE1aUGxVemhfODAzM0U4VUdXcWwzb1puY0RlZ2VMTE9rZWcxZ3h4c1V1bTZwb2czQkxEa25ZVFhHM3hqbkFlYTd4Yi0wQ0NLOURKa3FkUjRzVHNMSkdFVDdUYVpiZFUyR2ZDdzhtZW1pdS1tU1pDVi1NV2hjdEJHMTlmcXc?oc=5"
     }
    ]
@@ -72,19 +72,48 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/daily_telegraph.jpg",
-   "head": "Edwards film axed at 11th hour",
-   "sum": "The Daily Telegraph reports Channel 4 has pulled its Huw Edwards documentary \"at the 11th hour\", which it says comes after mounting backlash from victims' groups. Executives cancelled the programme's broadcast just two hours before it was due to go to air, the paper says, releasing a statement that said Channel 4 stood by its journalism but believed it was \"right that we exercise our duty of care around that public interest with sensitivity and thought\".",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/1040/cpsprodpb/ac73/live/4808a460-eea0-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Harry denied police guard",
+   "sum": "The Duke and Duchess of Sussex have been denied an increase in police protection, the Telegraph reports. The paper says the Home Office has concluded that the level of protection Prince Harry currently receives remains \"proportionate\" to the threat level he faces.",
+   "top": [
+    {
+     "t": "Goal-shy Arsenal four games without a win after wasteful display at Brentford",
+     "u": "https://www.telegraph.co.uk/football/2026/12/02/brentford-vs-arsenal-live-score-updates-premier-league/"
+    },
+    {
+     "t": "Man Utd’s relegation fears mount after worst start for 96 years",
+     "u": "https://www.telegraph.co.uk/football/2026/12/02/newcastle-vs-manchester-united-live-score-updates-premier/"
+    },
+    {
+     "t": "Estevao caps 132 seconds of madness to spare Alonso from Chelsea fury",
+     "u": "https://www.telegraph.co.uk/football/2026/12/02/premier-league-live-scores-latest-updates-watch/"
+    },
+    {
+     "t": "‘It heats the whole house and works in a power cut’: Telegraph readers on their wood burners",
+     "u": "https://www.telegraph.co.uk/recommended/home/telegraph-readers-never-give-up-wood-burners/"
+    },
+    {
+     "t": "England end tour with whimper after two debuts to forget",
+     "u": "https://www.telegraph.co.uk/cricket/2026/12/02/australia-vs-england-live-score-latest-updates-fifth-t20/"
+    }
+   ]
   },
   {
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/financial_times.jpg",
-   "head": "OpenAI faces rising doubts over funding and valuation",
-   "sum": "Artificial intelligence dominates the Financial Times, which says OpenAi is facing \"rising doubts over funding and valuation\". Reinstated Nvidia CEO Jensen Huang is also pictured on the front page, under the caption \"Capitol charge\", after he denied giving sensitive information to a suspected Chinese spy.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/1a99/live/126f9f10-ee9c-11f1-a094-5fdc692f3e33.jpg",
+   "head": "He was the best of America",
+   "sum": "A photograph of billionaire investor and philanthropist Warren Buffet dominates the Financial Times, following his death on Tuesday aged 96. The headline reads: \"He was the best of America\".",
    "top": [
+    {
+     "t": "English universities watchdog warns of 15% fall in foreign students",
+     "u": "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Burnham plans 150 cost-of-living ‘micro policies’",
+     "u": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1"
+    },
     {
      "t": "Two people arrested in UK on suspicion of helping Iranian intelligence",
      "u": "https://www.ft.com/content/06f0aa6c-30b2-46d3-b480-8f56383d515c?syn-25a6b1a6=1"
@@ -96,14 +125,6 @@
     {
      "t": "England’s flawed curriculum shake-up",
      "u": "https://www.ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef?syn-25a6b1a6=1"
-    },
-    {
-     "t": "UK fiscal watchdog open to revising up productivity if AI boost is proven",
-     "u": "https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d?syn-25a6b1a6=1"
-    },
-    {
-     "t": "UK decision on Rosebank oilfield unlikely until next year",
-     "u": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1"
     }
    ]
   },
@@ -111,19 +132,44 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/the_independent.jpg",
-   "head": "Channel 4 pulls Huw Edwards doc at eleventh hour",
-   "sum": "\"Channel 4 pulls Huw Edwards doc at eleventh hour\" declares the Independent, describing the documentary as \"wildly controversial\" and drawing \"unprecedented criticism\". A tribute to Sir Michael is also front and centre of the paper, which writes that the \"world famous Cockney actor\" passed away at home after a \"lifetime as a British cultural icon\".",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/da7e/live/2cbdf2a0-eea0-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Revealed: scandal of children being strip searched in prison",
+   "sum": "Lord Carlile has spoken to the Independent about youth prisons, two decades after he chaired a \"landmark\" independent inquiry on children held in custody. He told the paper that the treatment of young offenders is \"worse than ever\", and said the use of force and segregation in institutions was rising.",
+   "top": [
+    {
+     "t": "Man United narrowly avoid rock bottom in latest calamitous defeat",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXVhcXdPREhaWGVVX0VzUkFZVlo1VU1XRHVHQzFaakt4cmowVkRLWmwzVUZKdFB1SVhMT1lQUmdzUDMzYjBMM0M1TkdMMHVEcGF2WnlYeHE0elYycV9UWUZBejZFNEhtakNzY0R6U01ocElHMGNONU4zX0hLQ1JvM2d4d0RTQjFKVjM5S3RTck54akRlcHpkbDB5aDl2SGl4Z0hTVUtJbFRXTzdLUi1JXzJKbW42ZndrM1pjYmNZUXE?oc=5"
+    },
+    {
+     "t": "Nobel Peace Prize chair ousted by Norway in rare upheaval",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGhUVjlGWDQ0bWlfenlGMzNvaHJyYzUwWFFENWM3b0MxMHM4V3I1RmpxTlI5cEctRTR1SEVwLWZHd0FiZWZMZldaUFVrMXBnazh3amxoZmpwWlFFNkZqLVozTXFfOXlZUTBzNVRjMFIwaHoxT3B6Y3Flc2QtQ2ZLMFdKOGozMUZKMTZXLXNCSF96VWhFM2w0NGVDSzdrWDRrWklJZmxNQk1YZklRYW0xTmw3eDc?oc=5"
+    },
+    {
+     "t": "Jamie Carragher clear on Manchester United’s predicament after latest defeat: ‘It’s a relegation battle’",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXRKblM3cjRwTlEwQkRkV0xvVExWQXJ5YW8tMlBBUTNsQjN2X0g1MEFzeTJPZXMyb1QwVW05dmdOeC00ZWpxb0VVTUNIc3BueFliZUxsdlR0ZGhySEFUMVE5X3pEOElBTjFxRWpjcmRhYW9XNGtzTmprUFN1ampyRlNjMTlvRV81Z3N4ajFYT254d2o2MW1qYjdZUndiejZocTBKckdZQ3ZITXdUMmU1R1VOZEFFM2JLNW1zd1Y5b1Q?oc=5"
+    },
+    {
+     "t": "Two people arrested in UK on suspicion of assisting Iran’s foreign intelligence service",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZTFCTHRvSmJzTC16NngxSjBQb3EzcVc1U0dUQ2gwcWcxbElaLUFmU0ItblhaWGVocEZMT3ZyWVY0aEtadWJJYi1fNXhabmhpZVZXNFVTYURIRHJ2SW1jWVpjRzYzYU41MUYtTE1DeHNudG9saGxNQS1USjhXUHMzaHF1VEJxbjVELWhTLWJhTmRoR0ZzaDN4ZHZtT2E2Y2ZtV3BMdjJlLTdHdw?oc=5"
+    },
+    {
+     "t": "Baywatch star Nicole Eggert, 54, joins OnlyFans amid cancer diagnosis",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTRyRlJQMnZOX0JJb3R4dmdYMzY5aWNhMWREaEpsU09jakMwTXdPTVdNb2Z1NjB6N2dfNTVQQy1GbWM2OGNkU0FaRVM1MUFUcnJwaWlZSHFuQkpDUkR5bnowMk1XdDVGcTdteDlHc2VONUZRZEhLei1NUEVjeDdoMkY5dzhwYk1RY3E2VUl2akZUdUZpWW5BUA?oc=5"
+    }
+   ]
   },
   {
    "k": "i",
    "en": "The i Paper",
    "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/2a91/live/6016f0e0-edd1-11f1-99a1-253766e7ad8b.jpg",
-   "head": "The Cockney who conquered Hollywood",
-   "sum": "The papers are dominated by the death of actor Sir Michael Caine, aged 93. The i Paper has dedicated its front to a full-page photograph of the Oscar-winning actor, declaring Sir Michael \"The Cockney who conquered Hollywood\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/ae95/live/d7be71c0-ee9b-11f1-a094-5fdc692f3e33.jpg",
+   "head": "US fears war in Ukraine is about to spread to other countries",
+   "sum": "\"US fears war in Ukraine is about to spread to other countries\" reads the front page of the i Paper, reporting that Poland, Denmark, Libya and Finland have all been hit by drones, missiles or sabotage in recent weeks. It quotes US Secretary of State Marco Rubio, who has warned of \"unimaginable consequences\" should an expanded war come to pass.",
    "top": [
+    {
+     "t": "What to know as Harry and Meghan denied extra police protection",
+     "u": "https://inews.co.uk/news/prince-harry-meghan-sussex-denied-police-protection-security-threats-4949720"
+    },
     {
      "t": "St Helens and Hull FC’s blockbuster swap, Cas eye three Saints, Broncos want winger",
      "u": "https://inews.co.uk/sport/rugby-league/st-helens-hull-fc-prop-swap-4946715"
@@ -139,10 +185,6 @@
     {
      "t": "The six golden rules for happiness from Michael Caine",
      "u": "https://inews.co.uk/culture/film/six-golden-rules-happiness-michael-caine-4946760"
-    },
-    {
-     "t": "Trump’s opulent Mar-a-Lago party is the perfect place for Putin",
-     "u": "https://inews.co.uk/news/world/trumps-opulent-mar-a-lago-party-perfect-place-putin-4946752"
     }
    ]
   },
@@ -150,29 +192,29 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/daily_mail.jpg",
-   "head": "Meltdown at Channel 4 as Huw Edwards show pulled",
-   "sum": "Like many front pages, the Daily Mail is split between tributes to Sir Michael and what it has called the \"meltdown at Channel 4\" over the Edwards programme. It says the broadcaster \"bowed to pressure\" after board member Alex Burford quit in protest, sparking a crisis that the paper says will result in \"recriminations\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/861/cpsprodpb/71d4/live/024f4a60-eeb8-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Sussexes denied extra security from the police",
+   "sum": "Similarly, the Daily Mail's headline reads: \"Sussexes denied extra security from the police\". The newspaper says the Home Office instead provided Prince Harry with the phone number of a security liason officer to call in the event of an emergency.",
    "top": [
     {
-     "t": "Number of victims of domestic abuse, sexual crimes and stalking soars by more than half a million in blow for Labour's target of halving violence against women and girls",
-     "u": "https://www.dailymail.com/news/article-16339299/Number-victims-domestic-abuse-sexual-crimes-stalking-soars-half-million-blow-Labours-target-halving-violence-against-women-girls.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Battle of the Breeches: What William's trousers say about the future of the monarchy... and were sartorial differences the reason official Royal Family pictures were cut off at the knee?",
+     "u": "https://www.dailymail.com/news/royals/article-16340619/Battle-Breeches-sartorial-differences-reason-Royal-Family.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Alexander the Great's tomb 'found': Archaeologists say 2,200-year-old burial complex in Alexandria may be the long-lost resting place of the ancient Greek king",
-     "u": "https://www.dailymail.com/sciencetech/article-16338379/Alexander-Greats-tomb-Archaeologists-Alexandria.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Rapist who lured a 12-year-old child into a park by telling her he was texting her father before he attacked her is jailed",
+     "u": "https://www.dailymail.com/news/article-16340135/Rapist-lured-child-park-texting-father-attacked-jailed.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Homeowner who illegally bulldozed quaint bungalow and built 'eyesore' four-bedroom house told he will need to tear it down",
-     "u": "https://www.dailymail.com/news/article-16335435/Homeowner-illegal-bulldozed-quaint-bungalow-eyesore-house-tear.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "It's a scandal caused by years of neglect - exacerbated by Khan and heavy electric vehicles - now ROBERT HARDMAN looks at why London bridges are really falling down",
+     "u": "https://www.dailymail.com/news/article-16340735/neglect-exacerbated-Khan-electric-vehicles-ROBERT-HARDMAN-London-bridges-falling-down.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "'Night Bus Beast' believed to have sexually assaulted more than 100 women over two decades is set for move to open prison",
-     "u": "https://www.dailymail.com/crime-desk/article-16338493/Night-Bus-Beast-believed-sexually-assaulted-100-women-two-decades-set-open-prison.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Harry, Meghan and their children Archie and Lilibet are DENIED taxpayer-funded police protection: Home Office move increases chance of 'Megxit 2.0', expert says",
+     "u": "https://www.dailymail.com/news/royals/article-16340521/Prince-Harry-denied-police-protection-given-number-call-case-emergency.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Mass brawl between players and fans at football match as '10-year-old boy' is BANNED after being accused of racially abusing player",
-     "u": "https://www.dailymail.com/sport/football/article-16338331/Ugly-scenes-rock-League-Two-eight-year-old-boy-accused-racially-abusing-footballer-players-left-cut-glass-shocking-dressing-room-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Burnham's EU dream is in doubt if far-Right parties sweep to power next year",
+     "u": "https://www.dailymail.com/news/article-16340609/Burnhams-EU-dream-doubt-far-Right-parties-sweep-power.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -180,29 +222,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/daily_mirror.jpg",
-   "head": "You only went and blew the doors off life",
-   "sum": "A line from the Royal Family's tribute to the late actor is front and centre of the Mirror's front page. \"Sir Michael, you only went and blew the doors off life,\" it wrote in a statement to X, in a reference to his famous line from The Italian Job.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/c6a6/live/337572c0-ee9c-11f1-a094-5fdc692f3e33.jpg",
+   "head": "NHS alert over record flu surge",
+   "sum": "The NHS has warned of a \"record flu surge\", the Mirror reports, with Britons urged to get a flu jab in time for Christmas. The paper reports that hospital admissions are twice the level of this time last year, and several NHS trusts have declared \"critical incidents\" ahead of a challenging winter\".",
    "top": [
     {
-     "t": "'I first met Michael Caine in the 1970s - he was a fine actor and wonderful raconteur'",
-     "u": "https://www.mirror.co.uk/news/uk-news/michael-caine-dead-mirror-anecdotes-37938536"
+     "t": "German embassy in Kyiv damaged as Russian strikes kill 25 across Ukraine",
+     "u": "https://www.mirror.co.uk/news/world-news/german-embassy-ukraine-russia-strikes-37939826"
     },
     {
-     "t": "Controversial Rosebank oil field decision may have to wait until next year as Labour split",
-     "u": "https://www.mirror.co.uk/news/politics/rosebank-oil-field-burnham-fahnbulleh-37939142"
+     "t": "Mum's nightmarish messages while starving with husband and son as bodies discovered by home auction buyer",
+     "u": "https://www.mirror.co.uk/news/us-news/mothers-diary-entries-bodies-discovered-37939811"
     },
     {
-     "t": "Baby killed alongside man and woman after three-vehicle crash in New Forest",
-     "u": "https://www.mirror.co.uk/news/uk-news/a35-new-forest-crash-baby-37939262"
+     "t": "Mary Berry's easy honey mustard chicken traybake that feeds the whole family",
+     "u": "https://www.mirror.co.uk/lifestyle/food-drink/mary-berrys-easy-honey-mustard-37937984"
     },
     {
-     "t": "Risk of winter infections such as Covid increases when we’re in queues, study shows",
-     "u": "https://www.mirror.co.uk/news/health/covid-19-queue-winter-infections-37936646"
+     "t": "'Energetic' Boy, 7, dies after horror trampoline accident as heartbroken family pays tribute",
+     "u": "https://www.mirror.co.uk/news/us-news/boy-7-dies-trampoline-accident-37939801"
     },
     {
-     "t": "Met Office reveals when record-breaking El Nino will peak and its impact on UK",
-     "u": "https://www.mirror.co.uk/news/uk-news/met-office-weather-el-nino-37939161"
+     "t": "Plane crashes into Texas home as emergency crews swarm scene",
+     "u": "https://www.mirror.co.uk/news/world-news/plane-crash-home-texas-residential-37939787"
     }
    ]
   },
@@ -210,29 +252,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/96ba/live/68a493c0-edd1-11f1-99a1-253766e7ad8b.jpg",
-   "head": "Our greatest movie star",
-   "sum": "Tributes to Sir Michael also lead the Sun, which writes he was \"our greatest movie star\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/f136/live/b01f37d0-eea0-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Beeb's xmas turkeys",
+   "sum": "The Sun says television viewers have slammed the BBC's Christmas line-up, which it says is made up of \"tired old repeats and just two original shows\". Viewers have branded it \"last century\", the paper writes, adding that it comes as a petition against plans to extend the license fee to streaming users surpasses one million signatures.",
    "top": [
     {
-     "t": "Woman with terminal cancer ‘banned for life from every Sainsbury’s store’ after wrongly being identified as a shoplifter",
-     "u": "https://www.thesun.co.uk/news/41244092/cancer-patient-banned-from-sainsburys/"
+     "t": "Lucy Powell’s Shakespeare gaffe deserves ridicule, but the real tragedy is how she’s wrecking schools with mad reforms",
+     "u": "https://www.thesun.co.uk/news/41246414/ross-clark-lucy-powell-education-reforms-ruining-schools/"
     },
     {
-     "t": "Woman ‘faked her French bulldog’s death in £3k insurance fraud TWO DAYS after taking out policy’",
-     "u": "https://www.thesun.co.uk/news/41244236/woman-faked-french-bulldog-death-insurance-fraud/"
+     "t": "Man in his 20s shot then dies in car on suburban street as murder probe launched and blue tarpaulin placed over motor",
+     "u": "https://www.thesun.co.uk/news/41247392/man-shot-dead-car-murder-probe/"
     },
     {
-     "t": "Has Putin fallen into trap of own making? How Ukraine is tightening noose on Crimea & creating nightmare for tyrant",
-     "u": "https://www.thesun.co.uk/news/41241170/putin-supply-mistake-russia-crimea-ukraine/"
+     "t": "Andy Burnham accused of caving to hard-Left rebels as North Sea oil decision delayed amid Labour civil war",
+     "u": "https://www.thesun.co.uk/news/41247975/burnham-north-sea-oil-delayed-labour-civil-war/"
     },
     {
-     "t": "Ryan Reynolds’ joke over iconic statue’s ‘small penis’ sees Italy slap Netflix with huge fine",
-     "u": "https://www.thesun.co.uk/news/41243508/ryan-reynolds-small-penis-statue-joke/"
+     "t": "The Govt has no serious plans to stop illegal migrants – Burnham would rather wave them in and dump them by villages",
+     "u": "https://www.thesun.co.uk/news/41247766/burnham-ignores-illegal-migrant-crisis/"
     },
     {
-     "t": "Drunk passenger who screamed ‘you’re just a f***ing air hostess’ when told not to disturb sleeping baby avoids jail",
-     "u": "https://www.thesun.co.uk/news/41243544/drunk-passenger-avoids-jail-air-hostess-rant/"
+     "t": "Police force which failed Henry Nowak didn’t probe report his killer ‘fired gun’ three years before murder",
+     "u": "https://www.thesun.co.uk/news/41247758/henry-nowak-vickrum-digwa-gun-probe/"
     }
    ]
   },
@@ -240,40 +282,23 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/22c0/live/6e749d40-edd1-11f1-99a1-253766e7ad8b.jpg",
-   "head": "Farage: Harry should resume Royal work",
-   "sum": "Nigel Farage says the Duke of Sussex should \"resume royal work\", the Express reports, despite the Reform UK leader's allegation that Harry has said \"some terrible things\" about the Royal Family.",
-   "top": [
-    {
-     "t": "Horror as two-year-old girl trampled to death by mum’s horse at hunt meeting",
-     "u": "https://www.express.co.uk/news/uk/2271223/horror-two-year-old-girl-trampled-death-hunting-north-yorkshire"
-    },
-    {
-     "t": "Baby, woman and man killed in horror three-vehicle crash",
-     "u": "https://www.express.co.uk/news/uk/2271222/baby-woman-man-killed-crash-A35-new-Forest"
-    },
-    {
-     "t": "University investigating ‘screens used to hide women during talk by Muslim influencer'",
-     "u": "https://www.express.co.uk/news/uk/2271221/university-investigating-female-students-hidden"
-    },
-    {
-     "t": "Pervert pensioner who sexually assaulted schoolgirl spared jail under new rules",
-     "u": "https://www.express.co.uk/news/uk/2271215/sexual-assault-pensioner-spared-jail"
-    },
-    {
-     "t": "One in three women throw away partner's 'uncool' clothes with pants top of list",
-     "u": "https://www.express.co.uk/news/uk/2271204/one-three-women-throw-away-partner-s-uncool-clothes-pants-top-list"
-    }
-   ]
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/5945/live/ead25330-ee9b-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Jobs or net-zero lunacy!",
+   "sum": "Conservative leader Kemi Badenoch issues a warning to Labour MPs opposed to North Sea drilling on the front page of the Express. She says that those \"clinging to 'net-zero lunacy'\" must decide if it is more important than keeping their jobs.",
+   "top": []
   },
   {
    "k": "metro",
    "en": "Metro",
    "zh": "都市報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/828/cpsprodpb/ed70/live/4ee64e60-edd1-11f1-a094-5fdc692f3e33.jpg",
-   "head": "Michael Caine: 1933 - 2026",
-   "sum": "The Metro's obituary for Sir Michael describes him as a \"British icon famed for his distinctive Cockney accent\". The actor appeared in 176 films and won two Academy Awards, the paper reports, adding that his family said he had \"died peacefully in his sleep\" in their statement announcing his death.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/827/cpsprodpb/5af6/live/d19fd310-ee9b-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Bank on a hack",
+   "sum": "\"Bank on a hack\" declares the Metro, after a government minister said everyone in the UK should consider opening a second bank account to protect themselves against AI-related disruption.",
    "top": [
+    {
+     "t": "Nato warns Putin ‘we will be stronger than the Russians’",
+     "u": "https://metro.co.uk/2026/12/02/nato-warns-putin-we-will-stronger-russians-29833024/"
+    },
     {
      "t": "Baby, woman and man killed in crash involving two cars and lorry",
      "u": "https://metro.co.uk/2026/12/02/baby-woman-man-killed-crash-involving-two-cars-lorry-29833692/"
@@ -289,10 +314,6 @@
     {
      "t": "Major rush hour disruption on London Euston rail route after damage",
      "u": "https://metro.co.uk/2026/12/02/major-rush-hour-delays-london-rail-route-damage-29833163/"
-    },
-    {
-     "t": "Warning over ‘Canadian Covid’ strain sweeping America – could it reach the UK?",
-     "u": "https://metro.co.uk/2026/12/02/warning-canadian-covid-strain-sweeping-america-reach-uk-29832610/"
     }
    ]
   },
@@ -300,89 +321,29 @@
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/daily_star.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/fe1d/live/f0fefba0-ee9b-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Ex prem star 'to be deported'",
+   "sum": "The Sun says a former premier league footballer could be deported after it was alleged that they faked a citizenship test.",
    "top": [
     {
-     "t": "Former Premier League star 'paid gang £1,700 to take citizenship test' as five arrested",
-     "u": "https://www.dailystar.co.uk/sport/football/former-premier-league-star-paid-37939136"
+     "t": "Boy, 7, dies in trampoline tragedy as family pay tribute to 'loving' son",
+     "u": "https://www.dailystar.co.uk/news/latest-news/boy-7-dies-trampoline-tragedy-37939818"
     },
     {
-     "t": "'World's most wanted' model deported by ICE begs Trump to let her return to US",
-     "u": "https://www.dailystar.co.uk/news/latest-news/worlds-most-wanted-model-deported-37939208"
+     "t": "British Jihadi who let son, 4, appear in sick ISIS murder video is finally arrested",
+     "u": "https://www.dailystar.co.uk/news/world-news/british-jihadi-syria-son-found-37939743"
     },
     {
-     "t": "Mum with 'Britain's biggest boobs' forced to use weight loss jab to shrink 36M chest",
-     "u": "https://www.dailystar.co.uk/news/latest-news/mum-britains-biggest-boobs-forced-37939070"
+     "t": "Prince Harry and Meghan Markle speak out after Home Office denies extra security",
+     "u": "https://www.dailystar.co.uk/news/latest-news/harry-meghan-ravec-security-decision-37939753"
     },
     {
-     "t": "'Lethal' illness outbreak traced to 2 UK favourite holiday resorts as one dies",
-     "u": "https://www.dailystar.co.uk/news/latest-news/lethal-illness-outbreak-traced-2-37938796"
+     "t": "DWP issues update as cyber attack shakes Universal Credit benefit payment system",
+     "u": "https://www.dailystar.co.uk/news/latest-news/dwp-issues-update-cyber-attack-37939659"
     },
     {
-     "t": "Man dies and second in hospital after 'serious incident' with mechanical equipment",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-man-dies-second-hospital-37938874"
-    }
-   ]
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/herald.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Warning over Scotland's food supply as crucial weak points identified",
-     "u": "https://www.heraldscotland.com/news/26779319.warning-scotlands-food-supply-chain-resilience/?ref=rss"
-    },
-    {
-     "t": "Gaming leader calls for investment to 'back risk' by universities",
-     "u": "https://www.heraldscotland.com/news/26783522.gaming-leader-calls-investment-back-risk-universities/?ref=rss"
-    },
-    {
-     "t": "Airports warn planned departure tax rise could cost Scotland 2,450 jobs",
-     "u": "https://www.heraldscotland.com/news/26783631.scottish-airports-call-cut-new-air-departure-tax/?ref=rss"
-    },
-    {
-     "t": "Man charged after teenage girl struck by car on Dundee street",
-     "u": "https://www.heraldscotland.com/news/26783794.man-charged-teenage-girl-hit-car-dundee/?ref=rss"
-    },
-    {
-     "t": "New BBC Scotland rom-com will follow Muslim Scottish woman's online dating 'quest'",
-     "u": "https://www.heraldscotland.com/news/26783743.bbc-rom-com-will-follow-muslim-scottish-womans-online-dating-quest/?ref=rss"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261202/daily_record.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Scotland's NHS is delivering ‘absolutely unacceptable’ care, warns top doctor",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/scotlands-nhs-delivering-absolutely-unacceptable-37939238"
-    },
-    {
-     "t": "Father and son convicted of organised crime offences after EncroChat network cracked",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/father-son-convicted-organised-crime-37939285"
-    },
-    {
-     "t": "Horror as man dies after two injured by heavy machinery at housing complex",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/horror-man-dies-after-two-37939243"
-    },
-    {
-     "t": "Man rushed to hospital following 'stabbing' at Fife home",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/man-rushed-hospital-following-stabbing-37939106"
-    },
-    {
-     "t": "Baby among three killed in A35 crash between BMW and scaffolding lorry",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/baby-among-three-killed-a35-37939224"
+     "t": "Ex-beauty queen on the run after sending 'terminated' death threats to teachers",
+     "u": "https://www.dailystar.co.uk/news/latest-news/ex-beauty-queen-run-after-37939619"
     }
    ]
   }
