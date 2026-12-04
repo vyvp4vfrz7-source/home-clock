@@ -3,9 +3,6 @@ on:
   schedule:
     - cron: "40 5,17 * * *"
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-da732i]
-    paths: [tools/build_planets.py, .github/workflows/planets.yml]
 permissions:
   contents: write
 concurrency: site-data
@@ -15,12 +12,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/build_planets.py planets.json
-      - name: Test only
-        if: github.ref != 'refs/heads/main'
-        run: |
-          curl -m 20 -sI https://soho.nascom.nasa.gov/data/realtime/c3/512/latest.jpg | head -3
-          curl -m 20 -sI https://soho.nascom.nasa.gov/data/realtime/c3/1024/latest.jpg | head -1
-          echo JSONSTART; cat planets.json; echo JSONEND
       - name: Commit
         if: github.ref == 'refs/heads/main'
         run: |
