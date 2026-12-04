@@ -12,8 +12,7 @@ UA = {'User-Agent': 'home-clock/1.0'}
 PICKS = {
     'Mercury': ('GSFC_20171208_Archive_e001922', '2011-03-29', 'MESSENGER'),
     'Venus':   ('PIA23791', '1974-02-05', 'Mariner 10', '100% 50%'),   # two views side by side: show the right one
-    'Mars':    ('GSFC_20171208_Archive_e000334', '2016-05-12', 'Hubble'),
-    'Mars2':   ('PIA04591', '2003-08-26', 'Hubble'),
+    'Mars':    ('PIA04591', '2003-08-26', 'Hubble'),
     'Jupiter': ('PIA25726', '2023-05-16', 'Juno'),
     'Saturn':  ('PIA11141', '2008-07-01', 'Cassini'),
     'Uranus':  ('PIA18182', '1986-01-14', 'Voyager 2'),
