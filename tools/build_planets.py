@@ -13,6 +13,7 @@ PICKS = {
     'Mercury': ('GSFC_20171208_Archive_e001922', '2011-03-29', 'MESSENGER'),
     'Venus':   ('PIA23791', '1974-02-05', 'Mariner 10', '100% 50%'),   # two views side by side: show the right one
     'Mars':    ('GSFC_20171208_Archive_e000334', '2016-05-12', 'Hubble'),
+    'Mars2':   ('PIA04591', '2003-08-26', 'Hubble'),
     'Jupiter': ('PIA25726', '2023-05-16', 'Juno'),
     'Saturn':  ('PIA11141', '2008-07-01', 'Cassini'),
     'Uranus':  ('PIA18182', '1986-01-14', 'Voyager 2'),
@@ -47,7 +48,10 @@ def image(nid):
 
 def entry(nid, date, by):
     d = meta(nid)
-    return {'img': image(nid), 'title': clean(d.get('title'))[:120], 'date': date, 'by': by,
+    img = image(nid)
+    with urllib.request.urlopen(urllib.request.Request(img, headers=UA, method='HEAD'), timeout=30) as r:
+        print('  check', r.status, r.headers.get('Content-Type'), r.headers.get('Content-Length'))
+    return {'img': img, 'title': clean(d.get('title'))[:120], 'date': date, 'by': by,
             'text': clean(d.get('description'))[:320], 'id': nid}
 
 
