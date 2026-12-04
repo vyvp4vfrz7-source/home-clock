@@ -1,14 +1,12 @@
 {
- "updated": "2026-12-03T22:30+00:00",
+ "updated": "2026-12-04T00:40+00:00",
  "items": [
   {
    "src": "香港",
    "lang": "zh",
-   "t": "水務署稱完成七姊妹道緊急鹹水管維修 附近沖廁水供應已恢復正常",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880245-20261203.htm",
-   "d": "水務署表示，經署方工程團隊搶修，北角七姊妹道的緊急鹹水管維修工程已經完成，附近一帶的沖廁水供應亦已於晚上約10時半恢復正常。 水務署在社交平台「滴惜仔」又說，工程團隊正進行相關路面修復工作，爭取於明早繁忙時間前重開受影響道路，感謝受影響市民的體諒。 編輯：鄭皓璟",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880245_1_M_20261203234928.jpg",
-   "at": "2026-12-03T15:46+00:00",
+   "t": "保安局轄下紀律部隊舉行國家憲法日升旗儀式",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880276-20261204.htm",
+   "at": "2026-12-04T00:11+00:00",
    "where": [
     22.32,
     114.17,
@@ -27,6 +25,90 @@
     34.0,
     108.0,
     "中國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "特朗普：倘調查未發現重要問題 黃仁勳應被允許專注研發先進晶片",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880264-20261204.htm",
+   "d": "美國晶片製造商Nvidia行政總裁黃仁勳捲入婚外情和國家安全風波後，首度出席國會公開聽證會，回應議員質詢，強調公司沒有把受限制晶片出售給據信會轉移至中國的客戶，又再次否認曾與懷疑從事對華情報活動的婚外情對象黃樂分享敏感或機密信息。 美國總統特朗普表示，如果針對Nvidia的調查最終未發現任何重要問題，黃仁勳應被允許專注於發展公司業務以及研發先進晶片。 特朗普在社交平台又說，黃仁勳正向研發新一代晶片邁進，性能將超越公司旗下先進的Black…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880264_1_M_20261204062549.jpg",
+   "at": "2026-12-03T22:25+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "港澳辦轉載大公報文章 指借災難亂港者必受懲治",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880265-20261204.htm",
+   "d": "港澳辦網站轉載大公報一篇題為「借災亂港現鬼影 清除遺毒務求盡」的評論文章，指出宏福苑一場大火，燒出了香港社會守望相助的底色，亦照出了某些陰暗角落裡蠢蠢欲動的鬼影。有人刻意挑撥居民與政府的矛盾、製造對立；有人打著「追查真相」的旗號，進行抹黑之實。他們的手法與在修例風波期間的操弄如出一轍，但今日的香港早非黑暴時的香港，逆潮流而動者必不得逞，借災難亂港者必受懲治。 文章表示，長期以來，有一股勢力寄生在香港的傳媒生態之中，妄圖通過輿論操弄侵蝕「…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880265_1_M_20261204070214.jpg",
+   "at": "2026-12-03T22:46+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "黃仁勳將公開作證 美國議員稱其證詞與英偉達首席律師不一致",
+   "u": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "黃仁勳預計周四再接受美國國會議員質詢，而這次將是一場向公眾開放並進行網絡直播的聽證會。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+   "at": "2026-12-03T04:13+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "黃仁勳稱搭載公司晶片電腦被走私往中國 否認與黃樂分享機密信息",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880262-20261204.htm",
+   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，回應議員質詢。共和民主兩黨議員都對黃仁勳展開猛烈抨擊，批評公司的人工智能AI晶片被走私到中國，危及美國國家安全。 其中一個關鍵問題是黃仁勳對公司的AI晶片流入中國是否知情。黃仁勳說，認為有人把搭載公司晶片的電腦走私往中國，重申日前在眾議院閉門聽證會上的表態，公司沒有把受限制晶片出售給據信會轉移至中國的客戶。 他說，自己與懷疑從事對華情報活動的…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880262_1_M_20261204061448.jpg",
+   "at": "2026-12-03T22:11+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "水務署稱完成七姊妹道緊急鹹水管維修 附近沖廁水供應已恢復正常",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880245-20261203.htm",
+   "d": "水務署表示，經署方工程團隊搶修，北角七姊妹道的緊急鹹水管維修工程已經完成，附近一帶的沖廁水供應亦已於晚上約10時半恢復正常。 水務署在社交平台「滴惜仔」又說，工程團隊正進行相關路面修復工作，爭取於明早繁忙時間前重開受影響道路，感謝受影響市民的體諒。 編輯：鄭皓璟",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880245_1_M_20261203234928.jpg",
+   "at": "2026-12-03T15:46+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "朝鮮官媒：金正恩訪問中國天津",
+   "u": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
+   "d": "據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e547/live/71a9e480-eeca-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-03T02:55+00:00",
+   "where": [
+    39.03,
+    125.75,
+    "北韓"
    ]
   },
   {
@@ -60,15 +142,15 @@
   {
    "src": "國際",
    "lang": "zh",
-   "t": "黃仁勳將公開作證 美國議員稱其證詞與英偉達首席律師不一致",
-   "u": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "黃仁勳預計周四再接受美國國會議員質詢，而這次將是一場向公眾開放並進行網絡直播的聽證會。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
-   "at": "2026-12-03T04:13+00:00",
+   "t": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
+   "u": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
+   "at": "2026-12-03T04:41+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    35.68,
+    139.69,
+    "日本"
    ]
   },
   {
@@ -102,15 +184,15 @@
   {
    "src": "國際",
    "lang": "zh",
-   "t": "朝鮮官媒：金正恩訪問中國天津",
-   "u": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
-   "d": "據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e547/live/71a9e480-eeca-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T02:55+00:00",
+   "t": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
+   "u": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-12-03T04:56+00:00",
    "where": [
-    39.03,
-    125.75,
-    "北韓"
+    51.2,
+    10.4,
+    "德國"
    ]
   },
   {
@@ -144,15 +226,15 @@
   {
    "src": "國際",
    "lang": "zh",
-   "t": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-   "u": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
-   "at": "2026-12-03T04:41+00:00",
+   "t": "中餐獲聯合國教科文組織非物質文化遺產地位",
+   "u": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
+   "at": "2026-12-03T04:06+00:00",
    "where": [
-    35.68,
-    139.69,
-    "日本"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
@@ -175,91 +257,7 @@
    "t": "25歲男子感染猴痘情況穩定 列輸入個案",
    "u": "https://news.rthk.hk/rthk/ch/component/k2/1880233-20261203.htm",
    "d": "衞生防護中心表示，正調查一宗猴痘輸入個案，涉及一名25歲男子，目前情況穩定。 中心表示，該名男子上月25日起出現發燒，兩日後身體多處出現皮疹。他昨日到瑪嘉烈醫院求診，獲安排留院接受隔離治療。他的臨床樣本經化驗後，證實對猴痘病毒呈陽性反應。 根據病人提供的資料，他於潛伏期內曾於香港以外地方與其他男子有高風險性接觸。中心正繼續就個案進行流行病學調查，亦會將個案通報世衞組織。 中心指，今年8月起，本港錄得的猴痘個案一度大幅上升。中心採取多元策…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880233_1_M_20261203215310.jpg",
    "at": "2026-12-03T13:02+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
-   "u": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-12-03T04:56+00:00",
-   "where": [
-    51.2,
-    10.4,
-    "德國"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "俄羅斯要求美方立即釋放被扣俄記者並道歉",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880247-20261204.htm",
-   "d": "俄羅斯要求美國釋放俄羅斯第一頻道電視台記者阿金琴科，並向阿金琴科道歉，否則將被迫依據對等原則採取反制措施。 俄羅斯駐美國大使館表示，阿金琴科當地星期三在華盛頓遭美國國土安全部人員扣押，使館正在調查，並向美國國務院發出正式照會。 外交部發言人扎哈羅娃翌日表示，扣押發生在阿金琴科住所附近，他的汽車被沒收，妻子被威脅驅逐出境。阿金琴科從美國國務院取得記者資格，美方尚未向俄方正式通報扣押他的依據。俄方認為，美方所謂阿金琴科違反美國移民法的指控不…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880247_1_M_20261204001747.jpg",
-   "at": "2026-12-03T17:47+00:00",
-   "where": [
-    55.75,
-    37.6,
-    "俄羅斯"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "天文台擬明夏推AI熱帶氣旋概率預報 研天氣預報延長至14天",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880232-20261203.htm",
-   "d": "天文台計劃，明年夏季推出結合多個人工智能及數值天氣預報模式的熱帶氣旋概率預報，展示未來9天熱帶氣旋在西北太平洋及南海不同地區出現的機會，並首次涵蓋可能形成的熱帶氣旋，讓市民可以更早掌握本港及周邊地區熱帶氣旋活動及可能演變，及早作出相應計劃及準備。 環境及生態局向立法會提交的文件指， 天文台亦正籌備在明年雨季加強未來一兩日的降雨概率預報服務，至涵蓋達25毫米雨量或以上的大雨。 文件提到，鑑於本港地勢複雜及目前單台雷達觀測範圍，只覆蓋約60…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880232_1_M_20261203205712.jpg",
-   "at": "2026-12-03T12:50+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "中餐獲聯合國教科文組織非物質文化遺產地位",
-   "u": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
-   "at": "2026-12-03T04:06+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "黃仁勳出席美參議院聽證會 稱受限制晶片無售予據信會輸華的客戶",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880251-20261204.htm",
-   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，就維護美國在人工智能領域的優勢及遵守晶片出口管制等議題接受質詢。 黃仁勳在開場發言中先回顧自己在美國的成長經歷，指出美國必須贏得全球人工智能領域的競爭，因為這對美國的國家安全和經濟繁榮至關重要。他重申日前在眾議院閉門聽證會上的表態，表示相信公司沒有把受限制晶片出售給據信會轉移至中國的客戶，又否認曾與婚外情對象分享敏感或機密信息，承諾會加強公司…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880251_1_M_20261204005039.jpg",
-   "at": "2026-12-03T16:46+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "范婉雯稱將軍澳南家庭醫學診所提供預防篩查至慢病管理全人護理",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880231-20261203.htm",
-   "d": "將軍澳南家庭醫學診所舉行開幕典禮，成為西貢區內醫管局轄下的第4間家庭醫學診所。 醫務衞生局副局長范婉雯表示，診所是一間智慧型家庭醫學診所，提供由預防篩查至慢病管理的全人護理，透過預防為重與智慧醫療雙軌並行，真正做到以社區為中心，全方位強化為基層醫療健康把關的角色。 診所位於將軍澳唐賢街30號將軍澳政府合署北座1樓，採用家庭醫學服務模式，除了提供一般的家庭醫學門診診症服務外，亦透過跨專業團隊，專為弱勢社群提供個人化的健康篩查、慢性疾病預防…",
-   "at": "2026-12-03T12:42+00:00",
    "where": [
     22.32,
     114.17,
@@ -283,23 +281,23 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "德國宣布召見俄羅斯大使 抗議駐烏克蘭使館受損",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880250-20261204.htm",
-   "d": "德國外長瓦德富爾表示，針對德國駐烏克蘭大使館受損一事，下令召見俄羅斯駐德國大使。 烏克蘭表示，一架俄羅斯無人機當地星期三襲擊位於基輔市中心的德國大使館入口。在瑞士盧加諾出席歐洲安全與合作組織會議的瓦德富爾接受傳媒訪問時表示，一枚飛行物在使館附近墜落，造成使館嚴重財產損失，未有造成使館人員傷亡，批評俄方的行為無法接受，將向俄方明確闡述立場。 瓦德富爾又說，目前未清楚有關飛行物的具體類型，以及事件是否具針對性，但認為事件表明俄方企圖升級局勢…",
-   "at": "2026-12-03T16:36+00:00",
+   "t": "俄羅斯要求美方立即釋放被扣俄記者並道歉",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880247-20261204.htm",
+   "d": "俄羅斯要求美國釋放俄羅斯第一頻道電視台記者阿金琴科，並向阿金琴科道歉，否則將被迫依據對等原則採取反制措施。 俄羅斯駐美國大使館表示，阿金琴科當地星期三在華盛頓遭美國國土安全部人員扣押，使館正在調查，並向美國國務院發出正式照會。 外交部發言人扎哈羅娃翌日表示，扣押發生在阿金琴科住所附近，他的汽車被沒收，妻子被威脅驅逐出境。阿金琴科從美國國務院取得記者資格，美方尚未向俄方正式通報扣押他的依據。俄方認為，美方所謂阿金琴科違反美國移民法的指控不…",
+   "at": "2026-12-03T17:47+00:00",
    "where": [
-    51.2,
-    10.4,
-    "德國"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "粉嶺傳不明氣味至少22人感不適 消防未發現有毒或可燃氣體洩漏",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880230-20261203.htm",
-   "d": "粉嶺懷疑傳出不明氣味，至少22人感到不適送院治療。 消防處表示，北區五間學校及兩處住宅，有多名市民吸入不明氣體後感到不適，調查未發現有毒或可燃氣體洩漏。 編輯：任順熙",
-   "at": "2026-12-03T12:34+00:00",
+   "t": "天文台擬明夏推AI熱帶氣旋概率預報 研天氣預報延長至14天",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880232-20261203.htm",
+   "d": "天文台計劃，明年夏季推出結合多個人工智能及數值天氣預報模式的熱帶氣旋概率預報，展示未來9天熱帶氣旋在西北太平洋及南海不同地區出現的機會，並首次涵蓋可能形成的熱帶氣旋，讓市民可以更早掌握本港及周邊地區熱帶氣旋活動及可能演變，及早作出相應計劃及準備。 環境及生態局向立法會提交的文件指， 天文台亦正籌備在明年雨季加強未來一兩日的降雨概率預報服務，至涵蓋達25毫米雨量或以上的大雨。 文件提到，鑑於本港地勢複雜及目前單台雷達觀測範圍，只覆蓋約60…",
+   "at": "2026-12-03T12:50+00:00",
    "where": [
     22.32,
     114.17,
@@ -323,23 +321,23 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "特朗普否認計劃撤換防長 指報道毫無根據",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880240-20261203.htm",
-   "d": "美國總統特朗普在社交平台表示，有關他打算撤換國防部長赫格塞思的報道是虛假和「毫無根據」。他表示，對赫格塞思的工作表現非常滿意。 《華盛頓郵報》引述知情人士報道，特朗普正考慮撤換赫格塞思，認為他不受國會歡迎，可能成為自己未來兩年任期的阻礙。 報道稱，特朗普在佛羅里達州海湖莊園度過的5日感恩節假期期間，曾向朋友和顧問徵詢赫格塞思的潛在接替人選。 編輯：方潤南",
-   "at": "2026-12-03T14:52+00:00",
+   "t": "黃仁勳出席美參議院聽證會 稱受限制晶片無售予據信會輸華的客戶",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880251-20261204.htm",
+   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，就維護美國在人工智能領域的優勢及遵守晶片出口管制等議題接受質詢。 黃仁勳在開場發言中先回顧自己在美國的成長經歷，指出美國必須贏得全球人工智能領域的競爭，因為這對美國的國家安全和經濟繁榮至關重要。他重申日前在眾議院閉門聽證會上的表態，表示相信公司沒有把受限制晶片出售給據信會轉移至中國的客戶，又否認曾與婚外情對象分享敏感或機密信息，承諾會加強公司…",
+   "at": "2026-12-03T16:46+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "食環署人員涉嫌擅離職守 袁旭健：會追究到底",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880215-20261203.htm",
-   "d": "有小販管理主任職系人員涉嫌擅離職守。食環署署長袁旭健說，涉事人員可能涉及蓄意欺瞞部門或涉及刑事成分，所以決定報警，強調會追究到底。 編輯：梁家奇",
-   "at": "2026-12-03T11:57+00:00",
+   "t": "范婉雯稱將軍澳南家庭醫學診所提供預防篩查至慢病管理全人護理",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880231-20261203.htm",
+   "d": "將軍澳南家庭醫學診所舉行開幕典禮，成為西貢區內醫管局轄下的第4間家庭醫學診所。 醫務衞生局副局長范婉雯表示，診所是一間智慧型家庭醫學診所，提供由預防篩查至慢病管理的全人護理，透過預防為重與智慧醫療雙軌並行，真正做到以社區為中心，全方位強化為基層醫療健康把關的角色。 診所位於將軍澳唐賢街30號將軍澳政府合署北座1樓，採用家庭醫學服務模式，除了提供一般的家庭醫學門診診症服務外，亦透過跨專業團隊，專為弱勢社群提供個人化的健康篩查、慢性疾病預防…",
+   "at": "2026-12-03T12:42+00:00",
    "where": [
     22.32,
     114.17,
@@ -363,10 +361,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "3歲男童感染甲型流感 留院1個多月延至今日不治",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880228-20261203.htm",
-   "d": "一名3童男童感染甲型流感，留院1個多月，延至今日不治。 衞生防護中心在10月23日曾公布，這名男童有長期病患，於潛伏期內曾到過美國。他未有接種流感疫苗，10月22日被帶到屯門醫院急症室求診時，一度失去意識，經搶救後被安排在該院兒童深切治療部留醫。呼吸道樣本經化驗後，證實對甲型H1流感病毒呈陽性反應，臨床診斷為甲型流感併發哮喘急性發作、急性壞死性腦病變和敗血性休克。 中心總監徐樂堅說，香港自今年6月下旬進入流感季節，至今已持續約5個月。雖…",
-   "at": "2026-12-03T11:56+00:00",
+   "t": "粉嶺傳不明氣味至少22人感不適 消防未發現有毒或可燃氣體洩漏",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880230-20261203.htm",
+   "d": "粉嶺懷疑傳出不明氣味，至少22人感到不適送院治療。 消防處表示，北區五間學校及兩處住宅，有多名市民吸入不明氣體後感到不適，調查未發現有毒或可燃氣體洩漏。 編輯：任順熙",
+   "at": "2026-12-03T12:34+00:00",
    "where": [
     22.32,
     114.17,
@@ -418,25 +416,25 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "d": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T21:35+00:00",
+   "t": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+   "u": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+   "d": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg",
+   "at": "2026-12-03T22:59+00:00",
    "where": [
-    34.0,
-    108.0,
-    "中國"
+    33.9,
+    67.7,
+    "阿富汗"
    ]
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Tech companies issue urgent call for advanced security over AI threat",
-   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "d": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-03T14:55+00:00",
+   "t": "What we learned from Jensen Huang's tense Senate hearing",
+   "u": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+   "d": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-03T22:57+00:00",
    "where": [
     38.9,
     -77.04,
@@ -530,25 +528,25 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-   "u": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-   "d": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
-   "at": "2026-12-03T17:17+00:00",
+   "t": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+   "u": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+   "d": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-04T00:22+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    -25.3,
+    133.8,
+    "澳洲"
    ]
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Why are tech firms worried about our online security?",
-   "u": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-   "d": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-03T15:30+00:00",
+   "t": "Tech companies issue urgent call for advanced security over AI threat",
+   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "d": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-03T14:55+00:00",
    "where": [
     38.9,
     -77.04,
@@ -642,11 +640,11 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "China seeks to regulate relationships between humans and robots",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "d": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-   "at": "2026-12-03T18:53+00:00",
+   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "d": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-03T23:02+00:00",
    "where": [
     34.0,
     108.0,
@@ -656,15 +654,15 @@
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Watch: World's largest wildlife crossing opens in California",
-   "u": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-   "d": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ef4b/live/48c685d0-ef53-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-12-03T20:03+00:00",
+   "t": "Why are tech firms worried about our online security?",
+   "u": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+   "d": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-03T15:30+00:00",
    "where": [
-    37.0,
-    -120.0,
-    "加州"
+    38.9,
+    -77.04,
+    "美國"
    ]
   },
   {
@@ -754,29 +752,29 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-   "u": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "d": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
-   "at": "2026-12-03T10:41+00:00",
+   "t": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+   "u": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+   "d": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+   "at": "2026-12-03T17:17+00:00",
    "where": [
-    21.0,
-    78.0,
-    "印度"
+    38.9,
+    -77.04,
+    "美國"
    ]
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Carney abandons 2030 climate target as his major projects bill advances",
-   "u": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "d": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-   "at": "2026-12-03T22:01+00:00",
+   "t": "Watch: World's largest wildlife crossing opens in California",
+   "u": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+   "d": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ef4b/live/48c685d0-ef53-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-12-03T20:03+00:00",
    "where": [
-    45.42,
-    -75.7,
-    "渥太華"
+    37.0,
+    -120.0,
+    "加州"
    ]
   },
   {
@@ -866,24 +864,24 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Nepal confirms thousands more deaths from August floods",
-   "u": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-   "d": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
-   "at": "2026-12-03T09:28+00:00"
+   "t": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+   "u": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+   "d": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-03T23:15+00:00"
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Heavyweight great Louis given posthumous pardon by Trump",
-   "u": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-   "d": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a821/live/6f79dbc0-eee3-11f1-bee9-df9e47157d3e.jpg",
-   "at": "2026-12-03T07:57+00:00",
+   "t": "Carney abandons 2030 climate target as his major projects bill advances",
+   "u": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "d": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+   "at": "2026-12-03T22:01+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    45.42,
+    -75.7,
+    "渥太華"
    ]
   },
   {
@@ -973,15 +971,29 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-   "u": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-   "d": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-03T08:10+00:00",
+   "t": "China seeks to regulate relationships between humans and robots",
+   "u": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "d": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+   "at": "2026-12-03T18:53+00:00",
    "where": [
-    -25.3,
-    133.8,
-    "澳洲"
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "US & CANADA",
+   "lang": "en",
+   "t": "New York City to ban fast e-bikes after fatal crashes",
+   "u": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+   "d": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg",
+   "at": "2026-12-04T00:19+00:00",
+   "where": [
+    40.71,
+    -74.0,
+    "紐約"
    ]
   },
   {
@@ -1001,15 +1013,15 @@
   {
    "src": "AUSTRALIA",
    "lang": "en",
-   "t": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-   "u": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
-   "d": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f487/live/91974770-ed16-11f1-8d9d-ab1261085ca0.jpg",
-   "at": "2026-12-01T00:57+00:00",
+   "t": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+   "d": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9b03/live/3f79f630-ea65-11f1-ad88-915444d789fa.jpg",
+   "at": "2026-11-30T06:28+00:00",
    "where": [
-    -33.87,
-    151.21,
-    "悉尼"
+    -25.3,
+    133.8,
+    "澳洲"
    ]
   },
   {
@@ -1070,15 +1082,29 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-   "u": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-   "d": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg",
-   "at": "2026-12-03T07:15+00:00",
+   "t": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+   "u": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "d": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
+   "at": "2026-12-03T10:41+00:00",
    "where": [
-    34.0,
-    108.0,
-    "中國"
+    21.0,
+    78.0,
+    "印度"
+   ]
+  },
+  {
+   "src": "US & CANADA",
+   "lang": "en",
+   "t": "Heavyweight great Louis given posthumous pardon by Trump",
+   "u": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+   "d": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a821/live/6f79dbc0-eee3-11f1-bee9-df9e47157d3e.jpg",
+   "at": "2026-12-03T07:57+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
    ]
   },
   {
@@ -1093,20 +1119,6 @@
     49.0,
     31.4,
     "烏克蘭"
-   ]
-  },
-  {
-   "src": "AUSTRALIA",
-   "lang": "en",
-   "t": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-   "d": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9b03/live/3f79f630-ea65-11f1-ad88-915444d789fa.jpg",
-   "at": "2026-11-30T06:28+00:00",
-   "where": [
-    -25.3,
-    133.8,
-    "澳洲"
    ]
   },
   {
@@ -1167,16 +1179,11 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Afghans face deportation from US despite fears for their safety",
-   "u": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-   "d": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
-   "at": "2026-12-03T03:32+00:00",
-   "where": [
-    38.9,
-    -77.04,
-    "美國"
-   ]
+   "t": "Nepal confirms thousands more deaths from August floods",
+   "u": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+   "d": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
+   "at": "2026-12-03T09:28+00:00"
   },
   {
    "src": "EUROPE",
