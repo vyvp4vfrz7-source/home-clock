@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-03T05:53+00:00",
+ "updated": "2026-12-04T05:52+00:00",
  "morning": {
-  "title_en": "Thursday 3 December",
-  "title_zh": "12月3日 星期四",
+  "title_en": "Friday 4 December",
+  "title_zh": "12月4日 星期五",
   "top": [
    {
+    "f": "🌍",
+    "en": "November breaks the 2C global warming mark",
+    "es": "Scientists say November was the first month on record with global heating above 2C, while the WMO says El Niño is the strongest ever measured.",
+    "zh": "11月全球升溫首破2度",
+    "zs": "科學家指11月係首個全球升溫超過2°C嘅月份，世界氣象組織指厄爾尼諾史上最強。",
+    "u": "https://www.democracynow.org/2026/12/3/headlines/climate_scientists_alarmed_after_global_heating_breached_2_degree_benchmark_in_november"
+   },
+   {
     "f": "🇺🇦",
-    "en": "Russian strikes hit Kyiv, damaging German embassy",
-    "es": "A large Russian drone and missile attack killed civilians in Kyiv and damaged the German embassy, raising pressure on Europe's response.",
-    "zh": "俄軍空襲基輔 德使館受損",
-    "zs": "俄羅斯大規模空襲基輔，造成平民死傷，德國駐烏克蘭大使館亦受損。",
-    "u": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+    "en": "Russian strikes kill over 24 across Ukraine",
+    "es": "Russian attacks killed more than two dozen people, including a National Opera musician; a drone damaged Germany's embassy in Kyiv.",
+    "zh": "俄軍空襲烏克蘭逾24死",
+    "zs": "俄羅斯襲擊烏克蘭多地，最少24人死，包括國家歌劇院樂手，德國駐基輔使館受損。",
+    "u": "https://www.democracynow.org/2026/12/3/headlines/russian_attacks_on_ukraine_kill_more_than_2_dozen_including_bassist_in_national_opera"
    },
    {
-    "f": "🇪🇺",
-    "en": "NATO split over shooting down Russian missiles",
-    "es": "At NATO talks, Poland urged allies to destroy Russian missiles before they land; Rubio warned the war could spill over.",
-    "zh": "北約分歧 波蘭促攔截俄導彈",
-    "zs": "北約外長會上，波蘭要求盟友擊落俄導彈，魯比奧警告戰火或會蔓延。",
-    "u": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
-   },
-   {
-    "f": "🇺🇸",
-    "en": "Warren Buffett dies aged 96",
-    "es": "The legendary investor who built Berkshire Hathaway has died, marking the end of an era for world markets.",
-    "zh": "股神巴菲特逝世 終年96歲",
-    "zs": "一手建立巴郡嘅傳奇投資者巴菲特離世，終年96歲。",
-    "u": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
-   },
-   {
-    "f": "🇨🇳",
-    "en": "Kim Jong Un meets Xi in China",
-    "es": "North Korea's leader held two days of talks with Xi Jinping, reaching a 'new consensus', then toured Tianjin before heading home.",
-    "zh": "金正恩訪華 與習近平會談",
-    "zs": "北韓領袖金正恩訪華，與習近平連續兩日會談達成「新共識」，其後參觀天津。",
-    "u": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm?spTabChangeable=0"
+    "f": "🇮🇷",
+    "en": "Tanker hits Iranian sea mine in Hormuz",
+    "es": "Iran's Revolutionary Guards say a tanker struck a mine leaving the Strait of Hormuz, as fighting around the key oil route escalates.",
+    "zh": "油輪荷姆茲海峽觸雷",
+    "zs": "伊朗革命衛隊指一艘油輪駛離荷姆茲海峽時觸雷，區內衝突升級，威脅石油航道。",
+    "u": "https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz"
    },
    {
     "f": "🇺🇸",
-    "en": "US Senate passes Epstein files bill",
-    "es": "After the House vote, the Senate unanimously passed a bill to release more Epstein files; it now goes to Trump.",
-    "zh": "美參院通過愛潑斯坦法案",
-    "zs": "眾議院之後，參議院一致通過公開更多愛潑斯坦檔案嘅法案，交特朗普簽署。",
-    "u": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+    "en": "Nvidia boss admits chips were smuggled to China",
+    "es": "At a US Senate hearing, Jensen Huang admitted Nvidia AI chips reached China through smuggling, adding pressure for tighter export controls.",
+    "zh": "黃仁勳認晶片被走私入華",
+    "zs": "Nvidia行政總裁黃仁勳喺美國參議院承認，公司AI晶片曾被走私到中國。",
+    "u": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
+   },
+   {
+    "f": "🇲🇷",
+    "en": "At least 224 migrants die off Mauritania",
+    "es": "A boat heading from Senegal to Spain's Canary Islands capsized off Mauritania, one of the deadliest shipwrecks on this route.",
+    "zh": "毛里塔尼亞沉船224死",
+    "zs": "一艘由塞內加爾前往加那利群島嘅移民船喺毛里塔尼亞對開翻沉，最少224人死亡。",
+    "u": "https://www.democracynow.org/2026/12/3/headlines/at_least_224_migrants_die_in_shipwreck_near_mauritania_while_attempting_to_reach_spanish_islands"
    }
   ],
   "regions": [
@@ -52,25 +52,25 @@
     "nz": "英國",
     "s": [
      {
-      "en": "Petrol prices fall record 16p a litre",
-      "es": "Petrol fell a record 16p per litre in November, saving drivers about £9 a tank.",
-      "zh": "油價急跌 每公升減16便士",
-      "zs": "11月汽油每公升跌16便士創紀錄，司機每次入滿缸慳約9鎊。",
-      "u": "https://dailydigest.com/story/petrol-prices-registered-a-record-16p-per-litre-decline-in-november-880188/"
+      "en": "Household levy for BBC back on the table",
+      "es": "After a backlash over charging streamers, ministers are again looking at a household levy, possibly cheaper than the £180 licence fee.",
+      "zh": "BBC家庭徵費方案再研究",
+      "zs": "政府再考慮以家庭徵費資助BBC，金額或低於180鎊牌照費，月內公布方案。",
+      "u": "https://www.thebrief.news/en/standard/article/50008/household-levy-for-bbc-back-on-the-table-in-funding-talks"
      },
      {
-      "en": "Asylum overhaul could cost £1bn, charity says",
-      "es": "A refugee charity says Home Secretary Shabana Mahmood's asylum shake-up may cost about £1bn.",
-      "zh": "慈善團體：庇護改革或耗10億鎊",
-      "zs": "難民慈善團體指，內政大臣馬曉德嘅庇護制度改革可能要花約10億英鎊。",
-      "u": "https://dailydigest.com/story/refugee-charity-says-shabana-mahmoods-asylum-overhaul-may-cost-ps1bn-880179/"
+      "en": "AI model cracks UK's toughest hacking test",
+      "es": "The UK AI Security Institute says an OpenAI model finished its hardest cyberattack test alone in about five hours, raising security worries.",
+      "zh": "AI五小時破解英國黑客測試",
+      "zs": "英國AI安全研究所指OpenAI模型獨力約五小時完成最難網絡攻擊測試，引發保安憂慮。",
+      "u": "https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours"
      },
      {
-      "en": "Wegovy approved on NHS for liver disease",
-      "es": "The weight-loss jab Wegovy can be offered on the NHS in England for serious fatty liver disease.",
-      "zh": "NHS批Wegovy治脂肪肝",
-      "zs": "減肥針Wegovy獲准喺英格蘭NHS用嚟治療嚴重脂肪肝。",
-      "u": "https://dailydigest.com/story/new-era-as-wegovy-is-approved-for-nhs-liver-disease-patients-880184/"
+      "en": "BBC orders review of Israel-Palestine coverage",
+      "es": "The BBC has launched an independent review of how it reports on Israel and Palestine.",
+      "zh": "BBC檢討以巴新聞報道",
+      "zs": "BBC宣布委託獨立檢討，審視其以色列及巴勒斯坦相關報道。",
+      "u": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine"
      }
     ]
    },
@@ -80,25 +80,25 @@
     "nz": "美國",
     "s": [
      {
-      "en": "Epstein files bill heads to Trump",
-      "es": "Congress has passed a bill to release more Epstein files; Trump must now decide whether to sign it.",
-      "zh": "愛潑斯坦法案交特朗普",
-      "zs": "國會通過公開更多愛潑斯坦檔案，特朗普需決定是否簽署。",
-      "u": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+      "en": "Tech giants warn AI is weakening encryption",
+      "es": "Big tech firms urged a move to stronger encryption, warning AI systems have made progress toward breaking today's standards.",
+      "zh": "科技巨頭警告AI威脅加密",
+      "zs": "多間科技巨企警告AI有能力破解現有加密標準，呼籲盡快轉用更強加密技術。",
+      "u": "https://www.democracynow.org/2026/12/3/headlines/tech_companies_warn_ai_systems_have_made_progress_toward_breaking_common_encryption_standards"
      },
      {
-      "en": "Nvidia grilled over AI chips reaching China",
-      "es": "Nvidia's boss met lawmakers as prosecutors sent subpoenas in probes into chips smuggled to China.",
-      "zh": "Nvidia晶片流入中國受查",
-      "zs": "Nvidia總裁到國會解畫，司法部亦就晶片走私中國發出傳票。",
-      "u": "https://www.thestandard.com.hk/world/article/350297/Nvidia-CEO-back-on-Capitol-Hill-as-company's-top-lawyer-is-grilled-by-lawmakers"
+      "en": "Supreme Court doubts bans on AR-15 rifles",
+      "es": "Justices appeared sceptical of state and local bans on AR-15-style rifles, a ruling that could reshape US gun laws.",
+      "zh": "最高法院質疑禁步槍令",
+      "zs": "美國最高法院法官對各地禁止AR-15類步槍表示懷疑，裁決或改變槍械法例。",
+      "u": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
      },
      {
-      "en": "US flu cases climb to 4.6 million",
-      "es": "This flu season has caused at least 4.6 million illnesses, 61,000 hospital stays and 3,400 deaths so far.",
-      "zh": "美國流感460萬人染病",
-      "zs": "今季流感已有至少460萬人患病、6.1萬人入院、3400人死亡。",
-      "u": "https://www.thestandard.com.hk/world/article/350308/US-flu-cases-climb-to-4.6-million-with-3400-deaths-reported-this-season"
+      "en": "Trump to sign energy permitting overhaul",
+      "es": "Trump is due to sign a bill speeding up approvals for energy projects after it passed the House 249-176.",
+      "zh": "特朗普簽署能源審批法案",
+      "zs": "眾議院以249票通過加快能源項目審批法案，特朗普將簽署成為法律。",
+      "u": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
      }
     ]
    },
@@ -108,25 +108,25 @@
     "nz": "歐洲",
     "s": [
      {
-      "en": "NATO ministers clash over Ukraine air defence",
-      "es": "Allies disagreed over Poland's call for NATO to shoot down Russian missiles over western Ukraine.",
-      "zh": "北約外長就防空爭拗",
-      "zs": "北約外長就波蘭提議喺烏克蘭西部上空攔截俄導彈出現分歧。",
-      "u": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+      "en": "EU agrees to cut visas for Russian tourists",
+      "es": "EU countries agreed to keep visas for Russian tourists to a minimum, tightening travel rules over the war in Ukraine.",
+      "zh": "歐盟收緊俄旅客簽證",
+      "zs": "歐盟國家同意將俄羅斯遊客簽證減至最少，回應烏克蘭戰爭。",
+      "u": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
      },
      {
-      "en": "Cyprus cleared to join Schengen",
-      "es": "The European Commission says Cyprus is ready to become the 30th Schengen member, though steps remain.",
-      "zh": "塞浦路斯獲准加入申根",
-      "zs": "歐盟委員會指塞浦路斯已準備好成為第30個申根成員國，仲有手續未完成。",
-      "u": "https://www.euronews.com/2026/12/01/eu-commission-gives-cyprus-green-light-to-join-schengen-area"
+      "en": "Germany summons Russian envoy, sends more missiles",
+      "es": "Berlin summoned Russia's ambassador after its Kyiv embassy was damaged and pledged more IRIS-T air-defence missiles for Ukraine.",
+      "zh": "德召見俄大使增援導彈",
+      "zs": "德國駐基輔使館受損後召見俄國大使，並承諾盡快向烏克蘭提供更多防空導彈。",
+      "u": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
      },
      {
-      "en": "EU paid €10bn for Russian LNG before ban",
-      "es": "The EU spent about €10.3bn on Russian Arctic gas before its import ban takes effect.",
-      "zh": "歐盟買俄天然氣逾百億歐元",
-      "zs": "歐盟喺禁令生效前，花咗約103億歐元購買俄羅斯北極液化天然氣。",
-      "u": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+      "en": "Hungary ready to drop Russian gas by 2027",
+      "es": "Hungary, long reliant on Russian energy, says it can stop using Russian gas by November 2027.",
+      "zh": "匈牙利2027年停用俄氣",
+      "zs": "一直依賴俄羅斯能源嘅匈牙利表示，可於2027年11月前停用俄國天然氣。",
+      "u": "https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027"
      }
     ]
    },
@@ -136,18 +136,25 @@
     "nz": "香港",
     "s": [
      {
-      "en": "Octopus hack exposed 600,000 payee records",
-      "es": "A cyberattack via Octopus's FPS link exposed payee names and phone numbers; no money was lost, it says.",
-      "zh": "八達通遭入侵 60萬紀錄外洩",
-      "zs": "八達通轉數快連接遭黑客入侵，約60萬收款人姓名電話外洩，暫無金錢損失。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880094-20261202.htm?spTabChangeable=0"
+      "en": "Abby Choi's ex-husband and in-laws guilty of murder",
+      "es": "A jury convicted Alex Kwong, his father and brother of murdering the model in 2023; all three were jailed for life.",
+      "zh": "蔡天鳳案三被告謀殺罪成",
+      "zs": "陪審團裁定鄺港智及其父兄謀殺罪成，三人被判終身監禁。",
+      "u": "https://www.thestar.com.my/aseanplus/2026/12/04/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder"
      },
      {
-      "en": "Lee plans incentives for Northern Metropolis firms",
-      "es": "John Lee says the government is drafting financial incentives to draw promising industries to the Northern Metropolis.",
-      "zh": "李家超：推優惠吸企業落北都",
-      "zs": "特首李家超表示，政府正制定財政優惠，吸引新興產業進駐北部都會區。",
-      "u": "https://www.thestandard.com.hk/news/article/350322/John-Lee-says-government-crafting-incentives-for-Northern-Metropolis-industries"
+      "en": "Hong Kong business activity shrinks in November",
+      "es": "The PMI fell to 49.2 from 50.2, back in contraction, with new orders weak and firms cutting staff for eight months.",
+      "zh": "11月採購經理指數跌至49.2",
+      "zs": "香港PMI由50.2跌至49.2，重返收縮，新訂單轉弱，企業連續八個月裁員。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880143-20261203.htm"
+     },
+     {
+      "en": "Lee plans incentives to attract new industries",
+      "es": "Chief Executive John Lee says the government will offer incentives to draw promising sectors to Hong Kong.",
+      "zh": "特首：推誘因吸引新產業",
+      "zs": "行政長官李家超表示，政府會推出誘因吸引具潛力產業落戶香港。",
+      "u": "https://news.rthk.hk/rthk/en/video-gallery.htm?vid=1880164"
      }
     ]
    },
@@ -157,25 +164,25 @@
     "nz": "日本",
     "s": [
      {
-      "en": "China patrols East China Sea in response to Japan",
-      "es": "China held combat readiness patrols in the East China Sea, saying it was responding to Japan, as tensions stay high.",
-      "zh": "中國東海戰備巡航針對日本",
-      "zs": "中國喺東海進行戰備巡航，稱係回應日本，中日關係持續緊張。",
-      "u": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/"
+      "en": "Yen slides past 161, US-Japan hold talks",
+      "es": "The yen fell to its weakest since July, prompting emergency US-Japan talks and fresh talk of intervention.",
+      "zh": "日圓跌穿161 美日急商",
+      "zs": "日圓兌美元跌穿161，創7月以來新低，美日緊急會談，市場關注會否入市干預。",
+      "u": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
      },
      {
-      "en": "Tokyo train-push suspect had psychiatric history",
-      "es": "Reports say the Chinese student accused of pushing a 19-year-old onto Tokyo rail tracks had been treated in a psychiatric hospital.",
-      "zh": "東京推人落路軌疑犯有精神病史",
-      "zs": "涉嫌將19歲女子推落東京路軌嘅中國留學生，據報曾入住精神病院。",
-      "u": "https://www.thestandard.com.hk/world/article/350304/Chinese-student-in-Tokyo-fatal-train-push-had-antidepressants-psychiatric-hospital-history"
+      "en": "Education minister admits more fundraising parties",
+      "es": "Japan's education minister admitted holding more fundraising parties, deepening a scandal for the Takaichi government.",
+      "zh": "文部科學大臣醜聞擴大",
+      "zs": "日本文部科學大臣承認再舉辦籌款派對，醜聞擴大，高市政府受壓。",
+      "u": "https://japantimes.co.jp/news/2026/12/03/japan/politics/seki-diet-extension"
      },
      {
-      "en": "Tax breaks eyed for disaster waste sites",
-      "es": "Japan is considering tax breaks for land used to dispose of waste after disasters, to speed up recovery.",
-      "zh": "日本研稅務優惠處理災後垃圾",
-      "zs": "日本考慮為災後廢物處理用地提供稅務優惠，加快重建。",
-      "u": "https://www.japantimes.co.jp/news/2026/12/03/japan/japan-disaster-waste-disposal-tax-incentive/"
+      "en": "Nikkei extends rally to five days",
+      "es": "Tokyo's Nikkei index rose for a fifth straight day, closing at 60,632 on Wednesday.",
+      "zh": "日經指數連升五日",
+      "zs": "日經平均指數連升五個交易日，周三收報60,632點。",
+      "u": "https://newsonjapan.com/article/151615.php"
      }
     ]
    },
@@ -185,25 +192,25 @@
     "nz": "台灣",
     "s": [
      {
-      "en": "Pro-nuclear referendum clears approval threshold",
-      "es": "A vote to scrap the 'nuclear-free homeland' policy passed; Premier Cho says expansion needs wider consensus.",
-      "zh": "擁核公投過門檻",
-      "zs": "廢除「非核家園」公投過門檻，行政院長卓榮泰指擴大核電需更多共識。",
-      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868735"
+      "en": "Lai urges legislature to pass budget",
+      "es": "President Lai Ching-te pressed the opposition-led legislature to pass next year's central government budget.",
+      "zh": "賴清德促立法院通過預算",
+      "zs": "總統賴清德促請在野主導嘅立法院盡快通過明年中央政府預算。",
+      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868799"
      },
      {
-      "en": "US congratulates Taiwan, denies election meddling",
-      "es": "Washington welcomed Taiwan's 28 November local elections and rejected claims it had interfered.",
-      "zh": "美國賀台選舉 否認干預",
-      "zs": "美國祝賀台灣11月28日地方選舉順利，並否認干預選舉。",
-      "u": "https://focustaiwan.tw/politics/202612020004"
+      "en": "Taiwan plans NT$30bn sovereign wealth fund agency",
+      "es": "The National Development Council plans an agency to run a proposed sovereign wealth fund, with NT$30 billion starting capital.",
+      "zh": "台擬設主權基金機構",
+      "zs": "國發會計劃成立機構管理主權財富基金，初始資本300億新台幣。",
+      "u": "https://focustaiwan.tw/politics/202612030020"
      },
      {
-      "en": "No sign of big PLA drills after coast guard patrol",
-      "es": "Taiwan's military saw no immediate large-scale drills after China's coast guard patrolled east of Taiwan.",
-      "zh": "海警巡台東 未見大型演習",
-      "zs": "中國海警喺台灣以東巡邏後，國軍暫未見解放軍大規模演習跡象。",
-      "u": "https://focustaiwan.tw/politics/202612010012"
+      "en": "Longtan Science Park to nearly double in size",
+      "es": "The Cabinet approved adding about 105 hectares to Longtan Science Park, a key hub for chipmakers.",
+      "zh": "龍潭科學園區擴建近一倍",
+      "zs": "行政院批准龍潭科學園區擴建約105公頃，面積接近倍增，支援半導體業。",
+      "u": "https://focustaiwan.tw/business/202612030024"
      }
     ]
    }
@@ -211,88 +218,96 @@
  },
  "sources": [
   {
-   "title": "euronews.com",
-   "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+   "title": "November breaks the 2C global warming mark",
+   "url": "https://www.democracynow.org/2026/12/3/headlines/climate_scientists_alarmed_after_global_heating_breached_2_degree_benchmark_in_november"
   },
   {
-   "title": "apnews.com",
-   "url": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"
+   "title": "Russian strikes kill over 24 across Ukraine",
+   "url": "https://www.democracynow.org/2026/12/3/headlines/russian_attacks_on_ukraine_kill_more_than_2_dozen_including_bassist_in_national_opera"
   },
   {
-   "title": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+   "title": "Tanker hits Iranian sea mine in Hormuz",
+   "url": "https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz"
   },
   {
-   "title": "news.rthk.hk",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm?spTabChangeable=0"
+   "title": "Nvidia boss admits chips were smuggled to China",
+   "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
   },
   {
-   "title": "japantimes.co.jp",
-   "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+   "title": "At least 224 migrants die off Mauritania",
+   "url": "https://www.democracynow.org/2026/12/3/headlines/at_least_224_migrants_die_in_shipwreck_near_mauritania_while_attempting_to_reach_spanish_islands"
   },
   {
-   "title": "dailydigest.com",
-   "url": "https://dailydigest.com/story/petrol-prices-registered-a-record-16p-per-litre-decline-in-november-880188/"
+   "title": "Household levy for BBC back on the table",
+   "url": "https://www.thebrief.news/en/standard/article/50008/household-levy-for-bbc-back-on-the-table-in-funding-talks"
   },
   {
-   "title": "dailydigest.com",
-   "url": "https://dailydigest.com/story/refugee-charity-says-shabana-mahmoods-asylum-overhaul-may-cost-ps1bn-880179/"
+   "title": "AI model cracks UK's toughest hacking test",
+   "url": "https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours"
   },
   {
-   "title": "dailydigest.com",
-   "url": "https://dailydigest.com/story/new-era-as-wegovy-is-approved-for-nhs-liver-disease-patients-880184/"
+   "title": "BBC orders review of Israel-Palestine coverage",
+   "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine"
   },
   {
-   "title": "thestandard.com.hk",
-   "url": "https://www.thestandard.com.hk/world/article/350297/Nvidia-CEO-back-on-Capitol-Hill-as-company's-top-lawyer-is-grilled-by-lawmakers"
+   "title": "Tech giants warn AI is weakening encryption",
+   "url": "https://www.democracynow.org/2026/12/3/headlines/tech_companies_warn_ai_systems_have_made_progress_toward_breaking_common_encryption_standards"
   },
   {
-   "title": "thestandard.com.hk",
-   "url": "https://www.thestandard.com.hk/world/article/350308/US-flu-cases-climb-to-4.6-million-with-3400-deaths-reported-this-season"
+   "title": "Supreme Court doubts bans on AR-15 rifles",
+   "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
   },
   {
-   "title": "euronews.com",
-   "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+   "title": "Trump to sign energy permitting overhaul",
+   "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
   },
   {
-   "title": "euronews.com",
-   "url": "https://www.euronews.com/2026/12/01/eu-commission-gives-cyprus-green-light-to-join-schengen-area"
+   "title": "EU agrees to cut visas for Russian tourists",
+   "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
   },
   {
-   "title": "euronews.com",
-   "url": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   "title": "Germany summons Russian envoy, sends more missiles",
+   "url": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
   },
   {
-   "title": "news.rthk.hk",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1880094-20261202.htm?spTabChangeable=0"
+   "title": "Hungary ready to drop Russian gas by 2027",
+   "url": "https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027"
   },
   {
-   "title": "thestandard.com.hk",
-   "url": "https://www.thestandard.com.hk/news/article/350322/John-Lee-says-government-crafting-incentives-for-Northern-Metropolis-industries"
+   "title": "Abby Choi's ex-husband and in-laws guilty of murder",
+   "url": "https://www.thestar.com.my/aseanplus/2026/12/04/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder"
   },
   {
-   "title": "japantimes.co.jp",
-   "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/"
+   "title": "Hong Kong business activity shrinks in November",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880143-20261203.htm"
   },
   {
-   "title": "thestandard.com.hk",
-   "url": "https://www.thestandard.com.hk/world/article/350304/Chinese-student-in-Tokyo-fatal-train-push-had-antidepressants-psychiatric-hospital-history"
+   "title": "Lee plans incentives to attract new industries",
+   "url": "https://news.rthk.hk/rthk/en/video-gallery.htm?vid=1880164"
   },
   {
-   "title": "japantimes.co.jp",
-   "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/japan-disaster-waste-disposal-tax-incentive/"
+   "title": "Yen slides past 161, US-Japan hold talks",
+   "url": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
   },
   {
-   "title": "taipeitimes.com",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868735"
+   "title": "Education minister admits more fundraising parties",
+   "url": "https://japantimes.co.jp/news/2026/12/03/japan/politics/seki-diet-extension"
   },
   {
-   "title": "focustaiwan.tw",
-   "url": "https://focustaiwan.tw/politics/202612020004"
+   "title": "Nikkei extends rally to five days",
+   "url": "https://newsonjapan.com/article/151615.php"
   },
   {
-   "title": "focustaiwan.tw",
-   "url": "https://focustaiwan.tw/politics/202612010012"
+   "title": "Lai urges legislature to pass budget",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868799"
+  },
+  {
+   "title": "Taiwan plans NT$30bn sovereign wealth fund agency",
+   "url": "https://focustaiwan.tw/politics/202612030020"
+  },
+  {
+   "title": "Longtan Science Park to nearly double in size",
+   "url": "https://focustaiwan.tw/business/202612030024"
   }
  ]
 }
