@@ -18,8 +18,8 @@ jobs:
       - name: Test only
         if: github.ref != 'refs/heads/main'
         run: |
-          curl -sI https://soho.nascom.nasa.gov/data/realtime/c3/512/latest.jpg | head -3
-          curl -sI https://soho.nascom.nasa.gov/data/realtime/c3/1024/latest.jpg | head -1
+          curl -m 20 -sI https://soho.nascom.nasa.gov/data/realtime/c3/512/latest.jpg | head -3
+          curl -m 20 -sI https://soho.nascom.nasa.gov/data/realtime/c3/1024/latest.jpg | head -1
           echo JSONSTART; cat planets.json; echo JSONEND
       - name: Commit
         if: github.ref == 'refs/heads/main'

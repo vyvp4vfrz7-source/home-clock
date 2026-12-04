@@ -47,7 +47,7 @@ h1 span { display: block; font-size: 19px; font-weight: 500; letter-spacing: 1px
 #grid { display: flex; flex-wrap: wrap; gap: 12px; }
 .card { position: relative; width: 151px; height: 226px; border-radius: 16px; overflow: hidden; background: #0b1226; border: 2px solid rgba(160,185,255,.14); box-sizing: border-box; transition: border-color .5s, box-shadow .5s; }
 .card.on { border-color: #ffd27a; box-shadow: 0 0 24px rgba(255,210,122,.35); }
-.card .ph { width: 147px; height: 147px; background: #000 center / cover no-repeat; }
+.card .ph { overflow: hidden; width: 147px; height: 147px; background: #000 center / cover no-repeat; }
 .card .ball { width: 90px; height: 90px; margin: 28px auto 0; border-radius: 50%; }
 .card .nm { padding: 7px 10px 0; font-size: 19px; font-weight: 700; }
 .card .nm small { font-size: 13px; font-weight: 500; color: #8fa3cc; margin-left: 5px; }
@@ -64,18 +64,20 @@ h1 span { display: block; font-size: 19px; font-weight: 500; letter-spacing: 1px
 #spot .cap { font-size: 14px; color: #9fb0d4; max-height: 126px; overflow: hidden; }
 
 /* iPhone upright: one column */
-body.phone #stage { width: 440px; height: 1150px; }
+body.phone #stage { width: 440px; height: 930px; }
 body.phone .top { left: 18px; right: 18px; top: 18px; display: block; }
 body.phone h1 { font-size: 28px; }
 body.phone h1 span { font-size: 14px; }
 body.phone #upd { text-align: left; font-size: 13px; margin-top: 8px; }
-body.phone #sun { left: 18px; top: 130px; width: 404px; }
-body.phone #sunBig, body.phone #sunBig img { width: 404px; height: 404px; }
+body.phone #sun { left: 18px; top: 112px; width: 404px; }
+body.phone #sunBig { width: 404px; height: 340px; }
+body.phone #sunBig img { left: 32px; width: 340px; height: 340px; }
 body.phone #thumbs { gap: 4px; justify-content: space-between; }
 body.phone .th { width: 78px; font-size: 11px; }
 body.phone .th img { width: 66px; height: 66px; }
 body.phone #sunTxt { display: none; }
-body.phone #pl { left: 18px; top: 680px; width: 404px; }
+body.phone #pl { left: 18px; top: 590px; width: 404px; }
+body.phone #low { display: none; }
 body.phone #grid { gap: 8px; }
 body.phone .card { width: 95px; height: 150px; border-radius: 12px; }
 body.phone .card .ph { width: 91px; height: 91px; }
@@ -116,7 +118,7 @@ body.phone #spot .cap { display: none; }
   function fit() {
     phone = innerWidth < 600 && innerHeight > innerWidth;
     document.body.classList.toggle('phone', phone);
-    var w = phone ? 440 : W, h = phone ? 1150 : H;
+    var w = phone ? 440 : W, h = phone ? 930 : H;
     var s = Math.min(innerWidth / w, innerHeight / h);
     stage.style.transform = 'translate(' + (innerWidth - w * s) / 2 + 'px,' + (phone ? 0 : (innerHeight - h * s) / 2) + 'px) scale(' + s + ')';
     drawOrbit();
@@ -140,7 +142,7 @@ body.phone #spot .cap { display: none; }
   }
   var big = [], th = '', cur = 0, loadedAt = 0;
   SUN.forEach(function (s, i) {
-    var im = document.createElement('img'); im.alt = s[2];
+    var im = document.createElement('img'); im.alt = '';
     $('sunBig').insertBefore(im, $('sunLbl')); big.push(im);
     th += '<div class="th' + (s[0] === 'C3' ? ' c3' : '') + '" id="th' + i + '"><img alt=""><div>' + s[1].split(' ')[0] + '</div></div>';
   });
@@ -233,7 +235,7 @@ body.phone #spot .cap { display: none; }
       cx.fillStyle = p[5]; cx.beginPath(); cx.arc(x, y, i === spot ? 13 : 9, 0, 7); cx.fill();
       if (i === spot || i === 2) {
         cx.fillStyle = '#fff'; cx.font = '600 24px -apple-system, "PingFang HK", sans-serif';
-        cx.fillText(p[1], x + 15, y + 8);
+        cx.fillText(p[1], x + 15, y + (i < 2 ? -12 : 8));
       }
     });
     cx.fillStyle = '#8fa3cc'; cx.font = '20px -apple-system, "PingFang HK", sans-serif';
