@@ -1,0 +1,17 @@
+name: tmp preview
+on:
+  push:
+    branches: [claude/project-thread-da732i]
+    paths: [skylive.html, tools/tmp/shot.js, .github/workflows/tmp-preview.yml]
+permissions:
+  contents: write
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: (python3 -m http.server 8765 &) && sleep 2 && node tools/tmp/shot.js
+      - run: |
+          git config user.name "weather-bot"; git config user.email "weather-bot@users.noreply.github.com"
+          git add -f preview-sky-*.png && git commit -m "tmp preview" && git push

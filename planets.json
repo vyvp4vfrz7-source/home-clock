@@ -1,0 +1,69 @@
+{
+ "updated": "2026-12-04T06:52Z",
+ "planets": {
+  "Mercury": {
+   "img": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001922/GSFC_20171208_Archive_e001922~small.jpg",
+   "title": "NASA Captures First Color Image of Mercury from Orbit",
+   "date": "2011-03-29",
+   "by": "MESSENGER",
+   "text": "NASA image acquired: March 29, 2011 The first image acquired by MESSENGER from orbit around Mercury was actually part of an eight-image sequence, for which images were acquired through eight of the WAC’s eleven filters. Here we see a color version of that first imaged terrain; in this view the images obtained through t",
+   "id": "GSFC_20171208_Archive_e001922"
+  },
+  "Venus": {
+   "img": "https://images-assets.nasa.gov/image/PIA23791/PIA23791~small.jpg",
+   "title": "Venus from Mariner 10",
+   "date": "1974-02-05",
+   "by": "Mariner 10",
+   "text": "As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and clouds of corrosive acid.",
+   "id": "PIA23791"
+  },
+  "Mars": {
+   "img": "https://images-assets.nasa.gov/image/PIA26566/PIA26566~orig.jpg",
+   "title": "Europa Clipper Captures Infrared Image of Mars (Color Added)",
+   "date": "2025-03-01",
+   "by": "Europa Clipper",
+   "text": "Europa Clipper, en route to the Jupiter system to investigate the icy moon Europa, swung by Mars on March 1, 2025, to use the planet's gravity to help shape the spacecraft's trajectory. The mission took the opportunity to capture infrared images of the Red Planet using the orbiter's Europa Thermal Imaging System (E-THE",
+   "id": "PIA26566"
+  },
+  "Jupiter": {
+   "img": "https://images-assets.nasa.gov/image/PIA26595/PIA26595~medium.jpg",
+   "title": "Juno Sees Turbulence in Jupiter's Atmosphere",
+   "date": "2025-04-29",
+   "by": "Juno",
+   "text": "JunoCam, the visible light imager aboard NASA's Juno, captured this view of Jupiter's northern high latitudes during the spacecraft's 69th flyby of the giant planet on Jan. 28, 2025. Jupiter's belts and zones stand out in this enhanced color rendition, along with the turbulence along their edges caused by winds going i",
+   "id": "PIA26595"
+  },
+  "Saturn": {
+   "img": "https://images-assets.nasa.gov/image/PIA11141/PIA11141~medium.jpg",
+   "title": "Saturn … Four Years On",
+   "date": "2008-07-01",
+   "by": "Cassini",
+   "text": "Saturn … Four Years On",
+   "id": "PIA11141"
+  },
+  "Uranus": {
+   "img": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~medium.jpg",
+   "title": "Uranus as seen by NASA Voyager 2",
+   "date": "1986-01-14",
+   "by": "Voyager 2",
+   "text": "This is an image of the planet Uranus taken by the spacecraft Voyager 2 in 1986.",
+   "id": "PIA18182"
+  },
+  "Neptune": {
+   "img": "https://images-assets.nasa.gov/image/PIA01492/PIA01492~medium.jpg",
+   "title": "PIA01492",
+   "date": "1989-08-20",
+   "by": "Voyager 2",
+   "text": "This picture of Neptune was produced from the last whole planet images taken through the green and orange filters on NASA's Voyager 2 narrow angle camera. The images were taken at a range of 4.4 million miles from the planet, 4 days and 20 hours before closest approach. The picture shows the Great Dark Spot and its com",
+   "id": "PIA01492"
+  },
+  "Earth": {
+   "img": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201221302.jpg",
+   "title": "Earth from DSCOVR, 1.5 million km away",
+   "date": "2026-12-01 22:08",
+   "by": "NASA EPIC / DSCOVR",
+   "text": "Whole sunlit Earth, taken every day from a million miles away.",
+   "id": "epic_1b_20261201221302"
+  }
+ }
+}
