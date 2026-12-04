@@ -675,10 +675,22 @@ body:not(.pbday) #bday *, body:not(.pbday) #bday *:before { animation-play-state
 #morn .mt { display: grid; grid-template-columns: 62px 1fr 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid #e2d9c6; }
 #morn .mt .mz { margin-top: 0; } #morn .mn { font-size: 50px; color: #b3261e; font-weight: bold; line-height: 1; }
 #morn .msg { font-size: 24px; color: #6b6458; padding: 40px 0; }
+#morn .mt { grid-template-columns: 62px 1fr 1fr 250px; }
+#morn .md { font-size: 19px; line-height: 1.45; margin-top: 6px; color: #4a443a; } #morn .mzd { font-size: 19px; line-height: 1.6; margin-top: 6px; color: #5a4c3a; font-family: "PingFang HK", "Heiti TC", sans-serif; }
+#morn .mso { display: inline-block; margin-top: 8px; font: 700 16px "PingFang HK", "Heiti TC", sans-serif; color: #8a5a12; background: #efe4cc; border-radius: 999px; padding: 4px 12px; }
+#morn .mmap { position: relative; overflow: hidden; height: 170px; border-radius: 12px; background: #e8e4da; border: 1px solid #d6ccb6; align-self: start; }
+#morn .mmap .tl { position: absolute; left: 50%; top: 50%; width: 0; height: 0; -webkit-filter: contrast(1.25); filter: contrast(1.25); }
+#morn .mmap img { position: absolute; width: 256px; height: 256px; max-width: none; }
+#morn .mmap .dot { position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: #d4281c; border: 3px solid #fff; box-sizing: border-box; box-shadow: 0 0 0 6px rgba(212,40,28,.25); }
+#morn .mmap .pl { position: absolute; left: 6px; bottom: 6px; max-width: calc(100% - 12px); font: 700 14px "PingFang HK", "Heiti TC", sans-serif; color: #fff; background: rgba(29,27,24,.72); border-radius: 8px; padding: 3px 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#morn .ms .mmap { float: right; width: 190px; height: 130px; margin: 4px 0 8px 14px; }
+#morn .ms::after { content: ""; display: block; clear: both; }
+#morn .mt:active, #morn .ms:active { background: #efe7d6; }
 body.phone #morn { padding: calc(env(safe-area-inset-top) * 1.95 + 18px) 18px 0; }
 body.phone #morn .me, body.phone #morn .mz { font-size: 23px; } body.phone #morn .mes, body.phone #morn .mzs { font-size: 18px; }
 body.phone #morn header { flex-direction: column; } body.phone #morn h1 { font-size: 34px; } body.phone #morn .d { text-align: left; font-size: 17px; }
-body.phone #morn .mg { grid-template-columns: 1fr; } body.phone #morn .mt { grid-template-columns: 40px 1fr; gap: 10px; } body.phone #morn .mt > :last-child { grid-column: 2; } body.phone #morn .mn { font-size: 36px; }
+body.phone #morn .mg { grid-template-columns: 1fr; } body.phone #morn .mt { grid-template-columns: 40px 1fr; gap: 10px; } body.phone #morn .mt > :nth-child(3) { grid-column: 2; } body.phone #morn .mn { font-size: 36px; } body.phone #morn .mt > .mmap { grid-column: 1 / -1; height: 150px; } body.phone #morn .ms .mmap { float: none; width: auto; height: 140px; margin: 8px 0; }
+body.phone #morn .md, body.phone #morn .mzd { font-size: 17px; }
 .bkpg { padding: 26px 40px 58px; display: flex; flex-direction: column; gap: 14px; }
 .bkpg .top { display: flex; align-items: baseline; justify-content: space-between; padding: 0 6px; }
 .bkpg h1 { margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -.01em; }
@@ -2917,7 +2929,7 @@ $('blang').addEventListener('click', function () { briefHandAt = pageAt = Date.n
 loadBrief(); setInterval(loadBrief, 15 * 60 * 1000);
 
 /* ---------- Morning brief page (pmorn): morning.json "morning" = { top: [5 stories], regions: [{ f, n, nz, s: [stories] }] },
-   each story { f?, en, es, zh, zs, u }, written at about 5:50am by a Claude scheduled task (Home clock morning brief) on the morning branch; main holds a sample. Tap a story to open it. */
+   each story { f?, en, es, d?, zh, zs, zd?, u, src?, ll? [lat, lon], z?, pl?, pz? } (d/zd = longer detail; ll/z/pl/pz = small map; src = source name), written at about 5:50am by a Claude scheduled task (Home clock morning brief) on the morning branch; main holds a sample. Tap a story to open it. */
 var MORN = null, MORN_URLS = ['https://raw.githubusercontent.com/vyvp4vfrz7-source/home-clock/morning/morning.json', 'morning.json'];
 function loadMorn() {
   MORN_URLS.forEach(function (u) {
@@ -2927,19 +2939,52 @@ function loadMorn() {
 }
 function mEsc(t) { return String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 function mLink(x) { return x.u ? ' data-u="' + mEsc(x.u).replace(/"/g, '&quot;') + '"' : ''; }
+/* Where a story happened: its own "ll" [lat, lon] (+ "z" zoom, "pl"/"pz" place names); older briefs without it fall back to the flag. */
+var MFLAG = { '🇬🇧': [54, -2.5, 5, 'UK', '英國'], '🇺🇸': [39, -98, 3, 'US', '美國'], '🇪🇺': [50, 10, 3, 'Europe', '歐洲'], '🇭🇰': [22.33, 114.17, 9, 'Hong Kong', '香港'],
+  '🇯🇵': [36.5, 138, 4, 'Japan', '日本'], '🇹🇼': [23.7, 121, 6, 'Taiwan', '台灣'], '🇺🇦': [49, 31.5, 5, 'Ukraine', '烏克蘭'], '🇷🇺': [56, 38, 3, 'Russia', '俄羅斯'],
+  '🇮🇷': [32.5, 53.7, 4, 'Iran', '伊朗'], '🇮🇱': [31.4, 35, 6, 'Israel', '以色列'], '🇵🇸': [31.45, 34.4, 8, 'Gaza', '加沙'], '🇨🇳': [35, 105, 3, 'China', '中國'],
+  '🇰🇷': [36.4, 127.8, 6, 'South Korea', '南韓'], '🇰🇵': [40, 127.3, 6, 'North Korea', '北韓'], '🇮🇳': [22, 79, 4, 'India', '印度'], '🇫🇷': [46.6, 2.4, 5, 'France', '法國'],
+  '🇩🇪': [51.1, 10.4, 5, 'Germany', '德國'], '🇮🇹': [42.8, 12.5, 5, 'Italy', '意大利'], '🇪🇸': [40.2, -3.7, 5, 'Spain', '西班牙'], '🇨🇦': [56, -96, 3, 'Canada', '加拿大'],
+  '🇦🇺': [-25.5, 134, 3, 'Australia', '澳洲'], '🇧🇷': [-10, -52, 3, 'Brazil', '巴西'], '🇲🇽': [23.6, -102.5, 4, 'Mexico', '墨西哥'], '🇻🇪': [7, -66, 5, 'Venezuela', '委內瑞拉'],
+  '🇸🇾': [35, 38.5, 6, 'Syria', '敍利亞'], '🇱🇧': [33.9, 35.8, 7, 'Lebanon', '黎巴嫩'], '🇹🇷': [39, 35, 5, 'Turkey', '土耳其'], '🇵🇰': [30, 69.3, 4, 'Pakistan', '巴基斯坦'],
+  '🇲🇷': [20.3, -10.3, 4, 'Mauritania', '毛里塔尼亞'], '🇸🇩': [15.5, 30, 4, 'Sudan', '蘇丹'], '🇳🇬': [9, 8.7, 5, 'Nigeria', '尼日利亞'], '🇿🇦': [-29, 24.7, 4, 'South Africa', '南非'],
+  '🇵🇭': [12.9, 122, 5, 'Philippines', '菲律賓'], '🇸🇬': [1.35, 103.82, 9, 'Singapore', '新加坡'], '🇹🇭': [15.8, 101, 5, 'Thailand', '泰國'], '🇻🇳': [16, 106.3, 5, 'Vietnam', '越南'],
+  '🇵🇱': [52, 19.4, 5, 'Poland', '波蘭'], '🇭🇺': [47.2, 19.4, 6, 'Hungary', '匈牙利'], '🇬🇷': [39, 22, 6, 'Greece', '希臘'], '🇳🇱': [52.2, 5.5, 6, 'Netherlands', '荷蘭'] };
+function mWhere(x, rf) {
+  if (x.ll && x.ll.length === 2 && isFinite(x.ll[0]) && isFinite(x.ll[1])) return { la: +x.ll[0], lo: +x.ll[1], z: Math.max(1, Math.min(12, Math.round(x.z || 5))), p: x.pz || x.pl || '', e: x.pl || '' };
+  var f = MFLAG[x.f] || MFLAG[rf]; if (!f) return null;
+  return { la: f[0], lo: f[1], z: f[2], p: f[4], e: f[3] };
+}
+function mMap(w) {   // small Esri light-grey map, centred on the place, tiles laid out around the middle so any box size works
+  if (!w) return '';
+  var n = Math.pow(2, w.z), s = Math.sin(w.la * Math.PI / 180), wx = (w.lo + 180) / 360 * n * 256,
+    wy = (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * n * 256, h = '';
+  ['Canvas/World_Light_Gray_Base', 'Canvas/World_Light_Gray_Reference'].forEach(function (layer) {
+    for (var tx = Math.floor((wx - 230) / 256); tx * 256 < wx + 230; tx++) for (var ty = Math.max(0, Math.floor((wy - 110) / 256)); ty * 256 < wy + 110 && ty < n; ty++)
+      h += '<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/' + layer + '/MapServer/tile/' + w.z + '/' + ty + '/' + (((tx % n) + n) % n) +
+        '" style="left:' + Math.round(tx * 256 - wx) + 'px;top:' + Math.round(ty * 256 - wy) + 'px">';
+  });
+  return '<div class="mmap"><div class="tl">' + h + '</div><div class="dot"></div>' + (w.p || w.e ? '<div class="pl">📍 ' + mEsc(w.p && w.e && w.p !== w.e ? w.p + ' ' + w.e : w.p || w.e) + '</div>' : '') + '</div>';
+}
+function mSrc(x) {
+  if (!x.u) return '';
+  var name = x.src; if (!name) { try { name = new URL(x.u).hostname.replace(/^www\./, ''); } catch (e) { name = ''; } }
+  return '<div class="mso">🔗 ' + mEsc(name) + ' · 撳睇原文 ↗</div>';
+}
+function mEn(x, head) { return '<div class="me">' + mEsc(head) + '</div><div class="mes">' + mEsc(x.es) + '</div>' + (x.d ? '<div class="md">' + mEsc(x.d) + '</div>' : ''); }
+function mZh(x) { return '<div class="mz">' + mEsc(x.zh) + '</div><div class="mzs">' + mEsc(x.zs) + '</div>' + (x.zd ? '<div class="mzd">' + mEsc(x.zd) + '</div>' : ''); }
 function showMorn() {
   var m = MORN.morning, d = new Date(MORN.updated || Date.now()), h = '';
   $('mbDate').innerHTML = (m.title_en || d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })) + '<br>' + (m.title_zh || (d.getMonth() + 1) + '月' + d.getDate() + '日') +
     ' · ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
   h += '<h2>⭐ Top 5 today<small>今日五大新聞</small></h2>';
   m.top.forEach(function (x, i) {
-    h += '<div class="mt"' + mLink(x) + '><div class="mn">' + (i + 1) + '</div><div><div class="me">' + mEsc((x.f ? x.f + ' ' : '') + x.en) + '</div><div class="mes">' + mEsc(x.es) +
-      '</div></div><div><div class="mz">' + mEsc(x.zh) + '</div><div class="mzs">' + mEsc(x.zs) + '</div></div></div>';
+    h += '<div class="mt"' + mLink(x) + '><div class="mn">' + (i + 1) + '</div><div>' + mEn(x, (x.f ? x.f + ' ' : '') + x.en) + '</div><div>' + mZh(x) + mSrc(x) + '</div>' + mMap(mWhere(x)) + '</div>';
   });
   (m.regions || []).forEach(function (r) {
     if (!r.s || !r.s.length) return;
     h += '<h2>' + mEsc(r.f + ' ' + r.n) + '<small>' + mEsc(r.nz) + '</small></h2><div class="mg">';
-    r.s.forEach(function (x) { h += '<div class="ms"' + mLink(x) + '><div class="me">' + mEsc(x.en) + '</div><div class="mes">' + mEsc(x.es) + '</div><div class="mz">' + mEsc(x.zh) + '</div><div class="mzs">' + mEsc(x.zs) + '</div></div>'; });
+    r.s.forEach(function (x) { h += '<div class="ms"' + mLink(x) + '>' + mMap(mWhere(x, r.f)) + mEn(x, x.en) + mZh(x) + mSrc(x) + '</div>'; });
     h += '</div>';
   });
   var box = $('mbScroll'), y = box.scrollTop; box.innerHTML = h; box.scrollTop = y;
