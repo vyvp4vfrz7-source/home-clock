@@ -135,7 +135,7 @@ body.phone #spot .cap { display: none; }
   ];
   function src(k, big) {
     var t = Math.floor(Date.now() / 900000);           // new address every 15 min so Safari fetches again
-    if (k === 'C3') return 'https://soho.nasa.gov/data/realtime/c3/' + (big ? '1024' : '512') + '/latest.jpg?t=' + t;
+    if (k === 'C3') return 'https://soho.nascom.nasa.gov/data/realtime/c3/' + (big ? '1024' : '512') + '/latest.jpg?t=' + t;
     return SDO + (big ? (phone ? '512_' : '1024_') : '256_') + k + '.jpg?t=' + t;
   }
   var big = [], th = '', cur = 0, loadedAt = 0;

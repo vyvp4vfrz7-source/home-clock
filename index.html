@@ -1098,7 +1098,7 @@ body.night #pages, body.night #dots, body.night #tabs { display: none; }   /* hi
 #nhint { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font-size: 13px; color: #b98a5e; opacity: .18; }
 body.peek #pages { opacity: .5; }
 body.night #live { display: none; }   /* no scores on the night clock */
-#cityFrame, #solarFrame { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }   /* page 5 lives in cities.html; touches pass through for swiping */
+#cityFrame, #solarFrame, #skyFrame { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }   /* page 5 lives in cities.html; touches pass through for swiping */
 /* ---------- TfL page: Northwood trains + line status ---------- */
 #tfl { padding: 30px 40px 60px; display: flex; flex-direction: column; gap: 18px; background: radial-gradient(900px 600px at 10% 0%, #2a1426 0%, rgba(11,16,22,0) 70%), radial-gradient(800px 600px at 100% 100%, #10213a 0%, rgba(11,16,22,0) 70%); }
 #tfl .top { display: flex; align-items: center; justify-content: space-between; padding: 0 6px; }
@@ -1472,6 +1472,7 @@ body.phone #etips .wide { grid-column: 1; }
 </div>
 </div>
 <div class="page" id="psolar"><iframe id="solarFrame" src="solar.html?embed" onload="if (window.goPage) goPage(PAGE, true)" title="Solar system" scrolling="no"></iframe></div>
+<div class="page" id="psky"><iframe id="skyFrame" src="skylive.html?embed" onload="if (window.goPage) goPage(PAGE, true)" title="Sun and planets live" scrolling="no"></iframe></div>
 <div class="page" id="p2">
 <div id="big" title="Tap for another photo">
   <svg id="bsvg" aria-hidden="true">
@@ -1589,7 +1590,7 @@ var CONFIG = {
     { n: '📺 影片 Videos', pages: ['pyt', 'pytw'] },
     { n: '📚 書 Books', pages: ['pbook', 'pprize', 'pbest'] },
     { n: '🗞️ 報刊 Press', pages: ['pmag', 'pfront', 'psun'] },
-    { n: '🚀 太空 Space', pages: ['pspace', 'psolar'] },
+    { n: '🚀 太空 Space', pages: ['pspace', 'psolar', 'psky'] },
     { n: '🕰️ 鐘 · 波 Clock & fun', pages: ['p2', 'p3', 'pbday'] },
     { n: '⚡ 能源 Energy', pages: ['penergy', 'preview', 'ptips'] }
   ],
@@ -1694,7 +1695,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
     dots.appendChild(b);
   }
   // Top bar tabs, one per page.
-  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活' };
+  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活' };
   // Groups (CONFIG.groups): GROUP_OF[page index] = group index. Pages left out of every group join a last "More" group.
   var GROUPS = [], GROUP_OF = [], idx = {};
   for (var q = 0; q < n; q++) idx[pages[q].id] = q;
@@ -1803,7 +1804,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
       el.style.animationDelay = (k * 55) + 'ms';
       el.classList.add(moved ? 'pcFade' : 'pcIn');   // tiles that are already tilted or centred just fade
     }
-    if (!/^(p3|p2|pcity|psolar)$/.test(pg.id)) countUp(pg);   // not the league table or clock face
+    if (!/^(p3|p2|pcity|psolar|psky)$/.test(pg.id)) countUp(pg);   // not the league table or clock face
     inTimer = setTimeout(function () { for (var i = 0; i < lastIn.length; i++) { lastIn[i].classList.remove('pcIn', 'pcFade'); lastIn[i].style.animationDelay = ''; } lastIn = []; for (i = 0; i < grown.length; i++) grown[i].classList.remove('grY', 'grX'); grown = []; }, 1500);
   }
   var fading = 0;
@@ -1828,6 +1829,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
     document.body.classList.toggle('pnews', !!pages[PAGE] && pages[PAGE].id === 'pnews');
     try { $('cityFrame').contentWindow.document.body.classList.toggle('on', !!pages[PAGE] && pages[PAGE].id === 'pcity'); } catch (e) {}   // its animations run only while it shows
     try { $('solarFrame').contentWindow.document.body.classList.toggle('on', !!pages[PAGE] && pages[PAGE].id === 'psolar'); } catch (e) {}
+    try { $('skyFrame').contentWindow.document.body.classList.toggle('on', !!pages[PAGE] && pages[PAGE].id === 'psky'); } catch (e) {}
     document.body.classList.toggle('ptfl', !!pages[PAGE] && pages[PAGE].id === 'ptfl');
     document.body.classList.toggle('ptfw', !!pages[PAGE] && pages[PAGE].id === 'ptfw');
     document.body.classList.toggle('penergy', !!pages[PAGE] && pages[PAGE].id === 'penergy');

@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""Newest real photo of each planet from NASA's image library (images-api.nasa.gov),
+"""Best / newest real photo of each planet from NASA's image library (images-api.nasa.gov),
 plus today's whole-Earth photo from DSCOVR/EPIC. Writes planets.json.
 Keeps the old entry for a planet when NASA has nothing new or does not answer."""
 import json, re, sys, urllib.request, urllib.parse, datetime
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'planets.json'
 UA = {'User-Agent': 'home-clock/1.0'}
-PLANETS = ['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune']
-# words that mean "not a real photo of the planet"
-BAD = re.compile(r'artist|illustrat|concept|animation|graphic|render|model|chart|diagram|poster|logo|infographic|'
-                 r'team|meeting|student|launch|rocket|engineer|technician|cleanroom|clean room|award|lecture|'
-                 r'simulat|map of|mosaic of the|lander|rover|helicopter|selfie|parachute|heat shield|crater|dune|rock|'
-                 r'sample|soil|instrument|spacecraft|mockup|test|exhibit|museum|event|visitor', re.I)
-GOOD = re.compile(r'juno|junocam|webb|jwst|hubble|cassini|voyager|messenger|bepicolombo|parker|akatsuki|'
-                  r'mars express|hope|maven|reconnaissance|europa clipper|psyche|new horizons', re.I)
+# Best real full-planet photo NASA has of each one: nasa_id, when it was taken, camera.
+# Most planets have no camera near them now, so these are the newest good whole-planet views;
+# Jupiter swaps to Juno's newest picture whenever NASA posts one, Earth is today's DSCOVR photo.
+PICKS = {
+    'Mercury': ('GSFC_20171208_Archive_e001922', '2011-03-29', 'MESSENGER'),
+    'Venus':   ('PIA23791', '1974-02-05', 'Mariner 10'),
+    'Mars':    ('PIA26566', '2025-03-01', 'Europa Clipper'),
+    'Jupiter': ('PIA25726', '2023-05-16', 'Juno'),
+    'Saturn':  ('PIA11141', '2008-07-01', 'Cassini'),
+    'Uranus':  ('PIA18182', '1986-01-14', 'Voyager 2'),
+    'Neptune': ('PIA01492', '1989-08-20', 'Voyager 2'),
+}
+BAD = re.compile(r'artist|illustrat|concept|animation|graphic|render|model|chart|diagram|map|team|launch|io\b|europa|ganymede|callisto|moon', re.I)
 
 
 def get(url, timeout=30):
@@ -27,43 +32,34 @@ def clean(t):
     return re.sub(r'\s+', ' ', t).strip()
 
 
-def pick(planet):
+def meta(nid):
+    return get('https://images-api.nasa.gov/search?nasa_id=' + urllib.parse.quote(nid))['collection']['items'][0]['data'][0]
+
+
+def image(nid):
+    files = [f.get('href', '') for f in get('https://images-api.nasa.gov/asset/' + urllib.parse.quote(nid))['collection']['items']]
+    for size in ('~medium.jpg', '~large.jpg', '~small.jpg', '~orig.jpg'):
+        for f in files:
+            if f.lower().endswith(size):
+                return f.replace('http://', 'https://')
+    return ''
+
+
+def entry(nid, date, by):
+    d = meta(nid)
+    return {'img': image(nid), 'title': clean(d.get('title'))[:120], 'date': date, 'by': by,
+            'text': clean(d.get('description'))[:320], 'id': nid}
+
+
+def newest_juno():
+    url = 'https://images-api.nasa.gov/search?' + urllib.parse.urlencode({'q': 'Jupiter Juno', 'media_type': 'image'})
     best = None
-    for q in (planet, planet + ' planet'):
-        url = 'https://images-api.nasa.gov/search?' + urllib.parse.urlencode(
-            {'q': q, 'media_type': 'image', 'year_start': str(datetime.date.today().year - 6)})
-        for it in get(url).get('collection', {}).get('items', []):
-            d = (it.get('data') or [{}])[0]
-            title, desc = clean(d.get('title')), clean(d.get('description'))
-            text = title + ' ' + ' '.join(d.get('keywords') or [])
-            if planet.lower() not in title.lower() or BAD.search(title) or BAD.search(' '.join(d.get('keywords') or [])):
-                continue
-            if planet != 'Mars' and re.search(r'moon|satellite', title, re.I) and planet.lower() not in title.lower()[:30]:
-                continue
-            score = (d.get('date_created') or '')[:10]
-            if not GOOD.search(text + ' ' + desc[:400]):
-                score = '0' + score                     # mission-less pictures only when nothing else
-            if best is None or score > best[0]:
-                best = (score, d, it)
-    if not best:
-        return None
-    d, it = best[1], best[2]
-    nid = d.get('nasa_id')
-    img = ''
-    try:
-        files = [f.get('href', '') for f in get('https://images-api.nasa.gov/asset/' + urllib.parse.quote(nid))['collection']['items']]
-        for size in ('~medium.jpg', '~large.jpg', '~small.jpg', '~orig.jpg'):
-            hit = [f for f in files if f.lower().endswith(size)]
-            if hit:
-                img = hit[0]; break
-    except Exception as e:
-        print('asset', nid, e)
-    if not img:
-        img = ((it.get('links') or [{}])[0]).get('href', '')
-    desc = clean(d.get('description'))
-    return {'img': img.replace('http://', 'https://'), 'title': clean(d.get('title'))[:120],
-            'date': (d.get('date_created') or '')[:10], 'by': clean(d.get('secondary_creator') or d.get('center') or 'NASA')[:60],
-            'text': desc[:320], 'id': nid}
+    for it in get(url)['collection']['items']:
+        d = it['data'][0]
+        t = clean(d.get('title'))
+        if 'jupiter' in t.lower() and not BAD.search(t) and (best is None or d.get('date_created', '') > best.get('date_created', '')):
+            best = d
+    return best
 
 
 def earth():
@@ -81,13 +77,15 @@ try:
     old = json.load(open(OUT))
 except Exception:
     old = {}
-out = {'updated': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'planets': dict(old.get('planets') or {})}
-for p in PLANETS:
+out = {'updated': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'planets': dict(old.get('planets') or {})}
+for p, (nid, date, by) in PICKS.items():
     try:
-        r = pick(p)
-        if r:
-            out['planets'][p] = r
-        print(p, '->', r and (r['date'], r['title'], r['img']))
+        if p == 'Jupiter':
+            j = newest_juno()
+            if j and j.get('date_created', '')[:10] > date:
+                nid, date = j['nasa_id'], j['date_created'][:10]
+        out['planets'][p] = entry(nid, date, by)
+        print(p, '->', date, out['planets'][p]['title'], out['planets'][p]['img'])
     except Exception as e:
         print(p, 'failed', e)
 try:
