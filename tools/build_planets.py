@@ -11,8 +11,8 @@ UA = {'User-Agent': 'home-clock/1.0'}
 # Jupiter swaps to Juno's newest picture whenever NASA posts one, Earth is today's DSCOVR photo.
 PICKS = {
     'Mercury': ('GSFC_20171208_Archive_e001922', '2011-03-29', 'MESSENGER'),
-    'Venus':   ('PIA23791', '1974-02-05', 'Mariner 10'),
-    'Mars':    ('PIA26566', '2025-03-01', 'Europa Clipper'),
+    'Venus':   ('PIA23791', '1974-02-05', 'Mariner 10', '100% 50%'),   # two views side by side: show the right one
+    'Mars':    ('GSFC_20171208_Archive_e000334', '2016-05-12', 'Hubble'),
     'Jupiter': ('PIA25726', '2023-05-16', 'Juno'),
     'Saturn':  ('PIA11141', '2008-07-01', 'Cassini'),
     'Uranus':  ('PIA18182', '1986-01-14', 'Voyager 2'),
@@ -78,13 +78,16 @@ try:
 except Exception:
     old = {}
 out = {'updated': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'planets': dict(old.get('planets') or {})}
-for p, (nid, date, by) in PICKS.items():
+for p, pick in PICKS.items():
+    nid, date, by = pick[:3]
     try:
         if p == 'Jupiter':
             j = newest_juno()
             if j and j.get('date_created', '')[:10] > date:
                 nid, date = j['nasa_id'], j['date_created'][:10]
         out['planets'][p] = entry(nid, date, by)
+        if len(pick) > 3:
+            out['planets'][p]['pos'] = pick[3]
         print(p, '->', date, out['planets'][p]['title'], out['planets'][p]['img'])
     except Exception as e:
         print(p, 'failed', e)
