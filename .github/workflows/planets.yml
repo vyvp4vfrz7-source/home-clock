@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/project-thread-da732i]
-    paths: [tools/build_planets.py, .github/workflows/planets.yml]
+    paths: [tools/probe_planets.py, tools/build_planets.py, .github/workflows/planets.yml]
 permissions:
   contents: write
 concurrency: site-data
@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/build_planets.py planets.json
+      - run: python3 tools/probe_planets.py; python3 tools/build_planets.py planets.json
       - name: Commit
         if: github.ref == 'refs/heads/main'
         run: |
