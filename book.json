@@ -1,55 +1,66 @@
 {
- "date": "2026-12-03",
- "updated": "2026-12-03T05:10:32+00:00",
- "id": "the-silver-kingdom-radiya-hafiza",
- "t": "The Silver Kingdom",
- "tz": "銀之王國",
+ "date": "2026-12-04",
+ "updated": "2026-12-04T05:09:51+00:00",
+ "id": "young-world-soman-chainani",
+ "t": "Young World",
+ "tz": "少年世界",
  "tz_note": "暫譯",
- "a": "Radiya Hafiza",
- "published": "3 Nov 2026 (US); UK edition 2026",
- "publisher": "Simon & Schuster Children's (UK); Salaam Reads / Simon & Schuster (US)",
- "pages": 400,
+ "a": "Soman Chainani",
+ "az": "索曼．查納尼",
+ "published": "4 Jun 2026",
+ "publisher": "Simon & Schuster Children's (UK); Random House Books for Young Readers (US)",
+ "pages": 480,
  "age": "14+",
  "isbn": [
-  "9781398546257",
-  "9798347116126"
+  "9781398547162",
+  "9780593905180"
  ],
- "cover_url": "https://images-us.bookshop.org/ingram/9798347116126.jpg?v=4a127b194f84be2bfe1366b137b76b15&width=600",
+ "cover_url": "https://images4.penguinrandomhouse.com/smedia/9780593905180",
  "tag": "小說",
- "en": "Prince Zayd is suddenly heir to Dakaria, the Silver Kingdom, and spends his days fighting off pirates who want its silver. Princess Layla of Sawan longs to escape her cruel, power-hungry mother, who is pushing her into marriage with a prince of the empire that once colonised her people. When the two meet, sparks fly, but each is promised to someone else and their kingdoms are close to war. Magic has been banned for a hundred years, yet an old prophecy is stirring. A South Asian-inspired romantasy drawing on Bangladeshi history and Mughal palaces, and the start of a series, for readers who like palace intrigue with a slow-burn romance.",
- "zh": "Zayd王子突然要接手「銀之王國」Dakaria，日日同搶銀礦嘅海盜周旋。鄰國Sawan嘅Layla公主就想逃離佢冷酷又貪權嘅母親，因為母親逼佢嫁俾當年殖民佢哋嘅帝國王子。兩人一見就擦出火花，但各自已有婚約，兩國又劍拔弩張。魔法被禁咗一百年，一個古老預言卻開始應驗。故事參考孟加拉歷史同蒙兀兒宮廷，係南亞風奇幻愛情小說系列第一集，啱鍾意宮廷權謀加慢熱愛情嘅讀者。",
+ "en": "Seventeen-year-old Benton Young films an angry rant about a world adults are wrecking, mostly to impress a girl. It goes viral, sparks a wave of elections that hand power to teenagers, and lands Benton in the White House. Told through his journal entries to his AP Government teacher, plus news stories, texts and social posts, the book follows Benton and his loyal best friends Jax and Freddy as a political comedy turns into a murder mystery and then a global thriller. From the author of The School for Good and Evil, it is for teens who like fast plots, sharp jokes and big questions about power.",
+ "zh": "十七歲嘅Benton Young為咗吸引一個女仔，拍咗段片狂鬧大人點樣搞壞個世界。點知條片爆紅，引發一連串選舉，全世界由少年人上台執政，Benton直入白宮做總統。故事用佢寫俾公民科老師嘅日記，加埋新聞、短訊同社交網絡帖文拼砌而成。佢同兩個死黨Jax同Freddy一齊面對權力，政治喜劇變成謀殺懸案，再變成國際驚險故事。作者就係《善惡魔法學院》嗰位，啱鍾意節奏快又想諗吓權力問題嘅青少年。",
  "reviews": [
   {
-   "src": "Kirkus (starred)",
-   "d": "Swashbuckling, swoony and full of intrigue; a confident YA debut balancing palace plots, battle tension and slow-burn romance.",
-   "dz": "刀光劍影又浪漫，充滿權謀；宮廷、戰事同慢熱愛情處理得好有把握。",
-   "url": "https://www.kirkusreviews.com/book-reviews/radiya-hafiza/the-silver-kingdom/"
+   "src": "Kirkus Reviews",
+   "d": "A political thriller about serious ideas, full of irreverent humour and touching friendships; captures young people's anger, though it drifts toward the fantastical.",
+   "dz": "有深度嘅政治驚險小說，幽默又有真情，寫出年輕人嘅憤怒",
+   "url": "https://www.kirkusreviews.com/book-reviews/soman-chainani/young-world/"
   },
   {
-   "src": "Books for Keeps (UK)",
-   "d": "A clever, well-plotted romance and political thriller echoing the rise and fall of empires; the romance drags a little at times.",
-   "dz": "聰明、佈局嚴密嘅愛情兼政治驚慄，呼應帝國興衰；愛情線間中略拖。",
-   "url": "https://booksforkeeps.co.uk/review/the-silver-kingdom/"
+   "src": "Publishers Weekly",
+   "d": "An exhilarating YA debut: a campy thought experiment that becomes a breakneck thriller and a sharp look at political power and corruption.",
+   "dz": "刺激嘅青少年小說，由搞笑設想變成急速驚險故事",
+   "url": "https://publishersweekly.com/9780593905180"
+  },
+  {
+   "src": "School Library Journal",
+   "d": "The mid-book switch from realism to murder mystery is jarring, but it lands well; a colourful mix recommended for Neal Shusterman fans.",
+   "dz": "中段轉調有啲突然，但結尾收得好，推介俾Shusterman書迷",
+   "url": "https://www.slj.com/review/young-world-100008771"
   }
  ],
- "ken": "Pirates, forbidden magic and a prince and princess who can't stop clashing, in a kingdom that feels fresh.",
- "kzh": "海盜、禁忌魔法，加一對鬥嘴王子公主，世界觀好新鮮。",
+ "ken": "What if teenagers actually ran the world? A funny, furious, page-turning ride that asks what power does to people.",
+ "kzh": "如果真係由少年人管治世界會點？又搞笑又激氣，追住睇停唔到手。",
  "sources": [
   {
-   "title": "Kirkus Reviews: The Silver Kingdom",
-   "url": "https://www.kirkusreviews.com/book-reviews/radiya-hafiza/the-silver-kingdom/"
+   "title": "Kirkus review: Young World",
+   "url": "https://www.kirkusreviews.com/book-reviews/soman-chainani/young-world/"
   },
   {
-   "title": "Books for Keeps review",
-   "url": "https://booksforkeeps.co.uk/review/the-silver-kingdom/"
+   "title": "Publishers Weekly review",
+   "url": "https://publishersweekly.com/9780593905180"
   },
   {
-   "title": "Bookshop.org listing",
-   "url": "https://bookshop.org/p/books/the-silver-kingdom-radiya-hafiza/358b0b4ef3ced33f"
+   "title": "School Library Journal review",
+   "url": "https://www.slj.com/review/young-world-100008771"
   },
   {
-   "title": "Kirkus: 20 best November books for young readers",
-   "url": "https://www.kirkusreviews.com/book-lists/20-best-november-books-young-readers-2026/"
+   "title": "Five Books: Best New Books for Teens of 2026",
+   "url": "https://fivebooks.com/best-books/best-books-teens-2026-jacqueline-bush/"
+  },
+  {
+   "title": "Penguin Random House: Young World",
+   "url": "https://penguinrandomhouse.com/books/771659/young-world-by-soman-chainani"
   }
  ]
 }
