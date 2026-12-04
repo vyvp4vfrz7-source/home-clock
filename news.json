@@ -1,12 +1,98 @@
 {
- "updated": "2026-12-04T00:40+00:00",
+ "updated": "2026-12-04T02:57+00:00",
  "items": [
   {
    "src": "香港",
    "lang": "zh",
-   "t": "保安局轄下紀律部隊舉行國家憲法日升旗儀式",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880276-20261204.htm",
-   "at": "2026-12-04T00:11+00:00",
+   "t": "蔡天鳳案陪審團續退庭商議 法官回應查詢指殺人計劃可只涉兩被告",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880294-20261204.htm",
+   "d": "蔡天鳳被殺及肢解案，陪審團繼續退庭商議。 暫委法官祁彥輝於早上開庭時，回應陪審團問及可否在3名被告中，判其中兩人謀殺罪名成立，他表示陪審團可判其中兩人罪名成立，但要考慮在引導陪審團時提出的問題及控辯雙方的證據，包括蔡天鳳是否被有計劃地殺害，而當中誰有份參與相關殺人計劃 。如果陪審團認為不確定其中1人是否有參與，都可以判其無罪。 陪審團昨日早上開始退庭商議，到昨晚約7時仍未有裁決。 法官較早前表示，希望陪審團盡量達到一致裁決，否則7比1或…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880294_1_M_20261204102929.jpg",
+   "at": "2026-12-04T02:29+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "黃仁勳在聽證會承認「晶片被走私到中國」",
+   "u": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-04T02:35+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "金正恩結束訪華返抵朝鮮 朝媒稱訪問推動朝中關係提升到新高度",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880286-20261204.htm",
+   "d": "朝中社報道，朝鮮國務委員會委員長金正恩結束訪華行程，凌晨乘坐專列返回朝鮮。報道評論，金正恩今次訪問推動以社會主義為核心的朝中關係提升到新的高度，具有偉大傳統的兩國人民團結友誼進一步升華，具有重大歷史意義。 報道稱，金正恩昨日乘搭專列離開天津，中共中央政治局常委、全國政協主席王滬寧，天津市委書記陳敏爾和中共中央對外聯絡部部長劉海星等人士前來送行。金正恩表示，在中國國家主席習近平、中國黨和政府的熱情款待下，訪問取得圓滿成功。 報道介紹金正恩…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880286_1_M_20261204092620.jpg",
+   "at": "2026-12-04T02:03+00:00",
+   "where": [
+    39.03,
+    125.75,
+    "北韓"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "社工註冊局修訂守則沒有「護人權」 許宗盛稱非刪除而是演繹問題",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880293-20261204.htm",
+   "d": "社工註冊局因應《註冊社會工作者工作守則》修訂稿展開公眾諮詢。社工註冊局主席許宗盛在本台節目《千禧年代》表示，守則使用了13年，部分字眼過度籠統，容易出現不同演繹，因此期望將條文變得更清晰及簡單，具備高度可執行性，以便社工、服務對象以及公眾都能準確理解和應用。 修訂稿刪除了「社工有責任維護人權及促進社會公義」條文，許宗盛指出，並非刪除，而是演繹的問題，亦並非認為社工毋須維護人權。 他強調，社工的核心價值是維護弱勢社群應得的機會與他人一樣，…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880293_1_M_20261204101607.jpg",
+   "at": "2026-12-04T02:16+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
+   "u": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/10c1/live/aae019f0-ee6f-11f1-a094-5fdc692f3e33.png",
+   "at": "2026-12-04T01:44+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "中方代表稱美以伊戰事不能繼續延宕 各方應盡早實現全面停火",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880280-20261204.htm",
+   "d": "中國常駐聯合國代表傅聰表示，武裝衝突對海員安全的威脅無法根除，美以伊戰事不能繼續延宕，各方應盡早實現全面停火，通過談判化解爭端，盡早恢復霍爾木茲海峽正常安全通行。 傅聰在「保護受武裝衝突影響的海員」安理會高級別公開辯論會上發言，指出近來商船及海員受武裝衝突影響的事件增多，中方譴責任何針對平民的襲擊，強調包括船員在內的平民及民用船隻不能成為武裝襲擊的目標，呼籲國際社會加強海員安全保護，共同維護海洋秩序。 編輯︰張萬燕",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880280_1_M_20261204090041.jpg",
+   "at": "2026-12-04T00:58+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "食環署人員涉集體偷懶 消息：13人涉串謀詐騙被捕",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880292-20261204.htm",
+   "d": "消息指，警方就食環署有員工疑集體偷懶，拘捕13人，涉嫌串謀詐騙。 被捕的13人，包括12男1女，年齡介乎38至59歲。 編輯：譚佩貞",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880292_1_M_20261204095919.jpg",
+   "at": "2026-12-04T01:59+00:00",
    "where": [
     22.32,
     114.17,
@@ -30,6 +116,48 @@
   {
    "src": "世界",
    "lang": "zh",
+   "t": "《環看天下》：歐洲支持人造太陽實驗 冀2030年代初運作",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880273-20261204.htm",
+   "d": "歐盟日前發布首份「核聚變能源戰略」，表明同意繼續在未來預算中投入資金，支持包括由歐盟、中國、俄羅斯，及美國等共同參與建造的「核聚變」實驗堆項目，探索商業化可行性。另外，亦會力爭兩座測試與驗證設施，在2030年代初投入運作，為歐洲首批核聚變發電站提前做準備。 可控「核聚變」技術一直被科學界形容為「人造太陽」，早年已經透過實驗印證在科學上有條件實現。全球不少科學及工程專家均期望，技術能夠加快發展，成為人類未來的「終極」潔淨能源。 編輯︰羅宇…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880273_1_M_20261204082258.jpg",
+   "at": "2026-12-04T00:22+00:00",
+   "where": [
+    50.0,
+    10.0,
+    "歐洲"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "運輸署：3條巴士線將行經整條6號幹線",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880289-20261204.htm",
+   "d": "中九龍繞道（九龍灣段）星期日上午7時通車，連同中九龍繞道（油麻地段）和將軍澳—藍田隧道組成6號幹線。運輸署表示，3條巴士線將行經整條6號幹線，將軍澳往九龍西、新界西、機場將更直接和快捷。 運輸署表示，3條巴士線包括由日出康城往機場的城巴A28X，行程最快約40分鐘；城巴795由康城往佐敦或西九龍高鐵站，需時大約15分鐘，而往來油麻地或旺角則需時約20分鐘。九巴290E由將軍澳市中心，只需約25分鐘可直達葵芳。 署方又說，全線開通後，預計…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880289_1_M_20261204095250.jpg",
+   "at": "2026-12-04T01:52+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
+   "u": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
+   "at": "2026-12-03T04:41+00:00",
+   "where": [
+    35.68,
+    139.69,
+    "日本"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
    "t": "特朗普：倘調查未發現重要問題 黃仁勳應被允許專注研發先進晶片",
    "u": "https://news.rthk.hk/rthk/ch/component/k2/1880264-20261204.htm",
    "d": "美國晶片製造商Nvidia行政總裁黃仁勳捲入婚外情和國家安全風波後，首度出席國會公開聽證會，回應議員質詢，強調公司沒有把受限制晶片出售給據信會轉移至中國的客戶，又再次否認曾與懷疑從事對華情報活動的婚外情對象黃樂分享敏感或機密信息。 美國總統特朗普表示，如果針對Nvidia的調查最終未發現任何重要問題，黃仁勳應被允許專注於發展公司業務以及研發先進晶片。 特朗普在社交平台又說，黃仁勳正向研發新一代晶片邁進，性能將超越公司旗下先進的Black…",
@@ -44,11 +172,53 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "港澳辦轉載大公報文章 指借災難亂港者必受懲治",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880265-20261204.htm",
-   "d": "港澳辦網站轉載大公報一篇題為「借災亂港現鬼影 清除遺毒務求盡」的評論文章，指出宏福苑一場大火，燒出了香港社會守望相助的底色，亦照出了某些陰暗角落裡蠢蠢欲動的鬼影。有人刻意挑撥居民與政府的矛盾、製造對立；有人打著「追查真相」的旗號，進行抹黑之實。他們的手法與在修例風波期間的操弄如出一轍，但今日的香港早非黑暴時的香港，逆潮流而動者必不得逞，借災難亂港者必受懲治。 文章表示，長期以來，有一股勢力寄生在香港的傳媒生態之中，妄圖通過輿論操弄侵蝕「…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880265_1_M_20261204070214.jpg",
-   "at": "2026-12-03T22:46+00:00",
+   "t": "阮蘇少湄：北都電網骨幹已成形 明年中可分階段供電沙嶺數據中心",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880279-20261204.htm",
+   "d": "中華電力主席阮蘇少湄接受本台電視節目《廣播道會客室》訪問時表示，近年與政府緊密溝通，了解北部都會區的發展大方向，整個電網骨幹已經成形，為北都供電沒有問題。她說，不同企業、行業的電力需求、配套、穩健性標準不一，將為各園區或企業度身訂造，滿足他們的需要，但亦不希望過早投資，希望等到園區有較清晰的發展時間表，就會將電纜延伸至相應地區。 提到部分落戶北都的產業，電力需求較大，阮蘇少湄以沙嶺數據中心為例，指出特區政府正大力發展超算中心，時間非常緊…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880279_1_M_20261204084735.jpg",
+   "at": "2026-12-04T01:01+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
+   "u": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-12-03T04:56+00:00",
+   "where": [
+    51.2,
+    10.4,
+    "德國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "黃仁勳稱搭載公司晶片電腦被走私往中國 否認與黃樂分享機密信息",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880262-20261204.htm",
+   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，回應議員質詢。共和民主兩黨議員都對黃仁勳展開猛烈抨擊，批評公司的人工智能AI晶片被走私到中國，危及美國國家安全。 其中一個關鍵問題是黃仁勳對公司的AI晶片流入中國是否知情。黃仁勳說，認為有人把搭載公司晶片的電腦走私往中國，重申日前在眾議院閉門聽證會上的表態，公司沒有把受限制晶片出售給據信會轉移至中國的客戶。 他說，自己與懷疑從事對華情報活動的…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880262_1_M_20261204061448.jpg",
+   "at": "2026-12-03T22:11+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "保安局轄下紀律部隊舉行國家憲法日升旗儀式",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880276-20261204.htm",
+   "d": "今日是國家憲法日，保安局帶領轄下紀律部隊早上８時在香港海關學院舉行升旗儀式， 升旗儀式由律政司司長林定國主禮，逾百人的紀律部隊儀仗隊及護旗方隊，以中式步操進場，現場奏唱國歌，並進行升旗儀式，政府飛行服務隊直升機在空中敬禮。 林定國在致辭時表示，今年9月香港特區公布第一個五年規劃，是香港回歸以來首次制定發展規劃，主動與國家「十五五」規劃對接，具有里程碑意義。這份規劃正是憲法和基本法確立的「一國兩制」憲制框架之下，香港行使高度自治權，自主規…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880276_1_M_20261204091029.jpg",
+   "at": "2026-12-04T00:11+00:00",
    "where": [
     22.32,
     114.17,
@@ -72,15 +242,55 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "黃仁勳稱搭載公司晶片電腦被走私往中國 否認與黃樂分享機密信息",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880262-20261204.htm",
-   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，回應議員質詢。共和民主兩黨議員都對黃仁勳展開猛烈抨擊，批評公司的人工智能AI晶片被走私到中國，危及美國國家安全。 其中一個關鍵問題是黃仁勳對公司的AI晶片流入中國是否知情。黃仁勳說，認為有人把搭載公司晶片的電腦走私往中國，重申日前在眾議院閉門聽證會上的表態，公司沒有把受限制晶片出售給據信會轉移至中國的客戶。 他說，自己與懷疑從事對華情報活動的…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880262_1_M_20261204061448.jpg",
-   "at": "2026-12-03T22:11+00:00",
+   "t": "西班牙人民黨與呼聲黨召開首次會議 尋求組建新政府",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880255-20261204.htm",
+   "d": "西班牙中右翼政黨人民黨主席費霍與極右翼政黨呼聲黨主席阿巴斯卡爾舉行首次會議，正式啟動組建新一屆政府的談判。 人民黨和呼聲黨發表聲明，指出兩黨主席同意成立一個談判小組，深入探討指導新一屆政府行動的政策細節。兩黨均說，懷著最好的意願談判，目標是盡快為西班牙組建一個穩定的政府。 西班牙在過去的星期日舉行國會選舉，初步計票結果顯示，人民黨與呼聲黨獲得眾議院共350個席位中的184席，超過組閣所需的絕對多數。現任首相桑切斯領導的中左翼工人社會黨獲…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880255_1_M_20261204024227.jpg",
+   "at": "2026-12-03T21:48+00:00",
+   "where": [
+    40.3,
+    -3.7,
+    "西班牙"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "港澳辦轉載大公報文章 指借災難亂港者必受懲治",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880265-20261204.htm",
+   "d": "港澳辦網站轉載大公報一篇題為「借災亂港現鬼影 清除遺毒務求盡」的評論文章，指出宏福苑一場大火，燒出了香港社會守望相助的底色，亦照出了某些陰暗角落裡蠢蠢欲動的鬼影。有人刻意挑撥居民與政府的矛盾、製造對立；有人打著「追查真相」的旗號，進行抹黑之實。他們的手法與在修例風波期間的操弄如出一轍，但今日的香港早非黑暴時的香港，逆潮流而動者必不得逞，借災難亂港者必受懲治。 文章表示，長期以來，有一股勢力寄生在香港的傳媒生態之中，妄圖通過輿論操弄侵蝕「…",
+   "at": "2026-12-03T22:46+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "中餐獲聯合國教科文組織非物質文化遺產地位",
+   "u": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
+   "at": "2026-12-03T04:06+00:00",
    "where": [
     34.0,
     108.0,
     "中國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "克宮：若波蘭在烏克蘭領空擊落俄導彈 將採取回應措施",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880253-20261204.htm",
+   "d": "俄羅斯克里姆林宮發言人佩斯科夫表示，如果波蘭在烏克蘭領空擊落俄羅斯導彈，將迫使俄方採取回應措施。 北約外長會當地星期三在布魯塞爾舉行，波蘭據報在會上向盟友建議，在烏克蘭領空飛行的俄羅斯導彈和無人機如果被認為會進入北約領空，可讓波蘭擊落。美國國務卿魯比奧說，原則上不反對有關建議，如果俄羅斯導彈被認定對北約成員國構成威脅，波蘭應在烏克蘭領空攔截。 佩斯科夫翌日在新聞發布會表示，隨著技術迅速發展以及歐洲向烏克蘭供應的無人機數量持續增加，採取更…",
+   "at": "2026-12-03T20:48+00:00",
+   "where": [
+    52.1,
+    19.4,
+    "波蘭"
    ]
   },
   {
@@ -89,7 +299,6 @@
    "t": "水務署稱完成七姊妹道緊急鹹水管維修 附近沖廁水供應已恢復正常",
    "u": "https://news.rthk.hk/rthk/ch/component/k2/1880245-20261203.htm",
    "d": "水務署表示，經署方工程團隊搶修，北角七姊妹道的緊急鹹水管維修工程已經完成，附近一帶的沖廁水供應亦已於晚上約10時半恢復正常。 水務署在社交平台「滴惜仔」又說，工程團隊正進行相關路面修復工作，爭取於明早繁忙時間前重開受影響道路，感謝受影響市民的體諒。 編輯：鄭皓璟",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880245_1_M_20261203234928.jpg",
    "at": "2026-12-03T15:46+00:00",
    "where": [
     22.32,
@@ -114,94 +323,9 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "西班牙人民黨與呼聲黨召開首次會議 尋求組建新政府",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880255-20261204.htm",
-   "d": "西班牙中右翼政黨人民黨主席費霍與極右翼政黨呼聲黨主席阿巴斯卡爾舉行首次會議，正式啟動組建新一屆政府的談判。 人民黨和呼聲黨發表聲明，指出兩黨主席同意成立一個談判小組，深入探討指導新一屆政府行動的政策細節。兩黨均說，懷著最好的意願談判，目標是盡快為西班牙組建一個穩定的政府。 西班牙在過去的星期日舉行國會選舉，初步計票結果顯示，人民黨與呼聲黨獲得眾議院共350個席位中的184席，超過組閣所需的絕對多數。現任首相桑切斯領導的中左翼工人社會黨獲…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880255_1_M_20261204024227.jpg",
-   "at": "2026-12-03T21:48+00:00",
-   "where": [
-    40.3,
-    -3.7,
-    "西班牙"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "政府稱有潛逃海外人士假借社會議題企圖「以災亂港」 籲各界警惕",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880243-20261203.htm",
-   "d": "保安局發言人表示，過去一年特區政府堅持依法採取措施維護國家安全，社會秩序持續維持穩定，經濟及營商環境亦保持良好發展。發言人同時強調，危害國家安全的風險並未完全消除，社會須時刻保持警覺。 發言人重申，維護國家安全是特區的憲制責任，執法部門一直依法辦事，以確保國家安全及社會公共利益得到有效保障。發言人指，過去一段時期以來，持續有不同反中亂港分子被依法裁定干犯危害國家安全罪行，可見雖然香港整體社會情況已回復穩定，但境外勢力及本地危害國家安全分…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880243_1_M_20261203231220.jpg",
-   "at": "2026-12-03T15:12+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-   "u": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
-   "at": "2026-12-03T04:41+00:00",
-   "where": [
-    35.68,
-    139.69,
-    "日本"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "克宮：若波蘭在烏克蘭領空擊落俄導彈 將採取回應措施",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880253-20261204.htm",
-   "d": "俄羅斯克里姆林宮發言人佩斯科夫表示，如果波蘭在烏克蘭領空擊落俄羅斯導彈，將迫使俄方採取回應措施。 北約外長會當地星期三在布魯塞爾舉行，波蘭據報在會上向盟友建議，在烏克蘭領空飛行的俄羅斯導彈和無人機如果被認為會進入北約領空，可讓波蘭擊落。美國國務卿魯比奧說，原則上不反對有關建議，如果俄羅斯導彈被認定對北約成員國構成威脅，波蘭應在烏克蘭領空攔截。 佩斯科夫翌日在新聞發布會表示，隨著技術迅速發展以及歐洲向烏克蘭供應的無人機數量持續增加，採取更…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880253_1_M_20261204015208.jpg",
-   "at": "2026-12-03T20:48+00:00",
-   "where": [
-    52.1,
-    19.4,
-    "波蘭"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "陳健波到公立醫院視察 冀了解臨床服務壓力點並找出解決方案",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880241-20261203.htm",
-   "d": "新任醫院管理局主席陳健波，今日到屯門醫院及天水圍醫院視察，希望透過與醫院員工會面交流，了解醫院臨床服務壓力點、人手及不同醫療單位的困難，並找出解決方案。 陳健波在屯門醫院參觀神經醫學中心，了解中心實踐「同層共治」理念，透過跨專科協作為病人提供一站式及連貫的治療。他亦到訪天水圍醫院的綜合專科病房及透析治療中心，醫院員工展示自家研發，有助加強監察病人狀況的智慧項目。 醫管局表示，陳健波將繼續走訪不同公立醫院，加強與員工、病人組織及持分者緊密…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880241_1_M_20261203225844.jpg",
-   "at": "2026-12-03T14:58+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
-   "u": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-12-03T04:56+00:00",
-   "where": [
-    51.2,
-    10.4,
-    "德國"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
    "t": "俄羅斯批評英法領袖有意延長俄烏戰事 召見兩國大使",
    "u": "https://news.rthk.hk/rthk/ch/component/k2/1880252-20261204.htm",
    "d": "俄羅斯批評英國首相貝安德與法國總統馬克龍意圖延長俄烏戰事，同時營造對和平談判感興趣的假象，召見兩國駐俄大使。 俄羅斯傳媒報道，網上流傳一份據稱是貝安德與馬克龍的通話紀錄，兩人談及拖延俄烏談判進程，讓戰事持續至2029年的打算，又討論對俄實施封鎖及切斷俄羅斯通往歐洲的海上通道等問題。 克里姆林宮發言人佩斯科夫當地星期四在新聞發布會表示，根據有關通話紀錄，英法領袖亦談到想從俄羅斯手中奪取克里米亞和加里寧格勒，並剝奪俄羅斯進入地中海的通道。從…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880252_1_M_20261204014656.jpg",
    "at": "2026-12-03T19:41+00:00",
    "where": [
     55.75,
@@ -212,52 +336,10 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "網上片段小巴司機被質疑載客時送外賣 運輸署稱營辦商已警告司機",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880235-20261203.htm",
-   "d": "網上流傳片段，有小巴司機被乘客質疑懷疑載客途中派送外賣，司機否認。運輸署表示，非常重視小巴的服務表現和效率，已要求九龍專線小巴第44S號線營辦商，敦促轄下司機必須專注駕駛，並按編定路線及班次提供服務，不得在駕駛期間進行其他行為以延誤乘客行程，並應有禮待客。 署方指，該營辦商已就事件對涉事司機作出警告。 編輯：任順熙",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880235_1_M_20261203215449.jpg",
-   "at": "2026-12-03T13:50+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "中餐獲聯合國教科文組織非物質文化遺產地位",
-   "u": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
-   "at": "2026-12-03T04:06+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "歐盟成員國同意收緊對俄簽證政策",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880249-20261204.htm",
-   "d": "歐盟成員國當地星期四在布魯塞爾舉行的歐盟司法和內政部長會議上，同意收緊對俄羅斯公民的簽證政策，包括加強簽證申請審查、減少簽證發放數量，並對持非生物識別護照、即未通過電子晶片存儲持照人生物識別信息護照的俄羅斯公民，實施更嚴格限制。 歐盟輪值主席國愛爾蘭司法部長奧卡拉漢在會議期間對記者表示，鑑於俄烏戰事持續，歐盟成員國同意加強對俄簽證限制，加大對俄施壓。 歐盟委員會負責內政與移民事務的委員布倫納表示，歐盟委員會制定的新指導文件涉及俄羅斯參戰…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880249_1_M_20261204002709.jpg",
-   "at": "2026-12-03T18:44+00:00",
-   "where": [
-    53.3,
-    -7.7,
-    "愛爾蘭"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "25歲男子感染猴痘情況穩定 列輸入個案",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880233-20261203.htm",
-   "d": "衞生防護中心表示，正調查一宗猴痘輸入個案，涉及一名25歲男子，目前情況穩定。 中心表示，該名男子上月25日起出現發燒，兩日後身體多處出現皮疹。他昨日到瑪嘉烈醫院求診，獲安排留院接受隔離治療。他的臨床樣本經化驗後，證實對猴痘病毒呈陽性反應。 根據病人提供的資料，他於潛伏期內曾於香港以外地方與其他男子有高風險性接觸。中心正繼續就個案進行流行病學調查，亦會將個案通報世衞組織。 中心指，今年8月起，本港錄得的猴痘個案一度大幅上升。中心採取多元策…",
-   "at": "2026-12-03T13:02+00:00",
+   "t": "政府稱有潛逃海外人士假借社會議題企圖「以災亂港」 籲各界警惕",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880243-20261203.htm",
+   "d": "保安局發言人表示，過去一年特區政府堅持依法採取措施維護國家安全，社會秩序持續維持穩定，經濟及營商環境亦保持良好發展。發言人同時強調，危害國家安全的風險並未完全消除，社會須時刻保持警覺。 發言人重申，維護國家安全是特區的憲制責任，執法部門一直依法辦事，以確保國家安全及社會公共利益得到有效保障。發言人指，過去一段時期以來，持續有不同反中亂港分子被依法裁定干犯危害國家安全罪行，可見雖然香港整體社會情況已回復穩定，但境外勢力及本地危害國家安全分…",
+   "at": "2026-12-03T15:12+00:00",
    "where": [
     22.32,
     114.17,
@@ -279,25 +361,12 @@
    ]
   },
   {
-   "src": "世界",
-   "lang": "zh",
-   "t": "俄羅斯要求美方立即釋放被扣俄記者並道歉",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880247-20261204.htm",
-   "d": "俄羅斯要求美國釋放俄羅斯第一頻道電視台記者阿金琴科，並向阿金琴科道歉，否則將被迫依據對等原則採取反制措施。 俄羅斯駐美國大使館表示，阿金琴科當地星期三在華盛頓遭美國國土安全部人員扣押，使館正在調查，並向美國國務院發出正式照會。 外交部發言人扎哈羅娃翌日表示，扣押發生在阿金琴科住所附近，他的汽車被沒收，妻子被威脅驅逐出境。阿金琴科從美國國務院取得記者資格，美方尚未向俄方正式通報扣押他的依據。俄方認為，美方所謂阿金琴科違反美國移民法的指控不…",
-   "at": "2026-12-03T17:47+00:00",
-   "where": [
-    55.75,
-    37.6,
-    "俄羅斯"
-   ]
-  },
-  {
    "src": "香港",
    "lang": "zh",
-   "t": "天文台擬明夏推AI熱帶氣旋概率預報 研天氣預報延長至14天",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880232-20261203.htm",
-   "d": "天文台計劃，明年夏季推出結合多個人工智能及數值天氣預報模式的熱帶氣旋概率預報，展示未來9天熱帶氣旋在西北太平洋及南海不同地區出現的機會，並首次涵蓋可能形成的熱帶氣旋，讓市民可以更早掌握本港及周邊地區熱帶氣旋活動及可能演變，及早作出相應計劃及準備。 環境及生態局向立法會提交的文件指， 天文台亦正籌備在明年雨季加強未來一兩日的降雨概率預報服務，至涵蓋達25毫米雨量或以上的大雨。 文件提到，鑑於本港地勢複雜及目前單台雷達觀測範圍，只覆蓋約60…",
-   "at": "2026-12-03T12:50+00:00",
+   "t": "陳健波到公立醫院視察 冀了解臨床服務壓力點並找出解決方案",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880241-20261203.htm",
+   "d": "新任醫院管理局主席陳健波，今日到屯門醫院及天水圍醫院視察，希望透過與醫院員工會面交流，了解醫院臨床服務壓力點、人手及不同醫療單位的困難，並找出解決方案。 陳健波在屯門醫院參觀神經醫學中心，了解中心實踐「同層共治」理念，透過跨專科協作為病人提供一站式及連貫的治療。他亦到訪天水圍醫院的綜合專科病房及透析治療中心，醫院員工展示自家研發，有助加強監察病人狀況的智慧項目。 醫管局表示，陳健波將繼續走訪不同公立醫院，加強與員工、病人組織及持分者緊密…",
+   "at": "2026-12-03T14:58+00:00",
    "where": [
     22.32,
     114.17,
@@ -319,80 +388,13 @@
    ]
   },
   {
-   "src": "世界",
-   "lang": "zh",
-   "t": "黃仁勳出席美參議院聽證會 稱受限制晶片無售予據信會輸華的客戶",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880251-20261204.htm",
-   "d": "美國晶片製造商Nvidia行政總裁黃仁勳當地星期四到國會參議院，出席銀行委員會舉行的公開聽證會，就維護美國在人工智能領域的優勢及遵守晶片出口管制等議題接受質詢。 黃仁勳在開場發言中先回顧自己在美國的成長經歷，指出美國必須贏得全球人工智能領域的競爭，因為這對美國的國家安全和經濟繁榮至關重要。他重申日前在眾議院閉門聽證會上的表態，表示相信公司沒有把受限制晶片出售給據信會轉移至中國的客戶，又否認曾與婚外情對象分享敏感或機密信息，承諾會加強公司…",
-   "at": "2026-12-03T16:46+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "范婉雯稱將軍澳南家庭醫學診所提供預防篩查至慢病管理全人護理",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880231-20261203.htm",
-   "d": "將軍澳南家庭醫學診所舉行開幕典禮，成為西貢區內醫管局轄下的第4間家庭醫學診所。 醫務衞生局副局長范婉雯表示，診所是一間智慧型家庭醫學診所，提供由預防篩查至慢病管理的全人護理，透過預防為重與智慧醫療雙軌並行，真正做到以社區為中心，全方位強化為基層醫療健康把關的角色。 診所位於將軍澳唐賢街30號將軍澳政府合署北座1樓，採用家庭醫學服務模式，除了提供一般的家庭醫學門診診症服務外，亦透過跨專業團隊，專為弱勢社群提供個人化的健康篩查、慢性疾病預防…",
-   "at": "2026-12-03T12:42+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
-   "u": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
-   "d": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/c404/live/3290e400-ed7c-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-02T01:55+00:00",
-   "where": [
-    39.03,
-    125.75,
-    "北韓"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "粉嶺傳不明氣味至少22人感不適 消防未發現有毒或可燃氣體洩漏",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1880230-20261203.htm",
-   "d": "粉嶺懷疑傳出不明氣味，至少22人感到不適送院治療。 消防處表示，北區五間學校及兩處住宅，有多名市民吸入不明氣體後感到不適，調查未發現有毒或可燃氣體洩漏。 編輯：任順熙",
-   "at": "2026-12-03T12:34+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "美國國防部稱中國測試新型太空武器，可擊中衛星",
-   "u": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
-   "d": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
-   "at": "2026-12-03T12:28+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Minibus driver warned over food delivery on shift",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm",
-   "d": "The Transport Department has told a minibus operator to ensure its drivers focus on driving after a viral video raised concerns about a driver allegedly delivering food while carrying passengers. The video circulating on…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880237_1_M_20261203220415.jpg",
-   "at": "2026-12-03T14:11+00:00",
+   "t": "HK marks Constitution Day with flag-raising ceremony",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm",
+   "d": "The Security Bureau led the disciplined services in a flag-raising ceremony on Friday to mark Constitution Day. The ceremony was officiated by the Secretary for Justice, Paul Lam. A disciplined services honour guard and …",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880291_1_M_20261204095838.jpg",
+   "at": "2026-12-04T01:58+00:00",
    "where": [
     22.32,
     114.17,
@@ -500,11 +502,11 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Jury in Abby Choi trial to resume deliberations on Fri",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm",
-   "d": "An eight-member jury presiding over the murder trial of celebrity Abby Choi retired on Thursday night without reaching a verdict, after nearly nine hours of deliberations. Deputy High Court Judge Brian Keith instructed t…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880238_1_M_20261203220606.jpg",
-   "at": "2026-12-03T14:06+00:00",
+   "t": "Absconders working to destabilise HK, govt warns",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm",
+   "d": "The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise Hong Kong. A spokesman said some have been reaching out to local networks through fore…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880278_1_M_20261204084448.jpg",
+   "at": "2026-12-04T00:44+00:00",
    "where": [
     22.32,
     114.17,
@@ -514,29 +516,29 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "'Landlord tax' to be introduced in Scotland, Gilruth announces in Budget",
-   "u": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
-   "d": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7607/live/e0935360-ef36-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-12-03T17:44+00:00",
+   "t": "How 2026 became one of the most extraordinary weather years on record",
+   "u": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+   "d": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-04T00:56+00:00",
    "where": [
-    56.5,
-    -4.2,
-    "蘇格蘭"
+    52.5,
+    -1.5,
+    "英國"
    ]
   },
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-   "u": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-   "d": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-04T00:22+00:00",
+   "t": "Unconscious man saved from oncoming train in last-second rescue",
+   "u": "https://www.bbc.co.uk/news/videos/cm1j6e9532g3o?at_medium=RSS&at_campaign=rss",
+   "d": "Video footage shows the moment an unconscious motorcyclist in Vietnam was pulled from railway tracks mere seconds before a train came through.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/04ef/live/a0ccec00-ef81-11f1-b7f6-5b8b6009a638.jpg",
+   "at": "2026-12-04T01:26+00:00",
    "where": [
-    -25.3,
-    133.8,
-    "澳洲"
+    14.06,
+    108.3,
+    "越南"
    ]
   },
   {
@@ -612,11 +614,11 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Interpol adopts measures to tackle evolving threats",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm",
-   "d": "The Interpol General Assembly concluded on Thursday as delegates adopted a series of resolutions to strengthen cooperation in combating security challenges. The four-day meeting brought together police chiefs, ministers …",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880224_1_M_20261203192423.jpg",
-   "at": "2026-12-03T13:20+00:00",
+   "t": "Minibus driver warned over food delivery on shift",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm",
+   "d": "The Transport Department has told a minibus operator to ensure its drivers focus on driving after a viral video raised concerns about a driver allegedly delivering food while carrying passengers. The video circulating on…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880237_1_M_20261203220415.jpg",
+   "at": "2026-12-03T14:11+00:00",
    "where": [
     22.32,
     114.17,
@@ -626,29 +628,29 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
-   "u": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
-   "d": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2607/live/6d57dbf0-ef2c-11f1-9997-39ed46de714d.jpg",
-   "at": "2026-12-03T16:14+00:00",
+   "t": "'Landlord tax' to be introduced in Scotland, Gilruth announces in Budget",
+   "u": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
+   "d": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7607/live/e0935360-ef36-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-12-03T17:44+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
+    56.5,
+    -4.2,
+    "蘇格蘭"
    ]
   },
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "d": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T23:02+00:00",
+   "t": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+   "u": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+   "d": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-04T00:22+00:00",
    "where": [
-    34.0,
-    108.0,
-    "中國"
+    -25.3,
+    133.8,
+    "澳洲"
    ]
   },
   {
@@ -724,25 +726,25 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Hong Kong police eye stronger Africa ties",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm",
-   "d": "Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following a series of bilateral meetings at the Interpol General Assembly. Speaking to rep…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880212_1_M_20261203191725.jpg",
-   "at": "2026-12-03T12:44+00:00",
+   "t": "Jury in Abby Choi trial to resume deliberations on Fri",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm",
+   "d": "An eight-member jury presiding over the murder trial of celebrity Abby Choi retired on Thursday night without reaching a verdict, after nearly nine hours of deliberations. Deputy High Court Judge Brian Keith instructed t…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880238_1_M_20261203220606.jpg",
+   "at": "2026-12-03T14:06+00:00",
    "where": [
-    5.0,
-    20.0,
-    "非洲"
+    22.32,
+    114.17,
+    "香港"
    ]
   },
   {
    "src": "UK",
    "lang": "en",
-   "t": "Licence fee decision will be made with cost of living in mind, PM says",
-   "u": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-   "d": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8101/live/0dffd380-ef39-11f1-8877-c55f6d31b950.jpg",
-   "at": "2026-12-03T21:29+00:00",
+   "t": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+   "u": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
+   "d": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2607/live/6d57dbf0-ef2c-11f1-9997-39ed46de714d.jpg",
+   "at": "2026-12-03T16:14+00:00",
    "where": [
     52.5,
     -1.5,
@@ -752,29 +754,29 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-   "u": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-   "d": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
-   "at": "2026-12-03T17:17+00:00",
+   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "d": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-03T23:02+00:00",
    "where": [
-    38.9,
-    -77.04,
-    "美國"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Watch: World's largest wildlife crossing opens in California",
-   "u": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-   "d": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ef4b/live/48c685d0-ef53-11f1-99b6-a35a62fa4264.jpg",
-   "at": "2026-12-03T20:03+00:00",
+   "t": "Carney abandons 2030 climate target as his major projects bill advances",
+   "u": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "d": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+   "at": "2026-12-04T01:41+00:00",
    "where": [
-    37.0,
-    -120.0,
-    "加州"
+    45.42,
+    -75.7,
+    "渥太華"
    ]
   },
   {
@@ -836,11 +838,11 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Study links sleep disorder with neurodegeneration",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm",
-   "d": "A Chinese University medical research team has found that a certain type of sleep disorder could be an early warning of neurodegenerative diseases such as Parkinson's and dementia. Patients with iRBD, or isolated rapid e…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880214_1_M_20261203184959.jpg",
-   "at": "2026-12-03T10:49+00:00",
+   "t": "Interpol adopts measures to tackle evolving threats",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm",
+   "d": "The Interpol General Assembly concluded on Thursday as delegates adopted a series of resolutions to strengthen cooperation in combating security challenges. The four-day meeting brought together police chiefs, ministers …",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880224_1_M_20261203192423.jpg",
+   "at": "2026-12-03T13:20+00:00",
    "where": [
     22.32,
     114.17,
@@ -850,11 +852,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "King Charles and Idris Elba to appear as double act for charity film",
-   "u": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
-   "d": "The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ca3d/live/a6c37f30-ef53-11f1-a094-5fdc692f3e33.jpg",
-   "at": "2026-12-03T21:36+00:00",
+   "t": "Licence fee decision will be made with cost of living in mind, PM says",
+   "u": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+   "d": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8101/live/0dffd380-ef39-11f1-8877-c55f6d31b950.jpg",
+   "at": "2026-12-03T21:29+00:00",
    "where": [
     52.5,
     -1.5,
@@ -864,24 +866,29 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-   "u": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-   "d": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
-   "at": "2026-12-03T23:15+00:00"
+   "t": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+   "u": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+   "d": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+   "at": "2026-12-03T17:17+00:00",
+   "where": [
+    38.9,
+    -77.04,
+    "美國"
+   ]
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Carney abandons 2030 climate target as his major projects bill advances",
-   "u": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "d": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-   "at": "2026-12-03T22:01+00:00",
+   "t": "Watch: World's largest wildlife crossing opens in California",
+   "u": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+   "d": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ef4b/live/48c685d0-ef53-11f1-99b6-a35a62fa4264.jpg",
+   "at": "2026-12-03T20:03+00:00",
    "where": [
-    45.42,
-    -75.7,
-    "渥太華"
+    37.0,
+    -120.0,
+    "加州"
    ]
   },
   {
@@ -943,25 +950,25 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Interpol assembly closes in Hong Kong with action call",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm",
-   "d": "Chief Executive John Lee called for coordinated international action against cross-border crime as the 94th Interpol general assembly closed on Thursday. Speaking as the four-day gathering ended, he said delegates had he…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1880204_1_M_20261203172622.jpg",
-   "at": "2026-12-03T09:44+00:00",
+   "t": "Hong Kong police eye stronger Africa ties",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm",
+   "d": "Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following a series of bilateral meetings at the Interpol General Assembly. Speaking to rep…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1880212_1_M_20261203191725.jpg",
+   "at": "2026-12-03T12:44+00:00",
    "where": [
-    22.32,
-    114.17,
-    "香港"
+    5.0,
+    20.0,
+    "非洲"
    ]
   },
   {
    "src": "UK",
    "lang": "en",
-   "t": "Co-op Live substance likely to have been CS spray, police say",
-   "u": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss",
-   "d": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7d1d/live/2fc49820-ef3e-11f1-8877-c55f6d31b950.jpg",
-   "at": "2026-12-03T17:47+00:00",
+   "t": "King Charles and Idris Elba to appear as double act for charity film",
+   "u": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
+   "d": "The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ca3d/live/a6c37f30-ef53-11f1-a094-5fdc692f3e33.jpg",
+   "at": "2026-12-03T21:36+00:00",
    "where": [
     52.5,
     -1.5,
@@ -971,16 +978,11 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "China seeks to regulate relationships between humans and robots",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "d": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-   "at": "2026-12-03T18:53+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
+   "t": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+   "u": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+   "d": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
+   "at": "2026-12-03T23:15+00:00"
   },
   {
    "src": "US & CANADA",
@@ -1055,10 +1057,10 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Probe ordered after concertgoers' shoes turn green",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880187-20261203.htm",
-   "d": "The West Kowloon Cultural District Authority has ordered an investigation after fans complained that artificial turf at a concert venue stained their footwear green. The complaints followed Canadian rock band Simple Plan…",
-   "at": "2026-12-03T09:43+00:00",
+   "t": "Study links sleep disorder with neurodegeneration",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm",
+   "d": "A Chinese University medical research team has found that a certain type of sleep disorder could be an early warning of neurodegenerative diseases such as Parkinson's and dementia. Patients with iRBD, or isolated rapid e…",
+   "at": "2026-12-03T10:49+00:00",
    "where": [
     22.32,
     114.17,
@@ -1068,11 +1070,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Failures around baby's birth contributed to death, inquest finds",
-   "u": "https://www.bbc.co.uk/news/articles/c9rkgr05r6r2o?at_medium=RSS&at_campaign=rss",
-   "d": "Kallie Hope Watson was born on 2 August 2020 and died on 20 January 2021.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/368f/live/99d7a100-ef00-11f1-a5b4-fff2d6983830.jpg",
-   "at": "2026-12-03T17:40+00:00",
+   "t": "Co-op Live substance likely to have been CS spray, police say",
+   "u": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss",
+   "d": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7d1d/live/2fc49820-ef3e-11f1-8877-c55f6d31b950.jpg",
+   "at": "2026-12-03T17:47+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1082,25 +1084,25 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-   "u": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "d": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
-   "at": "2026-12-03T10:41+00:00",
+   "t": "China seeks to regulate relationships between humans and robots",
+   "u": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "d": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+   "at": "2026-12-03T18:53+00:00",
    "where": [
-    21.0,
-    78.0,
-    "印度"
+    34.0,
+    108.0,
+    "中國"
    ]
   },
   {
    "src": "US & CANADA",
    "lang": "en",
-   "t": "Heavyweight great Louis given posthumous pardon by Trump",
-   "u": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-   "d": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a821/live/6f79dbc0-eee3-11f1-bee9-df9e47157d3e.jpg",
-   "at": "2026-12-03T07:57+00:00",
+   "t": "Taylor Swift addresses why she has not released photos of her wedding dress",
+   "u": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
+   "d": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f29a/live/3558a0e0-ef7c-11f1-9a02-21b7fa3f7630.jpg",
+   "at": "2026-12-04T00:51+00:00",
    "where": [
     38.9,
     -77.04,
@@ -1152,10 +1154,10 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "AI lowers entry barrier for cybercrime: Interpol",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm",
-   "d": "An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime. Neal Jetton, director of cybercrime at Interpol, described AI a…",
-   "at": "2026-12-03T09:27+00:00",
+   "t": "Interpol assembly closes in Hong Kong with action call",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm",
+   "d": "Chief Executive John Lee called for coordinated international action against cross-border crime as the 94th Interpol general assembly closed on Thursday. Speaking as the four-day gathering ended, he said delegates had he…",
+   "at": "2026-12-03T09:44+00:00",
    "where": [
     22.32,
     114.17,
@@ -1165,11 +1167,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "d": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
-   "at": "2026-12-03T17:49+00:00",
+   "t": "Failures around baby's birth contributed to death, inquest finds",
+   "u": "https://www.bbc.co.uk/news/articles/c9rkgr05r6r2o?at_medium=RSS&at_campaign=rss",
+   "d": "Kallie Hope Watson was born on 2 August 2020 and died on 20 January 2021.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/368f/live/99d7a100-ef00-11f1-a5b4-fff2d6983830.jpg",
+   "at": "2026-12-03T17:40+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1179,11 +1181,16 @@
   {
    "src": "ASIA",
    "lang": "en",
-   "t": "Nepal confirms thousands more deaths from August floods",
-   "u": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-   "d": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
-   "at": "2026-12-03T09:28+00:00"
+   "t": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+   "u": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "d": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
+   "at": "2026-12-03T10:41+00:00",
+   "where": [
+    21.0,
+    78.0,
+    "印度"
+   ]
   },
   {
    "src": "EUROPE",
@@ -1216,10 +1223,37 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Seven nabbed over HK$12m robbery of 221 Rolex watches",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880174-20261203.htm",
-   "d": "Seven men have been arrested over a robbery of 221 Rolex watches worth about HK$12 million in Hung Hom two days ago. Superintendent Ching Chi-yan on Thursday said the victim, a 39-year-old Italian, was waiting for a car …",
-   "at": "2026-12-03T06:37+00:00",
+   "t": "Probe ordered after concertgoers' shoes turn green",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880187-20261203.htm",
+   "d": "The West Kowloon Cultural District Authority has ordered an investigation after fans complained that artificial turf at a concert venue stained their footwear green. The complaints followed Canadian rock band Simple Plan…",
+   "at": "2026-12-03T09:43+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "UK",
+   "lang": "en",
+   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "d": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+   "at": "2026-12-03T17:49+00:00",
+   "where": [
+    52.5,
+    -1.5,
+    "英國"
+   ]
+  },
+  {
+   "src": "HONG KONG",
+   "lang": "en",
+   "t": "AI lowers entry barrier for cybercrime: Interpol",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm",
+   "d": "An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime. Neal Jetton, director of cybercrime at Interpol, described AI a…",
+   "at": "2026-12-03T09:27+00:00",
    "where": [
     22.32,
     114.17,
@@ -1238,33 +1272,6 @@
     31.4,
     34.4,
     "加沙"
-   ]
-  },
-  {
-   "src": "HONG KONG",
-   "lang": "en",
-   "t": "HK to attract promising sectors with incentives: CE",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1880164-20261203.htm",
-   "d": "Chief Executive John Lee on Thursday said Hong Kong would offer preferential policy packages to attract high potential industries with financial incentives. Speaking at an international business summit hosted by the Hong…",
-   "at": "2026-12-03T03:21+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "UK",
-   "lang": "en",
-   "t": "Boy watched Lee Rigby killing before stabbings",
-   "u": "https://www.bbc.co.uk/news/articles/cm9q8pwnve10o?at_medium=RSS&at_campaign=rss",
-   "d": "The boy has admitted stabbing two pupils at Kingsbury High School but denies attempted murder.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3559/live/cd44e9b0-ef25-11f1-9997-39ed46de714d.png",
-   "at": "2026-12-03T15:16+00:00",
-   "where": [
-    52.5,
-    -1.5,
-    "英國"
    ]
   }
  ]
