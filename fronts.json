@@ -1,51 +1,34 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'Harry denied police guard' and 'Bank on a hack'",
-  "d": "Thursday's front pages carry stories on the Duke of Sussex's security arrangements and an AI minister's warning over bank accounts.",
-  "u": "https://www.bbc.co.uk/news/articles/cqzr5kd7p138o",
-  "when": "2026-12-03T01:30:42+00:00"
+  "t": "David Jason says he is 'not a sexual predator' and Trump on 'Netflix tax'",
+  "d": "The majority of the papers feature actor Sir David Jason's statement that he is \"not a sexual predator\".",
+  "u": "https://www.bbc.co.uk/news/articles/crn4k2w03pp5o",
+  "when": "2026-12-04T00:36:34+00:00"
  },
  "papers": [
   {
    "k": "the_times",
    "en": "The Times",
    "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/5dbd/live/06970f90-ee9f-11f1-99a1-253766e7ad8b.jpg",
-   "head": "Licence fee may be cut if extended to Netflix",
-   "sum": "Potential changes to the BBC license fee are the main story for the Times, which says the prime minister is considering cutting it by £30 if he follows through on making it mandatory for users of all major streaming platforms. It says the government is expected to announce plans next week, in what it says is an effort to \"safeguard the future\" of the broadcaster. The paper adds there are \"mounting concerns\" that the move will backfire amid a cost of living crisis.",
-   "top": [
-    {
-     "t": "Tech giants demand switch to advanced encryption over ‘significant’ AI threat",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEdmRHpvOS1TeDZyM19TVEk0c0Z4QUNNRFN2bmUyVWF1SXR0YW9yUW9oVHNhQWVEWlVtVEtMNXBlbjJNS1phYnZFQ3YtX1VldjMtb09OeUhMYTJpaFpUMDJPNkhBZEduZGVzZ3VlQTRnUlprS0toc3lMMjdqVnVjZkRTUlpBamxJNjZvSTFPdjBwal85Ynk5X0l0NkI1TjZiQ0ZXM0RmaEpBbm8?oc=5"
-    },
-    {
-     "t": "Fake ‘UK plot’ to seize Kaliningrad could play into Russia paranoia",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0pGWDUzOWFheHN6WUtEV0FUTmtMTmJzend1eUlCVERqWEdnbkljUGZvaTlpNkZ4ZjVjSkJ6TC1VLUhrVHZ4anpwZEdGa0ZETDJfQ2FaeTlqRGJEa3U4cmV5TVcycGNEc043Uk9wWG5lNzNaSEpqdEZ5d1J3VjRkZnNuLTFPajRoSXBXa3BLWXdiNHNOTkxNNWwyOGZWU3VDN0hDSFZKX0Y?oc=5"
-    },
-    {
-     "t": "Mark Cain pleads not guilty to murder of royal GP wife",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWE2YXJaLV9nWEE1T3I4UTBFbWRWcXdDNzA2SHVRbWpFakZCemxvV0YtVnA0Mjk3VFlUaDFaUkI5VTNFV0g2enJEam5xYl95d1MzcHZPMDgyb1J0R3NqcmhnZXZJNVZ2OE1ZbHpZMUR2LUg1M3czaDRTNjgxTzBRWWVFMFFGeC1JMEtUSC12VEs2T0hQMFFvOVc4Z29IenV4SkFCWTB2WDA?oc=5"
-    },
-    {
-     "t": "Grid boss ousted after ministers misinformed over blackout risks",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVRhZTIwZ0xCeVJnUGhBTDlxNld6eTNJMzJqTVN0WnpOQWZHM0xiaTQ0OXpiX0hNcmk1UTBHQTc5TUk1WmZqdGJzWlNLUmNiamZNWS1yS2JseTFWRW1OaTgzRi1WV3RVbDRSc3hKSzUyYktXalZTaGxTR3liNVc3U2lOeFBuaXZZM3hVYjh3R2YxTjN6b3RIb05XaGNGUURVY1gtUUo2ZDBBX3c2UkFJQlh1Yw?oc=5"
-    },
-    {
-     "t": "Sharmeena Begum, the first Bethnal Green girl to join Isis, under arrest",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVhJbjFwTG5ldWlodmk1WlJRVDlYSWkta0tNTllPVnpIVmRmdjVtNFRCWUxKaENFNmNiMXNHWVVIMXpOUEhHUnhFcEI4WE5mcm56OVZuX2ZzTVRuU2JzNE5PeU9LYkJDc3doTndrSm13RjlYWEhXeUVnT1c4aE5VckZYWDVka05hdFc1OWxJTDdHdUdGUlNtY3N0bmdGZTA4Z2JnQk9EbGp3Q2lEM3Nr?oc=5"
-    }
-   ]
+   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/4584/live/0d7b7cf0-ef68-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Trump team warns PM over licence free proposal",
+   "sum": "\"Trump team warns PM over licence free proposal\" says the Times. It says there are \"concerns\" that the plan, which is still under consideration, could \"backfire\" due to the ongoing cost of living crisis.",
+   "top": []
   },
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/the_guardian.jpg",
-   "head": "Prison crisis may force new early release scheme, warns watchdog",
-   "sum": "Ukrainian fire fighters are pictured front and centre of the Guardian, seen rushing to control a blaze at the scene of a Russian strike in Kyiv. In its leading story the paper focuses on the \"prisons crisis\". It reports Burnham may be forced to consider another early prisoner release scheme in the next two years, in order to avert a \"full-on prison population crisis\". The prediction will \"dismay many in the government\", the paper says.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/772/cpsprodpb/3276/live/a25cf620-ef66-11f1-a094-5fdc692f3e33.jpg",
+   "head": "PM revives idea of household levy to replace BBC licence fee",
+   "sum": "The Guardian says that, though multiple funding options for the BBC are being considered, Burnham has expressed \"renewed interest\" in the idea of a household levy. This would be paid by all households at a lower cost than the current £180 annual licence fee, with concessions applied for poorer families and vulnerable groups. The paper adds that, since become prime minister, Burnham has made his support of the broadcaster \"clear\", telling a committee of MPs this week that he would \"not be the prime minister who weakens the BBC\".",
    "top": [
+    {
+     "t": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm1BeFJjSkYzQWdKSEhJc0JsRUhDczFuQjRfelR4anU5VnhZSUROeVFJdnBsTXExU0EzcXdvVXZhUHFJc2FRdnAweXhtMWd0STFEa3A3MHowNjZIa0IweVl0WmxfakFfOGZEam12c29HeGZYYWQ3UFJBXzN0ZDVvUm9OSFhaZk90bjNIai1DSQ?oc=5"
+    },
     {
      "t": "Even an aggressive moratorium may not be enough to stop this huge datacenter",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFpzR3NCdGJhb242SFJkRkZCdS16dkpsTkhULXpaLVZNQUYxcGZuWVYtUDlqSGplY3F6cXZ5cTZXdmJQVmdPUXlleGU4WmJYLWxDZU9GQXFjNi1oT01nRDNzbFYyZzgzVTNnWHhqMGRuT1p6S2J3VmdxXzU2ekR3dHJGbzJndUxveWZrVlpkMmsxb2c?oc=5"
@@ -55,16 +38,12 @@
      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWYybmFvMlF0M2hrbzJ4UlkyLWtGUWx0X0JvVFJTY1ROUEVWR3Q3S1lRTnI3Snp1MmY2WDBPWU9NTEZDTTE0LW9zSU5nZXBBRW1iazlOdWc2YXlpbUljUHhWRDBFVFNUSV93cll6SmFkVmJjRGwtazU4cGFYYXBVVUtzdFlBSTF5Z2c?oc=5"
     },
     {
-     "t": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm1BeFJjSkYzQWdKSEhJc0JsRUhDczFuQjRfelR4anU5VnhZSUROeVFJdnBsTXExU0EzcXdvVXZhUHFJc2FRdnAweXhtMWd0STFEa3A3MHowNjZIa0IweVl0WmxfakFfOGZEam12c29HeGZYYWQ3UFJBXzN0ZDVvUm9OSFhaZk90bjNIai1DSQ?oc=5"
+     "t": "Young people across Europe have been let down – I am offering to put their demands to those in power | Alain Berset",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTGNYVFdwRUtMZVFKNm5qMFNOX0Fid1FXa2E1UDZ2c0xpcmtWQzUxOVQwNF9FemlrdjBQc0dIX0JGSEpJdDZFVmFxWFF6SnZadmJqbUpzb2tIQ2daU1dGSGpnVWdYdWxESzcteHpkcW1IVUZkbW5mRGRvcG1mYTg3U0dheXlZOXVBcTdoc1lPSkN4cDV6SmQ3ZFRTeGdRUGtkRnF1YkdidGFHR2dKWVFpQUtkV05hN1ltYU1pMFJxS0s1UTdsZVlJcEhXcUZERDNjNlJ6TlYzOXhDVHZJdDBxa2xLd0swZzQ?oc=5"
     },
     {
-     "t": "AI boom in Europe could create as much annual pollution as Belgium",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEcwbmRxRU9URDdzMDJJR1NPZUVUU21oMjlfZEZmMnlPTW5uSEhQbHAxV0Y5RUVjT1pMUWtBMEoyVS1xaS15YlhtZV8yNEl5ckJFMGUxSFNXZGpyT1RHOU9wbE1UWWRxWDFxWUoycHBwVHB5cXFIVTRxRTQzTU02THhRM05YX1MyQ1NmTA?oc=5"
-    },
-    {
-     "t": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC04MEJ5d0ZrdFBHYnFwVXBFMmllaS1IbXZSY0tfdnRWTkw1c21ZZU54eWV2UXhxUUI3WncyUW9adUZUeDl3b05DQ0ktQTB3WFJCWWgtUFJ3TXh3bUY5RzI3MWdPWTI3eWpTZFl4Rzd0cThhSzZJYUFDeVBKdWt4d1l6VTR2QmZoVF9XMm12Sk96QQ?oc=5"
+     "t": "James Brown, Prince and the joy of Groove Is in the Heart: 10 tracks that made Maceo Parker a titan of funk",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQall3UHlOcThsLTlmTzM2Nzl0bElRSDAxckRUM21Md21fNHFfOURuLTBONk9VWUNCUkMzbVAzcmZoR1NKdmhleDFjOWwwNGJ2YnVlTjctZ2NRaGFDQjdScjRyVlRyRmJ0QW9hNE1QQ25JVkVCUld1VC1tTlNTTk1GWWVXZk5SLXo3cUlrSHpoYXd0SF93M0JJb2VvMnVSQzZKMHYwWk5ZTHM?oc=5"
     }
    ]
   },
@@ -72,10 +51,14 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/daily_telegraph.jpg",
-   "head": "Harry denied police guard",
-   "sum": "The Duke and Duchess of Sussex have been denied an increase in police protection, the Telegraph reports. The paper says the Home Office has concluded that the level of protection Prince Harry currently receives remains \"proportionate\" to the threat level he faces.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1040/cpsprodpb/df6f/live/8bceccf0-ef64-11f1-99b6-a35a62fa4264.jpg",
+   "head": "Trump attacks Labour's Netflix tax",
+   "sum": "The White House has warned Prime Minister Andy Burnham against charging streaming service subscribers to \"bail out the BBC\", according to the Telegraph. The paper reports that the state department has said Burnham's proposal to make viewers who use streaming platforms pay the licence fee would \"discriminate\" against American companies like Netflix, Amazon Prime and Disney+. Burnham has warned that the licence fee funding model needs a \"radical shake-up\" as a collapse of the BBC would \"benefit the UK's adversaries\", the paper writes. It notes that the proposal could raise an extra £1.6bn for the BBC.",
    "top": [
+    {
+     "t": "Spurs retain unwanted record as revival stalls",
+     "u": "https://www.telegraph.co.uk/football/2026/12/03/tottenham-vs-fulham-live-score-premier-league-updates/"
+    },
     {
      "t": "Huang admits suspected spy applied for job at Nvidia",
      "u": "https://www.telegraph.co.uk/business/2026/12/03/jensen-huang-nvidia-congress-hearing-china-chips-spy-market/"
@@ -91,10 +74,6 @@
     {
      "t": "Goal-shy Arsenal four games without a win after wasteful display at Brentford",
      "u": "https://www.telegraph.co.uk/football/2026/12/02/brentford-vs-arsenal-live-score-updates-premier-league/"
-    },
-    {
-     "t": "The critters lurking beneath London’s streets – and how they can help mankind",
-     "u": "https://www.telegraph.co.uk/global-health/science-and-disease/how-the-critters-lurking-beneath-london-can-help-mankind/"
     }
    ]
   },
@@ -102,9 +81,9 @@
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/financial_times.jpg",
-   "head": "He was the best of America",
-   "sum": "A photograph of billionaire investor and philanthropist Warren Buffet dominates the Financial Times, following his death on Tuesday aged 96. The headline reads: \"He was the best of America\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/01bb/live/a3d79a20-ef64-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Banks braced by multibillion-dollar bill to equip cyber security for AI risk",
+   "sum": "\"Banks braced by multibillion-dollar bill to equip cyber security for AI risk\" reports the Financial Times. It says authorities across the world have told lenders to accelerate preparations urgently for a situation where the cryptographic systems used to safeguard information and payments across the financial system are compromised.",
    "top": [
     {
      "t": "Scotland promises ‘world’s highest tax on private jets’",
@@ -132,10 +111,18 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/the_independent.jpg",
-   "head": "Revealed: scandal of children being strip searched in prison",
-   "sum": "Lord Carlile has spoken to the Independent about youth prisons, two decades after he chaired a \"landmark\" independent inquiry on children held in custody. He told the paper that the treatment of young offenders is \"worse than ever\", and said the use of force and segregation in institutions was rising.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/a754/live/aebf8e70-ef69-11f1-99b6-a35a62fa4264.jpg",
+   "head": "'Trial by internet' has ruined my career",
+   "sum": "The Independent has focused on Sir David's claim that he has been subject to a \"trial by internet\". The paper says the veteran has hit out at \"false and nasty\" sex predator rumours, alleging a \"smear campaign\" that he says has left his working life \"in tatters\".",
    "top": [
+    {
+     "t": "Russell Brand lodges notice of appeal against conviction and prison sentence",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3R1bkVmdVZMZFBfX2hVSC01OXlZbXpVcVdEUEw4SmJfSldVMGNpeDBnS09xeWp5bjlWVG9ReExDQ2JZVUVyUjR6WW5PTUkyUmxvMW1TbTg3TEhJZ0xOa0Uyb1R2eWMwXzVnUndTY0RlbkQ2dktMZzhIbThid2VfUzNsUW1ESy1hNWFKMTRMS0Rya2ZTdVRUOTQwb240bnJTTlBrRVhhZmhHNVlEai1qSmgtdw?oc=5"
+    },
+    {
+     "t": "Russell Brand appeals rape and sexual assault conviction",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWFSbDV5QmdkWEZVcGxWLUphWjNseDloNjhCUEVJM1pQTU9RemJiSTJlWmMzVkRIQTBsZGRfbWV0S0QtTzRiM2JSbEtILXhJRzRnOWl3dnQzLV81bVdBZ1pHVlUwZk9ZOGZKYW5KUTBrWlZ1TTk1cWRDVGdwYW04SDFfV3k2d0VLb21RX2ZfMm9CMm1SUndLYUt1dWs5emRCc2x4ekdSWjZQdWZnLWc?oc=5"
+    },
     {
      "t": "Harry Potter crew defy JK Rowling with transgender pride flag while working on HBO series: report",
      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd1NZNmx5Uk5MOWxreS0tQ1FqMkhtMkdWSnJHdkNGcU16NWlNUDB6UE93aFdTcXN3U04zYjhidTUwZHFVQklnenJack5OT2g1aF9tOXMySEswYjJQNk1TSXlpTHJtekYyRklCQS10RzY5b1pQdHZWaTR3dDU3SUhISXUxVnVqeTVKS0g2SktOMGdNTWNXb2E3andGS3lFdnNHOHE0SGJaS3Q4cnRnODF3M2FzbGZtWEFjeU4xMGcxcw?oc=5"
@@ -145,16 +132,8 @@
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVYtMmJJTTBObHJzOHBOQTJRZWVDNC03U2dJX19fbFdpUXpvMHMyUThkbXJsd1d0a2pmdnYzR01vcXFybkpMZjhWTC1kZkVhMkhqdlN6NVRaS3o4RF81T3d0Q2QyWHJXUnRUUkctdGdsR1kzWnowR1ZHUFIyM0hEWEFFWl92cWtzNGEyem5meGtoOEJUUDVxRzZLU3Nndy1ETklqekw3TGE5NFVmR3pXUUFyYXRrT0d6UkgyQ3NUalU?oc=5"
     },
     {
-     "t": "Three British men charged under National Security Act after attempted break-in at MoD-owned site",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekh0TDNCU2ctYVVrc2QxcUVRR1A4RWNXSk5WYzBtQmo1clllY2kyY255RUVXcEM3aFBJbXF6YzV2cFZnMWYwVkhnLUpRN0Z5cFRNdExCQ0JEenlEVU5uQndwQnFUdFBaRU9ZWlh2eU15eV9od2pmVmd2b1RaLWlIcy1jRlFUWVNHTFpwcVFqdmlmX2RTczNmWGN4VWFmZlM0dlIxVjg4R2NPMEFpWVVFOHNLWDBkVXc?oc=5"
-    },
-    {
-     "t": "Andrew Mountbatten-Windsor stripped of the Freedom of the City of London",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMjNoUlk2amRvQlFtb0llMERTLXhkYi1YekZ3bVQ3bkFqenNXbG1ZbWNaaTB3ZDZ5Z3kxOTUwcklRZWVkREtWRl9meXFRSEw5SFNfOE9GSjVwaVAxaUpZVnVtS1ZvNlNPTnlPZkN4dDVYejNReHNrOUdfUnctbzBtLVVITUFZaWQ1RU1ZSEtMcVEtU3BoOEZpWE5ENzNRNzM2YXdIWHFLa3R4MU0?oc=5"
-    },
-    {
-     "t": "Reform UK admits error after £18,000 donation ‘misattributed’ to Palantir",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVlBNmt4Z0xuRmVKZXF6S0ROS2dvNFZHUVJLRnlucXRtNlFEWmt6TUJiS2VpY1pmcWM2T3BJSXdsN1NTSnVSVUx6ZFJsUXZLZGtvVmZTTHRDdTVJSTE4Nk1IcV96Q0dfYkQyMTBOLUM3Qlg2eDF6Q3JjTkZlR0ttUFRnM0ItbjBUMERBN0l2T0paTzhmbF9fSlJR?oc=5"
+     "t": "Only Fools and Horses star David Jason speaks out over ‘nasty and false’ rumours of sexual abuse",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYU5lU1dFeEQzVmpsaFFDcXVkMzJyc3JkcVNLZFAxQXRsY0RLVDcxVDRKazF0Um5BUnlPem56ZU5Ncm9EajJnWVBXbVlSblpiQzZDdllwcGdDTkk2WmdBb3c5YmZPMG1qLXJwb2ZVVER4b1FnM3RqLUZIaG02dHpNdkJNUEVMZjJKTG10OVJWUUhGcTB5TktlTll3Qlkza2hma0tfU3JfU2puVk5pdGVkY1lwakxVTnNhSVhsb3lGeHc4NktZY1pPLW1PVEpOLURVWVlQeQ?oc=5"
     }
    ]
   },
@@ -162,10 +141,18 @@
    "k": "i",
    "en": "The i Paper",
    "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/ae95/live/d7be71c0-ee9b-11f1-a094-5fdc692f3e33.jpg",
-   "head": "US fears war in Ukraine is about to spread to other countries",
-   "sum": "\"US fears war in Ukraine is about to spread to other countries\" reads the front page of the i Paper, reporting that Poland, Denmark, Libya and Finland have all been hit by drones, missiles or sabotage in recent weeks. It quotes US Secretary of State Marco Rubio, who has warned of \"unimaginable consequences\" should an expanded war come to pass.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/7315/live/929f0860-ef64-11f1-99b6-a35a62fa4264.jpg",
+   "head": "UK and Norway join forces to hunt down Putin's submarines in North Atlantic",
+   "sum": "Norway's defence minister has told the i Paper that the Scandinavian nation will join forces with the UK to \"hunt down Putin's submarines\" in the North Atlantic. The paper reports that British-built helicopters will operate with warships to track the submarines, which it says is part of a new deal designed to combat the \"growing threat\" from Russia.",
    "top": [
+    {
+     "t": "Russell Brand to appeal rape and sexual assault convictions – what comes next?",
+     "u": "https://inews.co.uk/news/russell-brand-to-appeal-rape-sexual-assault-convictions-4953189"
+    },
+    {
+     "t": "US Government concerned about plans to make Netflix users pay BBC licence fee",
+     "u": "https://inews.co.uk/news/us-government-concerned-about-plans-to-make-netflix-users-pay-bbc-licence-fee-4952970"
+    },
     {
      "t": "Huang’s breathtaking takedown has united America in its disgust except for one person",
      "u": "https://inews.co.uk/news/world/huangs-breathtaking-takedown-has-united-america-in-its-disgust-except-for-one-person-4948574"
@@ -177,14 +164,6 @@
     {
      "t": "Burnham set to challenge Trump over his refusal to control AI",
      "u": "https://inews.co.uk/news/politics/burnham-challenge-trump-control-ai-4950180"
-    },
-    {
-     "t": "Inside the plan to hunt down Putin’s submarines in new Battle of the Atlantic",
-     "u": "https://inews.co.uk/news/politics/inside-plan-hunt-down-putin-submarines-battle-atlantic-4948644"
-    },
-    {
-     "t": "Crystal Palace have been stripped of spirit, togetherness and passion",
-     "u": "https://inews.co.uk/sport/football/crystal-palace-problems-4941384"
     }
    ]
   },
@@ -192,10 +171,18 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/daily_mail.jpg",
-   "head": "Sussexes denied extra security from the police",
-   "sum": "Similarly, the Daily Mail's headline reads: \"Sussexes denied extra security from the police\". The newspaper says the Home Office instead provided Prince Harry with the phone number of a security liason officer to call in the event of an emergency.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/810/cpsprodpb/7085/live/d7bbae60-ef66-11f1-a094-5fdc692f3e33.jpg",
+   "head": "I've been put on trial by the internet, but I am NOT a sex predator",
+   "sum": "Sir David told the Daily Mail that he has been \"axed\" from a TV drama - in which he was set to play Captain Sir Tom Moore - as a result of what he says are \"baseless\" online claims of historic sexual impropriety. The paper says the actor \"came close to tears\" during the interview, as he spoke of being \"dogged by vindictive social media allegations\".",
    "top": [
+    {
+     "t": "Record number of abortions is blamed on cost of living and social media",
+     "u": "https://www.dailymail.com/news/article-16341875/Abortions-hit-record-high-England-Wales.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Sir David Jason emotionally hits out at 'online sex abuse smear campaign' that has left his TV career 'in tatters' - and insists: 'I'm not a sexual predator'",
+     "u": "https://www.dailymail.com/news/article-16341651/Sir-David-Jason-sex-abuse.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
     {
      "t": "Nvidia CEO Jensen Huang throws Trump under the bus after making bombshell 'sex' admission with suspected spy during public Senate grilling",
      "u": "https://www.dailymail.com/news/article-16342595/Trump-Tim-Scott-Nvidia-CEO-Jensen-Huang-national-security.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
@@ -207,14 +194,6 @@
     {
      "t": "Moment teenager, 15, ploughs into car and dirt bike bursts into flames after jumping red light - before leaving his seriously injured friend in the road",
      "u": "https://www.dailymail.com/news/article-16342217/teenager-ploughs-car-bike-flames-injured-friend.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Kate brings Christmas cheer as she helps to wrap presents for a Royal Navy charity during joint military engagement with Prince William",
-     "u": "https://www.dailymail.com/news/royals/article-16341827/The-Prince-Princess-Wales-visit-Royal-Navy-Somerset.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Will the FTSE 100 hit 11,000 before Christmas? Here are the 15 best performers of the year with one company up 58%",
-     "u": "https://www.dailymail.com/money/markets/article-16339963/FTSE-100-tipped-hit-11-000-Christmas-soaring-record-high-boost-savers-pensions-investments.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -222,29 +201,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/daily_mirror.jpg",
-   "head": "NHS alert over record flu surge",
-   "sum": "The NHS has warned of a \"record flu surge\", the Mirror reports, with Britons urged to get a flu jab in time for Christmas. The paper reports that hospital admissions are twice the level of this time last year, and several NHS trusts have declared \"critical incidents\" ahead of a challenging winter\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/21cf/live/79903ce0-ef64-11f1-99b6-a35a62fa4264.jpg",
+   "head": "David Jason: I'm not a sexual predator",
+   "sum": "The Mirror says the star wanted to \"put the record straight\" over gossip that he says \"has ruined his reputation\". He is quoted as saying: \"I've never been a danger to women. This gossip machine has left my career in tatters.\"",
    "top": [
     {
-     "t": "Met Office says another weather phenomenon as well as El Nino will impact UK",
-     "u": "https://www.mirror.co.uk/news/uk-news/met-office-weather-forecast-nino-37942858"
+     "t": "BBC Question Time audience shouts 'shame on you' at Reform's Lee Anderson over building site claim",
+     "u": "https://www.mirror.co.uk/news/politics/reform-bbc-lee-anderson-shame-37943566"
     },
     {
-     "t": "Man City 'expected to lose' 115 charges appeal as government plan for sanctions",
-     "u": "https://www.mirror.co.uk/sport/football/news/man-city-115-charges-appeal-37943166"
+     "t": "Firefighter dies after plunging overboard on cruise as wife finds daughter, 5, all alone",
+     "u": "https://www.mirror.co.uk/news/world-news/firefighter-dies-after-plunging-overboard-37943467"
     },
     {
-     "t": "'Decisions over Prince Harry's security must be based on threat – not popularity'",
-     "u": "https://www.mirror.co.uk/news/royals/prince-harry-security-mike-tapp-37943042"
+     "t": "Mariah Carey Manchester review - the queen of Christmas kicks off silly season",
+     "u": "https://www.mirror.co.uk/3am/celebrity-news/mariah-carey-christmas-manchester-review-37943346"
     },
     {
-     "t": "Princess Kate jokes with forces heroes after getting behind chopper's machine gun",
-     "u": "https://www.mirror.co.uk/news/royals/princess-kate-jokes-forces-heroes-37942946"
+     "t": "Russell Brand launches bid to appeal rape conviction and 10-year jail sentence",
+     "u": "https://www.mirror.co.uk/news/uk-news/russell-brand-lodges-appeal-against-37943414"
     },
     {
-     "t": "Tens of thousands of civil servants vote to strike in 'hugely significant' result",
-     "u": "https://www.mirror.co.uk/news/uk-news/civil-servants-strike-pcs-ballot-37943024"
+     "t": "Queen Camilla praises employers for 'fantastic' work tackling domestic violence",
+     "u": "https://www.mirror.co.uk/news/royals/queen-camilla-praises-employers-fantastic-37942964"
     }
    ]
   },
@@ -252,29 +231,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/f136/live/b01f37d0-eea0-11f1-a094-5fdc692f3e33.jpg",
-   "head": "Beeb's xmas turkeys",
-   "sum": "The Sun says television viewers have slammed the BBC's Christmas line-up, which it says is made up of \"tired old repeats and just two original shows\". Viewers have branded it \"last century\", the paper writes, adding that it comes as a petition against plans to extend the license fee to streaming users surpasses one million signatures.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/aa44/live/a67b7f10-ef66-11f1-99b6-a35a62fa4264.jpg",
+   "head": "I am not a sexual predator",
+   "sum": "A similar headline is carried by the Sun, alongside a full-page photograph of the actor.",
    "top": [
     {
-     "t": "Chilling bodycam shows cops finding gymnastics star Kara Welsh, 21, lying ‘in pool of blood’ as wrestler boyfriend sobs",
-     "u": "https://www.thesun.co.uk/news/41257858/bodycam-blood-kara-welsh-murder-trial-chad-richards/"
+     "t": "Iranian asylum seeker, 20, charged after ‘flashing’ near controversial migrant camp",
+     "u": "https://www.thesun.co.uk/news/41256388/iranian-asylum-seeker-charged-flashing-migrant-camp/"
     },
     {
-     "t": "Fuming car owner leaves Land Rover suspended in air from crane above car dealership with sign hanging off it",
-     "u": "https://www.thesun.co.uk/news/41257469/fuming-owner-suspends-land-rover-crane/"
+     "t": "Burnham wants to lecture world on AI safety – but can’t get Britain’s own cyber defences ready",
+     "u": "https://www.thesun.co.uk/news/41259211/burnham-ai-defence-lecture-world/"
     },
     {
-     "t": "Shocking moment hooded yob steals over 150 garden gnomes from village roundabout before dumping them in bins",
-     "u": "https://www.thesun.co.uk/news/41257032/hooded-yob-steals-village-garden-gnomes/"
+     "t": "Moscow threatens to arrest & kidnap Americans after ICE detains TV ‘correspondent’ in immigration crackdown",
+     "u": "https://www.thesun.co.uk/news/41258385/moscow-threatens-us-detains-journalist/"
     },
     {
-     "t": "John Healey rules out controversial ‘exit tax’ for duration of this Parliament",
-     "u": "https://www.thesun.co.uk/news/41256944/john-healey-rules-out-exit-tax/"
+     "t": "Footie fans could soon be served matchday pints in reusable cups under Labour’s green drive",
+     "u": "https://www.thesun.co.uk/news/41255569/football-fans-matchday-pints-cup-plastic-reusable/"
     },
     {
-     "t": "Mystery deepens over ‘fun-loving’ OAP, 80, doused in petrol & set alight as distraught family demand answers",
-     "u": "https://www.thesun.co.uk/news/41256424/family-demand-answers-gran-doused-petrol-fire/"
+     "t": "Hapless PM thinks Strictly can stop Putin – but his defence of the bloated BBC shows just how out of touch Labour is",
+     "u": "https://www.thesun.co.uk/news/41258770/sun-says-netflix-russia-burnham/"
     }
    ]
   },
@@ -282,19 +261,23 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/5945/live/ead25330-ee9b-11f1-a094-5fdc692f3e33.jpg",
-   "head": "Jobs or net-zero lunacy!",
-   "sum": "Conservative leader Kemi Badenoch issues a warning to Labour MPs opposed to North Sea drilling on the front page of the Express. She says that those \"clinging to 'net-zero lunacy'\" must decide if it is more important than keeping their jobs.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/9d27/live/7ea4e5a0-ef64-11f1-99b6-a35a62fa4264.jpg",
+   "head": "I am not a sexual predator",
+   "sum": "Likewise, Sir David's quotes lead the Daily Express. The actor \"hits out at 'trial by internet'\", the paper says.",
    "top": []
   },
   {
    "k": "metro",
    "en": "Metro",
    "zh": "都市報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/827/cpsprodpb/5af6/live/d19fd310-ee9b-11f1-99b6-a35a62fa4264.jpg",
-   "head": "Bank on a hack",
-   "sum": "\"Bank on a hack\" declares the Metro, after a government minister said everyone in the UK should consider opening a second bank account to protect themselves against AI-related disruption.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/828/cpsprodpb/a5c8/live/85ca9410-ef64-11f1-99a1-253766e7ad8b.jpg",
+   "head": "Jason: I'm not a sex predator",
+   "sum": "The headline on the front page of the Metro reads: \"Jason: I'm not a sex predator\".",
    "top": [
+    {
+     "t": "Crocodile mauls tourist and tries to drag him underwater",
+     "u": "https://metro.co.uk/2026/12/03/crocodile-mauls-tourist-tries-drag-underwater-29835151/"
+    },
     {
      "t": "Woman asked gamers to kill her husband’s World of Warcraft character so he would go to bed",
      "u": "https://metro.co.uk/2026/12/03/woman-asked-gamers-kill-husbands-world-warcraft-character-go-bed-29834671/"
@@ -310,10 +293,6 @@
     {
      "t": "Plenty of Fish fraudster took £8,000 from woman’s banking app minutes into date at Asda car park",
      "u": "https://metro.co.uk/2026/12/03/plenty-fish-fraudster-took-8-000-womans-banking-app-minutes-date-asda-car-park-29834068/"
-    },
-    {
-     "t": "British woman who let young son appear in ISIS murder videos has been found",
-     "u": "https://metro.co.uk/2026/12/03/british-woman-let-young-son-appear-isis-murder-videos-found-29833999/"
     }
    ]
   },
@@ -321,89 +300,29 @@
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/daily_star.jpg",
-   "head": "Ex prem star 'to be deported'",
-   "sum": "The Sun says a former premier league footballer could be deported after it was alleged that they faked a citizenship test.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/81f2/live/74c1ebf0-ef64-11f1-a094-5fdc692f3e33.jpg",
+   "head": "Sir David: I'm no sex predator",
+   "sum": "The majority of the papers make reference to Only Fools and Horses star Sir David Jason's statement that he is \"not a sexual predator\". The 86-year-old actor is pictured on the front page of the Star, alongside the text: \"I have been put on trial by social media...\"",
    "top": [
     {
-     "t": "David Jason recalls 'horrifying' moment he found out paedo pal used his home to abuse boys",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-david-jason-explains-historic-37942867"
+     "t": "Prince Harry and Meghan Markle say they are 'not going anywhere' after calls to leave UK",
+     "u": "https://www.dailystar.co.uk/news/latest-news/prince-harry-meghan-markle-say-37943553"
     },
     {
-     "t": "David Jason blames 'nasty' sex abuse rumours for missing out on Captain Tom role",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-david-jason-blames-nasty-37942847"
+     "t": "I'm A Celeb's Mariella Frostrup voted out after series of spats with campmates",
+     "u": "https://www.dailystar.co.uk/news/latest-news/im-celebs-mariella-frostrup-voted-37943550"
     },
     {
-     "t": "David Jason hits out at 'nasty and false' sex abuse rumours circulating online",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-david-jason-denies-nasty-37942679"
+     "t": "'Devoted' husband, 93, who killed his wife of 70 years in failed suicide pact avoids jail",
+     "u": "https://www.dailystar.co.uk/news/latest-news/devoted-husband-93-who-killed-37943479"
     },
     {
-     "t": "'I spent £25 on online witch spell to open doors – now I travel the world'",
-     "u": "https://www.dailystar.co.uk/real-life/i-spent-25-online-witch-37941856"
+     "t": "Major Russell Brand update as shamed star 'is appealing rape and sex assault convictions'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-major-new-russell-brand-37943403"
     },
     {
-     "t": "Andrew Mountbatten-Windsor hit by new blow as he is stripped of prestigious honour",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-andrew-mountbatten-windsor-hit-37942402"
-    }
-   ]
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/herald.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Does Jenny Gilruth have enough money to buy the votes needed to pass her budget?",
-     "u": "https://www.heraldscotland.com/news/26787859.will-cost-jenny-gilruth-pass-scottish-budget/?ref=rss"
-    },
-    {
-     "t": "Hospitals bring back masks as flu and Covid cases rise across Scotland",
-     "u": "https://www.heraldscotland.com/news/26787841.mandatory-masks-return-scottish-hospitals/?ref=rss"
-    },
-    {
-     "t": "Thousands of Scots to be dragged into paying higher tax as Gilruth freezes thresholds",
-     "u": "https://www.heraldscotland.com/news/26787789.scottish-budget-fiscal-drag-will-see-70-000-pay-tax/?ref=rss"
-    },
-    {
-     "t": "Concern as social care charity's sponsor licence suspended by Home Office",
-     "u": "https://www.heraldscotland.com/news/26786306.edinburgh-social-care-firms-visa-sponsor-licence-suspended/?ref=rss"
-    },
-    {
-     "t": "NHS, schools and councils face real-terms squeeze in Gilruth’s first Scottish Budget",
-     "u": "https://www.heraldscotland.com/news/26787726.scottish-budget-nhs-schools-councils-face-squeeze/?ref=rss"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261203/daily_record.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Heartbroken woman reunited with ashes and childhood teddy bear lost on Aberdeen train",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/heartbroken-woman-reunited-ashes-childhood-37943157"
-    },
-    {
-     "t": "'Butcher brain surgeon fitted my medical device upside down and wrong way round’",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/butcher-brain-surgeon-fitted-medical-37943075"
-    },
-    {
-     "t": "Tram smashes into taxi on busy Edinburgh street",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/tram-smashes-taxi-busy-edinburgh-37943031"
-    },
-    {
-     "t": "Tesco Clubcard gives criminals away after police dog makes bizarre discovery",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/tesco-clubcard-gives-criminals-away-37942997"
-    },
-    {
-     "t": "Scots public services face spending cuts in 2027 as SNP challenged 'where's the money gone?'",
-     "u": "https://www.dailyrecord.co.uk/news/politics/scots-public-services-face-spending-37942885"
+     "t": "New chilling 'Nancy Guthrie ransom note sent' promising 'something he wants to give us'",
+     "u": "https://www.dailystar.co.uk/news/us-news/new-chilling-nancy-guthrie-ransom-37943162"
     }
    ]
   }
