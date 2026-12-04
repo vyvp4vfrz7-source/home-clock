@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Sun and planets live</title>
+<!-- Live Sun (NASA SDO, new pictures every ~15 min; SOHO coronagraph) and the newest real photo of each planet
+     (planets.json, saved twice a day by .github/workflows/planets.yml), plus where the planets are right now.
+     ?embed = refresh only while the page around it adds class "on" to <body>. -->
+<style>
+html, body { margin: 0; height: 100%; background: #03050c; overflow: hidden; }
+body { font-family: -apple-system, "PingFang HK", "Helvetica Neue", sans-serif; color: #e8eefc; -webkit-user-select: none; user-select: none; }
+#stage { position: absolute; left: 0; top: 0; width: 1366px; height: 1024px; transform-origin: 0 0;
+  background: radial-gradient(ellipse at 22% 45%, rgba(255,140,40,.10), transparent 55%), #03050c; }
+.top { position: absolute; left: 48px; top: 30px; right: 48px; display: flex; justify-content: space-between; align-items: flex-start; }
+h1 { margin: 0; font-size: 44px; font-weight: 700; letter-spacing: 2px; }
+h1 span { display: block; font-size: 19px; font-weight: 500; letter-spacing: 1px; color: #9fb3d9; margin-top: 4px; }
+#upd { text-align: right; font-size: 17px; color: #9fb3d9; line-height: 1.45; }
+#upd b { color: #ffd27a; font-weight: 600; }
+.live { display: inline-block; padding: 2px 10px; border-radius: 20px; background: #d8322f; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: 1px; margin-right: 8px; vertical-align: 2px; }
+.live:before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #fff; margin-right: 6px; vertical-align: 1px; animation: blink 1.6s infinite; }
+@keyframes blink { 50% { opacity: .2; } }
+
+/* Sun */
+#sun { position: absolute; left: 40px; top: 140px; width: 600px; }
+#sunBig { position: relative; width: 600px; height: 600px; }
+#sunBig img { position: absolute; left: 0; top: 0; width: 600px; height: 600px; border-radius: 50%; opacity: 0; transition: opacity 1.4s; }
+#sunBig img.on { opacity: 1; }
+#sunLbl { position: absolute; left: 0; bottom: 4px; font-size: 19px; color: #fff; text-shadow: 0 2px 10px #000; }
+#sunLbl small { display: block; font-size: 14px; color: #a8b6d6; }
+#sunAge { position: absolute; right: 0; bottom: 4px; text-align: right; font-size: 15px; color: #a8b6d6; text-shadow: 0 2px 10px #000; }
+#sunAge b { display: block; font-size: 22px; color: #ffd27a; font-weight: 600; }
+#thumbs { display: flex; gap: 12px; margin-top: 16px; }
+.th { width: 108px; text-align: center; font-size: 13px; color: #8fa3cc; line-height: 1.3; }
+.th img { display: block; width: 96px; height: 96px; margin: 0 auto 6px; border-radius: 50%; border: 3px solid transparent; background: #000; transition: border-color .4s, transform .4s; }
+.th.on img { border-color: #ffd27a; transform: scale(1.06); }
+.th.on { color: #fff; }
+.th.c3 img { border-radius: 14px; }
+#sunTxt { margin-top: 14px; font-size: 17px; line-height: 1.5; color: #c9d6f2; }
+#sunTxt .en { font-size: 14px; color: #8496bd; }
+
+/* Planets */
+#pl { position: absolute; left: 680px; top: 140px; width: 640px; }
+.hd2 { font-size: 22px; font-weight: 700; margin: 0 0 12px; }
+.hd2 span { font-size: 15px; font-weight: 500; color: #8fa3cc; margin-left: 8px; }
+#grid { display: flex; flex-wrap: wrap; gap: 12px; }
+.card { position: relative; width: 151px; height: 226px; border-radius: 16px; overflow: hidden; background: #0b1226; border: 2px solid rgba(160,185,255,.14); box-sizing: border-box; transition: border-color .5s, box-shadow .5s; }
+.card.on { border-color: #ffd27a; box-shadow: 0 0 24px rgba(255,210,122,.35); }
+.card .ph { width: 147px; height: 147px; background: #000 center / cover no-repeat; }
+.card .ball { width: 90px; height: 90px; margin: 28px auto 0; border-radius: 50%; }
+.card .nm { padding: 7px 10px 0; font-size: 19px; font-weight: 700; }
+.card .nm small { font-size: 13px; font-weight: 500; color: #8fa3cc; margin-left: 5px; }
+.card .dt { padding: 2px 10px 0; font-size: 12.5px; color: #8fa3cc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .dt b { color: #ffd27a; font-weight: 600; }
+#low { display: flex; gap: 18px; margin-top: 18px; }
+#orbit { width: 330px; height: 330px; flex: none; }
+#spot { flex: 1; font-size: 16px; line-height: 1.5; color: #c9d6f2; transition: opacity .6s; }
+#spot.fade { opacity: 0; }
+#spot h3 { margin: 0 0 4px; font-size: 24px; color: #fff; }
+#spot h3 small { display: block; font-size: 14px; color: #8fa3cc; font-weight: 500; }
+#spot .far { margin: 10px 0; padding: 10px 14px; border-radius: 12px; background: rgba(255,210,122,.08); border: 1px solid rgba(255,210,122,.2); }
+#spot .far b { color: #ffd27a; font-size: 20px; }
+#spot .cap { font-size: 14px; color: #9fb0d4; max-height: 126px; overflow: hidden; }
+
+/* iPhone upright: one column */
+body.phone #stage { width: 440px; height: 1150px; }
+body.phone .top { left: 18px; right: 18px; top: 18px; display: block; }
+body.phone h1 { font-size: 28px; }
+body.phone h1 span { font-size: 14px; }
+body.phone #upd { text-align: left; font-size: 13px; margin-top: 8px; }
+body.phone #sun { left: 18px; top: 130px; width: 404px; }
+body.phone #sunBig, body.phone #sunBig img { width: 404px; height: 404px; }
+body.phone #thumbs { gap: 4px; justify-content: space-between; }
+body.phone .th { width: 78px; font-size: 11px; }
+body.phone .th img { width: 66px; height: 66px; }
+body.phone #sunTxt { display: none; }
+body.phone #pl { left: 18px; top: 680px; width: 404px; }
+body.phone #grid { gap: 8px; }
+body.phone .card { width: 95px; height: 150px; border-radius: 12px; }
+body.phone .card .ph { width: 91px; height: 91px; }
+body.phone .card .ball { width: 60px; height: 60px; margin: 15px auto 0; }
+body.phone .card .nm { font-size: 15px; padding: 5px 7px 0; }
+body.phone .card .nm small { display: none; }
+body.phone .card .dt { font-size: 11px; padding: 1px 7px 0; }
+body.phone #low { margin-top: 10px; gap: 10px; }
+body.phone #orbit { width: 150px; height: 150px; }
+body.phone #spot { font-size: 13px; }
+body.phone #spot h3 { font-size: 19px; }
+body.phone #spot .far b { font-size: 16px; }
+body.phone #spot .cap { display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="top">
+    <h1>太陽同行星 · 最新真相<span>The Sun and planets: live and latest real photos</span></h1>
+    <div id="upd"><span class="live">LIVE</span>太陽相每 15 分鐘更新<br><span id="updT"></span></div>
+  </div>
+  <div id="sun">
+    <div id="sunBig"><div id="sunLbl"></div><div id="sunAge"></div></div>
+    <div id="thumbs"></div>
+    <div id="sunTxt">NASA 太陽動力學天文台 (SDO) 喺 3.6 萬公里高嘅軌道，24 小時對住太陽影相。光要 <b>8 分 20 秒</b>先由太陽去到地球，所以你見到嘅永遠係 8 分鐘前嘅太陽。
+      <div class="en">NASA's Solar Dynamics Observatory watches the Sun non-stop. Each colour is a different temperature of gas; the last picture is SOHO's coronagraph, which blocks the Sun to show the solar wind.</div></div>
+  </div>
+  <div id="pl">
+    <div class="hd2">行星最新相<span>Newest NASA photo of each planet</span></div>
+    <div id="grid"></div>
+    <div id="low"><canvas id="orbit" width="660" height="660"></canvas><div id="spot"></div></div>
+  </div>
+</div>
+<script>
+(function () {
+  var W = 1366, H = 1024, phone = false;
+  var stage = document.getElementById('stage'), $ = function (id) { return document.getElementById(id); };
+  function fit() {
+    phone = innerWidth < 600 && innerHeight > innerWidth;
+    document.body.classList.toggle('phone', phone);
+    var w = phone ? 440 : W, h = phone ? 1150 : H;
+    var s = Math.min(innerWidth / w, innerHeight / h);
+    stage.style.transform = 'translate(' + (innerWidth - w * s) / 2 + 'px,' + (phone ? 0 : (innerHeight - h * s) / 2) + 'px) scale(' + s + ')';
+    drawOrbit();
+  }
+  if (!/[?&]embed/.test(location.search)) document.body.classList.add('on');
+  function on() { return document.body.classList.contains('on'); }
+
+  // ---------- Sun ----------
+  var SDO = 'https://sdo.gsfc.nasa.gov/assets/img/latest/latest_';
+  var SUN = [
+    ['0171', '日冕 171Å', 'Corona loops · 60 萬°C'],
+    ['0304', '色球 304Å', 'Chromosphere · 5 萬°C'],
+    ['0193', '日冕洞 193Å', 'Corona + holes · 120 萬°C'],
+    ['HMIIC', '可見光 · 太陽黑子', 'Visible light · sunspots'],
+    ['C3', '太陽風 SOHO', 'Solar wind (coronagraph)']
+  ];
+  function src(k, big) {
+    var t = Math.floor(Date.now() / 900000);           // new address every 15 min so Safari fetches again
+    if (k === 'C3') return 'https://soho.nasa.gov/data/realtime/c3/' + (big ? '1024' : '512') + '/latest.jpg?t=' + t;
+    return SDO + (big ? (phone ? '512_' : '1024_') : '256_') + k + '.jpg?t=' + t;
+  }
+  var big = [], th = '', cur = 0, loadedAt = 0;
+  SUN.forEach(function (s, i) {
+    var im = document.createElement('img'); im.alt = s[2];
+    $('sunBig').insertBefore(im, $('sunLbl')); big.push(im);
+    th += '<div class="th' + (s[0] === 'C3' ? ' c3' : '') + '" id="th' + i + '"><img alt=""><div>' + s[1].split(' ')[0] + '</div></div>';
+  });
+  $('thumbs').innerHTML = th;
+  function loadSun() {
+    loadedAt = Date.now();
+    SUN.forEach(function (s, i) {
+      big[i].src = src(s[0], true);
+      $('th' + i).getElementsByTagName('img')[0].src = src(s[0], false);
+    });
+    var d = new Date();
+    $('updT').innerHTML = '上次載入 Loaded <b>' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + '</b>';
+  }
+  function showSun(i) {
+    cur = i;
+    big.forEach(function (im, j) { im.className = j === i ? 'on' : ''; $('th' + j).className = 'th' + (SUN[j][0] === 'C3' ? ' c3' : '') + (j === i ? ' on' : ''); });
+    $('sunLbl').innerHTML = SUN[i][1] + '<small>' + SUN[i][2] + '</small>';
+    $('sunAge').innerHTML = i === 4 ? '<b>SOHO</b>距離地球 150 萬公里' : '<b>8 分 20 秒前</b>嘅太陽 · light from 8 min ago';
+  }
+
+  // ---------- Planets ----------
+  // name, Chinese, AU, orbit days, mean longitude at J2000 (deg), colour
+  var PL = [
+    ['Mercury', '水星', 0.387, 87.969, 252.25, '#b9b2a8'],
+    ['Venus', '金星', 0.723, 224.70, 181.98, '#f0d39a'],
+    ['Earth', '地球', 1.0, 365.256, 100.46, '#5aa9ff'],
+    ['Mars', '火星', 1.524, 686.98, 355.45, '#ff7a4d'],
+    ['Jupiter', '木星', 5.203, 4332.6, 34.40, '#e8b98a'],
+    ['Saturn', '土星', 9.537, 10759.2, 49.94, '#f2dc9b'],
+    ['Uranus', '天王星', 19.19, 30688.5, 313.23, '#9fe3ea'],
+    ['Neptune', '海王星', 30.07, 60182, 304.88, '#5b7cff']
+  ];
+  var DATA = {}, spot = -1;
+  function lon(p) { var days = (Date.now() - Date.UTC(2000, 0, 1, 12)) / 864e5; return ((p[4] + 360 * days / p[3]) % 360) * Math.PI / 180; }
+  function pos(p) { var a = lon(p); return [Math.cos(a) * p[2], Math.sin(a) * p[2]]; }
+  function fromEarth(p) {
+    var e = pos(PL[2]), q = pos(p), dx = q[0] - e[0], dy = q[1] - e[1];
+    return Math.sqrt(dx * dx + dy * dy);                // AU, circular orbits: good to a few %
+  }
+  function km(au) { var k = au * 1.496e8; return k >= 1e8 ? (k / 1e8).toFixed(1) + ' 億公里' : Math.round(k / 1e4) + ' 萬公里'; }
+  function light(au) { var m = au * 499 / 60; return m < 60 ? Math.round(m) + ' 分鐘' : Math.floor(m / 60) + ' 小時 ' + Math.round(m % 60) + ' 分'; }
+  function ago(d) {
+    if (!d) return '';
+    var t = Date.parse(d.length > 10 ? d.replace(' ', 'T') + 'Z' : d + 'T12:00Z'), n = (Date.now() - t) / 864e5;
+    if (isNaN(n)) return d;
+    if (n < 2) return '<b>今日</b> today';
+    if (n < 60) return Math.round(n) + ' 日前 · ' + d.slice(0, 10);
+    if (n < 730) return Math.round(n / 30.4) + ' 個月前 · ' + d.slice(0, 7);
+    return d.slice(0, 4) + ' 年';
+  }
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function grid() {
+    var h = '';
+    PL.forEach(function (p, i) {
+      var d = DATA[p[0]];
+      h += '<div class="card" id="c' + i + '">' +
+        (d && d.img ? '<div class="ph" style="background-image:url(\'' + esc(d.img) + '\')"></div>'
+                    : '<div class="ph"><div class="ball" style="background:radial-gradient(circle at 35% 35%,#fff8,' + p[5] + ' 45%,#000 100%)"></div></div>') +
+        '<div class="nm">' + p[1] + '<small>' + p[0] + '</small></div>' +
+        '<div class="dt">' + (d ? ago(d.date) : '') + '</div>' +
+        '<div class="dt">' + (i === 2 ? '你喺度 You are here' : '離地球 ' + km(fromEarth(p))) + '</div></div>';
+    });
+    $('grid').innerHTML = h;
+  }
+  function showSpot() {
+    spot = (spot + 1) % PL.length;
+    var p = PL[spot], d = DATA[p[0]] || {}, au = fromEarth(p);
+    for (var i = 0; i < PL.length; i++) { var c = $('c' + i); if (c) c.className = 'card' + (i === spot ? ' on' : ''); }
+    $('spot').className = 'fade';
+    setTimeout(function () {
+      $('spot').innerHTML = '<h3>' + p[1] + ' ' + p[0] + '<small>' + esc(d.by || 'NASA') + (d.date ? ' · ' + esc(d.date.slice(0, 10)) : '') + '</small></h3>' +
+        (spot === 2 ? '<div class="far">每日由 150 萬公里外影一張成個地球<br><span style="font-size:13px;color:#9fb0d4">DSCOVR takes a whole-Earth photo every day</span></div>'
+                    : '<div class="far">而家離地球 <b>' + km(au) + '</b><br>光要行 <b>' + light(au) + '</b><span style="font-size:13px;color:#9fb0d4"> · light time</span></div>') +
+        '<div class="cap">' + esc(d.title || '') + (d.text && d.text !== d.title ? ': ' + esc(d.text) : '') + '</div>';
+      $('spot').className = '';
+    }, 600);
+    drawOrbit();
+  }
+  // Where they are now: top-down view, distances squeezed (square root) so all 8 fit.
+  function drawOrbit() {
+    var cv = $('orbit'), cx = cv.getContext('2d'), S = 660, c = S / 2, k = (c - 26) / Math.sqrt(30.07);
+    cx.clearRect(0, 0, S, S);
+    cx.fillStyle = '#ffcf5a'; cx.shadowColor = '#ffb020'; cx.shadowBlur = 30;
+    cx.beginPath(); cx.arc(c, c, 14, 0, 7); cx.fill(); cx.shadowBlur = 0;
+    PL.forEach(function (p, i) {
+      var r = Math.sqrt(p[2]) * k, a = lon(p);
+      cx.strokeStyle = i === spot ? 'rgba(255,210,122,.55)' : 'rgba(160,185,255,.16)'; cx.lineWidth = i === spot ? 3 : 2;
+      cx.beginPath(); cx.arc(c, c, r, 0, 7); cx.stroke();
+      var x = c + Math.cos(a) * r, y = c - Math.sin(a) * r;
+      cx.fillStyle = p[5]; cx.beginPath(); cx.arc(x, y, i === spot ? 13 : 9, 0, 7); cx.fill();
+      if (i === spot || i === 2) {
+        cx.fillStyle = '#fff'; cx.font = '600 24px -apple-system, "PingFang HK", sans-serif';
+        cx.fillText(p[1], x + 15, y + 8);
+      }
+    });
+    cx.fillStyle = '#8fa3cc'; cx.font = '20px -apple-system, "PingFang HK", sans-serif';
+    cx.fillText('而家喺邊 Where they are now', 8, S - 10);
+  }
+  function loadPlanets() {
+    var x = new XMLHttpRequest();
+    x.open('GET', 'planets.json?t=' + Date.now());
+    x.onload = function () { try { DATA = JSON.parse(x.responseText).planets || {}; } catch (e) {} grid(); spot--; showSpot(); };
+    x.onerror = function () { grid(); };
+    x.send();
+  }
+
+  addEventListener('resize', fit); fit();
+  loadSun(); showSun(0); grid(); showSpot(); loadPlanets();
+  var tick = 0;
+  setInterval(function () {
+    if (!on()) return;
+    tick++;
+    if (tick % 3 === 0) showSun((cur + 1) % SUN.length);               // next Sun picture every 15 s
+    if (tick % 3 === 1) showSpot();                                     // next planet every 15 s
+    if (Date.now() - loadedAt > 15 * 60000) loadSun();
+    if (tick % 1440 === 0) loadPlanets();                              // every 6 hours
+  }, 5000);
+})();
+</script>
+</body>
+</html>
