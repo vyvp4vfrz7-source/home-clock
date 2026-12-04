@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:52Z",
+ "updated": "2026-12-04T06:54Z",
  "planets": {
   "Mercury": {
    "img": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001922/GSFC_20171208_Archive_e001922~small.jpg",
@@ -15,15 +15,16 @@
    "date": "1974-02-05",
    "by": "Mariner 10",
    "text": "As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and clouds of corrosive acid.",
-   "id": "PIA23791"
+   "id": "PIA23791",
+   "pos": "100% 50%"
   },
   "Mars": {
-   "img": "https://images-assets.nasa.gov/image/PIA26566/PIA26566~orig.jpg",
-   "title": "Europa Clipper Captures Infrared Image of Mars (Color Added)",
-   "date": "2025-03-01",
-   "by": "Europa Clipper",
-   "text": "Europa Clipper, en route to the Jupiter system to investigate the icy moon Europa, swung by Mars on March 1, 2025, to use the planet's gravity to help shape the spacecraft's trajectory. The mission took the opportunity to capture infrared images of the Red Planet using the orbiter's Europa Thermal Imaging System (E-THE",
-   "id": "PIA26566"
+   "img": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000334/GSFC_20171208_Archive_e000334~small.jpg",
+   "title": "Hubble Takes Mars Portrait Near Close Approach",
+   "date": "2016-05-12",
+   "by": "Hubble",
+   "text": "Mars is looking mighty fine in this portrait nabbed by the Hubble Space Telescope on a near close approach! Read more: go.nasa.gov/1rWYiBT The Hubble Space Telescope is more well known for its picturesque views of nebulae and galaxies, but it's also useful for studying our own planets, including Mars. Hubble imaged Mar",
+   "id": "GSFC_20171208_Archive_e000334"
   },
   "Jupiter": {
    "img": "https://images-assets.nasa.gov/image/PIA26595/PIA26595~medium.jpg",

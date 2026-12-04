@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
     const p = await b.newPage({ viewport: { width: w, height: h } });
     p.on('pageerror', e => console.log('ERR', e.message));
     await p.goto(url);
-    await p.waitForTimeout(12000);
+    await p.waitForTimeout(16000);
     await p.screenshot({ path: `preview-sky-${n}.png` });
   }
   await b.close();
