@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:41Z",
+ "updated": "2026-12-05T21:56Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,16 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/alexfong-20261204104905.jpeg",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/3-20261205054412.png",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "小狗要經歷甚麼才可以成為「港產導盲犬」？",
+     "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/hkgda-%e5%af%b5%e7%89%a9-%e5%af%b5%e7%89%a9%e7%8a%ac-275142",
+     "d": "假如你是一隻立志在香港做導盲犬的小狗，你會經歷甚麼？ 第一道關卡在你出生前已經定下：你的父母必須是導盲犬，最好連祖父母以至五、六代祖先也是。純正的基因決定了你穩定的性情。 你多半是一隻拉布拉 ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/3-20261205054412.png"
+    },
     {
      "t": "【here&now】Clockenflap 2026 再度於中環海濱舉行，踏入創辦第 18 年！",
      "u": "https://www.mpweekly.com/culture/movies/%e3%80%90herenow%e3%80%91clockenflap-2026-%e5%86%8d%e5%ba%a6%e6%96%bc%e4%b8%ad%e7%92%b0%e6%b5%b7%e6%bf%b1%e8%88%89%e8%a1%8c%ef%bc%8c%e8%b8%8f%e5%85%a5%e5%89%b5%e8%be%a6%e7%ac%ac-18-%e5%b9%b4%ef%bc%81",
@@ -114,12 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/%e6%8b%92%e7%b5%95%e8%a2%ab%e3%80%8c%e9%a6%99%e6%b8%af%e6%83%85%e6%87%b7%e3%80%8d%e6%a8%99%e7%b1%a4-%ef%bd%9c%e5%9b%9b%e4%bd%8d%e9%a2%a8%e6%a0%bc%e8%87%aa%e6%88%90%e4%b8%80%e6%b4%be%e7%9a%84%e6%9c%ac",
      "d": "從亞洲縮窄範圍至香港，有一班一直默默耕耘的本地時裝師，沒有刻意販賣香港情懷，卻深深被本地文化滋養，等待你發掘他們的特色設計。",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-808551-inner-ig-feed-haley-4-819x1024.png"
-    },
-    {
-     "t": "光州吶喊 韓國藝術雙年展 改變生活可以點？",
-     "u": "https://www.mpweekly.com/culture/%e8%97%9d%e6%96%87/gahee-park-sohrab-hura-you-must-change-your-life-275110",
-     "d": "將近年尾，許多人開始回顧這一年。你過得怎樣？一直以來的模式至壞習慣，有所鬆動嗎？",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/01-20261202081951-scaled.jpeg"
     }
    ]
   },
@@ -196,6 +196,18 @@
    "drawn": false,
    "stories": [
     {
+     "t": "Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert",
+     "u": "https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/",
+     "d": "Hanukkah celebrates olive oil burning longer than it should have. Can the real chemistry of combustion explain this miracle?",
+     "img": ""
+    },
+    {
+     "t": "Math Puzzle: Herding cats",
+     "u": "https://www.scientificamerican.com/article/math-puzzle-herding-cats/",
+     "d": "How much does each cat weigh?",
+     "img": ""
+    },
+    {
      "t": "Trump administration cuts to key NASA center eroded space science, technology and safety, new report says",
      "u": "https://www.scientificamerican.com/article/trump-administration-cuts-to-key-nasa-center-eroded-space-science-technology-and-safety-new-report-says/",
      "d": "The 137-page report paints a troubling picture of NASA Goddard’s Maryland campus and its relations with employees and sows doubt as to its future capabilities to further U.S. space exploration",
@@ -229,18 +241,6 @@
      "t": "These tiny bobtail squid have a bizarre method for growing their brains",
      "u": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/",
      "d": "Scientists saw how hummingbird bobtail squid grow brains so quickly—they build the cells in specialized “neural fountains”",
-     "img": ""
-    },
-    {
-     "t": "Nuclear power, clean energy and endangered species are all affected by the BAAJA bill—here’s what to know",
-     "u": "https://www.scientificamerican.com/article/nuclear-power-clean-energy-and-endangered-species-are-all-affected-by-the-baaja-bill-heres-what-to-know/",
-     "d": "Trump is signing a massive permitting bill that has proved controversial among environmental and tribal advocates",
-     "img": ""
-    },
-    {
-     "t": "NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa",
-     "u": "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/",
-     "d": "The spacecraft is flying within roughly 2,000 miles of the planet’s surface to pick up speed for its two-billion-mile voyage",
      "img": ""
     }
    ]
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "Exclusive: Elusive Megamouth Sharks Seen in Rare Video",
-     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0lPamRsams2eHdWZ0JOVlFkMXN2bDRrc1VMaS1IOHVpX3JxMFU4cl9sTXFtT0Y3dzg0S0RHZW9pVXE4VEVETkpoVjIzbzJVVDNIb1EwbjhTY1hnNnZDQU9QVUNnNFF2V3BmUmNKbU5rdXhpalBySE1OWExILTJrci1rUQ?oc=5",
+     "t": "The Dinosaurs Lost at the Bottom of the Atlantic",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFVmSmZDeERhUjhiMjJtT1pkSUpyZjNlSnZKWU02ZEhfRzdRai1TV0FrMnRZazY5MXB1VEtaYnZOVHJXOWZjeGpoanlnZk9ZZzFvMjJvMzA2MWg4OFdHb082bVZaclprdEFtM1g2YkFhcWZ4V19xdlpVVW8tWVNreDdJUHhOckFlLU12M3JucDk3cGUzcUlxYVRScHhaVE5f?oc=5",
      "d": "",
      "img": ""
     }
@@ -313,10 +313,34 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61169/baby-giraffe-and-mom-tisa-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61159/ocean-current-and-climate-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "Oceans Play a Major Role in Our Planet's Climate, and Changes to Their Currents Could Alter Ecosystems",
+     "u": "https://www.discovermagazine.com/oceans-play-a-major-role-in-our-planet-s-climate-and-changes-to-their-currents-could-alter-ecosystems-50064",
+     "d": "Learn more about how the ocean’s currents influence our climate and how climate change could be driving their collapse.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61159/ocean-current-and-climate-t.jpg"
+    },
+    {
+     "t": "How Cannabinoids Impact the Amygdala Could Help Explain Why Some Feel Anxious While High",
+     "u": "https://www.discovermagazine.com/how-cannabinoids-impact-the-amygdala-could-help-explain-why-some-feel-anxious-while-high-50063",
+     "d": "Learn more about a mouse study examining how cannabinoids affect the brain, particularly the amygdala.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61157/amygda-t.jpg"
+    },
+    {
+     "t": "New Species of Scorpion Discovered Living Around 13,000 Feet Above Sea Level in the Andes",
+     "u": "https://www.discovermagazine.com/new-species-of-scorpion-discovered-living-around-13-000-feet-above-sea-level-in-the-andes-50069",
+     "d": "The scorpions are further evidence that this region boasts a wide variety of species that are found nowhere else on Earth.",
+     "img": "https://cdn.discovermagazine.com/undefined"
+    },
+    {
+     "t": "Historic Contact With an Isolated Tribe in the Brazilian Amazon Demands Action Against Deforestation",
+     "u": "https://www.discovermagazine.com/historic-contact-with-an-isolated-tribe-in-the-brazilian-amazon-demands-action-against-deforestation-50070",
+     "d": "Learn how locals captured footage of the Awá Indigenous People seeking food, likely in response to illegal loggers invading their territory.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61166/amazon-rainforest-brazil-and-colombia-t.jpg"
+    },
     {
      "t": "Brevard Zoo's Newest Baby Giraffe Is Nearly 6 Feet Tall and Stood Just an Hour After Birth",
      "u": "https://www.discovermagazine.com/brevard-zoo-s-newest-baby-giraffe-is-nearly-6-feet-tall-and-stood-just-an-hour-after-birth-50071",
@@ -340,30 +364,6 @@
      "u": "https://www.discovermagazine.com/the-zeptoverse-is-a-minuscule-world-where-new-particles-may-exist-at-the-smallest-scale-ever-50065",
      "d": "Learn more about an incredibly rare one-in-10-billion particle interaction that offers a glimpse into a minuscule world where exotic new particles may be hiding.",
      "img": "https://cdn.discovermagazine.com/assets/image/61160/tiny-universe-particles-t.jpg"
-    },
-    {
-     "t": "New Hypothesis Claims Dark Energy May Emerge from Known Particles, Without New Physics",
-     "u": "https://www.discovermagazine.com/new-hypothesis-claims-dark-energy-may-emerge-from-known-particles-without-new-physics-50062",
-     "d": "Learn how a research area called quantum chromodynamics might explain the dominant energy in the universe.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61156/cosmic-energy-dark-energy-t.jpg"
-    },
-    {
-     "t": "Tardigrades Can Survive Nearly Complete Dehydration, and Their Crowded Cells May Explain How",
-     "u": "https://www.discovermagazine.com/tardigrades-can-survive-nearly-complete-dehydration-and-their-crowded-cells-may-explain-how-50059",
-     "d": "Learn how tiny tardigrades prepare to survive extreme conditions with crowded cells that protect them from damage as they dry out.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61154/tardigrade-under-microscope-t.jpg"
-    },
-    {
-     "t": "Newly Identified Organ Allows Squid Brains to Grow Over 200 Times Their Size Soon After Hatching",
-     "u": "https://www.discovermagazine.com/newly-identified-organ-allows-squid-brains-to-grow-over-200-times-their-size-soon-after-hatching-50061",
-     "d": "Learn how scientists traced neural cell development in recently hatched squid, which helped them find a new organ in an unlikely place.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61155/euprymna-berryi-hatchling-brain-complex-t.jpg"
-    },
-    {
-     "t": "Early Warning Signs of Dementia, a Sinking Great Wall of China, and Details About the New COVID-19 Variant",
-     "u": "https://www.discovermagazine.com/early-warning-signs-of-dementia-a-sinking-great-wall-of-china-and-details-about-the-new-covid-19-variant-50060",
-     "d": "Discover the top stories from Nov. 27 to Dec. 4, 2026, including the early signs of dementia and information on the latest COVID-19 variant.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61150/shutterstock-2425960503-t.jpg"
     }
    ]
   }
