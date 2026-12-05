@@ -1,48 +1,98 @@
 {
- "updated": "2026-12-04T05:52+00:00",
+ "updated": "2026-12-05T05:53+00:00",
  "morning": {
-  "title_en": "Friday 4 December",
-  "title_zh": "12月4日 星期五",
+  "title_en": "Saturday 5 December",
+  "title_zh": "12月5日 星期六",
   "top": [
    {
-    "f": "🌍",
-    "en": "November breaks the 2C global warming mark",
-    "es": "Scientists say November was the first month on record with global heating above 2C, while the WMO says El Niño is the strongest ever measured.",
-    "zh": "11月全球升溫首破2度",
-    "zs": "科學家指11月係首個全球升溫超過2°C嘅月份，世界氣象組織指厄爾尼諾史上最強。",
-    "u": "https://www.democracynow.org/2026/12/3/headlines/climate_scientists_alarmed_after_global_heating_breached_2_degree_benchmark_in_november"
+    "en": "US F-16 crashes near Strait of Hormuz",
+    "es": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday; the pilot was rescued and Trump says he is in good shape.",
+    "d": "Investigators are checking whether Iranian fire or a technical fault caused the crash. A drone boat made the first pickup and the pilot spent under an hour in the water. US jets have been enforcing a naval blockade on Iranian shipping; Iran shot down an F-15E in April.",
+    "zh": "美軍F-16荷姆茲海峽附近墜毀",
+    "zs": "美軍一架F-16戰機周五喺荷姆茲海峽附近墜毀，機師獲救，特朗普話佢情況良好。",
+    "zd": "美方正調查戰機係被伊朗擊落定係機件故障。一艘無人船最先救起機師，佢喺水中唔夠一個鐘。美軍戰機一直協助封鎖伊朗航運，伊朗曾喺四月擊落一架F-15E。",
+    "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+    "src": "Al Jazeera",
+    "ll": [
+     26.57,
+     56.25
+    ],
+    "z": 6,
+    "pl": "Strait of Hormuz",
+    "pz": "荷姆茲海峽",
+    "f": "🇺🇸"
    },
    {
-    "f": "🇺🇦",
-    "en": "Russian strikes kill over 24 across Ukraine",
-    "es": "Russian attacks killed more than two dozen people, including a National Opera musician; a drone damaged Germany's embassy in Kyiv.",
-    "zh": "俄軍空襲烏克蘭逾24死",
-    "zs": "俄羅斯襲擊烏克蘭多地，最少24人死，包括國家歌劇院樂手，德國駐基輔使館受損。",
-    "u": "https://www.democracynow.org/2026/12/3/headlines/russian_attacks_on_ukraine_kill_more_than_2_dozen_including_bassist_in_national_opera"
+    "en": "Russian missiles hit Kyiv again, two killed",
+    "es": "Russian ballistic missiles struck Kyiv on Friday evening, killing at least two people and injuring about a dozen, a day after a deadly mall strike.",
+    "d": "Mayor Vitali Klitschko said 12 were hurt, including two 16-year-olds, and people may be trapped at two sites east of the Dnipro. On Thursday a missile hit a shopping centre in Obolon, killing at least four. Russia is stepping up winter attacks on Ukraine's energy grid while US-led peace efforts are stuck.",
+    "zh": "俄導彈再襲基輔 兩死",
+    "zs": "俄羅斯周五晚以彈道導彈襲擊基輔，至少兩死約十多人傷，前一日商場亦遭擊中。",
+    "zd": "市長克里琴科話有12人受傷，包括兩名16歲少年，第聶伯河東岸兩處可能仲有人被困。周四一枚導彈擊中奧博隆一個商場，至少四死。入冬後俄軍加緊攻擊烏克蘭電網，美國主導嘅和談陷入僵局。",
+    "u": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+    "src": "Al Jazeera",
+    "ll": [
+     50.45,
+     30.52
+    ],
+    "z": 8,
+    "pl": "Kyiv, Ukraine",
+    "pz": "烏克蘭基輔",
+    "f": "🇺🇦"
    },
    {
-    "f": "🇮🇷",
-    "en": "Tanker hits Iranian sea mine in Hormuz",
-    "es": "Iran's Revolutionary Guards say a tanker struck a mine leaving the Strait of Hormuz, as fighting around the key oil route escalates.",
-    "zh": "油輪荷姆茲海峽觸雷",
-    "zs": "伊朗革命衛隊指一艘油輪駛離荷姆茲海峽時觸雷，區內衝突升級，威脅石油航道。",
-    "u": "https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz"
+    "en": "Tunnel fire in China kills 26",
+    "es": "A lorry fire in a motorway tunnel in Ningde, Fujian province, spread to trapped vehicles late on Friday, killing 26 people.",
+    "d": "The blaze in the Jikeng tunnel on the Shenyang-Haikou expressway began around 11:50pm, state broadcaster CCTV said. Twenty-two people died at the scene and four later in hospital. The fire is out, the cause is unknown and an investigation has begun; nearby sections of the expressway were closed on Saturday.",
+    "zh": "福建隧道大火26死",
+    "zs": "福建寧德一條高速公路隧道周五深夜有貨車起火，波及被困車輛，造成26人死亡。",
+    "zd": "火警發生喺瀋海高速公路吉坑隧道，晚上約11時50分起火。22人當場死亡，4人送院後不治。火已撲滅，起火原因未明，當局已展開調查，周六附近路段仍然封閉。",
+    "u": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+    "src": "Al Jazeera",
+    "ll": [
+     26.67,
+     119.55
+    ],
+    "z": 7,
+    "pl": "Ningde, Fujian, China",
+    "pz": "福建寧德",
+    "f": "🇨🇳"
    },
    {
-    "f": "🇺🇸",
-    "en": "Nvidia boss admits chips were smuggled to China",
-    "es": "At a US Senate hearing, Jensen Huang admitted Nvidia AI chips reached China through smuggling, adding pressure for tighter export controls.",
-    "zh": "黃仁勳認晶片被走私入華",
-    "zs": "Nvidia行政總裁黃仁勳喺美國參議院承認，公司AI晶片曾被走私到中國。",
-    "u": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
+    "en": "Allies vow tougher action on Russia's shadow fleet",
+    "es": "About 40 countries meeting in Paris agreed to step up boarding and inspecting Russia's 'shadow fleet' tankers that carry its sanctioned oil.",
+    "d": "France and the UK co-hosted the talks; the UK has sanctioned 655 such ships and the EU 677. France says the fleet carries about 80% of Russia's oil exports. Ideas include sanctioning flag, insurance and port providers. The Kremlin called the plans 'banditry'.",
+    "zh": "盟友誓言加強打擊俄影子船隊",
+    "zs": "約40國喺巴黎開會，同意加強登船檢查運載受制裁俄羅斯石油嘅「影子船隊」油輪。",
+    "zd": "會議由法國同英國合辦，英國已制裁655艘相關船隻，歐盟制裁677艘。法國指影子船隊運載俄國約八成石油出口。措施包括制裁提供船旗、保險同港口服務嘅公司。克里姆林宮斥之為「強盜行為」。",
+    "u": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet",
+    "src": "Al Jazeera",
+    "ll": [
+     48.86,
+     2.35
+    ],
+    "z": 5,
+    "pl": "Paris, France",
+    "pz": "法國巴黎",
+    "f": "🇪🇺"
    },
    {
-    "f": "🇲🇷",
-    "en": "At least 224 migrants die off Mauritania",
-    "es": "A boat heading from Senegal to Spain's Canary Islands capsized off Mauritania, one of the deadliest shipwrecks on this route.",
-    "zh": "毛里塔尼亞沉船224死",
-    "zs": "一艘由塞內加爾前往加那利群島嘅移民船喺毛里塔尼亞對開翻沉，最少224人死亡。",
-    "u": "https://www.democracynow.org/2026/12/3/headlines/at_least_224_migrants_die_in_shipwreck_near_mauritania_while_attempting_to_reach_spanish_islands"
+    "en": "Netanyahu's rivals close in on new government",
+    "es": "Gadi Eisenkot says he is close to forming an Israeli government without caretaker PM Netanyahu, who is offering concessions to stay in power.",
+    "d": "Netanyahu offered an inquiry into the 7 October attacks, a freeze on judicial reforms and a deal on conscription. Six lawmakers broke from Naftali Bennett's alliance and are talking to Eisenkot. His deadline is Sunday, with a possible 14-day extension.",
+    "zh": "以色列政局：內塔尼亞胡或下台",
+    "zs": "艾森科特話快將組成冇內塔尼亞胡嘅新政府，看守總理內塔尼亞胡就提出讓步爭取留任。",
+    "zd": "內塔尼亞胡建議成立委員會調查十月七日襲擊、凍結司法改革，並就兵役法達成協議。六名議員脫離貝內特陣營，同艾森科特直接傾談。艾森科特組閣限期係星期日，可再延長14日。",
+    "u": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
+    "src": "Al Jazeera",
+    "ll": [
+     31.77,
+     35.21
+    ],
+    "z": 7,
+    "pl": "Jerusalem, Israel",
+    "pz": "以色列耶路撒冷",
+    "f": "🇮🇱"
    }
   ],
   "regions": [
@@ -52,25 +102,55 @@
     "nz": "英國",
     "s": [
      {
-      "en": "Household levy for BBC back on the table",
-      "es": "After a backlash over charging streamers, ministers are again looking at a household levy, possibly cheaper than the £180 licence fee.",
-      "zh": "BBC家庭徵費方案再研究",
-      "zs": "政府再考慮以家庭徵費資助BBC，金額或低於180鎊牌照費，月內公布方案。",
-      "u": "https://www.thebrief.news/en/standard/article/50008/household-levy-for-bbc-back-on-the-table-in-funding-talks"
+      "en": "Unions condemn plan to cap public pay at 2.4%",
+      "es": "The Treasury wants public sector pay rises next year capped at 2.4%, below 3.6% inflation, angering unions for nurses and other staff.",
+      "d": "Chancellor John Healey pointed to a squeeze on public spending. Unison called the plan a disaster, and the Royal College of Nursing says over 23,000 NHS nursing posts are empty. Pay review bodies will recommend awards, with the decision due in the new year.",
+      "zh": "公營加薪擬設2.4%上限",
+      "zs": "財政部建議明年公營部門加薪上限2.4%，低過3.6%通脹，護士等工會強烈不滿。",
+      "zd": "財相希利指公共開支緊絀。工會Unison形容建議係災難，皇家護理學院指英國國民保健署有超過23,000個護士職位懸空。薪酬檢討機構會提出建議，政府明年初公布決定。",
+      "u": "https://uk.news.yahoo.com/chancellor-points-squeeze-public-spending-173524513.html",
+      "src": "The Independent",
+      "ll": [
+       51.5,
+       -0.13
+      ],
+      "z": 8,
+      "pl": "London, UK",
+      "pz": "英國倫敦"
      },
      {
-      "en": "AI model cracks UK's toughest hacking test",
-      "es": "The UK AI Security Institute says an OpenAI model finished its hardest cyberattack test alone in about five hours, raising security worries.",
-      "zh": "AI五小時破解英國黑客測試",
-      "zs": "英國AI安全研究所指OpenAI模型獨力約五小時完成最難網絡攻擊測試，引發保安憂慮。",
-      "u": "https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours"
+      "en": "Rosebank oil field decision likely delayed",
+      "es": "PM Andy Burnham faces pressure from both sides over whether to approve Rosebank, the North Sea's biggest untapped oil field, near Shetland.",
+      "d": "The Conservatives forced votes to expose Labour splits, while dozens of Labour MPs urged Burnham to reject it. Rosebank drew six times more consultation responses than the Jackdaw gas field approved in October. Reports say a decision may not come until January.",
+      "zh": "羅斯班克油田決定或延後",
+      "zs": "首相賓咸要決定是否批准北海最大未開發油田羅斯班克，兩邊都向佢施壓。",
+      "zd": "保守黨推動表決，想揭露工黨分歧；數十名工黨議員就要求賓咸否決項目。羅斯班克收到嘅諮詢意見係十月獲批Jackdaw氣田嘅六倍。報道指最快要到一月先有決定。",
+      "u": "https://www.itv.com/news/2026-12-03/labour-mps-could-be-forced-to-vote-on-future-of-rosebank",
+      "src": "ITV News",
+      "ll": [
+       60.97,
+       -3.98
+      ],
+      "z": 5,
+      "pl": "North Sea, west of Shetland",
+      "pz": "昔德蘭以西北海"
      },
      {
-      "en": "BBC orders review of Israel-Palestine coverage",
-      "es": "The BBC has launched an independent review of how it reports on Israel and Palestine.",
-      "zh": "BBC檢討以巴新聞報道",
-      "zs": "BBC宣布委託獨立檢討，審視其以色列及巴勒斯坦相關報道。",
-      "u": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine"
+      "en": "UK and France denounce fake Macron-Burnham call",
+      "es": "Britain and France called a transcript of a supposed Macron-Burnham phone call, spread in Russia, a crude fake; France is summoning Russia's envoy.",
+      "d": "The document claims Burnham hopes Russia loses Crimea and Kaliningrad. Downing Street called it fake, and the UK ambassador in Moscow asked why it was made. Russian officials suggested it was genuine, and Russia had summoned both countries' ambassadors on Thursday.",
+      "zh": "英法斥假冒通話紀錄",
+      "zs": "英法兩國指俄羅斯流傳嘅馬克龍與賓咸通話紀錄係粗劣偽造，法國召見俄方外交官。",
+      "zd": "文件聲稱賓咸希望俄羅斯失去克里米亞同加里寧格勒。唐寧街話係假嘅，英國駐莫斯科大使質疑點解要偽造。俄國官員就暗示文件屬實，俄方周四已召見英法大使。",
+      "u": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+      "src": "Euronews",
+      "ll": [
+       51.5,
+       -0.13
+      ],
+      "z": 8,
+      "pl": "London, UK",
+      "pz": "英國倫敦"
      }
     ]
    },
@@ -80,25 +160,55 @@
     "nz": "美國",
     "s": [
      {
-      "en": "Tech giants warn AI is weakening encryption",
-      "es": "Big tech firms urged a move to stronger encryption, warning AI systems have made progress toward breaking today's standards.",
-      "zh": "科技巨頭警告AI威脅加密",
-      "zs": "多間科技巨企警告AI有能力破解現有加密標準，呼籲盡快轉用更強加密技術。",
-      "u": "https://www.democracynow.org/2026/12/3/headlines/tech_companies_warn_ai_systems_have_made_progress_toward_breaking_common_encryption_standards"
+      "en": "John Bolton sentenced to six months in prison",
+      "es": "Trump's former national security adviser John Bolton was jailed for six months for keeping classified information in his diaries.",
+      "d": "A federal judge in Maryland also confirmed a $2.25m fine; prosecutors had sought five years. Bolton shared over 1,000 pages of diaries with relatives without clearance. He told the court he was wrong but never meant to harm the country. Trump called him a 'sleazebag'.",
+      "zh": "博爾頓被判監六個月",
+      "zs": "特朗普前國家安全顧問博爾頓因喺日記保留機密資料，被判監六個月。",
+      "zd": "馬里蘭州聯邦法官同時判罰225萬美元，檢方原本要求判監五年。博爾頓將逾千頁日記交俾冇保安許可嘅親屬。佢喺庭上承認錯誤，但話從無意傷害國家。特朗普就鬧佢係「卑鄙小人」。",
+      "u": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+      "src": "Al Jazeera",
+      "ll": [
+       38.98,
+       -76.94
+      ],
+      "z": 8,
+      "pl": "Greenbelt, Maryland, US",
+      "pz": "美國馬里蘭州"
      },
      {
-      "en": "Supreme Court doubts bans on AR-15 rifles",
-      "es": "Justices appeared sceptical of state and local bans on AR-15-style rifles, a ruling that could reshape US gun laws.",
-      "zh": "最高法院質疑禁步槍令",
-      "zs": "美國最高法院法官對各地禁止AR-15類步槍表示懷疑，裁決或改變槍械法例。",
-      "u": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
+      "en": "Trump signs permitting law, eyes Keystone XL",
+      "es": "Trump signed a law loosening environmental rules to speed up housing, road and energy projects, and said it would help revive the Keystone XL pipeline.",
+      "d": "The 1,200-mile pipeline from Canada's oil sands was cancelled in 2021. Trump also issued pardons or commutations to 63 people, nine of them convicted under the Clean Air Act.",
+      "zh": "特朗普簽審批改革法 擬重啟油管",
+      "zs": "特朗普簽署放寬環保規定嘅法例，加快房屋、道路同能源項目審批，並話會助重啟Keystone XL油管。",
+      "zd": "呢條全長1,200英里、由加拿大油砂區出發嘅油管喺2021年被取消。特朗普同日亦特赦或減刑63人，當中九人觸犯《清潔空氣法》。",
+      "u": "https://www.democracynow.org/2026/12/4/headlines/trump_announces_plans_to_revive_keystone_xl_pipeline_as_he_signs_permitting_reform_bill",
+      "src": "Democracy Now!",
+      "ll": [
+       38.9,
+       -77.04
+      ],
+      "z": 8,
+      "pl": "Washington DC, US",
+      "pz": "美國華盛頓"
      },
      {
-      "en": "Trump to sign energy permitting overhaul",
-      "es": "Trump is due to sign a bill speeding up approvals for energy projects after it passed the House 249-176.",
-      "zh": "特朗普簽署能源審批法案",
-      "zs": "眾議院以249票通過加快能源項目審批法案，特朗普將簽署成為法律。",
-      "u": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
+      "en": "Senators grill Nvidia boss over chips in China",
+      "es": "Senators questioned Nvidia CEO Jensen Huang for over three hours about how advanced AI chips reached China despite US export controls.",
+      "d": "Members of the Senate Banking Committee also pressed him about his ties to the head of Megaspeed, a company that was under investigation. Senator Elizabeth Warren said he had put profits ahead of national security. Nvidia shares fell more than 7% on Friday.",
+      "zh": "參議員盤問Nvidia老闆",
+      "zs": "美國參議員盤問Nvidia行政總裁黃仁勳逾三小時，追問先進AI晶片點樣流入中國。",
+      "zd": "參議院銀行委員會亦追問佢同受調查公司Megaspeed負責人嘅關係。參議員華倫指佢將利潤放喺國家安全之上。Nvidia股價周五跌超過7%。",
+      "u": "https://www.democracynow.org/2026/12/4/headlines/senators_grill_nvidia_ceo_jensen_huang_over_chips_sent_to_china",
+      "src": "Democracy Now!",
+      "ll": [
+       38.89,
+       -77.01
+      ],
+      "z": 8,
+      "pl": "Washington DC, US",
+      "pz": "美國華盛頓"
      }
     ]
    },
@@ -108,25 +218,55 @@
     "nz": "歐洲",
     "s": [
      {
-      "en": "EU agrees to cut visas for Russian tourists",
-      "es": "EU countries agreed to keep visas for Russian tourists to a minimum, tightening travel rules over the war in Ukraine.",
-      "zh": "歐盟收緊俄旅客簽證",
-      "zs": "歐盟國家同意將俄羅斯遊客簽證減至最少，回應烏克蘭戰爭。",
-      "u": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
+      "en": "Allies agree crackdown on Russian oil tankers",
+      "es": "France, the UK and about 40 partners agreed in Paris to board and inspect more 'shadow fleet' tankers carrying Russian oil.",
+      "d": "A ban on Russia's petroleum imports is being discussed for the EU's 22nd sanctions package, though some members object. Ukraine says the tankers increasingly fly Russian flags to avoid boarding. Kyiv estimates Russia's 2027 oil revenue at $112-174bn.",
+      "zh": "歐洲聯手打擊俄油輪",
+      "zs": "法英同約40個夥伴喺巴黎同意，加強登船檢查運俄油嘅影子船隊。",
+      "zd": "歐盟正討論喺第22輪制裁加入禁止向俄國出口石油產品，但部分成員國反對。烏克蘭指油輪越來越多掛俄國旗，以免被登船。基輔估計俄國2027年石油收入約1,120億至1,740億美元。",
+      "u": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
+      "src": "Euronews",
+      "ll": [
+       48.86,
+       2.35
+      ],
+      "z": 5,
+      "pl": "Paris, France",
+      "pz": "法國巴黎"
      },
      {
-      "en": "Germany summons Russian envoy, sends more missiles",
-      "es": "Berlin summoned Russia's ambassador after its Kyiv embassy was damaged and pledged more IRIS-T air-defence missiles for Ukraine.",
-      "zh": "德召見俄大使增援導彈",
-      "zs": "德國駐基輔使館受損後召見俄國大使，並承諾盡快向烏克蘭提供更多防空導彈。",
-      "u": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
+      "en": "Vučić's party boycotts Serbian presidential vote",
+      "es": "Former president Aleksandar Vučić's party will not field a candidate in Serbia's 27 December presidential election, clearing the way for the Student List.",
+      "d": "The Student List won 140 of 250 seats in October's parliamentary election. Its candidate is chemistry professor Radomir Saičić, 65. Vučić, who led Serbia for about 14 years, accuses the new government of 'revolutionary terror' after arrests of his allies.",
+      "zh": "武契奇政黨杯葛塞國總統選舉",
+      "zs": "塞爾維亞前總統武契奇所屬政黨唔會參加12月27日總統選舉，學生名單候選人勢將當選。",
+      "zd": "學生名單喺十月國會選舉贏得250席中140席，候選人係65歲化學教授薩伊契奇。執政約14年嘅武契奇指新政府搞「革命恐怖」，佢嘅盟友陸續被捕。",
+      "u": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
+      "src": "Euronews",
+      "ll": [
+       44.79,
+       20.45
+      ],
+      "z": 6,
+      "pl": "Belgrade, Serbia",
+      "pz": "塞爾維亞貝爾格萊德"
      },
      {
-      "en": "Hungary ready to drop Russian gas by 2027",
-      "es": "Hungary, long reliant on Russian energy, says it can stop using Russian gas by November 2027.",
-      "zh": "匈牙利2027年停用俄氣",
-      "zs": "一直依賴俄羅斯能源嘅匈牙利表示，可於2027年11月前停用俄國天然氣。",
-      "u": "https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027"
+      "en": "OECD lifts world growth forecast to 3.2%",
+      "es": "The OECD raised its 2026 global growth forecast to 3.2%, but sees the eurozone growing only 1%, with France weakest at 0.2%.",
+      "d": "Strong AI investment and government support helped economies cope with the energy shock. Spain leads big eurozone economies at 2.6%; Germany is at 1%. The ECB is expected to raise rates on 17 December, with eurozone inflation close to twice its target.",
+      "zh": "經合組織上調全球增長預測",
+      "zs": "經合組織將今年全球經濟增長預測升至3.2%，但歐元區只得1%，法國最弱僅0.2%。",
+      "zd": "人工智能投資強勁同政府支援，助各國頂住能源衝擊。西班牙以2.6%增長領先歐元區大國，德國1%。市場預期歐洲央行12月17日加息，歐元區通脹接近目標兩倍。",
+      "u": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+      "src": "Euronews",
+      "ll": [
+       48.86,
+       2.29
+      ],
+      "z": 5,
+      "pl": "Paris, France",
+      "pz": "法國巴黎"
      }
     ]
    },
@@ -136,25 +276,55 @@
     "nz": "香港",
     "s": [
      {
-      "en": "Abby Choi's ex-husband and in-laws guilty of murder",
-      "es": "A jury convicted Alex Kwong, his father and brother of murdering the model in 2023; all three were jailed for life.",
-      "zh": "蔡天鳳案三被告謀殺罪成",
-      "zs": "陪審團裁定鄺港智及其父兄謀殺罪成，三人被判終身監禁。",
-      "u": "https://www.thestar.com.my/aseanplus/2026/12/04/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder"
+      "en": "Life sentences for Abby Choi's killers",
+      "es": "Socialite Abby Choi's former husband and two former in-laws were given mandatory life sentences for murdering her in 2023.",
+      "d": "Ex-husband Alex Kwong was convicted by a 7-1 jury majority; his father Kwong Kau and brother Anthony Kwong were found guilty unanimously. The jury deliberated nearly 11 hours. Choi's mother said justice had finally been served, and the public gallery applauded.",
+      "zh": "蔡天鳳案三被告判終身監禁",
+      "zs": "名媛蔡天鳳前夫同兩名前姻親謀殺罪成，被判終身監禁。",
+      "zd": "前夫鄺港智由陪審團以7比1大比數裁定罪成，前家翁鄺球同前大伯鄺港傑則一致裁定罪成。陪審團商議近11小時。蔡母話終於討回公道，旁聽席有市民鼓掌。",
+      "u": "https://www.thestandard.com.hk/news/article/350466/Justice-has-finally-been-served-Abby-Chois-family-welcomes-murder-verdicts",
+      "src": "The Standard",
+      "ll": [
+       22.28,
+       114.17
+      ],
+      "z": 10,
+      "pl": "High Court, Hong Kong",
+      "pz": "香港高等法院"
      },
      {
-      "en": "Hong Kong business activity shrinks in November",
-      "es": "The PMI fell to 49.2 from 50.2, back in contraction, with new orders weak and firms cutting staff for eight months.",
-      "zh": "11月採購經理指數跌至49.2",
-      "zs": "香港PMI由50.2跌至49.2，重返收縮，新訂單轉弱，企業連續八個月裁員。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880143-20261203.htm"
+      "en": "HKMU hack may expose 670,000 people's data",
+      "es": "A suspected cyberattack on Hong Kong Metropolitan University may have leaked personal data of more than 670,000 people, the privacy watchdog says.",
+      "d": "Exposed data may include ID card and passport numbers, addresses, exam results and payment records. The university isolated the affected networks, blocked suspicious IP addresses and told users to reset passwords. Forensic experts are still investigating.",
+      "zh": "都會大學疑遭黑客入侵",
+      "zs": "私隱專員公署指，香港都會大學懷疑遭網絡攻擊，可能涉及逾67萬人個人資料。",
+      "zd": "外洩資料可能包括身份證及護照號碼、地址、考試成績同繳費紀錄。大學已隔離受影響網絡、封鎖可疑IP，並要求用戶重設密碼。數碼鑑證專家仍在調查。",
+      "u": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people",
+      "src": "The Standard",
+      "ll": [
+       22.32,
+       114.18
+      ],
+      "z": 10,
+      "pl": "Ho Man Tin, Hong Kong",
+      "pz": "香港何文田"
      },
      {
-      "en": "Lee plans incentives to attract new industries",
-      "es": "Chief Executive John Lee says the government will offer incentives to draw promising sectors to Hong Kong.",
-      "zh": "特首：推誘因吸引新產業",
-      "zs": "行政長官李家超表示，政府會推出誘因吸引具潛力產業落戶香港。",
-      "u": "https://news.rthk.hk/rthk/en/video-gallery.htm?vid=1880164"
+      "en": "Task force launches AI 'City Brain' project",
+      "es": "Chief Secretary Chan Kwok-ki chaired the first meeting of a task force building an AI system to help Hong Kong spot and respond to emergencies.",
+      "d": "The 'AI City Brain' will give departments real-time data, especially for severe weather and major incidents. A first interface for storm operations is due before the 2027 typhoon season, the initial phase by early 2028, and 1823 hotline data by late 2028.",
+      "zh": "政府啟動人工智能城市大腦",
+      "zs": "政務司司長陳國基主持專責小組首次會議，推展用人工智能應對緊急事故嘅系統。",
+      "zd": "「人工智能城市大腦」會為部門提供實時數據，尤其應對惡劣天氣同重大事故。應對風暴嘅基礎介面預計2027年風季前推出，首階段2028年初完成，2028年底接入1823熱線數據。",
+      "u": "https://www.thestandard.com.hk/news/article/350491/Hong-Kong-convenes-high-level-task-force-to-launch-artificial-intelligence-city-brain-project",
+      "src": "The Standard",
+      "ll": [
+       22.28,
+       114.17
+      ],
+      "z": 10,
+      "pl": "Admiralty, Hong Kong",
+      "pz": "香港金鐘"
      }
     ]
    },
@@ -164,25 +334,38 @@
     "nz": "日本",
     "s": [
      {
-      "en": "Yen slides past 161, US-Japan hold talks",
-      "es": "The yen fell to its weakest since July, prompting emergency US-Japan talks and fresh talk of intervention.",
-      "zh": "日圓跌穿161 美日急商",
-      "zs": "日圓兌美元跌穿161，創7月以來新低，美日緊急會談，市場關注會否入市干預。",
-      "u": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
+      "en": "Japan to scrap loss-making Cool Japan Fund",
+      "es": "The government will close the Cool Japan Fund, set up in 2013 to promote anime and food abroad, after losses of about ¥54 billion.",
+      "d": "The fund invested about ¥204 billion in 83 projects and was due to run until 2034. An expert panel blamed weak risk skills and the trade ministry itself. Trade Minister Ryosei Akazawa said he takes the findings seriously; a new body may fund overseas expansion.",
+      "zh": "日本將解散酷日本基金",
+      "zs": "政府決定解散2013年成立、推廣動漫同美食出海嘅酷日本基金，累計虧損約540億日圓。",
+      "zd": "基金向83個項目投資約2,040億日圓，原定運作至2034年。專家小組指基金欠缺風險評估人才，並批評經濟產業省。經產大臣赤澤亮正表示認真對待，政府或另設機構資助海外拓展。",
+      "u": "https://www.tokyoreporter.com/japan-news/government-scraps-abe-backed-cool-japan-fund-after-bleeding-%C2%A554-billion-in-public-money/",
+      "src": "Tokyo Reporter",
+      "ll": [
+       35.68,
+       139.75
+      ],
+      "z": 8,
+      "pl": "Tokyo, Japan",
+      "pz": "日本東京"
      },
      {
-      "en": "Education minister admits more fundraising parties",
-      "es": "Japan's education minister admitted holding more fundraising parties, deepening a scandal for the Takaichi government.",
-      "zh": "文部科學大臣醜聞擴大",
-      "zs": "日本文部科學大臣承認再舉辦籌款派對，醜聞擴大，高市政府受壓。",
-      "u": "https://japantimes.co.jp/news/2026/12/03/japan/politics/seki-diet-extension"
-     },
-     {
-      "en": "Nikkei extends rally to five days",
-      "es": "Tokyo's Nikkei index rose for a fifth straight day, closing at 60,632 on Wednesday.",
-      "zh": "日經指數連升五日",
-      "zs": "日經平均指數連升五個交易日，周三收報60,632點。",
-      "u": "https://newsonjapan.com/article/151615.php"
+      "en": "Japan weighs ¥100,000 yearly payments to workers",
+      "es": "Japan is considering paying up to ¥100,000 a year per worker, plus ¥40,000 per child, after a temporary food tax cut ends.",
+      "d": "Workers earning up to about ¥4.8m a year would qualify, over 30 million people, at a cost above ¥2.5 trillion. A two-earner family with two children could get about ¥280,000. PM Sanae Takaichi is expected to explain the plan to the upper house on Monday.",
+      "zh": "日本研每年派最多10萬日圓",
+      "zs": "日本考慮喺食品消費稅減免結束後，每名打工仔每年發最多10萬日圓，每個小朋友多4萬。",
+      "zd": "年收入約480萬日圓以下可受惠，涉及逾3,000萬人，開支超過2.5萬億日圓。雙職家庭有兩個小朋友每年可得約28萬日圓。首相高市早苗預計星期一向參議院委員會解釋方案。",
+      "u": "https://www.nippon.com/en/articles/-/58431",
+      "src": "Nippon.com (Jiji)",
+      "ll": [
+       35.68,
+       139.75
+      ],
+      "z": 8,
+      "pl": "Tokyo, Japan",
+      "pz": "日本東京"
      }
     ]
    },
@@ -192,25 +375,55 @@
     "nz": "台灣",
     "s": [
      {
-      "en": "Lai urges legislature to pass budget",
-      "es": "President Lai Ching-te pressed the opposition-led legislature to pass next year's central government budget.",
-      "zh": "賴清德促立法院通過預算",
-      "zs": "總統賴清德促請在野主導嘅立法院盡快通過明年中央政府預算。",
-      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868799"
+      "en": "Trump noncommittal on $14bn Taiwan arms sale",
+      "es": "Asked when he will decide on a pending US$14 billion arms sale to Taiwan, Trump said only 'We'll make a decision'.",
+      "d": "He first said a decision would come soon after his May summit with Xi Jinping in Beijing, over six months ago. Talking arms sales with Xi has raised worries about the 1982 Six Assurances. Xi is expected in Florida for the G20 in mid-December.",
+      "zh": "對台軍售特朗普未表態",
+      "zs": "被問到幾時決定140億美元對台軍售，特朗普只話「我哋會作決定」。",
+      "zd": "佢五月喺北京同習近平會面後曾話會盡快決定，至今已逾半年。特朗普同習近平討論對台軍售，引起外界擔心偏離1982年「六項保證」。習近平預計十二月中赴佛羅里達出席G20峰會。",
+      "u": "https://focustaiwan.tw/politics/202612050004",
+      "src": "Focus Taiwan",
+      "ll": [
+       34.26,
+       -118.82
+      ],
+      "z": 6,
+      "pl": "Simi Valley, California",
+      "pz": "美國加州"
      },
      {
-      "en": "Taiwan plans NT$30bn sovereign wealth fund agency",
-      "es": "The National Development Council plans an agency to run a proposed sovereign wealth fund, with NT$30 billion starting capital.",
-      "zh": "台擬設主權基金機構",
-      "zs": "國發會計劃成立機構管理主權財富基金，初始資本300億新台幣。",
-      "u": "https://focustaiwan.tw/politics/202612030020"
+      "en": "TSMC adds $100bn to Arizona chip plans",
+      "es": "TSMC broke ground on a new chip campus in Phoenix with Trump, adding $100bn to bring its Arizona investment to about $365bn.",
+      "d": "The 900-acre south campus is expected to create 18,000 TSMC jobs and 40,000 construction jobs. Executives from Apple, AMD, Qualcomm and Broadcom attended. Water use is a concern in drought-hit Phoenix. Chip shares fell sharply on the day, TSMC by over 4%.",
+      "zh": "台積電亞利桑那再加碼千億美元",
+      "zs": "台積電同特朗普出席鳳凰城新廠動土禮，再加碼1,000億美元，亞利桑那投資總額約3,650億美元。",
+      "zd": "佔地900英畝嘅南園區預計創造18,000個台積電職位同40,000個建築工作。蘋果、AMD、高通同博通高層出席。乾旱嘅鳳凰城用水成隱憂。當日晶片股大跌，台積電跌逾4%。",
+      "u": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
+      "src": "Al Jazeera",
+      "ll": [
+       33.38,
+       -112.07
+      ],
+      "z": 8,
+      "pl": "Phoenix, Arizona, US",
+      "pz": "美國亞利桑那州鳳凰城"
      },
      {
-      "en": "Longtan Science Park to nearly double in size",
-      "es": "The Cabinet approved adding about 105 hectares to Longtan Science Park, a key hub for chipmakers.",
-      "zh": "龍潭科學園區擴建近一倍",
-      "zs": "行政院批准龍潭科學園區擴建約105公頃，面積接近倍增，支援半導體業。",
-      "u": "https://focustaiwan.tw/business/202612030024"
+      "en": "Taiwan shares slump 2.57%",
+      "es": "Taiwan's main stock index fell more than 1,000 points on Friday to close at 40,963.",
+      "d": "The Taiex dropped 1,079.63 points, or 2.57%, with turnover of NT$850.77 billion (US$25.83 billion). Global chip stocks also slid on the day, with Nvidia down over 7% in New York.",
+      "zh": "台股重挫2.57%",
+      "zs": "台股周五跌逾千點，收報40,963點。",
+      "zd": "加權指數跌1,079.63點或2.57%，成交額8,507.7億台幣（約258億美元）。當日全球晶片股同樣下挫，紐約Nvidia跌超過7%。",
+      "u": "https://focustaiwan.tw/business/202612040008",
+      "src": "Focus Taiwan",
+      "ll": [
+       25.03,
+       121.56
+      ],
+      "z": 10,
+      "pl": "Taipei, Taiwan",
+      "pz": "台灣台北"
      }
     ]
    }
@@ -218,96 +431,92 @@
  },
  "sources": [
   {
-   "title": "November breaks the 2C global warming mark",
-   "url": "https://www.democracynow.org/2026/12/3/headlines/climate_scientists_alarmed_after_global_heating_breached_2_degree_benchmark_in_november"
+   "title": "US F-16 crashes near Strait of Hormuz (Al Jazeera)",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
   },
   {
-   "title": "Russian strikes kill over 24 across Ukraine",
-   "url": "https://www.democracynow.org/2026/12/3/headlines/russian_attacks_on_ukraine_kill_more_than_2_dozen_including_bassist_in_national_opera"
+   "title": "Russian missiles hit Kyiv again, two killed (Al Jazeera)",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
   },
   {
-   "title": "Tanker hits Iranian sea mine in Hormuz",
-   "url": "https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz"
+   "title": "Tunnel fire in China kills 26 (Al Jazeera)",
+   "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
   },
   {
-   "title": "Nvidia boss admits chips were smuggled to China",
-   "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
+   "title": "Allies vow tougher action on Russia's shadow fleet (Al Jazeera)",
+   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
   },
   {
-   "title": "At least 224 migrants die off Mauritania",
-   "url": "https://www.democracynow.org/2026/12/3/headlines/at_least_224_migrants_die_in_shipwreck_near_mauritania_while_attempting_to_reach_spanish_islands"
+   "title": "Netanyahu's rivals close in on new government (Al Jazeera)",
+   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
   },
   {
-   "title": "Household levy for BBC back on the table",
-   "url": "https://www.thebrief.news/en/standard/article/50008/household-levy-for-bbc-back-on-the-table-in-funding-talks"
+   "title": "Unions condemn plan to cap public pay at 2.4% (The Independent)",
+   "url": "https://uk.news.yahoo.com/chancellor-points-squeeze-public-spending-173524513.html"
   },
   {
-   "title": "AI model cracks UK's toughest hacking test",
-   "url": "https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours"
+   "title": "Rosebank oil field decision likely delayed (ITV News)",
+   "url": "https://www.itv.com/news/2026-12-03/labour-mps-could-be-forced-to-vote-on-future-of-rosebank"
   },
   {
-   "title": "BBC orders review of Israel-Palestine coverage",
-   "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine"
+   "title": "UK and France denounce fake Macron-Burnham call (Euronews)",
+   "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call"
   },
   {
-   "title": "Tech giants warn AI is weakening encryption",
-   "url": "https://www.democracynow.org/2026/12/3/headlines/tech_companies_warn_ai_systems_have_made_progress_toward_breaking_common_encryption_standards"
+   "title": "John Bolton sentenced to six months in prison (Al Jazeera)",
+   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
   },
   {
-   "title": "Supreme Court doubts bans on AR-15 rifles",
-   "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
+   "title": "Trump signs permitting law, eyes Keystone XL (Democracy Now!)",
+   "url": "https://www.democracynow.org/2026/12/4/headlines/trump_announces_plans_to_revive_keystone_xl_pipeline_as_he_signs_permitting_reform_bill"
   },
   {
-   "title": "Trump to sign energy permitting overhaul",
-   "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
+   "title": "Senators grill Nvidia boss over chips in China (Democracy Now!)",
+   "url": "https://www.democracynow.org/2026/12/4/headlines/senators_grill_nvidia_ceo_jensen_huang_over_chips_sent_to_china"
   },
   {
-   "title": "EU agrees to cut visas for Russian tourists",
-   "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
+   "title": "Allies agree crackdown on Russian oil tankers (Euronews)",
+   "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
   },
   {
-   "title": "Germany summons Russian envoy, sends more missiles",
-   "url": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
+   "title": "Vučić's party boycotts Serbian presidential vote (Euronews)",
+   "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-"
   },
   {
-   "title": "Hungary ready to drop Russian gas by 2027",
-   "url": "https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027"
+   "title": "OECD lifts world growth forecast to 3.2% (Euronews)",
+   "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock"
   },
   {
-   "title": "Abby Choi's ex-husband and in-laws guilty of murder",
-   "url": "https://www.thestar.com.my/aseanplus/2026/12/04/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder"
+   "title": "Life sentences for Abby Choi's killers (The Standard)",
+   "url": "https://www.thestandard.com.hk/news/article/350466/Justice-has-finally-been-served-Abby-Chois-family-welcomes-murder-verdicts"
   },
   {
-   "title": "Hong Kong business activity shrinks in November",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880143-20261203.htm"
+   "title": "HKMU hack may expose 670,000 people's data (The Standard)",
+   "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people"
   },
   {
-   "title": "Lee plans incentives to attract new industries",
-   "url": "https://news.rthk.hk/rthk/en/video-gallery.htm?vid=1880164"
+   "title": "Task force launches AI 'City Brain' project (The Standard)",
+   "url": "https://www.thestandard.com.hk/news/article/350491/Hong-Kong-convenes-high-level-task-force-to-launch-artificial-intelligence-city-brain-project"
   },
   {
-   "title": "Yen slides past 161, US-Japan hold talks",
-   "url": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
+   "title": "Japan to scrap loss-making Cool Japan Fund (Tokyo Reporter)",
+   "url": "https://www.tokyoreporter.com/japan-news/government-scraps-abe-backed-cool-japan-fund-after-bleeding-%C2%A554-billion-in-public-money/"
   },
   {
-   "title": "Education minister admits more fundraising parties",
-   "url": "https://japantimes.co.jp/news/2026/12/03/japan/politics/seki-diet-extension"
+   "title": "Japan weighs ¥100,000 yearly payments to workers (Nippon.com (Jiji))",
+   "url": "https://www.nippon.com/en/articles/-/58431"
   },
   {
-   "title": "Nikkei extends rally to five days",
-   "url": "https://newsonjapan.com/article/151615.php"
+   "title": "Trump noncommittal on $14bn Taiwan arms sale (Focus Taiwan)",
+   "url": "https://focustaiwan.tw/politics/202612050004"
   },
   {
-   "title": "Lai urges legislature to pass budget",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868799"
+   "title": "TSMC adds $100bn to Arizona chip plans (Al Jazeera)",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
   },
   {
-   "title": "Taiwan plans NT$30bn sovereign wealth fund agency",
-   "url": "https://focustaiwan.tw/politics/202612030020"
-  },
-  {
-   "title": "Longtan Science Park to nearly double in size",
-   "url": "https://focustaiwan.tw/business/202612030024"
+   "title": "Taiwan shares slump 2.57% (Focus Taiwan)",
+   "url": "https://focustaiwan.tw/business/202612040008"
   }
  ]
 }
