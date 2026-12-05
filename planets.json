@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:11Z",
+ "updated": "2026-12-05T14:42Z",
  "planets": {
   "Mercury": {
    "img": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001922/GSFC_20171208_Archive_e001922~small.jpg",
@@ -59,12 +59,12 @@
    "id": "PIA01492"
   },
   "Earth": {
-   "img": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201221302.jpg",
+   "img": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202215419.jpg",
    "title": "Earth from DSCOVR, 1.5 million km away",
-   "date": "2026-12-01 22:08",
+   "date": "2026-12-02 21:49",
    "by": "NASA EPIC / DSCOVR",
    "text": "Whole sunlit Earth, taken every day from a million miles away.",
-   "id": "epic_1b_20261201221302"
+   "id": "epic_1b_20261202215419"
   }
  }
 }
