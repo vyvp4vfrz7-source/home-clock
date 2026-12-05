@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-04T17:50+00:00",
+ "updated": "2026-12-05T05:55+00:00",
  "en": {
-  "greeting": "Good evening — Friday 4 December",
+  "greeting": "Good morning — Saturday 5 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Fire at Russian nuclear research centre kills five",
-      "d": "Five staff died in a fire at Russia's Sarov nuclear weapons research centre. Officials say there is no radiation risk to the public.",
-      "u": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/"
+      "t": "AI stock sell-off drags Nasdaq down 2.4%",
+      "d": "Nvidia fell almost 8% and Oracle 9.5% after reports that OpenAI missed its revenue target and Nvidia may delay a filing. Investors are questioning how fast AI spending will pay off.",
+      "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
      },
      {
-      "t": "Iran says Hormuz stays shut as more tankers hit mines",
-      "d": "Tehran claims more tankers have struck sea mines and says the Strait of Hormuz stays closed until its conditions are met, keeping oil markets on edge.",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+      "t": "Bitcoin crashes below $50,000 for the first time in two years",
+      "d": "Bitcoin fell about 14% on Friday, around 60% below its 2025 peak, amid fears that AI advances could weaken the cryptography that secures it.",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
      },
      {
-      "t": "US economy loses 6,000 jobs in November",
-      "d": "Official figures show US payrolls fell slightly last month, pointing to a stalled labour market and adding pressure on the Fed to cut rates.",
-      "u": "https://washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market"
+      "t": "US destroys Iranian mine-laying drone as Hormuz attacks go on",
+      "d": "Iran says three more tankers were hit by mines, while Qatar and the UAE met JD Vance to try to restart US–Iran talks. The strait remains a big risk for oil supplies.",
+      "u": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Fake Burnham–Macron call feeds Kremlin propaganda",
-      "d": "Russia amplified a fabricated transcript of a call between the UK and French leaders about Kaliningrad; London and Paris both say it is fake.",
-      "u": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/"
+      "t": "Russia hits Kyiv with rare daylight strikes",
+      "d": "Russian missiles and drones struck Kyiv and a shopping centre elsewhere in Ukraine, while Ukraine says it hit a Russian explosives plant overnight. Peace hopes look faint.",
+      "u": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572"
      },
      {
-      "t": "At least 62 killed in Indonesia's Papua unrest",
-      "d": "Indonesian police say at least 62 people have died in violence in Papua, one of the deadliest flare-ups in the restive region in years.",
-      "u": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      "t": "Xi Jinping hosts Kim Jong Un in Beijing",
+      "d": "The Chinese and North Korean leaders pledged closer ties, a sign of Beijing's renewed backing for Pyongyang.",
+      "u": "https://www.bbc.com/news/articles/c6j9myvpx1xvo"
      },
      {
-      "t": "Houthi strike on Saudi base kills Syria's navy chief",
-      "d": "Officials say a Houthi attack on a Saudi military base killed Syria's navy commander and three other Syrian officers, widening the regional war.",
-      "u": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+      "t": "Eisenkot races Sunday deadline to oust Netanyahu",
+      "d": "Israel's opposition leader is still trying to form a coalition and may seek a two-week extension, as talks with an ultra-Orthodox party hinge on its rabbis.",
+      "u": "https://ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news"
      },
      {
-      "t": "Hong Kong court convicts Abby Choi's ex-husband and in-laws",
-      "d": "A Hong Kong jury found model Abby Choi's former husband and his relatives guilty over her 2023 murder, ending a case that shocked the city.",
-      "u": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder"
+      "t": "Ethiopia's Abiy to become president after rule change",
+      "d": "Constitutional changes will move Prime Minister Abiy Ahmed into a strengthened presidency, tightening his grip on power.",
+      "u": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
      }
     ]
    },
@@ -52,24 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Microsoft offers buyouts to about 60,000 staff",
-      "d": "Microsoft is offering voluntary exits to over a quarter of its workforce, including Windows, Xbox and Copilot teams, as it reshapes around AI.",
-      "u": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+      "t": "OECD warns AI sell-off and oil shocks could slow growth",
+      "d": "The OECD says a deeper fall in AI-linked shares and Middle East energy disruption are the biggest risks to the world economy.",
+      "u": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
      },
      {
-      "t": "Anthropic set to join the Nasdaq 100",
-      "d": "Anthropic is expected to enter the Nasdaq 100 in December's annual reshuffle, which could trigger heavy buying by index funds.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+      "t": "OpenAI misses internal revenue target",
+      "d": "OpenAI ended November near $50bn in annualised revenue, roughly flat for two months and about 20% below plan, raising doubts ahead of a possible 2027 listing.",
+      "u": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
      },
      {
-      "t": "World's billionaires pass 3,000 for first time",
-      "d": "A Swiss bank's annual report says the number of billionaires worldwide has topped 3,000, driven by soaring tech and AI fortunes.",
-      "u": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says"
-     },
-     {
-      "t": "UN shipping talks fail to agree carbon price",
-      "d": "Talks at the UN's maritime agency ended without a deal on pricing shipping emissions, pushing any scheme back to 2029 at the earliest.",
-      "u": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/"
+      "t": "India's central bank surprises with a big rate rise",
+      "d": "The Reserve Bank of India raised rates by 0.5 points to fight inflation risks, more than markets expected.",
+      "u": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/"
      }
     ]
    },
@@ -77,34 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Ghana caps cash withdrawals after suspected AI attack",
-      "d": "Ghana's central bank limited bank and mobile-money withdrawals after cyberattacks officials suspect came from a swarm of AI agents; it says no funds were altered.",
-      "u": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+      "t": "Nvidia's Jensen Huang has lost his security clearance",
+      "d": "US Energy Secretary Chris Wright said Huang's clearance was revoked and is unlikely to return, after reports Nvidia chips helped train a Chinese satellite AI used by Iran.",
+      "u": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905"
      },
      {
-      "t": "DeepMind AI agents prove part of 42-year-old maths conjecture",
-      "d": "Google DeepMind agents on an internal Gemini 4 build, guided by a mathematician, proved part of a 1984 number theory prediction; the papers aren't yet peer reviewed.",
-      "u": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+      "t": "NSA urges rapid switch to quantum-safe encryption",
+      "d": "Apple, Google, Microsoft, Amazon and Anthropic back the push to move to post-quantum cryptography before quantum computers can break today's codes.",
+      "u": "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory/"
      },
      {
-      "t": "DeepSeek may hold back its most powerful models",
-      "d": "DeepSeek's new safety policy says it won't openly release a frontier model with risky cyber or bio abilities unless it shows a clear safety margin.",
-      "u": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+      "t": "Chrome will warn on weakly encrypted sites from March 2027",
+      "d": "Google plans to stop trusting some certificate chains, showing full-screen warnings on sites that don't upgrade their encryption.",
+      "u": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
      },
      {
-      "t": "DoorDash reveals AI-assisted data breach",
-      "d": "Hackers using AI took DoorDash customers' names, emails, phone numbers and addresses, but not passwords or card details.",
-      "u": "https://www.wgrz.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e"
+      "t": "Amazon and Nvidia expand open-weight AI models",
+      "d": "Both firms released more freely downloadable models as US companies compete with Chinese open models for developers.",
+      "u": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
      },
      {
-      "t": "Amazon pulls most AI chatbot toys",
-      "d": "Amazon now requires pre-approval for AI toys after tests found unsafe and sexual replies; over 150 groups had urged a ban.",
-      "u": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+      "t": "Bill Gates warns of a wave of AI cyberattacks",
+      "d": "Gates told Congress AI will soon outperform people at most tasks and that banks and hospitals face attacks before AI-written code makes systems safer.",
+      "u": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
      },
      {
-      "t": "US Congress nears tougher China AI chip curbs",
-      "d": "Lawmakers moved closer to tighter export limits on Nvidia chips and ASML chipmaking tools to China, a day after Nvidia's CEO admitted smuggling.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+      "t": "Mistral launches an AI model for car-crash simulation",
+      "d": "Crashtral, a small 1.5bn-parameter model, aims to speed up crash testing that normally needs hours of supercomputer time.",
+      "u": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
      }
     ]
    },
@@ -112,24 +107,24 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Google releases MedGemma 2 open medical AI",
-      "d": "Google's new open health model can call medical tools and comes in a server version and a small one that runs on phones and laptops.",
-      "u": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      "t": "AI tool spots every kidney cancer in UK screening trial",
+      "d": "In a Cambridge-led study, the AI found all confirmed kidney cancers on CT scans, suggesting it could support wider screening.",
+      "u": "https://www.brightsurf.com/news/86ZMPZR8/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial.html"
      },
      {
-      "t": "Biofeedback app cuts migraine days by 30%",
-      "d": "A Norwegian randomised trial found a smartphone biofeedback app reduced migraine days and pain, offering a drug-free option.",
-      "u": "https://www.brightsurf.com/news/LVDOX53L/fewer-migraine-days-and-less-pain-with-a-new-app.html"
+      "t": "Europe's weather centre launches AI forecasts weeks ahead",
+      "d": "ECMWF's new AI system predicts conditions two to six weeks out and in some ways beats traditional physics-based models.",
+      "u": "https://www.brightsurf.com/news/L7VEZVZ8/ecmwf-releases-first-ai-sub-seasonal-forecast-charts.html"
      },
      {
-      "t": "Diabetes may skew Alzheimer's blood tests",
-      "d": "University of Minnesota researchers found diabetes and metabolic factors can reduce the accuracy of new Alzheimer's blood biomarker tests.",
-      "u": "https://www.brightsurf.com/news/86ZMP7G8/university-of-minnesota-research-finds-diabetes-may-affect-accuracy-of-alzheimers-blood-tests.html"
+      "t": "The world's worst droughts are increasingly happening together",
+      "d": "A study finds severe droughts are becoming more frequent and synchronised, hitting 72% of climate regions and straining global food supplies.",
+      "u": "https://www.brightsurf.com/news/1WRDXR9L/the-worlds-worst-droughts-are-syncing-up.html"
      },
      {
-      "t": "NIH to require preprints for funded research",
-      "d": "The US health agency plans to make grant holders post papers on preprint servers when they submit to journals, speeding public access.",
-      "u": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541"
+      "t": "Doctors warn this H1N1 flu season is especially severe",
+      "d": "An ICU doctor describes hospitals filling with seriously ill flu patients and urges people to get vaccinated.",
+      "u": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/"
      }
     ]
    },
@@ -137,44 +132,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham weighs household levy to fund the BBC",
-      "d": "The PM is considering a charge on all households, possibly below today's licence fee, after a backlash against charging streaming-only viewers.",
-      "u": "https://www.independent.co.uk/news/uk/politics/andy-burnham-bbc-hosuehold-levy-licence-fee-b3096657.html"
+      "t": "King Charles launches AI principles with tech giants",
+      "d": "At Buckingham Palace, the King unveiled the Dumfries House Principles with Nvidia, OpenAI, Anthropic and others, saying developers share responsibility for foreseeable harms.",
+      "u": "https://finance.yahoo.com/technology/ai/articles/king-charles-gathers-nvidia-anthropic-123140776.html"
      },
      {
-      "t": "Three charged over Sheffield Forgemasters break-in bid",
-      "d": "Three men were charged after an attempted entry at the Sheffield defence steel plant, which supplies the military; they appear in court on 14 December.",
-      "u": "https://www.bbc.co.uk/news/articles/cmq5vq1edv8eo"
+      "t": "Palestine Action activists guilty over defence firm attack",
+      "d": "A jury convicted activists over a break-in and damage at a UK defence company's site.",
+      "u": "https://www.reuters.com/business/aerospace-defense/palestine-action-activists-guilty-over-attack-uk-defence-company-2026-12-03/"
      },
      {
-      "t": "UK AI institute: GPT-6.2 Astra beats tough cyber test",
-      "d": "The AI Security Institute said the model cleared a hard cyber range in all runs with safeguards off; the NCSC urged firms to review defences.",
-      "u": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+      "t": "Bosses fear a winter crunch but warm to Burnham",
+      "d": "An Ipsos poll found 80% of business leaders worried about the next six months, though they rate Labour most trusted on the economy.",
+      "u": "https://www.cityam.com/business-chiefs-sound-warning-on-economys-winter-crunch-but-bosses-warm-to-burnham/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月4日星期五",
+  "greeting": "早晨 — 12月5日星期六",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "俄羅斯核研究中心火警五死",
-      "d": "俄羅斯薩羅夫核武研究中心發生火警，五名職員死亡。當局稱事件不會造成輻射風險。",
-      "u": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/"
+      "t": "人工智能股遭拋售 納指跌2.4%",
+      "d": "有報道指OpenAI收入未達目標、Nvidia或延遲提交報告，Nvidia股價急挫近8%，Oracle跌9.5%。投資者質疑人工智能投資何時見回報。",
+      "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
      },
      {
-      "t": "伊朗稱更多油輪觸雷 荷姆茲續封",
-      "d": "伊朗聲稱再有油輪觸雷，並指在其條件獲滿足前荷姆茲海峽會繼續關閉，石油市場持續緊張。",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+      "t": "比特幣兩年來首次跌穿5萬美元",
+      "d": "比特幣周五急跌約14%，較2025年高位低約六成，市場憂慮人工智能進步或削弱其加密保護。",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
      },
      {
-      "t": "美國11月職位減少6000個",
-      "d": "官方數據顯示美國上月非農職位輕微下跌，反映勞動市場停滯，聯儲局減息壓力增加。",
-      "u": "https://washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market"
+      "t": "美軍摧毀伊朗佈雷無人艇 荷姆茲海峽襲擊未停",
+      "d": "伊朗稱再有三艘油輪觸雷，卡塔爾及阿聯酋官員與美國副總統萬斯會面，嘗試重啟美伊談判。海峽局勢仍威脅石油供應。",
+      "u": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
      }
     ]
    },
@@ -182,24 +177,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "賓咸馬克龍「假通話」被俄方炒作",
-      "d": "俄羅斯大肆傳播一份涉及加里寧格勒的英法領袖通話假紀錄，倫敦和巴黎均指內容屬捏造。",
-      "u": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/"
+      "t": "俄羅斯罕有日間空襲基輔",
+      "d": "俄軍導彈及無人機襲擊基輔及烏克蘭另一地商場；烏方稱夜間擊中俄羅斯炸藥廠。和平前景黯淡。",
+      "u": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572"
      },
      {
-      "t": "印尼巴布亞動亂最少62死",
-      "d": "印尼警方表示巴布亞暴力事件最少造成62人死亡，是該動盪地區多年來最嚴重的衝突之一。",
-      "u": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      "t": "習近平在北京接待金正恩",
+      "d": "中朝領導人承諾加強關係，顯示北京再度支持平壤。",
+      "u": "https://www.bbc.com/news/articles/c6j9myvpx1xvo"
      },
      {
-      "t": "胡塞武裝襲沙特基地 敘利亞海軍司令亡",
-      "d": "官員指胡塞武裝襲擊沙特軍事基地，炸死敘利亞海軍司令及另外三名敘利亞軍官，地區戰火擴大。",
-      "u": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+      "t": "艾森科特趕在周日限期前爭取推倒內塔尼亞胡",
+      "d": "以色列反對派領袖仍在組建聯合政府，或要求延期兩星期；與極端正統派政黨的談判取決於其拉比是否同意。",
+      "u": "https://ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news"
      },
      {
-      "t": "蔡天鳳案 前夫及前夫家人罪成",
-      "d": "香港陪審團裁定名模蔡天鳳的前夫及其家人就2023年謀殺案罪成，這宗震驚全城的案件告一段落。",
-      "u": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder"
+      "t": "埃塞俄比亞總理阿比修憲後將出任總統",
+      "d": "修憲後阿比將出任權力擴大的總統，進一步鞏固權力。",
+      "u": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
      }
     ]
    },
@@ -207,24 +202,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Microsoft向約六萬員工提自願離職",
-      "d": "Microsoft向逾四分一員工，包括Windows、Xbox及Copilot團隊提供自願離職方案，配合轉型AI。",
-      "u": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+      "t": "經合組織警告人工智能股災及油價衝擊或拖慢增長",
+      "d": "經合組織指，人工智能相關股份進一步下跌及中東能源受阻，是環球經濟最大風險。",
+      "u": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
      },
      {
-      "t": "Anthropic將納入納指100",
-      "d": "Anthropic預計在12月年度檢討中加入納斯達克100指數，或帶動指數基金大量買入。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+      "t": "OpenAI收入未達內部目標",
+      "d": "OpenAI截至11月年化收入約500億美元，兩個月來大致持平，較目標低約兩成，令人質疑其2027年上市前景。",
+      "u": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
      },
      {
-      "t": "全球億萬富翁首破3000人",
-      "d": "瑞士銀行年度報告指全球億萬富翁人數首次超過3000人，科技及AI財富急升是主因。",
-      "u": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says"
-     },
-     {
-      "t": "聯合國航運碳價談判破裂",
-      "d": "國際海事組織談判未能就航運排放定價達成協議，任何機制最早要到2029年才推行。",
-      "u": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/"
+      "t": "印度央行意外大幅加息",
+      "d": "印度儲備銀行加息半厘以應對通脹風險，幅度高於市場預期。",
+      "u": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/"
      }
     ]
    },
@@ -232,34 +222,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "加納疑遭AI攻擊 限制提款",
-      "d": "加納央行在網絡攻擊後限制銀行及流動錢包提款，官員懷疑是一群AI代理協同發動，央行稱客戶資金未受影響。",
-      "u": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+      "t": "Nvidia黃仁勳被撤銷安全許可",
+      "d": "美國能源部長賴特表示，黃仁勳的安全許可已被撤銷，且不大可能恢復；此前有報道指Nvidia晶片曾協助訓練被伊朗利用的中國衛星人工智能。",
+      "u": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905"
      },
      {
-      "t": "DeepMind AI證明42年前數學猜想一部分",
-      "d": "Google DeepMind的AI代理在數學家指導下，證明1984年一個數論猜想的部分內容，論文仍未經同行評審。",
-      "u": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+      "t": "美國國安局促盡快轉用抗量子加密",
+      "d": "Apple、Google、Microsoft、Amazon及Anthropic支持在量子電腦能破解現有密碼前，轉用後量子加密技術。",
+      "u": "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory/"
      },
      {
-      "t": "DeepSeek或不再公開最強模型",
-      "d": "DeepSeek新安全政策指，若頂尖模型具網絡或生化等高風險能力，除非證明有足夠安全餘地，否則不會開源發布。",
-      "u": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+      "t": "Chrome明年3月起警告加密較弱網站",
+      "d": "Google計劃不再信任部分證書鏈，未有升級加密的網站將顯示全屏警告。",
+      "u": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
      },
      {
-      "t": "DoorDash遭AI輔助黑客入侵",
-      "d": "黑客借助AI盜取DoorDash客戶姓名、電郵、電話及地址，但密碼和信用卡資料未有外洩。",
-      "u": "https://www.wgrz.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e"
+      "t": "Amazon與Nvidia擴大開放權重人工智能模型",
+      "d": "兩家公司推出更多可免費下載的模型，美國企業與中國開放模型爭奪開發者。",
+      "u": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
      },
      {
-      "t": "Amazon下架大部分AI聊天玩具",
-      "d": "測試發現AI玩具會作出不安全及色情回應後，Amazon要求這類玩具須預先審批，逾150個團體曾促請禁售。",
-      "u": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+      "t": "蓋茨警告人工智能網絡攻擊潮",
+      "d": "蓋茨向國會表示，人工智能快將在大部分工作上勝過人類，而銀行及醫院在人工智能寫的程式令系統更安全之前，將面對攻擊。",
+      "u": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
      },
      {
-      "t": "美國會擬收緊對華AI晶片管制",
-      "d": "國會議員推動收緊向中國出口Nvidia晶片及ASML光刻設備，Nvidia行政總裁前一日承認晶片被走私。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+      "t": "Mistral推出汽車撞擊模擬人工智能模型",
+      "d": "Crashtral只有15億參數，目標加快原本要用超級電腦運算數小時的撞擊測試。",
+      "u": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
      }
     ]
    },
@@ -267,24 +257,24 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "Google推出開源醫療AI MedGemma 2",
-      "d": "Google新開源醫療模型可調用醫療工具，設伺服器版及可在手機和手提電腦運行的小型版。",
-      "u": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      "t": "英國篩查試驗中 人工智能找出所有腎癌個案",
+      "d": "劍橋大學主導的研究中，人工智能在電腦掃描中找出全部確診腎癌，顯示可協助更大規模篩查。",
+      "u": "https://www.brightsurf.com/news/86ZMPZR8/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial.html"
      },
      {
-      "t": "生物反饋手機程式減少三成偏頭痛日數",
-      "d": "挪威隨機對照試驗發現，一款生物反饋手機程式可減少偏頭痛日數及痛楚，提供非藥物選擇。",
-      "u": "https://www.brightsurf.com/news/LVDOX53L/fewer-migraine-days-and-less-pain-with-a-new-app.html"
+      "t": "歐洲天氣中心推出數星期後的人工智能預報",
+      "d": "歐洲中期天氣預報中心的新系統可預測兩至六星期後的天氣，部分表現勝過傳統物理模型。",
+      "u": "https://www.brightsurf.com/news/L7VEZVZ8/ecmwf-releases-first-ai-sub-seasonal-forecast-charts.html"
      },
      {
-      "t": "糖尿病或影響認知障礙症血液測試",
-      "d": "明尼蘇達大學研究發現，糖尿病及代謝因素可能降低新式阿茲海默症血液測試的準確度。",
-      "u": "https://www.brightsurf.com/news/86ZMP7G8/university-of-minnesota-research-finds-diabetes-may-affect-accuracy-of-alzheimers-blood-tests.html"
+      "t": "全球最嚴重旱災愈來愈同時出現",
+      "d": "研究發現嚴重旱災愈趨頻密及同步，影響72%氣候區域，令全球糧食供應受壓。",
+      "u": "https://www.brightsurf.com/news/1WRDXR9L/the-worlds-worst-droughts-are-syncing-up.html"
      },
      {
-      "t": "美國NIH要求資助研究須發預印本",
-      "d": "美國國家衞生研究院計劃規定受資助研究人員投稿期刊時，須同時把論文上載至預印本平台。",
-      "u": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541"
+      "t": "醫生警告今季H1N1流感特別嚴重",
+      "d": "一名深切治療部醫生形容醫院擠滿重症流感病人，呼籲市民接種疫苗。",
+      "u": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/"
      }
     ]
    },
@@ -292,19 +282,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸研究向全民徵費資助BBC",
-      "d": "首相賓咸考慮向所有住戶徵費資助BBC，金額或低於現時牌照費，此前向只看串流者收費的建議惹來反彈。",
-      "u": "https://www.independent.co.uk/news/uk/politics/andy-burnham-bbc-hosuehold-levy-licence-fee-b3096657.html"
+      "t": "英皇查理斯與科技巨頭推出人工智能原則",
+      "d": "英皇在白金漢宮與Nvidia、OpenAI、Anthropic等公司公布「鄧弗里斯府原則」，指開發者須為可預見的傷害分擔責任。",
+      "u": "https://finance.yahoo.com/technology/ai/articles/king-charles-gathers-nvidia-anthropic-123140776.html"
      },
      {
-      "t": "三男涉闖謝菲爾德國防鋼廠被控",
-      "d": "三名男子涉嫌企圖闖入為軍方供貨的謝菲爾德Forgemasters鋼廠被落案起訴，12月14日提堂。",
-      "u": "https://www.bbc.co.uk/news/articles/cmq5vq1edv8eo"
+      "t": "「巴勒斯坦行動」成員襲擊國防公司罪成",
+      "d": "陪審團裁定多名成員闖入英國一家國防公司並造成破壞罪成。",
+      "u": "https://www.reuters.com/business/aerospace-defense/palestine-action-activists-guilty-over-attack-uk-defence-company-2026-12-03/"
      },
      {
-      "t": "英國AI研究所：GPT-6.2 Astra通過網絡攻防測試",
-      "d": "AI安全研究所指該模型在關閉防護下每次都完成高難度網絡攻防測試，國家網絡安全中心促機構檢視防禦。",
-      "u": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+      "t": "商界憂慮寒冬經濟 但對賓咸改觀",
+      "d": "Ipsos調查發現八成企業領袖擔心未來六個月經濟，但認為工黨最值得信賴處理經濟。",
+      "u": "https://www.cityam.com/business-chiefs-sound-warning-on-economys-winter-crunch-but-bosses-warm-to-burnham/"
      }
     ]
    }
@@ -312,100 +302,32 @@
  },
  "sources": [
   {
-   "title": "Fire at Russian nuclear research centre kills five",
-   "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/"
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
   },
   {
-   "title": "Iran says Hormuz stays shut as more tankers hit mines",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+   "title": "AP via KSAT",
+   "url": "https://ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news"
   },
   {
-   "title": "US economy loses 6,000 jobs in November",
-   "url": "https://washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market"
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
   },
   {
-   "title": "Fake Burnham–Macron call feeds Kremlin propaganda",
-   "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/"
+   "title": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/"
   },
   {
-   "title": "At least 62 killed in Indonesia's Papua unrest",
-   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+   "title": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
   },
   {
-   "title": "Houthi strike on Saudi base kills Syria's navy chief",
-   "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+   "title": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/"
   },
   {
-   "title": "Hong Kong court convicts Abby Choi's ex-husband and in-laws",
-   "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder"
-  },
-  {
-   "title": "Microsoft offers buyouts to about 60,000 staff",
-   "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
-  },
-  {
-   "title": "Anthropic set to join the Nasdaq 100",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
-  },
-  {
-   "title": "World's billionaires pass 3,000 for first time",
-   "url": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says"
-  },
-  {
-   "title": "UN shipping talks fail to agree carbon price",
-   "url": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/"
-  },
-  {
-   "title": "Ghana caps cash withdrawals after suspected AI attack",
-   "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
-  },
-  {
-   "title": "DeepMind AI agents prove part of 42-year-old maths conjecture",
-   "url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
-  },
-  {
-   "title": "DeepSeek may hold back its most powerful models",
-   "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
-  },
-  {
-   "title": "DoorDash reveals AI-assisted data breach",
-   "url": "https://www.wgrz.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e"
-  },
-  {
-   "title": "Amazon pulls most AI chatbot toys",
-   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-  },
-  {
-   "title": "US Congress nears tougher China AI chip curbs",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-  },
-  {
-   "title": "Google releases MedGemma 2 open medical AI",
-   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
-  },
-  {
-   "title": "Biofeedback app cuts migraine days by 30%",
-   "url": "https://www.brightsurf.com/news/LVDOX53L/fewer-migraine-days-and-less-pain-with-a-new-app.html"
-  },
-  {
-   "title": "Diabetes may skew Alzheimer's blood tests",
-   "url": "https://www.brightsurf.com/news/86ZMP7G8/university-of-minnesota-research-finds-diabetes-may-affect-accuracy-of-alzheimers-blood-tests.html"
-  },
-  {
-   "title": "NIH to require preprints for funded research",
-   "url": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541"
-  },
-  {
-   "title": "Burnham weighs household levy to fund the BBC",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-bbc-hosuehold-levy-licence-fee-b3096657.html"
-  },
-  {
-   "title": "Three charged over Sheffield Forgemasters break-in bid",
-   "url": "https://www.bbc.co.uk/news/articles/cmq5vq1edv8eo"
-  },
-  {
-   "title": "UK AI institute: GPT-6.2 Astra beats tough cyber test",
-   "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+   "title": "BBC",
+   "url": "https://www.bbc.com/news/articles/c6j9myvpx1xvo"
   }
  ]
 }
