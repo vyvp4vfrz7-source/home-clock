@@ -45,6 +45,7 @@ body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.e
  <div class="card" data-g="pen"><b>⚽</b>射十二碼<br>Penalties<i>最佳 <em id="hs-pen">0</em></i></div>
  <div class="card" data-g="fruit"><b>🍎</b>接生果<br>Catch fruit<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-fruit">0</em></i></div>
  <div class="card" data-g="stack"><b>🍬</b>糖果疊疊<br>Candy Stack<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-stack">0</em></i></div>
+ <div class="card" data-g="bird"><b>🦉</b>嚇嚇鳥<br>Scary Bird<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-bird">0</em></i></div>
  <div class="card" data-g="run"><b>🐕</b>波波跑跑<br>Bobo Dash<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-run">0</em></i></div>
 </div><div class="hint">左右掃去其他頁 · Swipe for other pages</div></div>
 <div id="game"><div id="bar"><button id="back">← 返回</button><span id="score">0</span><span id="time">60</span></div><div id="stage"></div>
@@ -52,7 +53,7 @@ body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.e
 <script>
 var $=function(s){return document.querySelector(s)},stage=$('#stage'),cur=null,score=0,timer=null,left=60,raf=0,cleanup=null;
 function best(g){return +(localStorage['game-'+g]||0)}
-function showBest(){['pom','mem','math','gcse','pen','fruit','stack','run'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
+function showBest(){['pom','mem','math','gcse','pen','fruit','stack','run','bird'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
 function setScore(v){score=v;$('#score').textContent=(cur=='pen'?'⚽ ':'⭐ ')+v}
 function busy(b){try{if(parent!==window)parent.GAME_BUSY=b}catch(e){}}
 function stop(){busy(false);clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
@@ -229,4 +230,4 @@ window.pageOn=function(on){if(!on&&$('#game').style.display=='block')menu()};
 if(EMB){var sx=null,sy=0;document.addEventListener('touchstart',function(e){var t=e.touches[0];sx=($('#menu').style.display!='none'||$('#over').style.display=='flex')?t.clientX:null;sy=t.clientY},{passive:true});
  document.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;
   if(Math.abs(dx)>innerWidth/5&&Math.abs(dx)>Math.abs(dy)*1.5)try{parent.goPage(parent.PAGE+(dx<0?1:-1))}catch(er){}})}
-</script></body></html>
+</script><script src="bird.js"></script><script>showBest()</script></body></html>

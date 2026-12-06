@@ -1557,6 +1557,7 @@ body.phone #etips .wide { grid-column: 1; }
 <div class="page" id="pgmem"><iframe class="gameFrame" data-game src="games/?g=mem&amp;embed" title="相片配對" scrolling="no"></iframe></div>
 <div class="page" id="pgfruit"><iframe class="gameFrame" data-game src="games/?g=fruit&amp;embed" title="接生果" scrolling="no"></iframe></div>
 <div class="page" id="pgstack"><iframe class="gameFrame" data-game src="games/?g=stack&amp;embed" title="糖果疊疊" scrolling="no"></iframe></div>
+<div class="page" id="pgbird"><iframe class="gameFrame" data-game src="games/?g=bird&amp;embed" title="嚇嚇鳥" scrolling="no"></iframe></div>
 <div class="page" id="pgrun"><iframe class="gameFrame" data-game src="games/?g=run&amp;embed" title="波波跑跑" scrolling="no"></iframe></div>
 </div></div>
 <div id="dots"></div>
@@ -1607,7 +1608,7 @@ var CONFIG = {
     { n: '🚀 太空 Space', pages: ['pspace', 'psolar', 'psky'] },
     { n: '🕰️ 鐘 · 波 Clock & fun', pages: ['p2', 'p3', 'pbday'] },
     { n: '⚡ 能源 Energy', pages: ['penergy', 'preview', 'ptips'] },
-    { n: '🎮 遊戲 Games', pages: ['pgpom', 'pgmath', 'pgmem', 'pgfruit', 'pgstack', 'pgrun'] }
+    { n: '🎮 遊戲 Games', pages: ['pgpom', 'pgmath', 'pgmem', 'pgfruit', 'pgstack', 'pgrun', 'pgbird'] }
   ],
   // pages = the turning pages in order (they can come from any group); first = the first page (Home) stays 5 min, the others 2 min each
   rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'pmorn', 'pcal', 'pnews', 'pyt', 'phk', 'pcity', 'pbook', 'pprize', 'pbest'] },
@@ -1710,7 +1711,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
     dots.appendChild(b);
   }
   // Top bar tabs, one per page.
-  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑' };
+  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑', pgbird: '🦉 嚇嚇鳥' };
   // Groups (CONFIG.groups): GROUP_OF[page index] = group index. Pages left out of every group join a last "More" group.
   var GROUPS = [], GROUP_OF = [], idx = {};
   for (var q = 0; q < n; q++) idx[pages[q].id] = q;
