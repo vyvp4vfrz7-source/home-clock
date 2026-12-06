@@ -1,242 +1,40 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
-  "d": "A mix of stories make up Saturday's papers.",
-  "u": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o",
-  "when": "2026-12-05T05:18:05+00:00"
+  "t": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
+  "d": "Several of the papers look at a police investigation into “apparent inconsistencies\" in evidence given at Lucy Letby’s trial.",
+  "u": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do",
+  "when": "2026-12-06T01:23:24+00:00"
  },
  "papers": [
   {
-   "k": "the_guardian",
-   "en": "The Guardian",
-   "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/the_guardian.jpg",
-   "head": "",
-   "sum": "",
+   "k": "the_sun",
+   "en": "The Sun",
+   "zh": "太陽報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/971/cpsprodpb/8b99/live/17d2ba20-f106-11f1-a094-5fdc692f3e33.jpg",
+   "head": "'Letby doc court claim probe'",
+   "sum": "The Sun on Sunday splashes on what it calls \"new doubt\" surrounding the case of Lucy Letby, the former nurse convicted of killing multiple babies. The paper says the Metropolitan Police has started a fresh investigation into evidence given at her trial. The paper says Letby's barrister Mark McDonald declined to comment.",
    "top": [
     {
-     "t": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5"
+     "t": "Girl, 4, plunges to her death in well as mum finds her after chilling vid shows her playing moments before fall",
+     "u": "https://www.thesun.co.uk/news/41283694/girl-killed-well-turkey-mum-tragic/"
     },
     {
-     "t": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI (artificial intelligence)",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5"
+     "t": "Kate McCann reveals the ‘pain never goes away’ with ‘life in limbo’ after Madeleine disappeared almost 20 years ago",
+     "u": "https://www.thesun.co.uk/news/41283566/madeleine-mcccann-mum-kate-limbo-anniversary/"
     },
     {
-     "t": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDNYU0huLVJDWVdqM1hpZW1MMTM5cHpYLUt6RnE0YkRTY0ZWVHBhRmRwZEhoTUlENEVwMlc5RkVoRnNvWFVYTVQzUnlPbVp2UF9sZkdaa05HYkppZ3dTTVdEeThLRERnb0dWSEJ2Qi1YUmhya0hHek1GalJmazB2WHd1TXR0SUNTYV9UME82cWFIRmluOE00Z3NmTmtEVmRnbzVxZl9CeXNJRHl0WEdESkw5QnpqcVBNek50Q0cyRUtlYmJGY2YyVg?oc=5"
+     "t": "Brit buisnessman, 72, freed from Dubai jail after being locked up for 18 YEARS over fraud conviction as he returns to UK",
+     "u": "https://www.thesun.co.uk/news/41283466/british-man-released-dubai-prison-returns/"
     },
     {
-     "t": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczlRdExDeTlvbFpIS2d4OGZZSEZROW56em5Oa1ZkZHpaVzM0NFdfNzFIUnF0YUJTdzV0UFdOaXpYRU9rQTVYVEtuLTk4ZmFheGpBbVY3RktnUWN2YzVMY01VRkhfVGMwWHF4ZXBZckZNMDRzTzdpV0d0TUcwbTlSamVETHVIdXROaVRiTDJYTmVscW5EbFhBdklsQUFINm4teVB0QUsxaUpqNndkZktYSmwzaWh4Q0RSU0xXdjJ5Nkg5TDE4SF9walR5QVJrdXZh?oc=5"
+     "t": "Putin ‘bought £80m of Nvidia hardware for Russian AI tech firms’ as US probes CEO Jensen Huang over China chip scandal",
+     "u": "https://www.thesun.co.uk/news/41282870/putin-nvidia-hardware-chips-jensen-huang/"
     },
     {
-     "t": "Makybe Diva’s three Melbourne Cups allegedly melted into gold bars",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRExyVzU2TzFwWUJXd2tQTWJxanFVcG53cjRiQ09oQWpnMENmRlFoQWV0NDdMWlpCc0Q4OGJTRzRnbWgwLVFNVFhUd2RkYWlKUVlQWXU5SU9TT0NaMW1pT2x0YXVTcTJTbDNrUUt5R0VuTk5uUzcyRENvLVg0aDY5cDlBWGtTaUtMcHlvRHZfZ0Exenh6d3MtRlhYQnkyc0VLMnNPdXFlbw?oc=5"
-    }
-   ]
-  },
-  {
-   "k": "daily_telegraph",
-   "en": "The Daily Telegraph",
-   "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/daily_telegraph.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "New Chelsea team finally emerging under Alonso after Liverpool thrashing",
-     "u": "https://www.telegraph.co.uk/football/2026/12/05/chelsea-vs-liverpool-live-score-latest-premier-league/"
-    },
-    {
-     "t": "Hamilton has dig at former Red Bull chief as Hadjar claims Abu Dhabi GP pole",
-     "u": "https://www.telegraph.co.uk/formula-1/2026/12/05/abu-dhabi-gp-lap-updates-qualifying-at-yas-marina/"
-    },
-    {
-     "t": "Zambia stockpiles food in bid to fend off El Niño",
-     "u": "https://www.telegraph.co.uk/global-health/climate-and-people/zambia-stockpiles-food-in-bid-to-fend-off-el-nino/"
-    }
-   ]
-  },
-  {
-   "k": "financial_times",
-   "en": "Financial Times",
-   "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/financial_times.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-     "u": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds",
-     "u": "https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Airtel Money shows London still has emerging-market pull",
-     "u": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1"
-    },
-    {
-     "t": "It’s time to abolish stamp duty — a 300-year-old drag on growth",
-     "u": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
-     "u": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "k": "the_independent",
-   "en": "The Independent",
-   "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/the_independent.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Fort Hood shooter Nidal Hasan dies in first execution by military firing squad since 1945",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVXRwdUp3SzFlSEVzZUxHcnhINVpNblJqT2JoM2VMeXBRYUtHZm1tTlRlaFY2UE1UdFowUVFQLVgweHRZRG9CUUMzbzc2WUdDM3gxdUdtNXhSYThjVndhdEV1OFFmRURUWXVwZ2hlZ1MyVXIteGlRdmplZHpMTHozZUtDZnhHb05lUGdvSk1VT2FwSExaSUJYX0hnemJkTHJEeVZUSlJvOTRVVGthQTJIa0F2S3Y?oc=5"
-    },
-    {
-     "t": "Dominic Calvert-Lewin inspires dramatic Leeds win over Ipswich",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEwtUmdtbDA1YXE1dXJaVGtDdDlrcjZnUVJsY2t3bGJyWHlNdnpRZFBNTERXRndVUDNzZjg1b3ptU2dOZjAzamhYOEo1VmJPT1F4eWVEWHF0WlgwZkV0XzFtdnRneEN2bnQ1NC15bDAxb3Y2SUF4MktKTXNKbExPeGhMam1sUFk0a3d5VW5yTTZKWm9DdENjRF9lUUs1QmdiOFE?oc=5"
-    },
-    {
-     "t": "Chelsea controversially denied two penalties in latest VAR handball nightmare",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0VGSWx0cTBRT2hxbHRxWEE0NHBoWW1fM2RhRE5MQkQ3eGZ5YXlJM2doazhqUm1EN1FmRVNUdzlESHkwNkdBRnhSZ2R3MHlsWDZWTHdiT0NqTlk5VjUwUDl5ZlJEam1YWjFDcVAyUDlfWGk1MVgydXQ2R0RsMmZYTDBRcDlLWVZOTkE1Rmp1Zm5uc2c?oc=5"
-    },
-    {
-     "t": "Bournemouth’s 12-match unbeaten run ended by in-form Hull",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRGJUakR2QWVWQVhpaHl3Y3c5VWt5Rmx4X29QVnNNNVpSNl9EenphMmtyeUtXRnVuTEtMWlEzeVBmSkF4eDBwb1JaSElraFg4YTRraWE0SXRIc0t5NVg3RC1YZF85a3NaUnhwc2RPOWlaSEw0ekYzMjREZFMtZVZ2ZWRpaWowa0VCNzNmSHZfaTU5bzB4bTdCVEJpaEhFdmtVU1JKUENn?oc=5"
-    },
-    {
-     "t": "Trump sparks confusion after touting ‘our great election’ in which Democrats won big",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTFPSFlaazhISXFoQmNEWnpOZGlRNGFNZF9Wck4yOXFha01aSVVDbi1qaG1WZTEwdjZDTmdnaFlNTVRLZmYzUVNJSkxkTW83aDdYcGZ2TENucXd1WGY0cjhoRDVtZlRwTHRzRlF1UV9Vdk01RHRBWXVjeUFTenJjQ0JQYnlncXEyaklpa2lMS2xfV1R6MXNjNHZQY1htRzY0M2NJMDNCNDZ4ZXJRdVBSM3U4Q0RQQ3M?oc=5"
-    }
-   ]
-  },
-  {
-   "k": "daily_mail",
-   "en": "Daily Mail",
-   "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/daily_mail.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "French riot police 'forcibly remove journalists from beach while allowing dozens of migrants to board small boats bound for Britain'",
-     "u": "https://www.dailymail.com/news/article-16345319/French-riot-police-forcibly-remove-journalists-beach.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Why Harry didn't get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he'll only get what he wants if he stops fighting and becomes a full-time working royal once more",
-     "u": "https://www.dailymail.com/news/royals/article-16343875/Harry-Sussexes-royal-security-working-royal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
-     "u": "https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Christmas goes retro as hottest toys this year dominated by vinyl record players, Polaroid cameras, tape cassette players and landline-style phones",
-     "u": "https://www.dailymail.com/news/article-16344577/retro-christmas-toys-vinyl-polaroid-tapes-landlines.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
-     "u": "https://www.dailymail.com/news/article-16341493/British-sailor-thought-died-Titanic-survived-went-pub.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    }
-   ]
-  },
-  {
-   "k": "daily_mirror",
-   "en": "Daily Mirror",
-   "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/daily_mirror.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Witness describes death row killer Nidal Hasan's execution - 'he didn't say anything'",
-     "u": "https://www.mirror.co.uk/news/us-news/fort-hood-execution-nidal-hasan-37948907"
-    },
-    {
-     "t": "Heartbroken family calls for apricot kernels to be banned after son's tragic cyanide poisoning death",
-     "u": "https://www.mirror.co.uk/news/uk-news/apricot-kernels-ban-cyanide-death-37948778"
-    },
-    {
-     "t": "Man Utd protest: Police confirm one arrested and two officers injured",
-     "u": "https://www.mirror.co.uk/sport/football/news/man-utd-protest-police-arrests-37948799"
-    },
-    {
-     "t": "Death row killer Nidal Hasan executed by firing squad at Fort Hood after Donald Trump cancelled livestream",
-     "u": "https://www.mirror.co.uk/news/us-news/nidal-hasan-firing-squad-execution-37948771"
-    },
-    {
-     "t": "Meghan Markle teases royal fans with glimpse of country home as she toasts new wine label",
-     "u": "https://www.mirror.co.uk/news/royals/meghan-markle-new-home-photo-37948398"
-    }
-   ]
-  },
-  {
-   "k": "daily_star",
-   "en": "Daily Star",
-   "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/daily_star.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Glam influencer wants 'robo-boobs that change size' weeks after 'sensitive' vagina surgery",
-     "u": "https://www.dailystar.co.uk/news/latest-news/glam-influencer-wants-robo-boobs-37948943"
-    },
-    {
-     "t": "122 bodies found dumped in shallow and unmarked graves as families sent wrong ashes",
-     "u": "https://www.dailystar.co.uk/news/latest-news/122-bodies-found-dumped-shallow-37948876"
-    },
-    {
-     "t": "Woman with no bump thought she had an upset stomach – then gave birth on the toilet",
-     "u": "https://www.dailystar.co.uk/news/latest-news/woman-no-symptoms-bump-idea-37940710"
-    },
-    {
-     "t": "Horny Brits rekindle relationships with exes over Christmas - but there's a catch",
-     "u": "https://www.dailystar.co.uk/news/latest-news/horny-brits-rekindle-relationships-exes-37936050"
-    },
-    {
-     "t": "Death Row killer who gunned down 13 unarmed people is executed by firing squad",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-death-row-killer-who-37948804"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261205/daily_record.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Nidal Hasan executed by firing squad for killing 13 at Fort Hood",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/nidal-hasan-executed-firing-squad-37948766"
-    },
-    {
-     "t": "Adorable moment 150 corgis descended on Buckingham Palace 'to honour late Queen'",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/adorable-moment-150-corgis-descended-37948612"
-    },
-    {
-     "t": "\"We left The Garage better than how we found it, I'm incredibly proud of that\"",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/we-left-garage-better-how-37948347"
-    },
-    {
-     "t": "Scott Sinclair's ex Helen Flanagan 'done dating' as she downs shots on night out",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/scott-sinclairs-ex-helen-flanagan-37948489"
-    },
-    {
-     "t": "Man arrested as three-vehicle crash sparks Queensferry Crossing rush hour chaos",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/man-arrested-three-vehicle-crash-37948434"
+     "t": "Woke theatre producers warn audience goers that Jack and the Beanstalk contains a GIANT",
+     "u": "https://www.thesun.co.uk/news/41283219/theatre-warns-audience-giant-panto/"
     }
    ]
   }
