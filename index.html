@@ -632,7 +632,8 @@ body:not(.pbday) #bday *, body:not(.pbday) #bday *:before { animation-play-state
 .bks b { font-size: 19px; line-height: 1.2; font-weight: 800; color: #e9eef4; }
 .bks small { font-size: 14px; color: var(--muted); font-weight: 600; }
 .bks .qt { font-size: 15px; line-height: 1.35; color: #f3e3b8; font-style: italic; }
-#bkPrizeBtn { font: 700 17px var(--font); background: #3a3020; color: #f3c46b; border: 0; border-radius: 999px; padding: 9px 16px; white-space: nowrap; }
+#bkPrizeBtn, #bkYaBtn { font: 700 17px var(--font); background: #3a3020; color: #f3c46b; border: 0; border-radius: 999px; padding: 9px 16px; white-space: nowrap; }
+#bkYaBtn { background: #2c2440; color: #c9b3ff; margin-left: 8px; }
 #bkPrize, .bkpz { display: inline-block; align-self: flex-start; margin-top: 10px; font-size: 17px; font-weight: 800; color: #1a1406; background: linear-gradient(90deg, #f3c46b, #ffe2a0); padding: 5px 14px; border-radius: 10px; }
 #bkPrize:empty { display: none; }
 #bkOpen { font: 700 18px var(--font); color: #10151c; background: var(--bk, #6aaef8); border: 0; border-radius: 999px; padding: 12px 18px; }
@@ -1420,7 +1421,7 @@ body.phone #etips .wide { grid-column: 1; }
 </div>
 <div class="page" id="pbook">
 <div class="stage" id="bookp">
-  <div class="top"><h1>今日好書<span>Book of the day</span></h1><div class="rng"><button id="bkBack" type="button" hidden>↩ 今日好書</button><button id="bkPrizeBtn" type="button">🏆 得獎小說</button><span id="bkDay"></span><button id="bkPlay" type="button">▶ 讀出嚟</button></div></div>
+  <div class="top"><h1>今日好書<span>Book of the day</span></h1><div class="rng"><button id="bkBack" type="button" hidden>↩ 今日好書</button><button id="bkPrizeBtn" type="button">🏆 得獎小說</button><button id="bkYaBtn" type="button">🐉 奇幻系列</button><span id="bkDay"></span><button id="bkPlay" type="button">▶ 讀出嚟</button></div></div>
   <div id="bkMain"><div id="bkUp"><div id="bkL"><div id="bkCov"></div><button id="bkOpen" type="button">📖 試讀 · 詳情 Sample</button><div id="bkMeta"></div></div><div id="bkTx"><div id="bkTag"></div><div id="bkPrize"></div><div id="bkT">Loading…</div><div id="bkTz"></div><div id="bkA"></div><p id="bkEn"></p><p id="bkZh"></p></div></div><div id="bkRv"></div></div>
   <div id="bkShelf" hidden></div>
   <div id="bkSheet" hidden><div class="hd"><h2 id="bkSheetT"></h2><button type="button" id="bkSheetX">✕ 關閉 Close</button></div><div class="bd"><div id="bkInfo"></div><div id="bkView"></div></div></div>
@@ -3760,9 +3761,12 @@ function bookFresh(b) {   // book.json counts if it was picked today or yesterda
 var BOOK_PICK = null, BOOK_PICK_T = 0;   // a book tapped on the prize shelf, shown for 5 minutes
 function bookDaily() { return bookFresh(BOOK_TODAY) ? BOOK_TODAY : (BOOKS && BOOKS.length ? bookFor(0) : null); }
 function bookNow() { return BOOK_PICK && Date.now() - BOOK_PICK_T < 5 * 60000 ? BOOK_PICK : bookDaily(); }
-var BOOK_SHELF = 'en';   // which shelf tab: 'en' = English-language prize fiction, 'hktw' = Hong Kong + Taiwan Chinese books
-function bookShelf(k) { return (BOOKS || []).filter(function (b) { return k === 'hktw' ? b.hktw : b.prize && !/Taipei/.test(b.prize); }).sort(function (a, b) { return (b.py || 0) - (a.py || 0); }).slice(0, 5); }
-function bookPrizes() { return bookShelf('en').concat(bookShelf('hktw')); }
+var BOOK_SHELF = 'en';   // which shelf tab: 'en' = English-language prize fiction, 'hktw' = Hong Kong + Taiwan Chinese books, 'ya' = YA fantasy series (books.json "ya" = order, "ser" = series label)
+function bookShelf(k) {
+  if (k === 'ya') return (BOOKS || []).filter(function (b) { return b.ya; }).sort(function (a, b) { return a.ya - b.ya; }).slice(0, 5);
+  return (BOOKS || []).filter(function (b) { return k === 'hktw' ? b.hktw : b.prize && !/Taipei/.test(b.prize); }).sort(function (a, b) { return (b.py || 0) - (a.py || 0); }).slice(0, 5);
+}
+function bookPrizes() { return bookShelf('en').concat(bookShelf('hktw'), bookShelf('ya')); }
 function bookCover(b) {   // picture if saved, coloured cover underneath as a fallback
   var src = b === BOOK_TODAY ? 'books/today.jpg?d=' + encodeURIComponent(b.date + b.id) : 'books/' + encodeURIComponent(b.id) + '.jpg';
   return '<div class="bkc" style="--bk:' + (BOOK_COL[b.tag] || '#6aaef8') + '"><img src="' + src + '" alt="" onerror="this.parentNode.removeChild(this)">' +
@@ -3779,9 +3783,10 @@ function bookDraw() {
   $('bkPrize').textContent = b.prize ? '🏆 ' + b.prize + (b.prize_zh ? ' · ' + b.prize_zh : '') : '';
   $('bkBack').hidden = b === bookDaily();
   $('bkPrizeBtn').hidden = !bookPrizes().length;
-  $('bkShelf').innerHTML = '<div class="tabs"><button type="button" data-k="en"' + (BOOK_SHELF === 'en' ? ' class="on"' : '') + '>🏆 得獎小說 Prize fiction</button><button type="button" data-k="hktw"' + (BOOK_SHELF === 'hktw' ? ' class="on"' : '') + '>📚 港台好書 HK · Taiwan</button><span>撳一本睇詳情 · Tap a book</span></div><div class="row">' + bookShelf(BOOK_SHELF).map(function (p) {
+  $('bkYaBtn').hidden = !bookShelf('ya').length;
+  $('bkShelf').innerHTML = '<div class="tabs"><button type="button" data-k="en"' + (BOOK_SHELF === 'en' ? ' class="on"' : '') + '>🏆 得獎小說 Prize fiction</button><button type="button" data-k="hktw"' + (BOOK_SHELF === 'hktw' ? ' class="on"' : '') + '>📚 港台好書 HK · Taiwan</button><button type="button" data-k="ya"' + (BOOK_SHELF === 'ya' ? ' class="on"' : '') + '>🐉 奇幻系列 YA series</button><span>撳一本睇詳情 · Tap a book</span></div><div class="row">' + bookShelf(BOOK_SHELF).map(function (p) {
     var q = (p.reviews || []).filter(function (r) { return r.q; })[0];
-    return '<div class="bks' + (p === b ? ' on' : '') + '" data-id="' + esc(p.id) + '">' + bookCover(p) + '<i>🏆 ' + esc(p.prize_s || p.prize) + '</i><b>' + esc(p.t) + '</b><small>' + esc(p.az || p.a) + '</small>' +
+    return '<div class="bks' + (p === b ? ' on' : '') + '" data-id="' + esc(p.id) + '">' + bookCover(p) + '<i>' + (p.ya ? '📖 ' + esc(p.ser || '') + (p.age ? ' · ' + esc(p.age) : '') : '🏆 ' + esc(p.prize_s || p.prize)) + '</i><b>' + esc(p.t) + '</b><small>' + esc(p.az || p.a) + '</small>' +
       (q ? '<span class="qt">' + (p.hktw ? '「' + esc(q.q) + '」' : '“' + esc(q.q) + '”') + ' <small>' + esc(q.src) + '</small></span>' : '') + '</div>';
   }).join('') + '</div>';
   $('bkT').textContent = b.t;
@@ -3839,6 +3844,7 @@ $('bkShelf').addEventListener('click', function (e) {   // tap a prize book: sho
   if (!b) return;
   BOOK_PICK = b === bookDaily() ? null : b; BOOK_PICK_T = Date.now(); this.hidden = true; bookDraw();
 });
+$('bkYaBtn').addEventListener('click', function () { var s = $('bkShelf'); if (!s.hidden && BOOK_SHELF === 'ya') { s.hidden = true; return; } BOOK_SHELF = 'ya'; pageAt = Date.now(); bookDraw(); s.hidden = false; });
 $('bkBack').addEventListener('click', function () { BOOK_PICK = null; bookDraw(); });
 $('bkPrizeBtn').addEventListener('click', function () { var t = $('track').children; for (var i = 0; i < t.length; i++) if (t[i].id === 'pprize') goPage(i); });
 setInterval(function () { if (!$('bkShelf').hidden && Date.now() - pageAt > 2 * 60000) $('bkShelf').hidden = true; }, 30000);
