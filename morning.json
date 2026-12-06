@@ -1,98 +1,63 @@
 {
- "updated": "2026-12-05T05:53+00:00",
+ "updated": "2026-12-06T05:57+00:00",
  "morning": {
-  "title_en": "Saturday 5 December",
-  "title_zh": "12月5日 星期六",
+  "title_en": "Sunday 6 December",
+  "title_zh": "12月6日 星期日",
   "top": [
    {
-    "en": "US F-16 crashes near Strait of Hormuz",
-    "es": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday; the pilot was rescued and Trump says he is in good shape.",
-    "d": "Investigators are checking whether Iranian fire or a technical fault caused the crash. A drone boat made the first pickup and the pilot spent under an hour in the water. US jets have been enforcing a naval blockade on Iranian shipping; Iran shot down an F-15E in April.",
-    "zh": "美軍F-16荷姆茲海峽附近墜毀",
-    "zs": "美軍一架F-16戰機周五喺荷姆茲海峽附近墜毀，機師獲救，特朗普話佢情況良好。",
-    "zd": "美方正調查戰機係被伊朗擊落定係機件故障。一艘無人船最先救起機師，佢喺水中唔夠一個鐘。美軍戰機一直協助封鎖伊朗航運，伊朗曾喺四月擊落一架F-15E。",
-    "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+    "en": "Iran says US war has failed, urges talks",
+    "es": "Iran's foreign minister Abbas Araghchi told the Doha Forum that the US had failed to reach its war aims and only negotiations can end the conflict.",
+    "d": "Speaking on stage in Qatar on Saturday, Araghchi listed the goals President Trump set when the US and Israel began attacking Iran in February: regime change, unconditional surrender and the break-up of the country. None of them had happened, he said. He accused Washington of breaking both the Islamabad memorandum of understanding, an earlier agreement between the two sides, and the 2015 nuclear deal, and said Iran's lack of trust in the US is now the biggest obstacle to peace.\n\nHe warned that the continuing US military build-up and economic pressure could lead to more fighting, and said Iran's forces are ready to respond and have the right to hit US targets in the region. Asked about Gulf states' complaints that Iranian strikes hit their civilian and energy sites, he said Iran aimed at US bases and some projectiles may have gone astray. Iran is not thinking of leaving the Non-Proliferation Treaty, the global pact against the spread of nuclear weapons, he added.\n\nAraghchi also argued that Gulf countries can no longer rely on the US for their security and called for a new regional arrangement. The war's ripple effects go on: overnight, Yemen's Iran-backed Houthis again sent drones towards Riyadh and fired a missile at a Saudi Red Sea port, and the Saudi-led coalition struck back in Yemen. No new talks have been announced.",
+    "zh": "伊朗指美國戰爭失敗 促談判",
+    "zs": "伊朗外長阿拉格齊喺多哈論壇表示，美國未能達到戰爭目標，只有談判先可以結束衝突。",
+    "zd": "阿拉格齊周六喺卡塔爾多哈論壇台上講話，列出特朗普喺美國同以色列二月開始攻擊伊朗時定下嘅目標：政權更替、無條件投降同令伊朗分裂，佢話全部都冇實現。佢指控美國違反雙方早前簽訂嘅伊斯蘭堡諒解備忘錄同2015年伊朗核協議，又話伊朗對美國缺乏信任，係達成和平最大障礙。\n\n佢警告，美國持續增兵同施加經濟壓力，可能引發更多戰事；伊朗軍隊已準備好還擊，亦有權打擊區內美國目標。被問到海灣國家指伊朗襲擊佢哋嘅民用同能源設施，佢話伊朗目標係美軍基地，部分飛彈可能偏離。佢又表示，伊朗冇考慮退出《不擴散核武器條約》。\n\n阿拉格齊認為海灣國家唔可以再依賴美國保障安全，呼籲建立新嘅區域安全安排。戰事影響持續擴散：也門親伊朗嘅胡塞武裝昨晚再派無人機飛向利雅得，又向沙特紅海一個港口發射導彈，沙特領導嘅聯軍就喺也門還擊。暫時未有新一輪談判消息。",
+    "u": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
     "src": "Al Jazeera",
-    "ll": [
-     26.57,
-     56.25
-    ],
-    "z": 6,
-    "pl": "Strait of Hormuz",
-    "pz": "荷姆茲海峽",
+    "f": "🇮🇷"
+   },
+   {
+    "en": "Eisenkot's deadline to form Israeli government",
+    "es": "Former army chief Gadi Eisenkot has until midnight on Sunday to tell Israel's president he can form a government ending Benjamin Netanyahu's rule.",
+    "d": "Israel's 27 October election left no side with a majority in the 120-seat Knesset, the parliament. Netanyahu's bloc won 53 seats, Eisenkot's bloc 48 and Arab-led parties a record 19; a government needs 61. President Isaac Herzog gave Eisenkot, leader of the Yashar party, the first chance on 8 November after 67 lawmakers recommended him. Reports say he will not ask for a two-week extension and plans to tell Herzog he has a government, though it is unclear whether it could win a vote.\n\nEisenkot has signed deals with Avigdor Lieberman's Yisrael Beiteinu, Yair Golan's Democrats and the Bennett-Lapid alliance, leaving him 13 seats short. He might bring in the ultra-Orthodox United Torah Judaism (seven seats) or the Arab-led Ra'am (eight). Military service is a big sticking point, because ultra-Orthodox men have long avoided the draft. Netanyahu, still caretaker prime minister, offered to share the top job in rotation, which Eisenkot rejected. Eisenkot has also floated a \"national emergency government\" that could pass if abstentions give it more votes for than against.\n\nIf he fails, Herzog can give another lawmaker, most likely Netanyahu, 28 days to try. If that fails too, Israel could face another election within about 90 days. Analysts say a new government would change people more than policy on Gaza or Iran.",
+    "zh": "艾森科特組閣限期今晚屆滿",
+    "zs": "以色列前軍隊總長艾森科特須喺周日午夜前通知總統能否組成政府，結束內塔尼亞胡執政。",
+    "zd": "以色列10月27日大選後，120席嘅國會冇任何陣營過半數：內塔尼亞胡陣營得53席，艾森科特陣營得48席，阿拉伯政黨就創紀錄取得19席，組閣需要61席。總統赫爾佐格11月8日先交由Yashar黨領袖艾森科特組閣，因為有67名議員推薦佢。報道指佢唔會申請延期兩星期，打算通知總統已組成政府，但未知能否通過國會表決。\n\n艾森科特已同利伯曼嘅「以色列我們的家園」、戈蘭嘅民主黨同貝內特—拉皮德聯盟簽協議，但仲差13席。佢可能拉攏極端正統派嘅「聖經猶太教聯盟」（7席）或者阿拉伯政黨Ra'am（8席）。服兵役係一大爭議，因為極端正統派男子長期避過徵兵。看守總理內塔尼亞胡提出輪流做總理，被艾森科特拒絕。艾森科特亦提出組成「國家緊急政府」，只要贊成票多過反對票就可以過關。\n\n如果失敗，總統可以將組閣權交俾另一名議員，最有可能係內塔尼亞胡，限期28日；再失敗，以色列或要喺大約90日內再次大選。分析指，換政府主要係換人，對加沙同伊朗政策影響有限。",
+    "u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+    "src": "Al Jazeera",
+    "f": "🇮🇱"
+   },
+   {
+    "en": "US central bank expected to raise interest rates",
+    "es": "Markets expect the US Federal Reserve to raise interest rates again this week to fight inflation that has hit a three-year high.",
+    "d": "The Fed's rate-setting committee meets on Tuesday and Wednesday, with the decision due on Wednesday afternoon, US time. In September it raised its key rate by 0.25 percentage points to 3.75-4.00%, its first rise in three years, then held steady in October. Since then the Fed's preferred measure of inflation has reached 3.8%, nearly double its 2% target. Inflation has been above target for almost six years, and US consumer prices are more than 30% higher than before the pandemic.\n\nEconomists point to three main causes: high energy prices from the war with Iran, which Trump launched in February; his tariffs on imports; and a huge boom in spending on AI data centres and electronics. Fed Governor Chris Waller said last month a rise of up to 0.5 points might be needed. Ben Shoesmith of KPMG told AFP a 0.25-point rise is most likely, with 0.5 \"definitely on the table\", and expects a lively debate, which Fed Chair Kevin Warsh has encouraged. Two policymakers already wanted a rise in October.\n\nJobs figures are mixed: the US unexpectedly lost 6,000 jobs in November, but unemployment dipped to 4.0% because the workforce is shrinking as people retire and immigration falls. Most policymakers see that as close to full employment, which leaves fighting inflation as their main worry.",
+    "zh": "美聯儲料本周再加息",
+    "zs": "市場預期美國聯儲局本周再加息，以對付升至三年高位嘅通脹。",
+    "zd": "聯儲局議息委員會周二、三開會，美國時間周三下午公布決定。聯儲局九月加息0.25厘至3.75至4厘，係三年嚟首次加息，十月就按兵不動。之後聯儲局最重視嘅通脹指標升至3.8%，差唔多係2%目標嘅兩倍。美國通脹已經接近六年高於目標，消費物價比疫情前高超過三成。\n\n經濟學家指出三大原因：特朗普二月發動對伊朗戰爭推高能源價格、佢嘅進口關稅，以及人工智能數據中心同電子產品投資熱潮。聯儲局理事沃勒上月表示，可能需要加息最多0.5厘。畢馬威經濟師Ben Shoesmith對法新社表示，加0.25厘機會最大，0.5厘「絕對有可能」，預料會有激烈辯論，主席沃什亦鼓勵咁做。十月會議已有兩名委員主張加息。\n\n就業數據好壞參半：美國十一月意外減少6,000個職位，但失業率跌至4%，因為退休人數增加、移民減少，勞動人口收縮。多數決策者認為咁已接近全民就業，所以對付通脹成為首要任務。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1880467-20261206.htm",
+    "src": "RTHK",
     "f": "🇺🇸"
    },
    {
-    "en": "Russian missiles hit Kyiv again, two killed",
-    "es": "Russian ballistic missiles struck Kyiv on Friday evening, killing at least two people and injuring about a dozen, a day after a deadly mall strike.",
-    "d": "Mayor Vitali Klitschko said 12 were hurt, including two 16-year-olds, and people may be trapped at two sites east of the Dnipro. On Thursday a missile hit a shopping centre in Obolon, killing at least four. Russia is stepping up winter attacks on Ukraine's energy grid while US-led peace efforts are stuck.",
-    "zh": "俄導彈再襲基輔 兩死",
-    "zs": "俄羅斯周五晚以彈道導彈襲擊基輔，至少兩死約十多人傷，前一日商場亦遭擊中。",
-    "zd": "市長克里琴科話有12人受傷，包括兩名16歲少年，第聶伯河東岸兩處可能仲有人被困。周四一枚導彈擊中奧博隆一個商場，至少四死。入冬後俄軍加緊攻擊烏克蘭電網，美國主導嘅和談陷入僵局。",
-    "u": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+    "en": "Eight hostages killed in Pakistan mine siege",
+    "es": "Pakistani forces ended a hostage siege at the Reko Diq copper and gold mine in Balochistan; eight civilians, a soldier and all seven attackers died.",
+    "d": "Armed men attacked a camp at the Reko Diq project in south-western Pakistan late on Friday. By Saturday night the government said the operation was over. Three foreign workers, an Australian and two South Africans, and five Pakistani hostages had been killed, along with one soldier. Australia said at least two Australians were among about 30 miners reportedly taken hostage. Balochistan's chief minister, Sarfraz Bugti, said more than 950 people were rescued, while ten civilians and four security personnel were hurt.\n\nThe separatist Balochistan Liberation Front said it carried out the attack, blowing up an entrance gate to get in. Bugti called it the work of an \"Indian proxy\", which India denies. Prime Minister Shehbaz Sharif condemned a \"heinous terrorist attack\".\n\nReko Diq, run by Canada's Barrick Mining, is one of the world's largest undeveloped copper and gold deposits, and Pakistan hopes it will bring big export earnings. Barrick, which said four employees and four contractors died, has suspended all work there; it had already slowed the project because of worsening security. Balochistan is rich in minerals but is Pakistan's poorest province, and separatists say local people do not benefit from its wealth. Recent attacks there include the killing of 11 coal miners last week and a train bombing in May that killed 24.",
+    "zh": "巴基斯坦礦場人質事件八死",
+    "zs": "巴基斯坦軍隊結束俾路支省雷科迪克銅金礦人質事件，八名平民、一名士兵同七名襲擊者死亡。",
+    "zd": "武裝分子周五深夜襲擊巴基斯坦西南部雷科迪克項目嘅營地。政府周六晚宣布行動結束，三名外籍員工（一名澳洲人、兩名南非人）同五名巴基斯坦人質遇害，另有一名士兵殉職。澳洲表示，據報約30名礦工被挾持，當中最少兩人係澳洲人。俾路支省首席部長布格蒂話，超過950人獲救，十名平民同四名保安人員受傷。\n\n分離組織「俾路支解放陣線」承認責任，話佢哋炸開閘口闖入。布格蒂指襲擊係「印度代理人」所為，新德里否認。總理夏巴茲譴責這宗「令人髮指嘅恐怖襲擊」。\n\n雷科迪克由加拿大巴里克礦業營運，係全球最大未開發銅金礦之一，巴基斯坦寄望佢帶來大量出口收入。巴里克表示四名員工同四名承辦商人員死亡，已暫停所有工作；之前已因保安轉差放慢項目。俾路支省礦產豐富，但係巴基斯坦最窮嘅省份，分離分子指當地人冇分享到財富。近期襲擊包括上星期11名煤礦工人被殺，以及五月一宗火車炸彈襲擊造成24死。",
+    "u": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
     "src": "Al Jazeera",
-    "ll": [
-     50.45,
-     30.52
-    ],
-    "z": 8,
-    "pl": "Kyiv, Ukraine",
-    "pz": "烏克蘭基輔",
-    "f": "🇺🇦"
+    "f": "🇵🇰"
    },
    {
-    "en": "Tunnel fire in China kills 26",
-    "es": "A lorry fire in a motorway tunnel in Ningde, Fujian province, spread to trapped vehicles late on Friday, killing 26 people.",
-    "d": "The blaze in the Jikeng tunnel on the Shenyang-Haikou expressway began around 11:50pm, state broadcaster CCTV said. Twenty-two people died at the scene and four later in hospital. The fire is out, the cause is unknown and an investigation has begun; nearby sections of the expressway were closed on Saturday.",
-    "zh": "福建隧道大火26死",
-    "zs": "福建寧德一條高速公路隧道周五深夜有貨車起火，波及被困車輛，造成26人死亡。",
-    "zd": "火警發生喺瀋海高速公路吉坑隧道，晚上約11時50分起火。22人當場死亡，4人送院後不治。火已撲滅，起火原因未明，當局已展開調查，周六附近路段仍然封閉。",
-    "u": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
-    "src": "Al Jazeera",
-    "ll": [
-     26.67,
-     119.55
-    ],
-    "z": 7,
-    "pl": "Ningde, Fujian, China",
-    "pz": "福建寧德",
+    "en": "China's probe grabs sample from tiny asteroid",
+    "es": "China's Tianwen-2 spacecraft touched an asteroid on Saturday and collected material, the first sampling on the country's first asteroid sample-return mission.",
+    "d": "Tianwen-2 launched on 29 May 2026 and reached asteroid 2016HO3 in July. For months it studied it from different heights, measuring its orbit, spin, shape, size and surface. 2016HO3 is a \"quasi-satellite\" of Earth: it orbits the Sun but, seen from Earth, also appears to circle our planet.\n\nOn Saturday the probe hovered about 30 metres above the surface and used autonomous navigation to match the asteroid's spin and line up with the target spot. It then descended straight down, touched the surface, and a device using brushes and high-speed gas gathered material before the probe lifted off again. Camera images confirmed the sample had been collected. 2016HO3 is the smallest body any country has ever sampled, and its complicated rotation made the manoeuvre difficult and risky.\n\nScientists call asteroids \"cosmic fossils\" because they keep clues to how the solar system formed. If it is safe, the probe will keep sampling and exploring. It is due to start the journey home in April 2027, and a capsule should deliver the samples to Earth by the end of 2027. The main spacecraft will then fly on to comet 311P, which lies further from the Sun than Mars, in a mission planned to last about a decade.",
+    "zh": "天問二號成功採集小行星樣本",
+    "zs": "中國天問二號探測器周六接觸小行星並採集樣本，係國家首個小行星採樣返回任務嘅首次採樣。",
+    "zd": "天問二號2026年5月29日發射，七月抵達小行星2016HO3。之後幾個月喺唔同高度觀測，量度佢嘅軌道、自轉、形狀、大小同表面特性。2016HO3係地球嘅「準衛星」：佢圍繞太陽運行，但由地球睇，好似亦圍住地球轉。\n\n周六，探測器喺離地面約30米懸停，靠自主導航配合小行星自轉，對準採樣點，然後垂直降落接觸表面，用毛刷同高速氣體裝置收集物質，再重新升空。監視鏡頭影像確認採樣成功。2016HO3係國際上採樣過最細嘅天體，自轉複雜，令今次操作難度同風險都好高。\n\n科學家形容小行星係「宇宙化石」，保存咗太陽系形成初期嘅線索。如果安全許可，探測器會繼續採樣同探索，預計2027年4月啟程返地球，返回艙約2027年底將樣本送返地球。主探測器之後會飛往比火星更遠嘅主帶彗星311P，整個任務為期約十年。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm",
+    "src": "RTHK",
     "f": "🇨🇳"
-   },
-   {
-    "en": "Allies vow tougher action on Russia's shadow fleet",
-    "es": "About 40 countries meeting in Paris agreed to step up boarding and inspecting Russia's 'shadow fleet' tankers that carry its sanctioned oil.",
-    "d": "France and the UK co-hosted the talks; the UK has sanctioned 655 such ships and the EU 677. France says the fleet carries about 80% of Russia's oil exports. Ideas include sanctioning flag, insurance and port providers. The Kremlin called the plans 'banditry'.",
-    "zh": "盟友誓言加強打擊俄影子船隊",
-    "zs": "約40國喺巴黎開會，同意加強登船檢查運載受制裁俄羅斯石油嘅「影子船隊」油輪。",
-    "zd": "會議由法國同英國合辦，英國已制裁655艘相關船隻，歐盟制裁677艘。法國指影子船隊運載俄國約八成石油出口。措施包括制裁提供船旗、保險同港口服務嘅公司。克里姆林宮斥之為「強盜行為」。",
-    "u": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet",
-    "src": "Al Jazeera",
-    "ll": [
-     48.86,
-     2.35
-    ],
-    "z": 5,
-    "pl": "Paris, France",
-    "pz": "法國巴黎",
-    "f": "🇪🇺"
-   },
-   {
-    "en": "Netanyahu's rivals close in on new government",
-    "es": "Gadi Eisenkot says he is close to forming an Israeli government without caretaker PM Netanyahu, who is offering concessions to stay in power.",
-    "d": "Netanyahu offered an inquiry into the 7 October attacks, a freeze on judicial reforms and a deal on conscription. Six lawmakers broke from Naftali Bennett's alliance and are talking to Eisenkot. His deadline is Sunday, with a possible 14-day extension.",
-    "zh": "以色列政局：內塔尼亞胡或下台",
-    "zs": "艾森科特話快將組成冇內塔尼亞胡嘅新政府，看守總理內塔尼亞胡就提出讓步爭取留任。",
-    "zd": "內塔尼亞胡建議成立委員會調查十月七日襲擊、凍結司法改革，並就兵役法達成協議。六名議員脫離貝內特陣營，同艾森科特直接傾談。艾森科特組閣限期係星期日，可再延長14日。",
-    "u": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
-    "src": "Al Jazeera",
-    "ll": [
-     31.77,
-     35.21
-    ],
-    "z": 7,
-    "pl": "Jerusalem, Israel",
-    "pz": "以色列耶路撒冷",
-    "f": "🇮🇱"
    }
   ],
   "regions": [
@@ -102,55 +67,34 @@
     "nz": "英國",
     "s": [
      {
-      "en": "Unions condemn plan to cap public pay at 2.4%",
-      "es": "The Treasury wants public sector pay rises next year capped at 2.4%, below 3.6% inflation, angering unions for nurses and other staff.",
-      "d": "Chancellor John Healey pointed to a squeeze on public spending. Unison called the plan a disaster, and the Royal College of Nursing says over 23,000 NHS nursing posts are empty. Pay review bodies will recommend awards, with the decision due in the new year.",
-      "zh": "公營加薪擬設2.4%上限",
-      "zs": "財政部建議明年公營部門加薪上限2.4%，低過3.6%通脹，護士等工會強烈不滿。",
-      "zd": "財相希利指公共開支緊絀。工會Unison形容建議係災難，皇家護理學院指英國國民保健署有超過23,000個護士職位懸空。薪酬檢討機構會提出建議，政府明年初公布決定。",
-      "u": "https://uk.news.yahoo.com/chancellor-points-squeeze-public-spending-173524513.html",
-      "src": "The Independent",
-      "ll": [
-       51.5,
-       -0.13
-      ],
-      "z": 8,
-      "pl": "London, UK",
-      "pz": "英國倫敦"
+      "en": "MI6 chief: keep AI under human control",
+      "es": "MI6 head Blaise Metreweli urged world leaders and tech firms to stop AI outpacing humanity's ability to oversee it, in a rare public speech.",
+      "d": "Speaking at the Doha Forum in Qatar on Saturday, Metreweli warned that an AI model \"released anywhere can pose a risk everywhere\". She asked developers for three things: let independent testers examine models before release, not after; help governments defend against models with serious attacking abilities; and keep humans in charge at key decision points, giving AI more freedom only gradually. She pointed out that more than £2 trillion a year is spent on AI worldwide, but only £80 million goes to Britain's AI Security Institute. She said Chinese labs are at the cutting edge and Beijing has a valuable voice, though Britain will defend its interests.\n\nShe warned of \"a period of broad, complex cyber disruption ahead\" as defenders rush to fix weaknesses that AI tools are discovering, and said AI is being used to divide societies and erode trust.\n\nOn Ukraine, she said Russia has suffered more than 1.6 million casualties, including over 600,000 killed, while capturing just 0.3% of Ukraine this year, and faces fuel shortages and budget strains. She expects grinding attrition, said Britain is not seeking Russia's \"strategic defeat\", and that Moscow \"could choose to end it tomorrow\". On Iran, she said only a diplomatic deal can reopen the Strait of Hormuz.",
+      "zh": "軍情六處處長籲AI須受人類控制",
+      "zs": "英國軍情六處處長梅特韋利罕有公開演講，促請各國領袖同科技公司確保人工智能唔會失控。",
+      "zd": "梅特韋利周六喺卡塔爾多哈論壇警告，一個人工智能模型「喺任何地方推出，都可以對所有地方構成風險」。佢向開發商提出三個要求：模型推出前，而唔係推出後，俾獨立評估人員測試；協助政府防範具強大攻擊能力嘅模型；喺關鍵決策保留人類參與，逐步放寬人工智能自主權。佢指全球每年喺人工智能花費超過2萬億英鎊，但英國人工智能安全研究所只得8,000萬英鎊。佢又話中國實驗室處於尖端，北京意見有價值，但英國會捍衛自身利益。\n\n佢警告，防守方要趕住修補人工智能發現嘅漏洞，未來將有「一段廣泛而複雜嘅網絡混亂期」，又指人工智能正被用嚟分化社會、破壞互信。\n\n談到烏克蘭，佢話俄羅斯傷亡超過160萬人，其中逾60萬人死亡，今年只奪得烏克蘭0.3%土地，並面對燃料短缺同財政壓力。佢預料戰事會長期消耗，英國冇打算令俄羅斯「戰略性失敗」，莫斯科「聽日就可以選擇結束」。至於伊朗，佢話只有外交協議先可以重開荷姆茲海峽。",
+      "u": "https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control",
+      "src": "ITV News"
      },
      {
-      "en": "Rosebank oil field decision likely delayed",
-      "es": "PM Andy Burnham faces pressure from both sides over whether to approve Rosebank, the North Sea's biggest untapped oil field, near Shetland.",
-      "d": "The Conservatives forced votes to expose Labour splits, while dozens of Labour MPs urged Burnham to reject it. Rosebank drew six times more consultation responses than the Jackdaw gas field approved in October. Reports say a decision may not come until January.",
-      "zh": "羅斯班克油田決定或延後",
-      "zs": "首相賓咸要決定是否批准北海最大未開發油田羅斯班克，兩邊都向佢施壓。",
-      "zd": "保守黨推動表決，想揭露工黨分歧；數十名工黨議員就要求賓咸否決項目。羅斯班克收到嘅諮詢意見係十月獲批Jackdaw氣田嘅六倍。報道指最快要到一月先有決定。",
-      "u": "https://www.itv.com/news/2026-12-03/labour-mps-could-be-forced-to-vote-on-future-of-rosebank",
-      "src": "ITV News",
-      "ll": [
-       60.97,
-       -3.98
-      ],
-      "z": 5,
-      "pl": "North Sea, west of Shetland",
-      "pz": "昔德蘭以西北海"
+      "en": "Fan protest delays Man United's rare win",
+      "es": "Fans blocked Manchester United's team coach in protest at the owners, delaying the Coventry match by over 90 minutes; United then won 3-1.",
+      "d": "Before midday on Saturday, supporters dressed in black gathered at United's Carrington training ground and stopped the team coach leaving, twice forcing it to abandon attempts to reach Old Trafford. They want the Glazer family, the owners, and minority shareholder Jim Ratcliffe to sell the club, and such protests have grown in recent months. Manager Mauricio Pochettino spent six minutes talking with a fan representative. Kick-off was moved to 16:35. Police said one man was arrested and at least two officers were hurt.\n\nWhen the game finally started, Matheus Cunha scored twice in the 8th and 10th minutes, both set up by Bruno Fernandes, who added a third himself on 30 minutes. Coventry's Jack Rudoni scored a penalty in the 53rd minute after being fouled by Cunha.\n\nIt was United's first league win in 12 games and only their second in the top flight all season, after a victory over Ipswich on 30 August. The club is in the relegation zone and at risk of going down for the first time since 1974. Pochettino replaced the sacked Michael Carrick last month and had lost all three of his Premier League games before this, so this was his first win in charge.",
+      "zh": "球迷抗議阻車 曼聯難得贏波",
+      "zs": "球迷堵截曼聯旅遊巴抗議班主，對高雲地利賽事延遲逾90分鐘開波，曼聯最終3比1贏波。",
+      "zd": "周六中午前，一班身穿黑衫嘅球迷聚集喺曼聯卡靈頓訓練基地，阻止球隊旅遊巴出發，球隊兩度放棄前往奧脫福。佢哋要求班主格拉澤家族同小股東拉特克利夫賣盤，近月類似抗議越來越多。領隊普捷天奴同球迷代表傾咗六分鐘。賽事改喺16時35分開波。警方話拘捕一名男子，最少兩名警員受傷。\n\n開賽後，馬菲斯古尼亞喺第8同第10分鐘梅開二度，兩球都由布魯諾費南迪斯助攻，費南迪斯第30分鐘再入第三球。高雲地利嘅積克魯當尼第53分鐘被古尼亞犯規，自己主射十二碼追回一球。\n\n呢場係曼聯12場聯賽以嚟首場勝仗，亦只係今季頂級聯賽第二場贏波，上一場係8月30日贏葉士域治。球隊身處降班區，有機會係1974年後首次降班。普捷天奴上月接替被炒嘅卡域克，之前三場英超全敗，今場係佢上任後首場勝仗。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880456-20261206.htm",
+      "src": "RTHK"
      },
      {
-      "en": "UK and France denounce fake Macron-Burnham call",
-      "es": "Britain and France called a transcript of a supposed Macron-Burnham phone call, spread in Russia, a crude fake; France is summoning Russia's envoy.",
-      "d": "The document claims Burnham hopes Russia loses Crimea and Kaliningrad. Downing Street called it fake, and the UK ambassador in Moscow asked why it was made. Russian officials suggested it was genuine, and Russia had summoned both countries' ambassadors on Thursday.",
-      "zh": "英法斥假冒通話紀錄",
-      "zs": "英法兩國指俄羅斯流傳嘅馬克龍與賓咸通話紀錄係粗劣偽造，法國召見俄方外交官。",
-      "zd": "文件聲稱賓咸希望俄羅斯失去克里米亞同加里寧格勒。唐寧街話係假嘅，英國駐莫斯科大使質疑點解要偽造。俄國官員就暗示文件屬實，俄方周四已召見英法大使。",
-      "u": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
-      "src": "Euronews",
-      "ll": [
-       51.5,
-       -0.13
-      ],
-      "z": 8,
-      "pl": "London, UK",
-      "pz": "英國倫敦"
+      "en": "FTSE 100 passes 11,000 for first time",
+      "es": "London's FTSE 100 share index topped 11,000 points for the first time on Friday, before closing just below the milestone.",
+      "d": "The index of Britain's 100 biggest listed companies reached a high of 11,021.58 during Friday's trading, then closed at 10,976.26 after giving back some gains late in the afternoon. It is a strong recovery: in March it fell below 10,000, after briefly rising above 10,900 earlier in the year.\n\nThe rise was led by \"defensive\" shares, companies people see as steady in shaky times, including mining and defence firms, drinks maker Diageo, drug companies AstraZeneca and GSK, and British American Tobacco. Analysts also linked it to a \"Santa rally\", the pre-Christmas rise that markets often see. It came even as US technology shares fell again on fears of an AI bubble, including reports that OpenAI may miss its revenue targets for the last quarter by up to 20%. Bitcoin dropped to a two-year low, down about 14% since Thursday morning, after warnings that fast AI progress could threaten encryption.\n\nKit Rees of Quilter called the milestone \"largely symbolic\" but a sign of the index's resilience; AJ Bell's Russ Mould called the FTSE an \"oasis of calm\". Most FTSE 100 companies earn their money overseas, so the index is not a direct measure of the UK economy. The war with Iran and oil prices have made markets jumpy this year.",
+      "zh": "英國富時100指數首破11,000點",
+      "zs": "倫敦富時100指數周五首次升穿11,000點，收市時輕微回落至關口之下。",
+      "zd": "由英國100間最大上市公司組成嘅富時100指數，周五盤中最高見11,021.58點，尾段回吐後收報10,976.26點。指數今年三月曾跌穿10,000點，之前年初一度升穿10,900點，今次可算強勢反彈。\n\n升勢主要由「防守型」股份帶動，即市況波動時被視為較穩陣嘅公司，包括礦業同國防股、酒商帝亞吉歐、藥廠阿斯利康同葛蘭素史克，以及英美煙草。分析員亦指同聖誕前常見嘅「聖誕升市」有關。與此同時，美國科技股再因人工智能泡沫憂慮下跌，有報道指OpenAI上季收入可能比目標少最多兩成；比特幣跌至兩年低位，自周四早上累跌約14%，因為有警告指人工智能急速發展可能威脅加密技術。\n\nQuilter嘅Kit Rees形容呢個里程碑「主要係象徵意義」，但反映指數有韌力；AJ Bell嘅Russ Mould就話富時指數係「平靜綠洲」。富時100大部分公司收入來自海外，所以唔可以直接反映英國經濟。伊朗戰爭同油價今年令市場持續波動。",
+      "u": "https://www.itv.com/news/2026-12-04/ftse-100-reaches-11000-milestone-for-first-time",
+      "src": "ITV News"
      }
     ]
    },
@@ -160,55 +104,34 @@
     "nz": "美國",
     "s": [
      {
-      "en": "John Bolton sentenced to six months in prison",
-      "es": "Trump's former national security adviser John Bolton was jailed for six months for keeping classified information in his diaries.",
-      "d": "A federal judge in Maryland also confirmed a $2.25m fine; prosecutors had sought five years. Bolton shared over 1,000 pages of diaries with relatives without clearance. He told the court he was wrong but never meant to harm the country. Trump called him a 'sleazebag'.",
-      "zh": "博爾頓被判監六個月",
-      "zs": "特朗普前國家安全顧問博爾頓因喺日記保留機密資料，被判監六個月。",
-      "zd": "馬里蘭州聯邦法官同時判罰225萬美元，檢方原本要求判監五年。博爾頓將逾千頁日記交俾冇保安許可嘅親屬。佢喺庭上承認錯誤，但話從無意傷害國家。特朗普就鬧佢係「卑鄙小人」。",
-      "u": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
-      "src": "Al Jazeera",
-      "ll": [
-       38.98,
-       -76.94
-      ],
-      "z": 8,
-      "pl": "Greenbelt, Maryland, US",
-      "pz": "美國馬里蘭州"
+      "en": "Trump names Mike Waltz press secretary",
+      "es": "Trump has picked UN ambassador Mike Waltz as White House press secretary, the third person in the job during his second term.",
+      "d": "Waltz, a former congressman and special forces officer, is expected to start on 1 January. His earlier White House job ended badly: he became national security adviser in January 2025 but lasted less than four months, after adding The Atlantic's editor-in-chief to a Signal group chat in which top officials, including Defence Secretary Pete Hegseth, Vice President JD Vance and Secretary of State Marco Rubio, discussed attacks on the Houthis in Yemen. Trump then sent him to the United Nations, where he defended the US operation that captured Venezuela's then president Nicolás Maduro, clashed with Cuban diplomats and argued that US attacks on Iran were lawful.\n\nThe press secretary post has been unstable. Karoline Leavitt, the first of this term, resigned in August, and her replacement, Katie Zacharia, quit after less than a week amid questions about her professional background. Earlier this week Trump said he was \"in no rush\" to fill the job, as he often answers reporters' questions himself.\n\nOn Truth Social, Trump praised Waltz as widely admired and credited him with cutting billions of dollars from the UN budget. The move suggests Waltz has won back a place in Trump's inner circle. No successor at the UN has been named; Trump said one \"will be announced at an appropriate time\".",
+      "zh": "特朗普委任華爾茲任新聞秘書",
+      "zs": "特朗普委任駐聯合國大使華爾茲出任白宮新聞秘書，係佢第二任期第三個新聞秘書。",
+      "zd": "華爾茲曾任國會議員同特種部隊軍官，預計明年1月1日上任。佢上次喺白宮任職並唔順利：2025年1月出任國家安全顧問，唔夠四個月就下台，因為佢將《大西洋》雜誌總編輯拉入Signal群組，而國防部長赫格塞斯、副總統萬斯同國務卿魯比奧等高官正喺群組討論空襲也門胡塞武裝。特朗普之後派佢做駐聯合國大使，佢曾為美軍捉拿委內瑞拉時任總統馬杜羅辯護，同古巴外交官交鋒，又堅稱美國攻擊伊朗合法。\n\n新聞秘書一職近期好唔穩定。今屆首任新聞秘書萊維特八月辭職，接任嘅Katie Zacharia因履歷受質疑，唔夠一星期就請辭。特朗普本周早段仲話「唔急」揀人，因為佢經常親自答記者問題。\n\n特朗普喺Truth Social讚揚華爾茲廣受尊敬，又話佢幫聯合國削減數以十億美元計嘅預算。外界認為呢個任命反映華爾茲重返特朗普核心圈子。駐聯合國大使繼任人未公布，特朗普話會「喺適當時候宣布」。",
+      "u": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+      "src": "Al Jazeera"
      },
      {
-      "en": "Trump signs permitting law, eyes Keystone XL",
-      "es": "Trump signed a law loosening environmental rules to speed up housing, road and energy projects, and said it would help revive the Keystone XL pipeline.",
-      "d": "The 1,200-mile pipeline from Canada's oil sands was cancelled in 2021. Trump also issued pardons or commutations to 63 people, nine of them convicted under the Clean Air Act.",
-      "zh": "特朗普簽審批改革法 擬重啟油管",
-      "zs": "特朗普簽署放寬環保規定嘅法例，加快房屋、道路同能源項目審批，並話會助重啟Keystone XL油管。",
-      "zd": "呢條全長1,200英里、由加拿大油砂區出發嘅油管喺2021年被取消。特朗普同日亦特赦或減刑63人，當中九人觸犯《清潔空氣法》。",
-      "u": "https://www.democracynow.org/2026/12/4/headlines/trump_announces_plans_to_revive_keystone_xl_pipeline_as_he_signs_permitting_reform_bill",
-      "src": "Democracy Now!",
-      "ll": [
-       38.9,
-       -77.04
-      ],
-      "z": 8,
-      "pl": "Washington DC, US",
-      "pz": "美國華盛頓"
+      "en": "Fort Hood gunman executed by firing squad",
+      "es": "The US Army executed Nidal Hasan, who killed 13 people at Fort Hood in 2009, the first US military execution since 1961.",
+      "d": "Hasan, 56, was shot by a firing squad at Fort Hood, Texas, on Saturday and pronounced dead at 1:17pm local time. It was the first US military firing squad since 1945. Fourteen volunteer soldiers took part; four fired live rounds and nine fired blanks, with one officer in charge. Two journalists and 55 victims and relatives watched. Hasan said nothing beforehand. The Supreme Court refused last-minute appeals.\n\nOn 5 November 2009 Hasan, then an Army psychiatrist due to deploy to Afghanistan, opened fire at a centre where soldiers were having medical checks before deployment. He killed 13 people and wounded 32, saying at his trial that he wanted to stop US soldiers being sent to kill Muslims. Military police shot him, leaving him paralysed from the chest down. A military jury convicted him in 2013 and sentenced him to death.\n\nThe execution was controversial. Trump approved the firing squad in October on the advice of Defence Secretary Pete Hegseth, and Hegseth's plan to livestream it was condemned by lawmakers of both parties, veterans, religious leaders and the UN before Trump dropped it. A federal judge briefly paused the execution in late November, but an appeals court lifted that order. Trump called it justice for the victims.",
+      "zh": "胡德堡槍手遭行刑隊處決",
+      "zs": "美軍以行刑隊處決2009年喺胡德堡槍殺13人嘅哈桑，係1961年以嚟首次軍方處決。",
+      "zd": "56歲嘅哈桑周六喺德州胡德堡由行刑隊執行槍決，當地時間下午1時17分證實死亡，係1945年後美軍首次動用行刑隊。14名志願士兵參與，四人用實彈、九人用空包彈，另有一名軍官指揮。兩名記者同55名受害者及家屬在場見證，哈桑行刑前冇講任何說話。最高法院拒絕最後上訴。\n\n2009年11月5日，當時係陸軍精神科醫生、即將派駐阿富汗嘅哈桑，喺士兵出發前做身體檢查嘅中心開槍，殺死13人、傷32人。佢喺審訊時話想阻止美軍被派去殺穆斯林。佢當時被軍警開槍射傷，胸部以下癱瘓，2013年被軍事陪審團裁定罪成，判處死刑。\n\n今次處決極具爭議。特朗普十月按國防部長赫格塞斯建議批准用行刑隊；赫格塞斯原本計劃網上直播，遭兩黨議員、退伍軍人、宗教領袖同聯合國譴責，特朗普最終放棄。聯邦法官十一月底曾暫緩行刑，但上訴庭推翻。特朗普稱處決為受害者討回公道。",
+      "u": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+      "src": "Al Jazeera"
      },
      {
-      "en": "Senators grill Nvidia boss over chips in China",
-      "es": "Senators questioned Nvidia CEO Jensen Huang for over three hours about how advanced AI chips reached China despite US export controls.",
-      "d": "Members of the Senate Banking Committee also pressed him about his ties to the head of Megaspeed, a company that was under investigation. Senator Elizabeth Warren said he had put profits ahead of national security. Nvidia shares fell more than 7% on Friday.",
-      "zh": "參議員盤問Nvidia老闆",
-      "zs": "美國參議員盤問Nvidia行政總裁黃仁勳逾三小時，追問先進AI晶片點樣流入中國。",
-      "zd": "參議院銀行委員會亦追問佢同受調查公司Megaspeed負責人嘅關係。參議員華倫指佢將利潤放喺國家安全之上。Nvidia股價周五跌超過7%。",
-      "u": "https://www.democracynow.org/2026/12/4/headlines/senators_grill_nvidia_ceo_jensen_huang_over_chips_sent_to_china",
-      "src": "Democracy Now!",
-      "ll": [
-       38.89,
-       -77.01
-      ],
-      "z": 8,
-      "pl": "Washington DC, US",
-      "pz": "美國華盛頓"
+      "en": "Mangione asks for 25 years: 'I'm not a hero'",
+      "es": "Luigi Mangione, who admitted stalking and killing UnitedHealthcare chief Brian Thompson, asked a federal judge for no more than 25 years in prison.",
+      "d": "Mangione, 28, shot Thompson dead on a Manhattan pavement on 4 December 2024 as the executive walked to an investor conference. The killing drew huge attention and, for some people, became a symbol of anger at the US health insurance system. Mangione had suffered years of severe back pain, and according to his lawyers he wrote \"delay\", \"deny\" and \"depose\" on the bullet casings, a reference to insurers refusing claims. He was never a UnitedHealthcare customer.\n\nHe has pleaded guilty to federal stalking charges and admitted in court that he travelled to New York intending to kill Thompson. A judge earlier threw out federal murder and weapons charges on technical grounds, which ruled out the death penalty. In a letter to Judge Margaret Garnett filed on Saturday, Mangione wrote \"I am certainly not a hero\", said admiration for him was \"unwarranted and misplaced\", and apologised to Thompson's family. His lawyers argued he can still be rehabilitated. Prosecutors want a life sentence.\n\nHe will be sentenced on 18 December. Some public support for him alarmed observers who saw it as cheering vigilante violence. He also still faces a separate New York state murder case, which he is trying to have dismissed; a ruling is expected next week.",
+      "zh": "殺保險高層疑犯求輕判25年",
+      "zs": "承認跟蹤及殺害聯合健康保險行政總裁湯普森嘅曼焦尼，要求聯邦法官判佢最多25年監禁。",
+      "zd": "28歲嘅曼焦尼2024年12月4日喺曼哈頓街頭槍殺正趕去投資者會議嘅湯普森。案件引起極大關注，對部分人嚟講，更成為不滿美國醫療保險制度嘅象徵。曼焦尼多年受嚴重背痛困擾，佢嘅律師話佢喺彈殼寫上「拖延」、「拒絕」、「罷免」，暗指保險公司拒絕理賠。佢從來唔係聯合健康嘅客戶。\n\n佢已承認聯邦跟蹤罪名，並喺庭上承認專程去紐約殺湯普森。法官早前以技術理由撤銷聯邦謀殺同槍械罪名，排除咗死刑。佢周六致函法官加尼特，寫道「我肯定唔係英雄」，又話外界對佢嘅欣賞「唔應該亦搞錯咗」，並向湯普森家人道歉。律師指佢仍有改過自新嘅能力，控方就要求判終身監禁。\n\n案件將於12月18日判刑。部分市民支持佢，令一啲觀察人士擔心係認同私刑暴力。佢仲面對紐約州另一宗謀殺案，正申請撤銷，預計下星期有裁決。",
+      "u": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence",
+      "src": "Al Jazeera"
      }
     ]
    },
@@ -218,55 +141,34 @@
     "nz": "歐洲",
     "s": [
      {
-      "en": "Allies agree crackdown on Russian oil tankers",
-      "es": "France, the UK and about 40 partners agreed in Paris to board and inspect more 'shadow fleet' tankers carrying Russian oil.",
-      "d": "A ban on Russia's petroleum imports is being discussed for the EU's 22nd sanctions package, though some members object. Ukraine says the tankers increasingly fly Russian flags to avoid boarding. Kyiv estimates Russia's 2027 oil revenue at $112-174bn.",
-      "zh": "歐洲聯手打擊俄油輪",
-      "zs": "法英同約40個夥伴喺巴黎同意，加強登船檢查運俄油嘅影子船隊。",
-      "zd": "歐盟正討論喺第22輪制裁加入禁止向俄國出口石油產品，但部分成員國反對。烏克蘭指油輪越來越多掛俄國旗，以免被登船。基輔估計俄國2027年石油收入約1,120億至1,740億美元。",
-      "u": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
-      "src": "Euronews",
-      "ll": [
-       48.86,
-       2.35
-      ],
-      "z": 5,
-      "pl": "Paris, France",
-      "pz": "法國巴黎"
+      "en": "EU: Russian strikes on Ukraine may be war crimes",
+      "es": "EU foreign policy chief Kaja Kallas said Russia's recent attacks on civilians in Ukraine were deliberate and could amount to war crimes.",
+      "d": "In a statement on Saturday, Kallas said Russian drones and missiles had hit homes, shopping centres and public services across Ukraine in attacks that were \"indiscriminate and deliberate\". Unable to reach its goals on the battlefield, she said, Moscow is trying to terrorise Ukrainians and disrupt essential services.\n\nPresident Volodymyr Zelensky said at least four people were killed in the latest \"massive attack\", in which Russia launched 123 attack drones and 25 missiles. Ukraine shot down all the cruise missiles and most of the drones, but ballistic missiles are harder to stop, so he again asked allies for more air defences. Separately, a Russian drone hit near a Christmas tree in Zaporizhzhia, injuring five people, including two young children. \"It is important that the world sees this, responds, and does not remain silent,\" Zelensky wrote.\n\nAs winter approaches, Russia has stepped up air attacks, repeatedly hitting Ukraine's power network, bridges and other infrastructure, and both sides have increased long-range strikes in the war's fifth year. According to EU figures, Ukraine has opened investigations into more than 200,000 alleged international crimes by Russia during the war, and 18 EU countries are investigating similar cases. Germany is also pushing a plan to lock in long-term EU support for Ukraine.",
+      "zh": "歐盟：俄襲烏克蘭或屬戰爭罪",
+      "zs": "歐盟外交事務主管卡拉斯表示，俄羅斯近期襲擊烏克蘭平民屬蓄意行為，可能構成戰爭罪。",
+      "zd": "卡拉斯周六發表聲明，指俄羅斯無人機同導彈擊中烏克蘭各地住宅、商場同公共設施，襲擊「不分青紅皂白而且係蓄意」。佢話莫斯科喺戰場上達唔到目標，就企圖恐嚇烏克蘭人、破壞基本服務。\n\n烏克蘭總統澤連斯基表示，最新一輪「大規模襲擊」最少造成四人死亡，俄羅斯發射123架攻擊無人機同25枚導彈。烏克蘭擊落全部巡航導彈同大部分無人機，但彈道導彈較難攔截，佢再次要求盟友提供更多防空系統。另外，札波羅熱一棵聖誕樹附近遭俄羅斯無人機擊中，五人受傷，包括兩名幼童。澤連斯基寫道：「世界要睇到、要回應，唔可以沉默。」\n\n隨住冬天臨近，俄羅斯加強空襲，屢次打擊烏克蘭電網、橋樑同其他基建，雙方喺戰爭第五年都加強遠程攻擊。根據歐盟數字，烏克蘭已就俄羅斯涉嫌嘅超過20萬宗國際罪行展開調查，18個歐盟成員國亦有類似調查。德國亦正推動計劃，鎖定歐盟對烏克蘭嘅長期支援。",
+      "u": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+      "src": "Euronews"
      },
      {
-      "en": "Vučić's party boycotts Serbian presidential vote",
-      "es": "Former president Aleksandar Vučić's party will not field a candidate in Serbia's 27 December presidential election, clearing the way for the Student List.",
-      "d": "The Student List won 140 of 250 seats in October's parliamentary election. Its candidate is chemistry professor Radomir Saičić, 65. Vučić, who led Serbia for about 14 years, accuses the new government of 'revolutionary terror' after arrests of his allies.",
-      "zh": "武契奇政黨杯葛塞國總統選舉",
-      "zs": "塞爾維亞前總統武契奇所屬政黨唔會參加12月27日總統選舉，學生名單候選人勢將當選。",
-      "zd": "學生名單喺十月國會選舉贏得250席中140席，候選人係65歲化學教授薩伊契奇。執政約14年嘅武契奇指新政府搞「革命恐怖」，佢嘅盟友陸續被捕。",
-      "u": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
-      "src": "Euronews",
-      "ll": [
-       44.79,
-       20.45
-      ],
-      "z": 6,
-      "pl": "Belgrade, Serbia",
-      "pz": "塞爾維亞貝爾格萊德"
+      "en": "Spain's next PM admits he speaks no English",
+      "es": "Alberto Núñez Feijóo, set to become Spain's prime minister after winning the 29 November election, faces an online debate over not speaking English.",
+      "d": "Feijóo, leader of the conservative Partido Popular, won Spain's general election on 29 November and is poised to replace Socialist prime minister Pedro Sánchez. Two weeks before the vote he told the podcast The Wild Project: \"A Spanish PM should know English, but I don't.\" He speaks Spanish and Galician.\n\nThe admission matters because a Spanish prime minister represents the country at European Council summits in Brussels, where the EU's 27 leaders meet. Official documents there are available in all 24 EU languages, but much of the real bargaining happens informally, often without interpreters. Sánchez, by contrast, regularly gave interviews to international media.\n\nOnline reactions fall into a few camps. Some call it embarrassing for Spain. Others say it sends the wrong message to young people, who need English for most jobs. Some argue interpreters solve the problem. And supporters point out that Spanish has about 485 million native speakers compared with about 380 million for English, and that several EU leaders, including Italy's Giorgia Meloni, speak Spanish, while the Dutch prime minister is learning it. Speaking English is not a legal requirement for the job: a Spanish prime minister must simply be a Spanish citizen over 18, entitled to vote and not barred from public office.",
+      "zh": "西班牙準首相坦言唔識英文",
+      "zs": "贏得11月29日大選、將出任西班牙首相嘅費霍奧，因為唔識講英文引發網上熱議。",
+      "zd": "保守派人民黨領袖費霍奧喺11月29日大選勝出，即將接替社會黨首相桑切斯。佢喺投票前兩星期接受Podcast節目The Wild Project訪問時話：「西班牙首相應該識英文，但我唔識。」佢講西班牙語同加利西亞語。\n\n呢件事受關注，因為西班牙首相要代表國家出席喺布魯塞爾舉行嘅歐洲理事會峰會，同歐盟27國領袖開會。會議文件有齊24種歐盟官方語言，但好多真正討價還價都係非正式進行，經常冇傳譯員。相比之下，桑切斯經常接受國際傳媒訪問。\n\n網上反應大致分幾派：有人覺得令西班牙尷尬；有人認為對年輕人傳遞錯誤訊息，因為大部分工作都要識英文；有人話有傳譯就解決到；支持者就指西班牙語母語人口約4.85億，多過英語嘅約3.8億，而意大利總理梅洛尼等歐盟領袖識講西班牙語，荷蘭首相亦正學緊。法律上做首相毋須識英文，只要係西班牙公民、年滿18歲、有投票權同冇被禁止擔任公職就得。",
+      "u": "https://www.euronews.com/2026/12/05/an-eu-leader-with-no-english-spains-feijoo-divides-opinion-online",
+      "src": "Euronews"
      },
      {
-      "en": "OECD lifts world growth forecast to 3.2%",
-      "es": "The OECD raised its 2026 global growth forecast to 3.2%, but sees the eurozone growing only 1%, with France weakest at 0.2%.",
-      "d": "Strong AI investment and government support helped economies cope with the energy shock. Spain leads big eurozone economies at 2.6%; Germany is at 1%. The ECB is expected to raise rates on 17 December, with eurozone inflation close to twice its target.",
-      "zh": "經合組織上調全球增長預測",
-      "zs": "經合組織將今年全球經濟增長預測升至3.2%，但歐元區只得1%，法國最弱僅0.2%。",
-      "zd": "人工智能投資強勁同政府支援，助各國頂住能源衝擊。西班牙以2.6%增長領先歐元區大國，德國1%。市場預期歐洲央行12月17日加息，歐元區通脹接近目標兩倍。",
-      "u": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
-      "src": "Euronews",
-      "ll": [
-       48.86,
-       2.29
-      ],
-      "z": 5,
-      "pl": "Paris, France",
-      "pz": "法國巴黎"
+      "en": "Moroccan spies entered Ceuta before migrant surge",
+      "es": "A Spanish border agency report says up to 235 Moroccan intelligence agents entered Ceuta this summer, 62 of them the day before a mass migrant crossing.",
+      "d": "Ceuta is a small Spanish city on the north African coast, bordered by Morocco. In late July it saw a crisis when large numbers of migrants swam across the border to its Tarajal beaches. A new report by Spain's National Centre for Immigration and Borders, sent to the judge investigating the events, says it believes up to 235 members of Morocco's intelligence and espionage services entered Ceuta between 20 June and 9 September. The findings were first reported by the Spanish papers El Confidencial and El Español.\n\nAccording to the report, up to 62 of them were in Ceuta on 29 July, a day before the crisis peaked. Up to 38 are considered \"of particular interest\" because they arrived close to those dates. Earlier reports had already said some Moroccan agents reached the beaches on 30 and 31 July by mixing in with migrants swimming across. Investigators also confirmed what migrants had told journalists: Moroccan border guards did nothing to stop people heading for Spanish soil.\n\nThe figures are the agency's estimates rather than proven facts, and the judicial investigation continues. The case adds to tensions over migration on Europe's southern border; Ceuta's leader has also called for migrants to be automatically sent back at the Moroccan border.",
+      "zh": "報告指摩洛哥特工潛入休達",
+      "zs": "西班牙邊境機構報告指，今年夏天最多235名摩洛哥情報人員進入休達，其中62人喺大批移民越境前一日身處當地。",
+      "zd": "休達係位於北非海岸、同摩洛哥接壤嘅西班牙小城市。七月底，大批移民游水越境到當地塔拉哈爾海灘，引發危機。西班牙國家移民及邊境中心向負責調查嘅法官提交新報告，相信6月20日至9月9日期間，最多有235名摩洛哥情報及間諜人員進入休達。消息最先由西班牙報章El Confidencial同El Español報道。\n\n報告指，最多62人喺危機高峰前一日、即7月29日身處休達，當中最多38人因為喺相關日子前後入境，被列為「特別值得關注」。早前已有報道指，部分摩洛哥特工喺7月30、31日混入游水越境嘅移民到達海灘。調查人員亦證實移民向記者講嘅情況：摩洛哥邊防人員冇阻止人前往西班牙領土。\n\n有關數字只係機構估計，未經證實，司法調查仍在進行。事件令歐洲南部邊境嘅移民問題更加緊張，休達領袖亦主張喺摩洛哥邊境自動遣返移民。",
+      "u": "https://www.euronews.com/2026/12/04/spanish-police-identify-62-moroccan-spies-in-ceuta-a-day-before-mass-migrant-crossing",
+      "src": "Euronews"
      }
     ]
    },
@@ -276,55 +178,34 @@
     "nz": "香港",
     "s": [
      {
-      "en": "Life sentences for Abby Choi's killers",
-      "es": "Socialite Abby Choi's former husband and two former in-laws were given mandatory life sentences for murdering her in 2023.",
-      "d": "Ex-husband Alex Kwong was convicted by a 7-1 jury majority; his father Kwong Kau and brother Anthony Kwong were found guilty unanimously. The jury deliberated nearly 11 hours. Choi's mother said justice had finally been served, and the public gallery applauded.",
-      "zh": "蔡天鳳案三被告判終身監禁",
-      "zs": "名媛蔡天鳳前夫同兩名前姻親謀殺罪成，被判終身監禁。",
-      "zd": "前夫鄺港智由陪審團以7比1大比數裁定罪成，前家翁鄺球同前大伯鄺港傑則一致裁定罪成。陪審團商議近11小時。蔡母話終於討回公道，旁聽席有市民鼓掌。",
-      "u": "https://www.thestandard.com.hk/news/article/350466/Justice-has-finally-been-served-Abby-Chois-family-welcomes-murder-verdicts",
-      "src": "The Standard",
-      "ll": [
-       22.28,
-       114.17
-      ],
-      "z": 10,
-      "pl": "High Court, Hong Kong",
-      "pz": "香港高等法院"
+      "en": "Central Kowloon Bypass fully opens today",
+      "es": "The last section of the Central Kowloon Bypass opened at 7am, completing Route 6 between Yau Ma Tei and Tseung Kwan O.",
+      "d": "The final piece is a 3.4-kilometre, two-lanes-each-way road through Kowloon Bay, 3.1 kilometres of it in tunnel. It links up with the Tseung Kwan O-Lam Tin Tunnel to complete Route 6, an east-west road connecting Yau Ma Tei with Tseung Kwan O and linking West Kowloon's high-speed rail station, Kai Tak and Kowloon East. A peak-hour drive between Tseung Kwan O and Yau Ma Tei should now take about 12 minutes, down from 65.\n\nAll vehicles pay a flat HK$8 toll for the whole of Route 6. Three franchised bus routes start using it from today, and the government says at least 20 bus services will use at least part of the route by the end of the year.\n\nThe tunnel was dug under the seabed with large tunnel-boring machines, which avoided land reclamation and reduced disruption to residents, and builders used AI, drones and driverless technology for testing and safety. At the opening ceremony, Financial Secretary Paul Chan said the route would make travel easier, take traffic off other busy Kowloon roads and boost the flow of people and goods between East Kowloon, West Kowloon and Tseung Kwan O. He said the government will keep investing in infrastructure, speeding up projects in the Northern Metropolis.",
+      "zh": "中九龍幹線今日全線通車",
+      "zs": "中九龍幹線最後一段今早7時通車，連接油麻地至將軍澳嘅六號幹線全線貫通。",
+      "zd": "最後一段係長3.4公里、雙程雙線嘅九龍灣幹道，其中3.1公里係隧道，同將軍澳—藍田隧道相連，組成貫通東西嘅六號幹線，連接油麻地同將軍澳，並串連西九龍高鐵站、啟德同九龍東。繁忙時間由將軍澳駕車去油麻地，車程由65分鐘縮短至約12分鐘。\n\n六號幹線全線劃一收費8元。三條專營巴士路線今日開始使用，政府話年底前最少有20條巴士線會使用部分路段。\n\n隧道用大型隧道鑽挖機喺海床下建造，毋須填海，減少對社區同環境嘅影響，工程亦用上人工智能、無人機同無人駕駛技術，提升測試效率同施工安全。財政司司長陳茂波喺通車儀式表示，新路線令出行更方便，分流九龍其他主要幹道嘅交通，促進九龍東、西九龍同將軍澳之間嘅人流同物流。佢話政府會繼續「基建先行」，加快北部都會區等項目。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm",
+      "src": "RTHK"
      },
      {
-      "en": "HKMU hack may expose 670,000 people's data",
-      "es": "A suspected cyberattack on Hong Kong Metropolitan University may have leaked personal data of more than 670,000 people, the privacy watchdog says.",
-      "d": "Exposed data may include ID card and passport numbers, addresses, exam results and payment records. The university isolated the affected networks, blocked suspicious IP addresses and told users to reset passwords. Forensic experts are still investigating.",
-      "zh": "都會大學疑遭黑客入侵",
-      "zs": "私隱專員公署指，香港都會大學懷疑遭網絡攻擊，可能涉及逾67萬人個人資料。",
-      "zd": "外洩資料可能包括身份證及護照號碼、地址、考試成績同繳費紀錄。大學已隔離受影響網絡、封鎖可疑IP，並要求用戶重設密碼。數碼鑑證專家仍在調查。",
-      "u": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people",
-      "src": "The Standard",
-      "ll": [
-       22.32,
-       114.18
-      ],
-      "z": 10,
-      "pl": "Ho Man Tin, Hong Kong",
-      "pz": "香港何文田"
+      "en": "Hackers hit accountants' body, 110,000 affected",
+      "es": "The Hong Kong Institute of Certified Public Accountants says hackers accessed personal data of about 110,000 current, former and student members.",
+      "d": "The institute detected the cyber attack on Friday. The data exposed includes names, identity document numbers, postal addresses, phone numbers and email addresses. It is still investigating how far the breach goes and says affected people will be told individually. It has reported the incident to the privacy commissioner, the police and the Accounting and Financial Reporting Council, the profession's regulator, which has ordered it to submit a report within four weeks and will monitor its clean-up.\n\nSo far the institute has strengthened its firewall and network monitoring, reset system and account passwords and started a full security review. Members are urged to watch out for suspicious calls, emails, text messages and links, because stolen personal details are often used in scams.\n\nIt is the latest in a run of data breaches in Hong Kong. This week the Hong Kong Metropolitan University said a cyberattack affected about 670,000 people, and on Saturday the Water Supplies Department said hackers had got into its online application system, which holds contact details of about 1,400 company and organisation users; it has suspended five application services and reported the case to the police and privacy watchdog. Hundreds of small businesses have also signed up for free AI-powered security checks.",
+      "zh": "會計師公會遭黑客入侵 涉11萬人",
+      "zs": "香港會計師公會表示，黑客取得約11萬名現任、前任及學生會員嘅個人資料。",
+      "zd": "公會周五發現網絡攻擊，外洩資料包括姓名、身份證明文件號碼、通訊地址、電話號碼同電郵地址。公會仍在調查事件規模，會個別通知受影響人士，並已向私隱專員公署、警方同業界監管機構會計及財務匯報局報告。財匯局已要求公會四星期內提交報告，並會監察跟進工作。\n\n公會已加強防火牆同網絡監察，重設系統同帳戶密碼，並展開全面保安評估。公會呼籲會員提防可疑電話、電郵、短訊同連結，因為被盜個人資料經常被用嚟行騙。\n\n近期本港接連發生資料外洩事件。都會大學本周表示，網絡攻擊影響約67萬人；水務署周六亦表示，黑客入侵網上申請系統，系統儲存約1,400個公司及機構用戶嘅聯絡資料，署方已暫停五項申請服務，並向警方同私隱專員公署報告。另外，數百間中小企已登記參加免費人工智能保安掃描。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm",
+      "src": "RTHK"
      },
      {
-      "en": "Task force launches AI 'City Brain' project",
-      "es": "Chief Secretary Chan Kwok-ki chaired the first meeting of a task force building an AI system to help Hong Kong spot and respond to emergencies.",
-      "d": "The 'AI City Brain' will give departments real-time data, especially for severe weather and major incidents. A first interface for storm operations is due before the 2027 typhoon season, the initial phase by early 2028, and 1823 hotline data by late 2028.",
-      "zh": "政府啟動人工智能城市大腦",
-      "zs": "政務司司長陳國基主持專責小組首次會議，推展用人工智能應對緊急事故嘅系統。",
-      "zd": "「人工智能城市大腦」會為部門提供實時數據，尤其應對惡劣天氣同重大事故。應對風暴嘅基礎介面預計2027年風季前推出，首階段2028年初完成，2028年底接入1823熱線數據。",
-      "u": "https://www.thestandard.com.hk/news/article/350491/Hong-Kong-convenes-high-level-task-force-to-launch-artificial-intelligence-city-brain-project",
-      "src": "The Standard",
-      "ll": [
-       22.28,
-       114.17
-      ],
-      "z": 10,
-      "pl": "Admiralty, Hong Kong",
-      "pz": "香港金鐘"
+      "en": "Senior Citizen Card to be replaced by JoyYou",
+      "es": "Hong Kong's Senior Citizen Card, used for over 30 years, will be retired in February 2027, with its role merged into the JoyYou Card.",
+      "d": "The Senior Citizen Card was introduced in 1994 as proof of age for people aged 65 or over, letting them claim discounts at shops and services. The Social Welfare Department says it \"no longer serves a practical purpose\" and will stop it in February; the last day to apply is 31 January.\n\nIts job will be taken over by the JoyYou Card, a personal Octopus card that older people already use for the HK$2 public transport fare scheme. About 2.72 million people aged 60 and over hold one, and the government is getting more shops and businesses to accept it under a \"one card for all\" push, so older residents can get their concessions just by showing it.\n\nPeople who already have a Senior Citizen Card can keep it. But anyone who wants a JoyYou Card, including to use schemes or offers tied to it, has to apply for one separately. For families, the practical point is simple: grandparents who still rely on the old card for discounts should make sure they also have a JoyYou Card, as more offers move to it.",
+      "zh": "長者咭將由樂悠咭取代",
+      "zs": "使用逾30年嘅長者咭將於2027年2月停用，功能併入樂悠咭。",
+      "zd": "長者咭1994年推出，俾65歲或以上人士證明年齡，用嚟享用商舖同服務優惠。社會福利署表示，長者咭「已經冇實際用途」，將於二月停用，最後申請日期係1月31日。\n\n長者咭嘅功能將由樂悠咭接手。樂悠咭係個人八達通，長者已用嚟享用2元乘車優惠，目前約272萬名60歲或以上人士持有。政府正推動「一咭通」，爭取更多商戶接受樂悠咭，長者只要出示樂悠咭就可以享用優惠。\n\n已持有長者咭嘅人可以繼續保留，但想要樂悠咭、包括使用相關計劃或優惠，就要另外申請。對家庭嚟講，重點好簡單：仲靠舊長者咭攞折扣嘅長輩，應該確保自己都有樂悠咭，因為越來越多優惠會轉用佢。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm",
+      "src": "RTHK"
      }
     ]
    },
@@ -334,38 +215,24 @@
     "nz": "日本",
     "s": [
      {
-      "en": "Japan to scrap loss-making Cool Japan Fund",
-      "es": "The government will close the Cool Japan Fund, set up in 2013 to promote anime and food abroad, after losses of about ¥54 billion.",
-      "d": "The fund invested about ¥204 billion in 83 projects and was due to run until 2034. An expert panel blamed weak risk skills and the trade ministry itself. Trade Minister Ryosei Akazawa said he takes the findings seriously; a new body may fund overseas expansion.",
-      "zh": "日本將解散酷日本基金",
-      "zs": "政府決定解散2013年成立、推廣動漫同美食出海嘅酷日本基金，累計虧損約540億日圓。",
-      "zd": "基金向83個項目投資約2,040億日圓，原定運作至2034年。專家小組指基金欠缺風險評估人才，並批評經濟產業省。經產大臣赤澤亮正表示認真對待，政府或另設機構資助海外拓展。",
-      "u": "https://www.tokyoreporter.com/japan-news/government-scraps-abe-backed-cool-japan-fund-after-bleeding-%C2%A554-billion-in-public-money/",
-      "src": "Tokyo Reporter",
-      "ll": [
-       35.68,
-       139.75
-      ],
-      "z": 8,
-      "pl": "Tokyo, Japan",
-      "pz": "日本東京"
+      "en": "Japan weighs ¥70 trillion five-year defence budget",
+      "es": "Prime Minister Sanae Takaichi's government is considering up to ¥70 trillion for defence over five years from April 2027, far above the current plan.",
+      "d": "According to sources quoted by Jiji Press, the figure is at the centre of a rewrite of Japan's three key national security documents, due this month. The current five-year defence plan is worth ¥43 trillion. The government first looked at about ¥60 trillion, while the Defence Ministry asked for ¥70-80 trillion.\n\nThe reasons given are a weaker yen and inflation, which make equipment more expensive, and what the government calls a more severe security environment. Ruling parties and conservatives have also pushed for more spending. Some proposals would count related costs, such as economic security and the Japan Coast Guard, towards the total. On how to pay for it, the government may only set out broad ideas, such as spending cuts and non-tax income. Takaichi is expected to decide soon.\n\nAt the same time, the Defence Ministry has drafted a plan to cut the Ground Self-Defence Force's authorised strength by 10,000 to 139,000 over ten years, because Japan's falling birth rate means it cannot fill posts; only 86.5% were filled in March. It plans to use AI to work more efficiently and to merge the command of its five regional armies so more people can serve in frontline units.",
+      "zh": "日本研五年70萬億日圓防衛預算",
+      "zs": "高市早苗政府考慮由2027年4月起五年內投放最多70萬億日圓防衛開支，遠高於現行計劃。",
+      "zd": "時事通信社引述消息人士指，呢個數字係本月修訂日本三份主要國家安全文件嘅核心。現行五年防衛計劃涉及43萬億日圓，政府最初考慮約60萬億，防衛省就要求70至80萬億。\n\n政府提出嘅理由包括日圓疲弱同通脹令裝備更貴，以及安全環境更加嚴峻；執政黨同保守派亦一直要求增加開支。部分方案會將經濟安全、海上保安廳等相關開支計入總額。至於點樣籌錢，政府可能只會提出削減開支、運用非稅收入等大方向。高市預計好快作出決定。\n\n另外，防衛省草擬計劃，十年內將陸上自衛隊編制人數削減一萬人至13.9萬人，因為出生率下降，難以填補空缺，今年三月底填補率只有86.5%。防衛省打算用人工智能提升效率，並整合五個方面隊嘅指揮，騰出人手到前線部隊。",
+      "u": "https://www.nippon.com/en/articles/-/58463",
+      "src": "Nippon.com"
      },
      {
-      "en": "Japan weighs ¥100,000 yearly payments to workers",
-      "es": "Japan is considering paying up to ¥100,000 a year per worker, plus ¥40,000 per child, after a temporary food tax cut ends.",
-      "d": "Workers earning up to about ¥4.8m a year would qualify, over 30 million people, at a cost above ¥2.5 trillion. A two-earner family with two children could get about ¥280,000. PM Sanae Takaichi is expected to explain the plan to the upper house on Monday.",
-      "zh": "日本研每年派最多10萬日圓",
-      "zs": "日本考慮喺食品消費稅減免結束後，每名打工仔每年發最多10萬日圓，每個小朋友多4萬。",
-      "zd": "年收入約480萬日圓以下可受惠，涉及逾3,000萬人，開支超過2.5萬億日圓。雙職家庭有兩個小朋友每年可得約28萬日圓。首相高市早苗預計星期一向參議院委員會解釋方案。",
-      "u": "https://www.nippon.com/en/articles/-/58431",
-      "src": "Nippon.com (Jiji)",
-      "ll": [
-       35.68,
-       139.75
-      ],
-      "z": 8,
-      "pl": "Tokyo, Japan",
-      "pz": "日本東京"
+      "en": "Japan to demand ¥15m salary for foreign managers",
+      "es": "Japan plans to require foreign managers seeking its top 'highly skilled professional' residency status to earn at least ¥15 million a year.",
+      "d": "Japan runs a points-based system that gives faster residency and other benefits to highly skilled foreign professionals. At present, people applying in the management and engineering categories need to earn at least ¥3 million a year, and there is no income requirement at all for academic researchers.\n\nUnder the plan from the Immigration Services Agency, the bar for managers would rise five-fold to ¥15 million a year. Informed sources say the agency also intends to set an income requirement for academic researchers, though the amount has not been reported. The agency aims to formally adopt the changes by the end of March 2027 and bring them in from April 2027. The plans are not yet final, and the report did not give the reasons for the change.",
+      "zh": "日本擬要求外籍管理層年薪1500萬",
+      "zs": "日本計劃要求申請「高度專業人才」居留資格嘅外籍管理人員，年收入最少1,500萬日圓。",
+      "zd": "日本設有積分制度，為高技術外籍專業人士提供較快取得居留等優待。目前，管理同工程類別申請人年收入最少要有300萬日圓，學術研究類別就冇任何收入要求。\n\n根據出入國在留管理廳嘅計劃，管理人員門檻將提高五倍至每年1,500萬日圓。消息人士指，當局亦打算為學術研究人員設收入要求，但金額未有報道。當局目標係2027年3月底前正式通過，同年4月實施。計劃仍未落實，報道亦冇交代修例原因。",
+      "u": "https://www.nippon.com/en/articles/-/58456",
+      "src": "Nippon.com"
      }
     ]
    },
@@ -375,55 +242,34 @@
     "nz": "台灣",
     "s": [
      {
-      "en": "Trump noncommittal on $14bn Taiwan arms sale",
-      "es": "Asked when he will decide on a pending US$14 billion arms sale to Taiwan, Trump said only 'We'll make a decision'.",
-      "d": "He first said a decision would come soon after his May summit with Xi Jinping in Beijing, over six months ago. Talking arms sales with Xi has raised worries about the 1982 Six Assurances. Xi is expected in Florida for the G20 in mid-December.",
-      "zh": "對台軍售特朗普未表態",
-      "zs": "被問到幾時決定140億美元對台軍售，特朗普只話「我哋會作決定」。",
-      "zd": "佢五月喺北京同習近平會面後曾話會盡快決定，至今已逾半年。特朗普同習近平討論對台軍售，引起外界擔心偏離1982年「六項保證」。習近平預計十二月中赴佛羅里達出席G20峰會。",
-      "u": "https://focustaiwan.tw/politics/202612050004",
-      "src": "Focus Taiwan",
-      "ll": [
-       34.26,
-       -118.82
-      ],
-      "z": 6,
-      "pl": "Simi Valley, California",
-      "pz": "美國加州"
+      "en": "Premier refuses to sign NT$20,000 cash handout",
+      "es": "Premier Cho Jung-tai says his Cabinet will not countersign an opposition-passed law giving every person NT$20,000, calling it unconstitutional and fiscally reckless.",
+      "d": "The opposition Kuomintang (KMT) pushed the bill through the legislature on 20 November by majority vote, while 13 ruling Democratic Progressive Party lawmakers were absent. The KMT argued that Taiwan's strong economic growth this year justifies sharing the gains. On Thursday Cho told the Legislative Yuan the Executive Yuan, the Cabinet, would not countersign it, saying it breaks the separation of powers and \"undermines fiscal discipline\". Under Taiwan's system a law needs the premier's countersignature, and the Cabinet says refusing is within his constitutional powers.\n\nThe Cabinet says the handout would cost NT$470 billion and force the government to borrow. Spokesperson Michelle Lee said the bill takes over the Cabinet's power to draw up budgets and propose spending.\n\nInstead, the Cabinet offers a NT$10,000 handout paid for by extra tax income from the booming tech sector and written into the 2027 budget, which follows its rules of no borrowing, no cuts to other policies and staying within the law. But the KMT and the Taiwan People's Party together control the legislature, which is reviewing that budget. For money to reach people before Lunar New Year without borrowing, lawmakers must pass it by 5 January and the president must sign it by 20 January.",
+      "zh": "卓榮泰拒副署普發兩萬元",
+      "zs": "行政院長卓榮泰表示，內閣唔會副署在野黨通過嘅每人兩萬元普發現金法案，指佢違憲兼破壞財政紀律。",
+      "zd": "在野國民黨11月20日以多數票喺立法院通過法案，當時13名執政民進黨立委缺席。國民黨認為台灣今年經濟增長強勁，應該同民眾分享成果。卓榮泰周四喺立法院表示，行政院唔會副署，因為法案違反權力分立，又「破壞財政紀律」。按台灣制度，法律需要行政院長副署，內閣話拒絕副署屬佢憲法權力範圍。\n\n內閣指，普發兩萬元要用4,700億新台幣，政府須舉債。發言人李慧芝話，法案侵犯行政院編列預算同提出開支嘅權力。\n\n內閣嘅替代方案係普發一萬元，用科技業蓬勃帶來嘅超收稅款支付，列入2027年度總預算，符合不舉債、不影響其他政策、合憲合法三原則。不過國民黨同民眾黨合共掌握立法院多數，正審議該預算。如果要喺農曆新年前、唔舉債咁發錢，立法院須喺1月5日前通過，總統須喺1月20日前公布。",
+      "u": "https://focustaiwan.tw/politics/202612040006",
+      "src": "Focus Taiwan"
      },
      {
-      "en": "TSMC adds $100bn to Arizona chip plans",
-      "es": "TSMC broke ground on a new chip campus in Phoenix with Trump, adding $100bn to bring its Arizona investment to about $365bn.",
-      "d": "The 900-acre south campus is expected to create 18,000 TSMC jobs and 40,000 construction jobs. Executives from Apple, AMD, Qualcomm and Broadcom attended. Water use is a concern in drought-hit Phoenix. Chip shares fell sharply on the day, TSMC by over 4%.",
-      "zh": "台積電亞利桑那再加碼千億美元",
-      "zs": "台積電同特朗普出席鳳凰城新廠動土禮，再加碼1,000億美元，亞利桑那投資總額約3,650億美元。",
-      "zd": "佔地900英畝嘅南園區預計創造18,000個台積電職位同40,000個建築工作。蘋果、AMD、高通同博通高層出席。乾旱嘅鳳凰城用水成隱憂。當日晶片股大跌，台積電跌逾4%。",
-      "u": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
-      "src": "Al Jazeera",
-      "ll": [
-       33.38,
-       -112.07
-      ],
-      "z": 8,
-      "pl": "Phoenix, Arizona, US",
-      "pz": "美國亞利桑那州鳳凰城"
+      "en": "Taiwan spends reserves to prop up its dollar",
+      "es": "Taiwan's foreign exchange reserves fell for a third month in November as the central bank sold dollars to slow the Taiwan dollar's fall.",
+      "d": "Reserves stood at US$589.64 billion at the end of November, down US$6.8 billion from October and the lowest since April 2025. The central bank stepped into the currency market after foreign investors pulled a record US$35 billion out of Taiwan in November, following a stock market plunge driven by worries about AI. \"The central bank intervened in the foreign exchange market to prevent the Taiwan dollar from weakening further,\" official Tsai Chiung-min said.\n\nEven so, the Taiwan dollar lost 1.42% against the US dollar during the month. The Taiex, Taiwan's main share index, fell 9.05%, or 4,092 points, in November. Officials said the outflow mostly reflected foreign investors rebalancing their portfolios, including selling tech shares, rather than the gap between US and Taiwanese interest rates. The strong US dollar also cut the value of the bank's non-dollar assets when converted, though it received large dividends from its investments.\n\nForeign investors' holdings of Taiwanese shares, bonds and deposits fell to US$1.553 trillion from US$1.743 trillion a month earlier, equal to 263% of reserves. The central bank says it will keep reserves ample to protect financial stability and guard against sudden outflows of money.",
+      "zh": "央行護台幣 外匯存底連跌三月",
+      "zs": "台灣十一月外匯存底連續第三個月下跌，因央行入市減慢新台幣貶值。",
+      "zd": "十一月底外匯存底為5,896.4億美元，按月減少68億美元，係2025年4月以嚟最低。外資受人工智能憂慮引發股市急跌影響，十一月創紀錄淨匯出350億美元，央行因此入市。央行官員蔡烱民表示，央行「進場調節，避免新台幣進一步貶值」。\n\n即使如此，新台幣兌美元全月仍貶值1.42%。台股加權指數十一月跌4,092點，跌幅9.05%。官員話，資金流出主要係外資調整投資組合、包括沽售科技股，而唔係因為美台息差。美元強勢亦令央行非美元資產折算後價值下跌，不過央行收到大量投資股息。\n\n外資持有台灣股票、債券同存款總值，由一個月前1.743萬億美元跌至1.553萬億美元，相當於外匯存底263%。央行表示會維持充足外匯存底，確保金融穩定，防範資金突然流走。",
+      "u": "https://focustaiwan.tw/business/202612050007",
+      "src": "Focus Taiwan"
      },
      {
-      "en": "Taiwan shares slump 2.57%",
-      "es": "Taiwan's main stock index fell more than 1,000 points on Friday to close at 40,963.",
-      "d": "The Taiex dropped 1,079.63 points, or 2.57%, with turnover of NT$850.77 billion (US$25.83 billion). Global chip stocks also slid on the day, with Nvidia down over 7% in New York.",
-      "zh": "台股重挫2.57%",
-      "zs": "台股周五跌逾千點，收報40,963點。",
-      "zd": "加權指數跌1,079.63點或2.57%，成交額8,507.7億台幣（約258億美元）。當日全球晶片股同樣下挫，紐約Nvidia跌超過7%。",
-      "u": "https://focustaiwan.tw/business/202612040008",
-      "src": "Focus Taiwan",
-      "ll": [
-       25.03,
-       121.56
-      ],
-      "z": 10,
-      "pl": "Taipei, Taiwan",
-      "pz": "台灣台北"
+      "en": "Taipei may set December heat record today",
+      "es": "Taipei could reach 32°C on Sunday, beating its December record of 31.5°C set in 1934, before a cold front arrives on Wednesday.",
+      "d": "Warm south-easterly and southerly winds are bringing what forecaster Tseng Chao-cheng called \"summer-like weather\", with mostly sunny skies. Taipei is expected to top 30°C from Saturday to Monday, with Sunday the hottest day. The city's weather station last logged three days in a row above 30°C in December in 2018, and the current December record of 31.5°C dates from 22 December 1934.\n\nAcross Taiwan on Sunday, daytime highs are forecast at 30-34°C and night-time lows at 20-23°C. Conditions should be mostly stable on Sunday and Monday, with only isolated showers in Hualien, Taitung and the Hengchun Peninsula and possible light rain in the north-east.\n\nThe heat will not last. A weather front bringing the usual winter north-easterly winds is due on Wednesday, making the weather less stable. In northern Taiwan and Yilan, highs will drop to 25-27°C on Wednesday and then 21-23°C from Thursday to Saturday, with lows of 17-20°C. Central and southern Taiwan will see highs of 25-28°C and lows of 19-22°C.",
+      "zh": "台北今日或創十二月高溫紀錄",
+      "zs": "台北周日氣溫可能達32度，打破1934年創下嘅十二月紀錄31.5度，周三有鋒面到。",
+      "zd": "受溫暖嘅東南至偏南風影響，預報員曾昭誠形容會係「夏天般嘅天氣」，天氣大致晴朗。台北預料周六至周一都超過30度，周日最熱。台北站上一次喺十二月連續三日超過30度係2018年，而十二月最高紀錄31.5度係1934年12月22日創下。\n\n周日全台日間高溫預測30至34度，晚間低溫20至23度。周日同周一天氣大致穩定，只有花蓮、台東同恆春半島有局部驟雨，東北部可能有微雨。\n\n熱天唔會持續。周三有鋒面帶嚟季節性東北風，天氣轉趨不穩。北台灣同宜蘭周三高溫跌至25至27度，周四至周六再跌至21至23度，低溫17至20度；中南部高溫25至28度，低溫19至22度。",
+      "u": "https://focustaiwan.tw/society/202612050015",
+      "src": "Focus Taiwan"
      }
     ]
    }
@@ -431,92 +277,92 @@
  },
  "sources": [
   {
-   "title": "US F-16 crashes near Strait of Hormuz (Al Jazeera)",
-   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+   "title": "Al Jazeera: Iran says US war has failed, urges talks",
+   "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
   },
   {
-   "title": "Russian missiles hit Kyiv again, two killed (Al Jazeera)",
-   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+   "title": "Al Jazeera: Eisenkot's deadline to form Israeli government",
+   "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
   },
   {
-   "title": "Tunnel fire in China kills 26 (Al Jazeera)",
-   "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+   "title": "RTHK: US central bank expected to raise interest rates",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880467-20261206.htm"
   },
   {
-   "title": "Allies vow tougher action on Russia's shadow fleet (Al Jazeera)",
-   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
+   "title": "Al Jazeera: Eight hostages killed in Pakistan mine siege",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
   },
   {
-   "title": "Netanyahu's rivals close in on new government (Al Jazeera)",
-   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
+   "title": "RTHK: China's probe grabs sample from tiny asteroid",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm"
   },
   {
-   "title": "Unions condemn plan to cap public pay at 2.4% (The Independent)",
-   "url": "https://uk.news.yahoo.com/chancellor-points-squeeze-public-spending-173524513.html"
+   "title": "ITV News: MI6 chief: keep AI under human control",
+   "url": "https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control"
   },
   {
-   "title": "Rosebank oil field decision likely delayed (ITV News)",
-   "url": "https://www.itv.com/news/2026-12-03/labour-mps-could-be-forced-to-vote-on-future-of-rosebank"
+   "title": "RTHK: Fan protest delays Man United's rare win",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880456-20261206.htm"
   },
   {
-   "title": "UK and France denounce fake Macron-Burnham call (Euronews)",
-   "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call"
+   "title": "ITV News: FTSE 100 passes 11,000 for first time",
+   "url": "https://www.itv.com/news/2026-12-04/ftse-100-reaches-11000-milestone-for-first-time"
   },
   {
-   "title": "John Bolton sentenced to six months in prison (Al Jazeera)",
-   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
+   "title": "Al Jazeera: Trump names Mike Waltz press secretary",
+   "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
   },
   {
-   "title": "Trump signs permitting law, eyes Keystone XL (Democracy Now!)",
-   "url": "https://www.democracynow.org/2026/12/4/headlines/trump_announces_plans_to_revive_keystone_xl_pipeline_as_he_signs_permitting_reform_bill"
+   "title": "Al Jazeera: Fort Hood gunman executed by firing squad",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
   },
   {
-   "title": "Senators grill Nvidia boss over chips in China (Democracy Now!)",
-   "url": "https://www.democracynow.org/2026/12/4/headlines/senators_grill_nvidia_ceo_jensen_huang_over_chips_sent_to_china"
+   "title": "Al Jazeera: Mangione asks for 25 years: 'I'm not a hero'",
+   "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence"
   },
   {
-   "title": "Allies agree crackdown on Russian oil tankers (Euronews)",
-   "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
+   "title": "Euronews: EU: Russian strikes on Ukraine may be war crimes",
+   "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
   },
   {
-   "title": "Vučić's party boycotts Serbian presidential vote (Euronews)",
-   "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-"
+   "title": "Euronews: Spain's next PM admits he speaks no English",
+   "url": "https://www.euronews.com/2026/12/05/an-eu-leader-with-no-english-spains-feijoo-divides-opinion-online"
   },
   {
-   "title": "OECD lifts world growth forecast to 3.2% (Euronews)",
-   "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock"
+   "title": "Euronews: Moroccan spies entered Ceuta before migrant surge",
+   "url": "https://www.euronews.com/2026/12/04/spanish-police-identify-62-moroccan-spies-in-ceuta-a-day-before-mass-migrant-crossing"
   },
   {
-   "title": "Life sentences for Abby Choi's killers (The Standard)",
-   "url": "https://www.thestandard.com.hk/news/article/350466/Justice-has-finally-been-served-Abby-Chois-family-welcomes-murder-verdicts"
+   "title": "RTHK: Central Kowloon Bypass fully opens today",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm"
   },
   {
-   "title": "HKMU hack may expose 670,000 people's data (The Standard)",
-   "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people"
+   "title": "RTHK: Hackers hit accountants' body, 110,000 affected",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm"
   },
   {
-   "title": "Task force launches AI 'City Brain' project (The Standard)",
-   "url": "https://www.thestandard.com.hk/news/article/350491/Hong-Kong-convenes-high-level-task-force-to-launch-artificial-intelligence-city-brain-project"
+   "title": "RTHK: Senior Citizen Card to be replaced by JoyYou",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm"
   },
   {
-   "title": "Japan to scrap loss-making Cool Japan Fund (Tokyo Reporter)",
-   "url": "https://www.tokyoreporter.com/japan-news/government-scraps-abe-backed-cool-japan-fund-after-bleeding-%C2%A554-billion-in-public-money/"
+   "title": "Nippon.com: Japan weighs ¥70 trillion five-year defence budget",
+   "url": "https://www.nippon.com/en/articles/-/58463"
   },
   {
-   "title": "Japan weighs ¥100,000 yearly payments to workers (Nippon.com (Jiji))",
-   "url": "https://www.nippon.com/en/articles/-/58431"
+   "title": "Nippon.com: Japan to demand ¥15m salary for foreign managers",
+   "url": "https://www.nippon.com/en/articles/-/58456"
   },
   {
-   "title": "Trump noncommittal on $14bn Taiwan arms sale (Focus Taiwan)",
-   "url": "https://focustaiwan.tw/politics/202612050004"
+   "title": "Focus Taiwan: Premier refuses to sign NT$20,000 cash handout",
+   "url": "https://focustaiwan.tw/politics/202612040006"
   },
   {
-   "title": "TSMC adds $100bn to Arizona chip plans (Al Jazeera)",
-   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+   "title": "Focus Taiwan: Taiwan spends reserves to prop up its dollar",
+   "url": "https://focustaiwan.tw/business/202612050007"
   },
   {
-   "title": "Taiwan shares slump 2.57% (Focus Taiwan)",
-   "url": "https://focustaiwan.tw/business/202612040008"
+   "title": "Focus Taiwan: Taipei may set December heat record today",
+   "url": "https://focustaiwan.tw/society/202612050015"
   }
  ]
 }
