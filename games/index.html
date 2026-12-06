@@ -33,15 +33,17 @@ html,body{margin:0;height:100%;overflow:hidden;font-family:-apple-system,"PingFa
 /* canvases */
 canvas{position:absolute;inset:0;width:100%;height:100%}
 .msg{position:absolute;left:0;right:0;text-align:center;font-size:5vmin;font-weight:800;pointer-events:none;text-shadow:0 .5vmin 0 #0006}
+body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.emb .grid{grid-template-columns:1fr;max-width:70vmin}body.emb .card{font-size:5vmin;padding:6vmin}body.emb .card b{font-size:18vmin}
+.play{display:none}body.emb .play{display:block;opacity:1;font-size:3.4vmin;margin-top:3vmin;background:#ffd34d;color:#222;border-radius:3vmin;padding:2vmin;font-weight:800}.hint{display:none;opacity:.5;font-size:2.6vmin;margin-top:2vmin}body.emb .hint{display:block}
 </style></head><body>
 <div id="menu"><h1>一分鐘小遊戲 🎮</h1><div class="grid">
- <div class="card" data-g="pom"><b>🐶</b>捉家人<br>Tap the family<i>最佳 <em id="hs-pom">0</em></i></div>
- <div class="card" data-g="mem"><b>🃏</b>相片配對<br>Photo match<i>最佳 <em id="hs-mem">0</em></i></div>
+ <div class="card" data-g="pom"><b>🐶</b>捉家人<br>Tap the family<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-pom">0</em></i></div>
+ <div class="card" data-g="mem"><b>🃏</b>相片配對<br>Photo match<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-mem">0</em></i></div>
  <div class="card" data-g="math"><b>➕</b>快速數學<br>Maths sprint<i>最佳 <em id="hs-math">0</em></i></div>
- <div class="card" data-g="gcse"><b>📐</b>GCSE 數學<br>GCSE maths<i>最佳 <em id="hs-gcse">0</em></i></div>
+ <div class="card" data-g="gcse"><b>📐</b>GCSE 數學<br>GCSE maths<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-gcse">0</em></i></div>
  <div class="card" data-g="pen"><b>⚽</b>射十二碼<br>Penalties<i>最佳 <em id="hs-pen">0</em></i></div>
- <div class="card" data-g="fruit"><b>🍎</b>接生果<br>Catch fruit<i>最佳 <em id="hs-fruit">0</em></i></div>
-</div></div>
+ <div class="card" data-g="fruit"><b>🍎</b>接生果<br>Catch fruit<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-fruit">0</em></i></div>
+</div><div class="hint">左右掃去其他頁 · Swipe for other pages</div></div>
 <div id="game"><div id="bar"><button id="back">← 返回</button><span id="score">0</span><span id="time">60</span></div><div id="stage"></div>
 <div id="over"><div id="otxt"></div><big id="ofinal">0</big><div id="obest"></div><button id="again">再玩 Again</button><button id="home" style="background:#fff3;color:#fff">← 選單 Menu</button></div></div>
 <script>
@@ -49,11 +51,12 @@ var $=function(s){return document.querySelector(s)},stage=$('#stage'),cur=null,s
 function best(g){return +(localStorage['game-'+g]||0)}
 function showBest(){['pom','mem','math','gcse','pen','fruit'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
 function setScore(v){score=v;$('#score').textContent=(cur=='pen'?'⚽ ':'⭐ ')+v}
-function stop(){clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
+function busy(b){try{if(parent!==window)parent.GAME_BUSY=b}catch(e){}}
+function stop(){busy(false);clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
 function end(txt){stop();var b=best(cur),nb=score>b;if(nb)localStorage['game-'+cur]=score;
  $('#otxt').textContent=txt||'時間到! Time up!';$('#ofinal').textContent=score;$('#obest').textContent=nb?'🏆 新紀錄! New best!':'最佳 Best: '+b;$('#over').style.display='flex'}
 function clock(sec){left=sec;$('#time').textContent='⏱ '+left;timer=setInterval(function(){left--;$('#time').textContent='⏱ '+left;if(left<=0)end()},1000)}
-function start(g){stop();cur=g;stage.innerHTML='';$('#over').style.display='none';$('#menu').style.display='none';$('#game').style.display='block';setScore(0);GAMES[g]()}
+function start(g){stop();cur=g;stage.innerHTML='';$('#over').style.display='none';$('#menu').style.display='none';$('#game').style.display='block';setScore(0);busy(true);GAMES[g]()}
 function menu(){stop();$('#game').style.display='none';$('#menu').style.display='flex';showBest()}
 document.querySelectorAll('.card').forEach(function(c){c.onclick=function(){start(c.dataset.g)}});
 $('#back').onclick=$('#home').onclick=menu;$('#again').onclick=function(){start(cur)};
@@ -168,4 +171,12 @@ fruit:function(){var c=document.createElement('canvas');stage.appendChild(c);var
   raf=requestAnimationFrame(draw)}var flash='';draw();clock(60)}
 };
 showBest();
+/* Inside the dashboard (?g=pom&embed): one game per page, no menu. The dashboard calls pageOn() when its page shows or hides. */
+var EMB=/[?&]embed/.test(location.search),G=(location.search.match(/[?&]g=(\w+)/)||[])[1];
+if(EMB){document.body.classList.add('emb');if(G)document.querySelectorAll('.card').forEach(function(c){if(c.dataset.g!=G)c.style.display='none'})}
+window.pageOn=function(on){if(!on&&$('#game').style.display=='block')menu()};
+/* a swipe on the start or score screen turns the dashboard page */
+if(EMB){var sx=null,sy=0;document.addEventListener('touchstart',function(e){var t=e.touches[0];sx=($('#menu').style.display!='none'||$('#over').style.display=='flex')?t.clientX:null;sy=t.clientY},{passive:true});
+ document.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;
+  if(Math.abs(dx)>innerWidth/5&&Math.abs(dx)>Math.abs(dy)*1.5)try{parent.goPage(parent.PAGE+(dx<0?1:-1))}catch(er){}})}
 </script></body></html>
