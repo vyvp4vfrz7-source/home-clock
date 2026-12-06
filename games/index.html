@@ -35,6 +35,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 .msg{position:absolute;left:0;right:0;text-align:center;font-size:5vmin;font-weight:800;pointer-events:none;text-shadow:0 .5vmin 0 #0006}
 body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.emb .grid{grid-template-columns:1fr;max-width:70vmin}body.emb .card{font-size:5vmin;padding:6vmin}body.emb .card b{font-size:18vmin}
 .play{display:none}body.emb .play{display:block;opacity:1;font-size:3.4vmin;margin-top:3vmin;background:#ffd34d;color:#222;border-radius:3vmin;padding:2vmin;font-weight:800}.hint{display:none;opacity:.5;font-size:2.6vmin;margin-top:2vmin}body.emb .hint{display:block}
+.pad{position:absolute;left:0;right:0;bottom:0;display:flex;gap:2vmin;padding:2vmin;justify-content:center}.pad button{flex:1;max-width:22vmin;font-size:7vmin;padding:2vmin 0;border:0;border-radius:3vmin;background:#ffffff22;color:#fff}.pad button:active{background:#ffffff55}
 </style></head><body>
 <div id="menu"><h1>一分鐘小遊戲 🎮</h1><div class="grid">
  <div class="card" data-g="pom"><b>🐶</b>捉家人<br>Tap the family<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-pom">0</em></i></div>
@@ -43,13 +44,15 @@ body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.e
  <div class="card" data-g="gcse"><b>📐</b>GCSE 數學<br>GCSE maths<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-gcse">0</em></i></div>
  <div class="card" data-g="pen"><b>⚽</b>射十二碼<br>Penalties<i>最佳 <em id="hs-pen">0</em></i></div>
  <div class="card" data-g="fruit"><b>🍎</b>接生果<br>Catch fruit<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-fruit">0</em></i></div>
+ <div class="card" data-g="stack"><b>🍬</b>糖果疊疊<br>Candy Stack<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-stack">0</em></i></div>
+ <div class="card" data-g="run"><b>🐕</b>波波跑跑<br>Bobo Dash<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-run">0</em></i></div>
 </div><div class="hint">左右掃去其他頁 · Swipe for other pages</div></div>
 <div id="game"><div id="bar"><button id="back">← 返回</button><span id="score">0</span><span id="time">60</span></div><div id="stage"></div>
 <div id="over"><div id="otxt"></div><big id="ofinal">0</big><div id="obest"></div><button id="again">再玩 Again</button><button id="home" style="background:#fff3;color:#fff">← 選單 Menu</button></div></div>
 <script>
 var $=function(s){return document.querySelector(s)},stage=$('#stage'),cur=null,score=0,timer=null,left=60,raf=0,cleanup=null;
 function best(g){return +(localStorage['game-'+g]||0)}
-function showBest(){['pom','mem','math','gcse','pen','fruit'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
+function showBest(){['pom','mem','math','gcse','pen','fruit','stack','run'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
 function setScore(v){score=v;$('#score').textContent=(cur=='pen'?'⚽ ':'⭐ ')+v}
 function busy(b){try{if(parent!==window)parent.GAME_BUSY=b}catch(e){}}
 function stop(){busy(false);clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
@@ -156,6 +159,53 @@ pen:function(){var c=document.createElement('canvas');stage.appendChild(c);var x
   var k=(ball.y-gy-gh/2)/-dy;ball.tx=w/2+dx*k;ball.ty=Math.max(gy-gh*.4,ball.y+dy*k*1.0);ball.fly=true;ball.t=0}
  c.addEventListener('touchstart',down);c.addEventListener('touchend',up);c.addEventListener('mousedown',down);c.addEventListener('mouseup',up);draw()},
 /* 5. catch the falling fruit */
+/* 6. 糖果疊疊 Candy Stack: our own falling-block puzzle, candy pieces of 1-5 cells, fill a row to clear it */
+stack:function(){stage.style.background='#3b2452';var COLS=8,ROWS=14,c=document.createElement('canvas');stage.appendChild(c);
+ var pad=document.createElement('div');pad.className='pad';pad.innerHTML='<button data-k="l">◀</button><button data-k="r">⟳</button><button data-k="d">⬇</button><button data-k="R">▶</button>';stage.appendChild(pad);
+ var x=c.getContext('2d'),dpr=window.devicePixelRatio||1,w=W(),h=H()-pad.offsetHeight;c.style.height=h+'px';c.width=w*dpr;c.height=h*dpr;x.scale(dpr,dpr);
+ var cs=Math.floor(Math.min((h-20)/ROWS,(w*.7)/COLS)),ox=(w-cs*COLS)/2,oy=(h-cs*ROWS)/2,board=[],r,cc;for(r=0;r<ROWS;r++){board.push([]);for(cc=0;cc<COLS;cc++)board[r].push(0)}
+ var SH=[[[0,0]],[[0,0],[1,0]],[[0,0],[1,0],[2,0]],[[0,0],[1,0],[0,1]],[[0,0],[1,0],[0,1],[1,1]],[[1,0],[0,1],[1,1],[2,1],[1,2]],[[0,0],[1,0],[2,0],[1,1]],[[0,0],[1,1],[2,2]]],
+  COL=['#ff6fa5','#ffb347','#7ee081','#6ec6ff','#c792ff','#ffe066','#ff8a65','#4dd0c4'],P=null,fall=0,flash=0;
+ function fits(cells,px,py){return cells.every(function(q){var a=q[0]+px,b=q[1]+py;return a>=0&&a<COLS&&b<ROWS&&(b<0||!board[b][a])})}
+ function spawn(){var i=Math.floor(Math.random()*SH.length);P={cells:SH[i].map(function(q){return q.slice()}),col:COL[i],x:3,y:-1};if(!fits(P.cells,P.x,P.y+1)){end('疊滿咗! Stacked to the top!')}}
+ function rot(){var n=P.cells.map(function(q){return[-q[1],q[0]]}),mx=Math.min.apply(0,n.map(function(q){return q[0]})),my=Math.min.apply(0,n.map(function(q){return q[1]}));n=n.map(function(q){return[q[0]-mx,q[1]-my]});
+  [0,-1,1,-2].some(function(k){if(fits(n,P.x+k,P.y)){P.cells=n;P.x+=k;return true}})}
+ function land(){P.cells.forEach(function(q){if(q[1]+P.y>=0)board[q[1]+P.y][q[0]+P.x]=P.col});var got=0;
+  for(var y=ROWS-1;y>=0;y--){if(board[y].every(Boolean)){board.splice(y,1);var e=[];for(var i=0;i<COLS;i++)e.push(0);board.unshift(e);got++;y++}}
+  setScore(score+1+[0,10,25,45,70][got]);if(got)flash=20;spawn()}
+ function step(){if(fits(P.cells,P.x,P.y+1))P.y++;else land()}
+ function key(k){if(!P)return;if(k=='l'&&fits(P.cells,P.x-1,P.y))P.x--;if(k=='R'&&fits(P.cells,P.x+1,P.y))P.x++;if(k=='r')rot();if(k=='d'){while(fits(P.cells,P.x,P.y+1))P.y++;land()}}
+ pad.querySelectorAll('button').forEach(function(b){b.addEventListener('touchstart',function(e){e.preventDefault();key(b.dataset.k)});b.addEventListener('mousedown',function(e){e.preventDefault();key(b.dataset.k)})});
+ c.addEventListener('touchstart',function(e){e.preventDefault();key('r')});c.addEventListener('mousedown',function(){key('r')});
+ function cell(a,b,col){var X=ox+a*cs,Y=oy+b*cs;x.fillStyle=col;x.beginPath();x.roundRect?x.roundRect(X+2,Y+2,cs-4,cs-4,cs*.28):x.rect(X+2,Y+2,cs-4,cs-4);x.fill();x.fillStyle='#ffffff66';x.beginPath();x.arc(X+cs*.33,Y+cs*.33,cs*.12,0,7);x.fill()}
+ function draw(){x.clearRect(0,0,w,h);x.fillStyle=flash>0?'#5a3a7a':'#2a1840';if(flash>0)flash--;x.fillRect(ox,oy,cs*COLS,cs*ROWS);
+  for(var b=0;b<ROWS;b++)for(var a=0;a<COLS;a++)if(board[b][a])cell(a,b,board[b][a]);else{x.fillStyle='#ffffff10';x.fillRect(ox+a*cs+cs*.45,oy+b*cs+cs*.45,cs*.1,cs*.1)}
+  if(P){var gy=P.y;while(fits(P.cells,P.x,gy+1))gy++;x.globalAlpha=.25;P.cells.forEach(function(q){if(q[1]+gy>=0)cell(q[0]+P.x,q[1]+gy,P.col)});x.globalAlpha=1;
+   P.cells.forEach(function(q){if(q[1]+P.y>=0)cell(q[0]+P.x,q[1]+P.y,P.col)})}
+  fall+=1+(60-left)/20;if(fall>=40){fall=0;if(P)step()}raf=requestAnimationFrame(draw)}
+ spawn();draw();clock(60);cleanup=function(){stage.style.background=''}},
+/* 7. 波波跑跑 Bobo Dash: tap to jump (tap again in the air for a double jump), collect bones and stars, dodge the cones */
+run:function(){var c=document.createElement('canvas');stage.appendChild(c);var x=c.getContext('2d'),dpr=window.devicePixelRatio||1,w=W(),h=H();c.width=w*dpr;c.height=h*dpr;x.scale(dpr,dpr);
+ var img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(POM.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" '));
+ var gy=h*.8,ps=h*.16,py=gy-ps,vy=0,jumps=0,things=[],t=0,hurt=0,msg='',msgT=0,bgx=0,g=h*.0016;
+ function jump(e){if(e)e.preventDefault();if(jumps<2){vy=-h*.032;jumps++}}
+ c.addEventListener('touchstart',jump);c.addEventListener('mousedown',jump);
+ function draw(){t++;var sp=w*.006*(1+(60-left)/40);bgx=(bgx+sp*.3)%w;
+  var g2=x.createLinearGradient(0,0,0,h);g2.addColorStop(0,'#7ec8ff');g2.addColorStop(1,'#ffe3b3');x.fillStyle=g2;x.fillRect(0,0,w,h);
+  x.fillStyle='#9fd88a';for(var i=-1;i<3;i++){x.beginPath();x.arc(i*w*.5-bgx+w*.25,gy+h*.05,w*.3,Math.PI,0);x.fill()}
+  x.fillStyle='#6b4b2e';x.fillRect(0,gy,w,h-gy);x.fillStyle='#5fb548';x.fillRect(0,gy,w,h*.03);
+  if(t%Math.max(40,90-Math.floor((60-left)))==0){var k=Math.random();things.push(k<.45?{e:'🚧',x:w+40,y:gy-h*.05,s:h*.09,bad:1}:k<.8?{e:'🦴',x:w+40,y:gy-h*(.12+Math.random()*.3),s:h*.07,v:1}:{e:'⭐',x:w+40,y:gy-h*(.3+Math.random()*.2),s:h*.07,v:5})}
+  vy+=g;py+=vy;if(py>gy-ps){py=gy-ps;vy=0;jumps=0}
+  var px=w*.15;x.textAlign='center';x.textBaseline='middle';
+  things=things.filter(function(o){o.x-=sp;x.font=o.s+'px sans-serif';x.fillText(o.e,o.x,o.y);
+   var hit=Math.abs(o.x-(px+ps/2))<(o.s+ps)*.38&&Math.abs(o.y-(py+ps/2))<(o.s+ps)*.4;
+   if(hit){if(o.bad){if(hurt<=0){hurt=60;setScore(Math.max(0,score-3));msg='哎呀! −3';msgT=40}return true}setScore(score+o.v);msg='+'+o.v;msgT=25;return false}
+   return o.x>-60});
+  if(!(hurt>0&&t%8<4))x.drawImage(img,px,py+(jumps?0:Math.sin(t*.4)*ps*.04),ps,ps*.92);if(hurt>0)hurt--;
+  if(msgT>0){msgT--;x.fillStyle='#fff';x.font='bold '+(h*.06)+'px sans-serif';x.fillText(msg,px+ps/2,py-h*.05)}
+  if(left>56){x.fillStyle='#234';x.font=(h*.04)+'px sans-serif';x.fillText('撳畫面跳 Tap to jump · 撳兩下跳更高 tap twice = double jump',w/2,h*.25)}
+  raf=requestAnimationFrame(draw)}
+ draw();clock(60)},
 fruit:function(){var c=document.createElement('canvas');stage.appendChild(c);var x=c.getContext('2d'),dpr=window.devicePixelRatio||1,w=W(),h=H();c.width=w*dpr;c.height=h*dpr;x.scale(dpr,dpr);
  var bx=w/2,bw=Math.min(w,h)*.2,items=[],tick=0,F=['🍎','🍊','🍌','🍓','🍉','🍇','🥭'],sz=Math.min(w,h)*.08;
  function move(e){e.preventDefault();var t=e.touches?e.touches[0]:e,r=c.getBoundingClientRect();bx=t.clientX-r.left}
