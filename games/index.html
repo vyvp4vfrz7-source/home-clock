@@ -19,7 +19,7 @@ html,body{margin:0;height:100%;overflow:hidden;font-family:-apple-system,"PingFa
 #over big{font-size:14vmin;font-weight:800}#over button{margin-top:4vmin;font-size:4vmin;padding:2vmin 6vmin;border-radius:3vmin;border:0;background:#ffd34d;color:#222;font-weight:700}
 /* pom */
 .hole{position:absolute;width:22vmin;height:22vmin;border-radius:50%;background:radial-gradient(#0d3b1f 55%,#1e6b39 57%);overflow:hidden}
-.hole svg{position:absolute;left:8%;width:84%;top:100%;transition:top .15s}.hole.up svg{top:6%}.hole.hit svg{transform:scale(.8) rotate(-15deg);opacity:.5}
+.hole .pp{position:absolute;left:8%;width:84%;height:84%;top:100%;transition:top .15s}.hole.up .pp{top:8%}.hole.hit .pp{transform:scale(.8) rotate(-15deg);opacity:.6}.pp svg{width:100%;height:100%}.pp img{width:100%;height:100%;border-radius:50%;border:.8vmin solid #fff;object-fit:cover;box-shadow:0 .6vmin 1.5vmin #0006}.pp[data-p]:after{content:attr(data-p);position:absolute;left:0;right:0;top:30%;text-align:center;font-size:7vmin;font-weight:800;color:#ffd34d;text-shadow:0 .4vmin 0 #000}
 /* memory */
 #mem{position:absolute;inset:3vmin;display:grid;grid-template-columns:repeat(4,1fr);gap:2vmin}
 .m{perspective:800px}.m div{position:relative;width:100%;height:100%;transition:transform .35s;transform-style:preserve-3d}
@@ -33,15 +33,17 @@ html,body{margin:0;height:100%;overflow:hidden;font-family:-apple-system,"PingFa
 /* canvases */
 canvas{position:absolute;inset:0;width:100%;height:100%}
 .msg{position:absolute;left:0;right:0;text-align:center;font-size:5vmin;font-weight:800;pointer-events:none;text-shadow:0 .5vmin 0 #0006}
+body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.emb .grid{grid-template-columns:1fr;max-width:70vmin}body.emb .card{font-size:5vmin;padding:6vmin}body.emb .card b{font-size:18vmin}
+.play{display:none}body.emb .play{display:block;opacity:1;font-size:3.4vmin;margin-top:3vmin;background:#ffd34d;color:#222;border-radius:3vmin;padding:2vmin;font-weight:800}.hint{display:none;opacity:.5;font-size:2.6vmin;margin-top:2vmin}body.emb .hint{display:block}
 </style></head><body>
 <div id="menu"><h1>一分鐘小遊戲 🎮</h1><div class="grid">
- <div class="card" data-g="pom"><b>🐶</b>捉波波<br>Tap 波波<i>最佳 <em id="hs-pom">0</em></i></div>
- <div class="card" data-g="mem"><b>🃏</b>相片配對<br>Photo match<i>最佳 <em id="hs-mem">0</em></i></div>
+ <div class="card" data-g="pom"><b>🐶</b>捉家人<br>Tap the family<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-pom">0</em></i></div>
+ <div class="card" data-g="mem"><b>🃏</b>相片配對<br>Photo match<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-mem">0</em></i></div>
  <div class="card" data-g="math"><b>➕</b>快速數學<br>Maths sprint<i>最佳 <em id="hs-math">0</em></i></div>
- <div class="card" data-g="gcse"><b>📐</b>GCSE 數學<br>GCSE maths<i>最佳 <em id="hs-gcse">0</em></i></div>
+ <div class="card" data-g="gcse"><b>📐</b>GCSE 數學<br>GCSE maths<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-gcse">0</em></i></div>
  <div class="card" data-g="pen"><b>⚽</b>射十二碼<br>Penalties<i>最佳 <em id="hs-pen">0</em></i></div>
- <div class="card" data-g="fruit"><b>🍎</b>接生果<br>Catch fruit<i>最佳 <em id="hs-fruit">0</em></i></div>
-</div></div>
+ <div class="card" data-g="fruit"><b>🍎</b>接生果<br>Catch fruit<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-fruit">0</em></i></div>
+</div><div class="hint">左右掃去其他頁 · Swipe for other pages</div></div>
 <div id="game"><div id="bar"><button id="back">← 返回</button><span id="score">0</span><span id="time">60</span></div><div id="stage"></div>
 <div id="over"><div id="otxt"></div><big id="ofinal">0</big><div id="obest"></div><button id="again">再玩 Again</button><button id="home" style="background:#fff3;color:#fff">← 選單 Menu</button></div></div>
 <script>
@@ -49,11 +51,12 @@ var $=function(s){return document.querySelector(s)},stage=$('#stage'),cur=null,s
 function best(g){return +(localStorage['game-'+g]||0)}
 function showBest(){['pom','mem','math','gcse','pen','fruit'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
 function setScore(v){score=v;$('#score').textContent=(cur=='pen'?'⚽ ':'⭐ ')+v}
-function stop(){clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
+function busy(b){try{if(parent!==window)parent.GAME_BUSY=b}catch(e){}}
+function stop(){busy(false);clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
 function end(txt){stop();var b=best(cur),nb=score>b;if(nb)localStorage['game-'+cur]=score;
  $('#otxt').textContent=txt||'時間到! Time up!';$('#ofinal').textContent=score;$('#obest').textContent=nb?'🏆 新紀錄! New best!':'最佳 Best: '+b;$('#over').style.display='flex'}
 function clock(sec){left=sec;$('#time').textContent='⏱ '+left;timer=setInterval(function(){left--;$('#time').textContent='⏱ '+left;if(left<=0)end()},1000)}
-function start(g){stop();cur=g;stage.innerHTML='';$('#over').style.display='none';$('#menu').style.display='none';$('#game').style.display='block';setScore(0);GAMES[g]()}
+function start(g){stop();cur=g;stage.innerHTML='';$('#over').style.display='none';$('#menu').style.display='none';$('#game').style.display='block';setScore(0);busy(true);GAMES[g]()}
 function menu(){stop();$('#game').style.display='none';$('#menu').style.display='flex';showBest()}
 document.querySelectorAll('.card').forEach(function(c){c.onclick=function(){start(c.dataset.g)}});
 $('#back').onclick=$('#home').onclick=menu;$('#again').onclick=function(){start(cur)};
@@ -64,15 +67,25 @@ var POM='<svg viewBox="0 0 130 120"><path d="M32 40L36 6l26 22zM98 40L94 6 68 28
  '<circle cx="51" cy="56" r="6" fill="#2a1d19"/><circle cx="79" cy="56" r="6" fill="#2a1d19"/><circle cx="53" cy="54" r="2" fill="#fff"/><circle cx="81" cy="54" r="2" fill="#fff"/>'+
  '<ellipse cx="65" cy="67" rx="6.5" ry="5" fill="#4b2c28"/><path d="M58 75q7 11 14 0z" fill="#7a3a3a"/><path d="M61 77q4 9 8 0z" fill="#f2828f"/>'+
  '<circle cx="44" cy="70" r="5" fill="#ff9e9e" opacity=".5"/><circle cx="86" cy="70" r="5" fill="#ff9e9e" opacity=".5"/></svg>';
+var FACES=null;
+/* crop each face found in faces.json (boxes are 0-1 fractions) into a small round picture */
+function getFaces(cb){if(FACES)return cb(FACES);FACES=[];fetch('../faces.json').then(function(r){return r.json()}).then(function(fj){
+ var jobs=[];Object.keys(fj).forEach(function(f){fj[f].forEach(function(b){if(b[2]-b[0]>.05)jobs.push([f,b])})});
+ jobs.sort(function(){return Math.random()-.5});jobs=jobs.slice(0,24);var n=jobs.length;if(!n)return cb(FACES);
+ jobs.forEach(function(j){var im=new Image();im.onload=function(){var W=im.naturalWidth,H=im.naturalHeight,b=j[1],cx=(b[0]+b[2])/2*W,cy=(b[1]+b[3])/2*H,
+   sz=Math.min(Math.max((b[2]-b[0])*W,(b[3]-b[1])*H)*1.35,W,H),x0=Math.max(0,Math.min(W-sz,cx-sz/2)),y0=Math.max(0,Math.min(H-sz,cy-sz/2)),c=document.createElement('canvas');
+   c.width=c.height=240;c.getContext('2d').drawImage(im,x0,y0,sz,sz,0,0,240,240);FACES.push(c.toDataURL('image/jpeg',.85));if(--n==0)cb(FACES)};
+  im.onerror=function(){if(--n==0)cb(FACES)};im.src='../photos/'+j[0]})}).catch(function(){cb(FACES)})}
 var GAMES={
 /* 1. tap the Pomeranian */
-pom:function(){stage.style.background='#3f9a54';var holes=[],cols=W()>H()?4:3,rows=3,w=W(),h=H(),d=Math.min(w,h)*.22;
+pom:function(){stage.style.background='#3f9a54';var holes=[],cols=W()>H()?4:3,rows=3,w=W(),h=H(),d=Math.min(w,h)*.22,pop;
  for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){var e=document.createElement('div');e.className='hole';e.style.width=e.style.height=d+'px';
-  e.style.left=((c+.5)*w/cols-d/2)+'px';e.style.top=((r+.5)*h/rows-d/2)+'px';e.innerHTML=POM;stage.appendChild(e);holes.push(e);
-  (function(e){e.addEventListener('touchstart',hit);e.addEventListener('mousedown',hit);function hit(ev){ev.preventDefault();if(e.classList.contains('up')&&!e.classList.contains('hit')){e.classList.add('hit');setScore(score+1);setTimeout(function(){e.className='hole'},200)}}})(e)}
- var pop=setInterval(function(){var free=holes.filter(function(x){return !x.classList.contains('up')});if(!free.length)return;var e=pick(free);e.className='hole up';
-  var stay=Math.max(450,1100-(60-left)*10);setTimeout(function(){if(!e.classList.contains('hit'))e.className='hole'},stay)},Math.max(350,700));
- cleanup=function(){clearInterval(pop);stage.style.background=''};clock(60)},
+  e.style.left=((c+.5)*w/cols-d/2)+'px';e.style.top=((r+.5)*h/rows-d/2)+'px';e.innerHTML='<div class="pp"></div>';stage.appendChild(e);holes.push(e);
+  (function(e){e.addEventListener('touchstart',hit);e.addEventListener('mousedown',hit);function hit(ev){ev.preventDefault();if(e.classList.contains('up')&&!e.classList.contains('hit')){e.classList.add('hit');var pts=e.bonus?3:1;setScore(score+pts);e.querySelector('.pp').setAttribute('data-p','+'+pts);setTimeout(function(){e.className='hole'},250)}}})(e)}
+ function go(faces){pop=setInterval(function(){var free=holes.filter(function(x){return !x.classList.contains('up')});if(!free.length)return;var e=pick(free),pp=e.querySelector('.pp');
+  e.bonus=!faces.length||Math.random()<.15;pp.innerHTML=e.bonus?POM:'<img src="'+pick(faces)+'">';pp.removeAttribute('data-p');e.className='hole up'+(e.bonus?' bonus':'');
+  var stay=Math.max(450,1100-(60-left)*10);setTimeout(function(){if(!e.classList.contains('hit'))e.className='hole'},stay)},700);clock(60)}
+ cleanup=function(){clearInterval(pop);stage.style.background=''};getFaces(go)},
 /* 2. memory match with family photos */
 mem:function(){stage.style.background='#2a2350';var g=document.createElement('div');g.id='mem';stage.appendChild(g);
  fetch('../photos.json').then(function(r){return r.json()}).then(function(list){
@@ -158,4 +171,12 @@ fruit:function(){var c=document.createElement('canvas');stage.appendChild(c);var
   raf=requestAnimationFrame(draw)}var flash='';draw();clock(60)}
 };
 showBest();
+/* Inside the dashboard (?g=pom&embed): one game per page, no menu. The dashboard calls pageOn() when its page shows or hides. */
+var EMB=/[?&]embed/.test(location.search),G=(location.search.match(/[?&]g=(\w+)/)||[])[1];
+if(EMB){document.body.classList.add('emb');if(G)document.querySelectorAll('.card').forEach(function(c){if(c.dataset.g!=G)c.style.display='none'})}
+window.pageOn=function(on){if(!on&&$('#game').style.display=='block')menu()};
+/* a swipe on the start or score screen turns the dashboard page */
+if(EMB){var sx=null,sy=0;document.addEventListener('touchstart',function(e){var t=e.touches[0];sx=($('#menu').style.display!='none'||$('#over').style.display=='flex')?t.clientX:null;sy=t.clientY},{passive:true});
+ document.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;
+  if(Math.abs(dx)>innerWidth/5&&Math.abs(dx)>Math.abs(dy)*1.5)try{parent.goPage(parent.PAGE+(dx<0?1:-1))}catch(er){}})}
 </script></body></html>
