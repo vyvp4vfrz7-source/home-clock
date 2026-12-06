@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:20Z",
+ "updated": "2026-12-06T12:16Z",
  "mags": [
   {
    "key": "soho",
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "Neil the Seal is so chaotic that Australia has a 27-page contingency plan",
+     "u": "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/",
+     "d": "An elephant seal the size of a Volkswagen Beetle loves to destroy traffic bollards and fences—charming the public with his mayhem",
+     "img": ""
+    },
+    {
      "t": "Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert",
      "u": "https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/",
      "d": "Hanukkah celebrates olive oil burning longer than it should have. Can the real chemistry of combustion explain this miracle?",
@@ -235,12 +241,6 @@
      "t": "Tech is on high alert over encryption threats—here’s what you need to know",
      "u": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/",
      "d": "On Wednesday the NSA and tech giants said that organizations need to immediately upgrade their encryption systems to new quantum-proof techniques",
-     "img": ""
-    },
-    {
-     "t": "These tiny bobtail squid have a bizarre method for growing their brains",
-     "u": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/",
-     "d": "Scientists saw how hummingbird bobtail squid grow brains so quickly—they build the cells in specialized “neural fountains”",
      "img": ""
     }
    ]
