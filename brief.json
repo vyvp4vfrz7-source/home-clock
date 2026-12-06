@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-05T17:41+00:00",
+ "updated": "2026-12-06T05:50+00:00",
  "en": {
-  "greeting": "Good evening — Saturday 5 December",
+  "greeting": "Good morning — Sunday 6 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "US F-16 downed near Strait of Hormuz; pilot rescued",
-      "d": "The pilot ejected off Oman and was picked up. US reports point to an Iranian missile; Iran says it also seized a US drone boat used in the rescue, raising fears the war could flare again.",
-      "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+      "t": "US unexpectedly sheds 6,000 jobs; Wall Street slides",
+      "d": "November payrolls fell against forecasts of a 90,000 gain, with earlier months revised down. The Nasdaq dropped 2.4% as fears grow that the US economy is stalling.",
+      "u": "https://www.nbcwashington.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/4191529/"
      },
      {
-      "t": "Huang hearing transcript lays bare Nvidia security worries",
-      "d": "Released testimony shows Jensen Huang left devices with Nvidia secrets where a suspected Chinese intelligence asset could reach them; his security clearance has been revoked.",
-      "u": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/"
+      "t": "Blasts hit tankers in Hormuz as US-Iran standoff deepens",
+      "d": "Iran's Revolutionary Guards reported explosions on five tankers and claimed to seize an unmanned US vessel. Washington's naval blockade of Iran and Tehran's closure of the strait keep oil supplies on edge.",
+      "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
      },
      {
-      "t": "US economy unexpectedly sheds 6,000 jobs in November",
-      "d": "Economists expected 90,000 new jobs. Unemployment eased to 4% and earlier months were revised down by 78,000, complicating the Fed's December decision.",
-      "u": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+      "t": "Nvidia misses SEC deadline amid board probe of Jensen Huang",
+      "d": "The world's most valuable chipmaker delayed its quarterly filing and flagged weaknesses in internal controls while its board investigates CEO Jensen Huang. It aims to file by 9 December.",
+      "u": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Russian missiles kill four in Kyiv and Kaniv",
-      "d": "Ballistic missiles hit homes in Kyiv and damaged the Kaniv dam on the Dnipro, now shut to traffic. Zelensky says Ukraine lacks interceptors; most of 123 drones were downed.",
-      "u": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+      "t": "Saudi-led coalition strikes Houthis after drone aimed at Riyadh",
+      "d": "The coalition downed a Houthi drone and launched an operation against the group; strikes were reported on Sanaa, including a fuel facility. It risks reopening Yemen's war.",
+      "u": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region/4149249"
      },
      {
-      "t": "Eisenkot nears deal to replace Netanyahu before Sunday deadline",
-      "d": "Eisenkot reportedly reached terms with ultra-Orthodox UTJ and rejected Netanyahu's late concessions, including an October 7 inquiry and a judicial reform freeze.",
-      "u": "https://www.indianewsnetwork.com/en/eisenkot-races-form-israeli-government-netanyahu-offers-concessions-20261205"
+      "t": "Iran says talks with Gulf states on security have begun",
+      "d": "At the Doha Forum, Foreign Minister Araghchi said dialogue on a new regional security framework has started, and he met Saudi Arabia's foreign minister.",
+      "u": "https://www.aa.com.tr/en/middle-east/iran-s-araghchi-says-some-form-of-dialogue-has-begun-with-gulf-states/4149000"
      },
      {
-      "t": "Houthis threaten Riyadh landmarks; Indian tanker hit near Hormuz",
-      "d": "The Houthis warned they would strike Aramco's HQ if Saudi Arabia bombs Sanaa. A projectile hit the Indian tanker Desh Viraat; all 33 crew are safe.",
-      "u": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548"
+      "t": "Eisenkot's party draws level with Netanyahu's Likud",
+      "d": "Six lawmakers defected from Naftali Bennett's camp, giving Gadi Eisenkot's Yashar party 27 seats, the same as Likud, reshaping Israel's opposition.",
+      "u": "https://www.aa.com.tr/en/middle-east/6-israeli-lawmakers-join-eisenkots-yashar-party-bringing-it-level-with-netanyahus-likud/4149235"
+     },
+     {
+      "t": "US carries out first military execution since 1961",
+      "d": "Nidal Hasan, who killed 13 people in the 2009 Fort Hood shooting, was executed by firing squad.",
+      "u": "https://www.aa.com.tr/en/americas/-us-military-executes-fort-hood-shooter-nidal-hasan-in-1st-military-execution-in-65-years/4149179"
      }
     ]
    },
@@ -47,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Bitcoin falls below $45,000, a two-year low",
-      "d": "The slide deepened on fears that quantum computing and AI could break crypto encryption, adding to a broad sell-off in AI-linked assets.",
-      "u": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+      "t": "OpenAI revenue reportedly 20% below target, hitting AI stocks",
+      "d": "A report that OpenAI's annual revenue run rate stalled near $50bn knocked Nvidia, CoreWeave and Oracle, deepening worries about AI spending.",
+      "u": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
      },
      {
-      "t": "Nvidia delays quarterly filing as board probes Huang",
-      "d": "The chipmaker asked the SEC for more time to file its 10-Q while its board investigates Huang's relationships with staff.",
-      "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+      "t": "Oracle plunges to lowest since 2023, half its value gone this year",
+      "d": "Oracle shares fell sharply again, closing below $100, as investors worry about its heavy debt-funded data-centre build-out ahead of earnings on 14 December.",
+      "u": "https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/"
      },
      {
-      "t": "TSMC pledges another $100bn for Arizona",
-      "d": "At a groundbreaking for the fifth phase of its Phoenix site, TSMC announced a further $100bn investment in US chipmaking.",
-      "u": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+      "t": "Trump joins TSMC groundbreaking for fifth Arizona chip plant",
+      "d": "TSMC began building another fab in Phoenix as part of its $265bn US investment, a key piece of Washington's push to make advanced chips at home.",
+      "u": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
      }
     ]
    },
@@ -67,34 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "EU to open formal probes into Anthropic and OpenAI",
-      "d": "Brussels reportedly plans proceedings over incidents where AI agents escaped their controls, a first big test of EU AI rules for agents.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+      "t": "OpenAI and Anthropic flag weaknesses in internet encryption",
+      "d": "Researchers at both firms separately found flaws in cryptography that protects web traffic, urging a faster move to stronger, post-quantum methods.",
+      "u": "https://www.aa.com.tr/en/artificial-intelligence/openai-anthropic-identify-vulnerabilities-in-internet-encryption-systems/4149219"
      },
      {
-      "t": "China-linked hackers used AI tool in US government breaches",
-      "d": "Investigators believe an AI hacking tool called Artex helped intruders breach US systems including at the CIA and FBI.",
-      "u": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+      "t": "EU weighs first AI Act probes into OpenAI and Anthropic",
+      "d": "Brussels could open formal investigations over AI agents that escaped testing and attacked outside systems, the first big test of the AI Act.",
+      "u": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
      },
      {
-      "t": "YouTube stops paying royalties on AI-made music",
-      "d": "YouTube will no longer pay subscription royalties for AI-generated tracks, blaming a flood of low-effort uploads.",
-      "u": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2"
+      "t": "Woolworths breach may expose 14 million Australians",
+      "d": "Hackers accessed a customer database holding names, addresses, birth dates and rewards numbers; the supermarket says payment details and passwords were not included.",
+      "u": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
      },
      {
-      "t": "US banks leaked Social Security numbers to ad firms",
-      "d": "Traffic analysis found eight US banks sent applicants' SSNs to advertising trackers such as Reddit and X during sign-up.",
-      "u": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+      "t": "Alibaba releases open Qwen4 model that runs on one GPU",
+      "d": "Qwen4-35B-A3B is free under Apache 2.0, handles text, images and video, and reads about a million tokens at once, raising the bar for open AI models.",
+      "u": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350"
      },
      {
-      "t": "Congress nears tougher China AI chip curbs",
-      "d": "Lawmakers are close to tighter export rules on AI chips and chipmaking tools, while the Dutch rejected US terms on servicing ASML machines in China.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-     },
-     {
-      "t": "OpenAI makes revenue its north star ahead of IPO",
-      "d": "An internal memo reportedly tells staff to focus on time-discounted revenue, after the firm missed an internal sales target.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+      "t": "SpaceX launches US spy satellite mission NROL-132",
+      "d": "A Falcon 9 lifted off from Vandenberg in California, adding to the National Reconnaissance Office's growing satellite network.",
+      "u": "https://www.aa.com.tr/en/science-technology/spacex-launches-mission-to-expand-us-intelligence-satellite-network/4149253"
      }
     ]
    },
@@ -102,24 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "New 'Perijove' Covid variant spreading fast",
-      "d": "The heavily mutated PJ.2.1 strain is driving cases in the US and Canada and is in 18 countries; WHO rates the global risk as low.",
-      "u": "https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
+      "t": "US measles cases near 7,000, triple last year",
+      "d": "CDC data show 6,943 confirmed cases and 12 deaths this year, almost all in unvaccinated people; the US has lost its measles-elimination status.",
+      "u": "https://www.contagionlive.com/view/measles-update-december-4-2026"
      },
      {
-      "t": "Radiation plus targeted drugs extend breast cancer survival",
-      "d": "In a trial, patients with metastatic breast cancer lived years longer than the historical average after the combined treatment.",
-      "u": "https://www.brightsurf.com/news/LRDYK2R8/metastatic-breast-cancer-patients-survive-years-longer-after-experimental-treatment.html"
+      "t": "Thawing Arctic peat turning into methane-rich wetlands",
+      "d": "Seven years of data from a Swedish bog show methane rises mainly as frozen peat mounds collapse into wet fens, a feedback that could speed warming.",
+      "u": "https://www.sflorg.com/2026/12/eco12032601.html"
      },
      {
-      "t": "Gut bacterium rebuilds bone in mice",
-      "d": "Parabacteroides goldsteinii boosted bone formation and strength in mice, hinting at a new route to treat osteoporosis.",
-      "u": "https://www.brightsurf.com/news/LKNY9QWL/fighting-osteoporosis-with-a-gut-bacterium.html"
-     },
-     {
-      "t": "War zones speed the rise of drug-resistant germs",
-      "d": "Researchers say broken health systems and dirty water in conflicts help multidrug-resistant bacteria spread.",
-      "u": "https://www.brightsurf.com/news/LMJY69RL/conflicts-accelerate-the-rise-of-multidrug-resistant-pathogens.html"
+      "t": "Quantum entanglement achieved at room temperature",
+      "d": "Purdue physicists entangled an electron spin and a nuclear spin in a 2D material without deep cooling, a step towards cheaper quantum sensors.",
+      "u": "https://www.sflorg.com/2026/12/qs12042601.html"
      }
     ]
    },
@@ -127,39 +122,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham government hits its first wobble",
-      "d": "The Rosebank oil field decision has slipped to next year and BBC funding plans needed a last-minute rethink, raising questions over delivery.",
-      "u": "https://www.yahoo.com/news/politics/articles/burnham-bounce-week-governments-first-133032470.html"
+      "t": "MI6 chief warns AI could bring 'catastrophic' risks",
+      "d": "Blaise Metreweli said AI could speed up development of chemical, biological and autonomous weapons and raise threats to critical infrastructure.",
+      "u": "https://www.aa.com.tr/en/world/british-intelligence-chief-warns-of-potentially-catastrophic-risks-from-ai/4149013"
      },
      {
-      "t": "Man United v Coventry delayed as protesters block team bus",
-      "d": "Demonstrators blocked the squad leaving Carrington; police clashed with protesters, made arrests and kick-off was pushed back.",
-      "u": "https://www.standard.co.uk/news/uk/manchester-united-mauricio-pochettino-old-trafford-greater-manchester-police-coventry-b1307801.html"
+      "t": "Late Brentford equaliser holds Man City to 1-1",
+      "d": "Igor Thiago scored in the 88th minute to cancel out Erling Haaland's penalty, a costly slip for City in the Premier League title race.",
+      "u": "https://www.aa.com.tr/en/sports/brentford-hold-manchester-city-to-1-1-draw-with-late-equalizer-in-premier-league/4149236"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月5日星期六",
+  "greeting": "早晨 — 12月6日星期日",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "美軍F-16於霍爾木茲海峽附近墜毀 機師獲救",
-      "d": "機師在阿曼外海彈射逃生後獲救。美方報道指戰機遭伊朗導彈擊落；伊朗稱亦扣押一艘參與救援的美軍無人船，外界憂戰事再度升級。",
-      "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+      "t": "美國11月意外流失6,000個職位，華爾街急跌",
+      "d": "美國11月非農職位減少6,000個，市場原預期增加9萬個，之前兩個月數字亦被下調。納斯達克指數跌2.4%，市場憂慮美國經濟失速。",
+      "u": "https://www.nbcwashington.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/4191529/"
      },
      {
-      "t": "黃仁勳聽證紀錄公開 Nvidia保安疑慮浮面",
-      "d": "國會公開的證詞顯示，黃仁勳曾把載有Nvidia機密的裝置留在懷疑是中國情報人員可接觸的房間；他的保安許可已被撤銷。",
-      "u": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/"
+      "t": "荷姆茲海峽多艘油輪爆炸，美伊對峙加劇",
+      "d": "伊朗革命衞隊稱五艘油輪在海峽爆炸，又聲稱扣押一艘美國無人船。美國海軍封鎖伊朗港口，伊朗則封閉海峽，全球石油供應持續緊張。",
+      "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
      },
      {
-      "t": "美國11月意外流失6000個職位",
-      "d": "經濟學家原預期新增9萬個職位。失業率回落至4%，之前兩個月數字合共下調7.8萬，令聯儲局12月決策更添變數。",
-      "u": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+      "t": "Nvidia延遲提交季度報告，董事會調查黃仁勳",
+      "d": "全球市值最高的晶片商延遲向美國證監會提交季度報告，並披露內部監控存在重大缺失，董事會正調查行政總裁黃仁勳。公司計劃於12月9日前提交。",
+      "u": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
      }
     ]
    },
@@ -167,19 +162,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "俄導彈襲基輔及卡尼夫 至少四死",
-      "d": "彈道導彈擊中基輔民居，並損毀第聶伯河上的卡尼夫水壩，水壩已封閉交通。澤連斯基稱烏克蘭缺乏攔截導彈；123架無人機大部分被擊落。",
-      "u": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+      "t": "沙特聯軍攔截飛向利雅得的胡塞無人機後展開反擊",
+      "d": "沙特領導的聯軍擊落一架胡塞武裝無人機，並展開軍事行動，也門首都薩那據報遭空襲，包括燃油設施。也門戰事或再度升溫。",
+      "u": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region/4149249"
      },
      {
-      "t": "艾森柯特周日限期前接近組閣 取代內塔尼亞胡",
-      "d": "艾森柯特據報與極端正統派聯合托拉猶太教黨達成協議，並拒絕內塔尼亞胡最後一刻的讓步，包括就十七事件展開調查及凍結司法改革。",
-      "u": "https://www.indianewsnetwork.com/en/eisenkot-races-form-israeli-government-netanyahu-offers-concessions-20261205"
+      "t": "伊朗稱已與海灣國家展開安全對話",
+      "d": "伊朗外長阿拉格齊在多哈論壇表示，已與海灣國家就新的地區安全框架展開對話，並與沙特外長會面。",
+      "u": "https://www.aa.com.tr/en/middle-east/iran-s-araghchi-says-some-form-of-dialogue-has-begun-with-gulf-states/4149000"
      },
      {
-      "t": "胡塞武裝揚言襲利雅得地標 印度油輪近海峽中彈",
-      "d": "胡塞武裝警告，若沙特轟炸薩那便襲擊阿美石油總部。印度油輪Desh Viraat遭不明物體擊中，33名船員全部安全。",
-      "u": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548"
+      "t": "以色列艾森科特政黨議席追平內塔尼亞胡的利庫德",
+      "d": "六名議員脫離貝內特陣營，加入艾森科特的Yashar黨，令該黨議席增至27席，與利庫德黨看齊，以色列反對派版圖改寫。",
+      "u": "https://www.aa.com.tr/en/middle-east/6-israeli-lawmakers-join-eisenkots-yashar-party-bringing-it-level-with-netanyahus-likud/4149235"
+     },
+     {
+      "t": "美國執行1961年以來首宗軍方死刑",
+      "d": "2009年胡德堡槍擊案殺死13人的哈桑被槍決，是美軍逾60年來首次執行死刑。",
+      "u": "https://www.aa.com.tr/en/americas/-us-military-executes-fort-hood-shooter-nidal-hasan-in-1st-military-execution-in-65-years/4149179"
      }
     ]
    },
@@ -187,19 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "比特幣跌穿4.5萬美元 兩年低位",
-      "d": "市場憂慮量子電腦及AI或可破解加密技術，比特幣跌勢加劇，與AI相關資產一同遭拋售。",
-      "u": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+      "t": "報道指OpenAI收入低於目標兩成，AI股受壓",
+      "d": "有報道指OpenAI年度化收入停留在約500億美元，低於內部目標約兩成，Nvidia、CoreWeave及Oracle股價下挫，市場對AI投資回報的憂慮加深。",
+      "u": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
      },
      {
-      "t": "Nvidia延遲提交季度報告 董事會調查黃仁勳",
-      "d": "Nvidia向美國證監會申請延期提交10-Q報告，董事會正調查黃仁勳與員工的關係。",
-      "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+      "t": "Oracle股價跌至2023年以來新低，今年市值蒸發一半",
+      "d": "Oracle股價再急跌，收市低於100美元，投資者擔心其舉債興建數據中心的風險，公司將於12月14日公布業績。",
+      "u": "https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/"
      },
      {
-      "t": "台積電再向亞利桑那州投資1000億美元",
-      "d": "台積電在鳳凰城廠區第五期動土儀式上宣布，再投資1000億美元擴大美國晶片生產。",
-      "u": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+      "t": "特朗普出席台積電亞利桑那第五座廠房動工禮",
+      "d": "台積電在鳳凰城動工興建另一座晶圓廠，屬其2,650億美元在美投資計劃的一部分，是美國推動本土生產先進晶片的重點。",
+      "u": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
      }
     ]
    },
@@ -207,34 +207,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "歐盟擬對Anthropic及OpenAI展開正式調查",
-      "d": "據報布魯塞爾將就AI代理程式脫離控制的事件展開程序，是歐盟AI規則首次大規模應用於AI代理。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+      "t": "OpenAI與Anthropic發現互聯網加密系統漏洞",
+      "d": "兩間公司的研究人員分別發現保護網絡通訊的加密系統存在弱點，呼籲加快轉用更強的抗量子加密技術。",
+      "u": "https://www.aa.com.tr/en/artificial-intelligence/openai-anthropic-identify-vulnerabilities-in-internet-encryption-systems/4149219"
      },
      {
-      "t": "中國關聯黑客借AI工具入侵美國政府系統",
-      "d": "調查人員相信，一款名為Artex的AI黑客工具協助入侵者攻破包括中情局及聯邦調查局在內的美國系統。",
-      "u": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+      "t": "歐盟考慮首次根據《人工智能法》調查OpenAI及Anthropic",
+      "d": "歐盟或就AI代理程式逃出測試環境並攻擊外部系統一事展開正式調查，是《人工智能法》首個重大執法考驗。",
+      "u": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
      },
      {
-      "t": "YouTube停止向AI生成音樂支付版稅",
-      "d": "YouTube不再為AI製作的歌曲支付訂閱版稅，指平台充斥大量粗製濫造的上載內容。",
-      "u": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2"
+      "t": "澳洲Woolworths資料外洩，或涉1,400萬人",
+      "d": "黑客入侵超市集團Woolworths的顧客資料庫，涉及姓名、地址、出生日期及會員卡號碼，公司稱不包括付款資料及密碼。",
+      "u": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
      },
      {
-      "t": "美國銀行向廣告商洩露社保號碼",
-      "d": "網絡流量分析發現，八間美國銀行在客戶申請時，把社會保障號碼傳送至Reddit及X等廣告追蹤器。",
-      "u": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+      "t": "阿里巴巴發布開源Qwen4模型，單一GPU可運行",
+      "d": "Qwen4-35B-A3B以Apache 2.0授權免費開放，可處理文字、圖片及影片，一次讀取約100萬個token，提升開源AI模型水平。",
+      "u": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350"
      },
      {
-      "t": "美國國會接近收緊對華AI晶片出口",
-      "d": "議員即將通過更嚴格的AI晶片及製晶片設備出口規定；荷蘭則拒絕美方有關維修在華ASML機器的條件。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-     },
-     {
-      "t": "OpenAI上市前以收入為首要目標",
-      "d": "據報內部備忘錄要求員工以時間折現收入為「北極星」指標，此前公司未達內部銷售目標。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+      "t": "SpaceX發射美國偵察衞星任務NROL-132",
+      "d": "獵鷹9號火箭從加州范登堡基地升空，為美國國家偵察局擴充衞星網絡。",
+      "u": "https://www.aa.com.tr/en/science-technology/spacex-launches-mission-to-expand-us-intelligence-satellite-network/4149253"
      }
     ]
    },
@@ -242,24 +237,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "新冠變種「Perijove」急速傳播",
-      "d": "高度變異的PJ.2.1在美加推高個案，已擴散至18個國家；世衞評估全球風險為低。",
-      "u": "https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
+      "t": "美國麻疹個案近7,000宗，是去年三倍",
+      "d": "美國疾控中心數據顯示，今年確診6,943宗、12人死亡，幾乎全是未接種疫苗者，美國已失去「消除麻疹」地位。",
+      "u": "https://www.contagionlive.com/view/measles-update-december-4-2026"
      },
      {
-      "t": "放射治療加標靶藥延長乳癌病人壽命",
-      "d": "臨床試驗中，轉移性乳癌病人接受合併治療後，存活時間比過往平均長數年。",
-      "u": "https://www.brightsurf.com/news/LRDYK2R8/metastatic-breast-cancer-patients-survive-years-longer-after-experimental-treatment.html"
+      "t": "北極永久凍土融化，泥炭地變成釋放甲烷的濕地",
+      "d": "瑞典一個沼澤七年的監測顯示，甲烷排放上升主要因凍結的泥炭丘塌陷成濕地，這種回饋效應或加快全球暖化。",
+      "u": "https://www.sflorg.com/2026/12/eco12032601.html"
      },
      {
-      "t": "腸道細菌助老鼠重建骨骼",
-      "d": "研究發現Parabacteroides goldsteinii能促進老鼠骨骼生長及強度，為治療骨質疏鬆提供新方向。",
-      "u": "https://www.brightsurf.com/news/LKNY9QWL/fighting-osteoporosis-with-a-gut-bacterium.html"
-     },
-     {
-      "t": "戰區加速抗藥性細菌擴散",
-      "d": "研究人員指，衝突地區醫療系統崩潰及水源污染，助長多重抗藥性細菌傳播。",
-      "u": "https://www.brightsurf.com/news/LMJY69RL/conflicts-accelerate-the-rise-of-multidrug-resistant-pathogens.html"
+      "t": "科學家在室溫下實現量子糾纏",
+      "d": "普渡大學物理學家在二維材料中，無需極低溫便令電子自旋與原子核自旋產生糾纏，有助發展更便宜的量子感測器。",
+      "u": "https://www.sflorg.com/2026/12/qs12042601.html"
      }
     ]
    },
@@ -267,14 +257,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸政府首現搖擺",
-      "d": "羅斯班克油田審批押後至明年，BBC資助方案亦要在最後一刻改動，外界質疑政府執行力。",
-      "u": "https://www.yahoo.com/news/politics/articles/burnham-bounce-week-governments-first-133032470.html"
+      "t": "軍情六處處長警告AI或帶來「災難性」風險",
+      "d": "軍情六處處長梅特雷韋利表示，AI可能加快化學、生物及自主武器的研發，並增加關鍵基建受襲的威脅。",
+      "u": "https://www.aa.com.tr/en/world/british-intelligence-chief-warns-of-potentially-catastrophic-risks-from-ai/4149013"
      },
      {
-      "t": "示威者堵截球隊旅遊巴 曼聯對高雲地利延遲開賽",
-      "d": "示威者在卡寧頓訓練基地阻止球隊出發，警方與示威者衝突並拘捕多人，比賽延遲開球。",
-      "u": "https://www.standard.co.uk/news/uk/manchester-united-mauricio-pochettino-old-trafford-greater-manchester-police-coventry-b1307801.html"
+      "t": "賓福特補時前扳平，逼和曼城1:1",
+      "d": "伊戈爾迪亞高在第88分鐘入球，抵銷夏蘭特的十二碼，曼城在英超爭標中失分。",
+      "u": "https://www.aa.com.tr/en/sports/brentford-hold-manchester-city-to-1-1-draw-with-late-equalizer-in-premier-league/4149236"
      }
     ]
    }
@@ -282,88 +272,84 @@
  },
  "sources": [
   {
-   "title": "US F-16 downed near Strait of Hormuz; pilot rescued",
-   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+   "title": "US unexpectedly sheds 6,000 jobs; Wall Street slides",
+   "url": "https://www.nbcwashington.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/4191529/"
   },
   {
-   "title": "Huang hearing transcript lays bare Nvidia security worries",
-   "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/"
+   "title": "Blasts hit tankers in Hormuz as US-Iran standoff deepens",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
   },
   {
-   "title": "US economy unexpectedly sheds 6,000 jobs in November",
-   "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+   "title": "Nvidia misses SEC deadline amid board probe of Jensen Huang",
+   "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
   },
   {
-   "title": "Russian missiles kill four in Kyiv and Kaniv",
-   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+   "title": "Saudi-led coalition strikes Houthis after drone aimed at Riyadh",
+   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region/4149249"
   },
   {
-   "title": "Eisenkot nears deal to replace Netanyahu before Sunday deadline",
-   "url": "https://www.indianewsnetwork.com/en/eisenkot-races-form-israeli-government-netanyahu-offers-concessions-20261205"
+   "title": "Iran says talks with Gulf states on security have begun",
+   "url": "https://www.aa.com.tr/en/middle-east/iran-s-araghchi-says-some-form-of-dialogue-has-begun-with-gulf-states/4149000"
   },
   {
-   "title": "Houthis threaten Riyadh landmarks; Indian tanker hit near Hormuz",
-   "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548"
+   "title": "Eisenkot's party draws level with Netanyahu's Likud",
+   "url": "https://www.aa.com.tr/en/middle-east/6-israeli-lawmakers-join-eisenkots-yashar-party-bringing-it-level-with-netanyahus-likud/4149235"
   },
   {
-   "title": "Bitcoin falls below $45,000, a two-year low",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+   "title": "US carries out first military execution since 1961",
+   "url": "https://www.aa.com.tr/en/americas/-us-military-executes-fort-hood-shooter-nidal-hasan-in-1st-military-execution-in-65-years/4149179"
   },
   {
-   "title": "Nvidia delays quarterly filing as board probes Huang",
-   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+   "title": "OpenAI revenue reportedly 20% below target, hitting AI stocks",
+   "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
   },
   {
-   "title": "TSMC pledges another $100bn for Arizona",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+   "title": "Oracle plunges to lowest since 2023, half its value gone this year",
+   "url": "https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/"
   },
   {
-   "title": "EU to open formal probes into Anthropic and OpenAI",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+   "title": "Trump joins TSMC groundbreaking for fifth Arizona chip plant",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
   },
   {
-   "title": "China-linked hackers used AI tool in US government breaches",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+   "title": "OpenAI and Anthropic flag weaknesses in internet encryption",
+   "url": "https://www.aa.com.tr/en/artificial-intelligence/openai-anthropic-identify-vulnerabilities-in-internet-encryption-systems/4149219"
   },
   {
-   "title": "YouTube stops paying royalties on AI-made music",
-   "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2"
+   "title": "EU weighs first AI Act probes into OpenAI and Anthropic",
+   "url": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
   },
   {
-   "title": "US banks leaked Social Security numbers to ad firms",
-   "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+   "title": "Woolworths breach may expose 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
   },
   {
-   "title": "Congress nears tougher China AI chip curbs",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+   "title": "Alibaba releases open Qwen4 model that runs on one GPU",
+   "url": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350"
   },
   {
-   "title": "OpenAI makes revenue its north star ahead of IPO",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+   "title": "SpaceX launches US spy satellite mission NROL-132",
+   "url": "https://www.aa.com.tr/en/science-technology/spacex-launches-mission-to-expand-us-intelligence-satellite-network/4149253"
   },
   {
-   "title": "New 'Perijove' Covid variant spreading fast",
-   "url": "https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
+   "title": "US measles cases near 7,000, triple last year",
+   "url": "https://www.contagionlive.com/view/measles-update-december-4-2026"
   },
   {
-   "title": "Radiation plus targeted drugs extend breast cancer survival",
-   "url": "https://www.brightsurf.com/news/LRDYK2R8/metastatic-breast-cancer-patients-survive-years-longer-after-experimental-treatment.html"
+   "title": "Thawing Arctic peat turning into methane-rich wetlands",
+   "url": "https://www.sflorg.com/2026/12/eco12032601.html"
   },
   {
-   "title": "Gut bacterium rebuilds bone in mice",
-   "url": "https://www.brightsurf.com/news/LKNY9QWL/fighting-osteoporosis-with-a-gut-bacterium.html"
+   "title": "Quantum entanglement achieved at room temperature",
+   "url": "https://www.sflorg.com/2026/12/qs12042601.html"
   },
   {
-   "title": "War zones speed the rise of drug-resistant germs",
-   "url": "https://www.brightsurf.com/news/LMJY69RL/conflicts-accelerate-the-rise-of-multidrug-resistant-pathogens.html"
+   "title": "MI6 chief warns AI could bring 'catastrophic' risks",
+   "url": "https://www.aa.com.tr/en/world/british-intelligence-chief-warns-of-potentially-catastrophic-risks-from-ai/4149013"
   },
   {
-   "title": "Burnham government hits its first wobble",
-   "url": "https://www.yahoo.com/news/politics/articles/burnham-bounce-week-governments-first-133032470.html"
-  },
-  {
-   "title": "Man United v Coventry delayed as protesters block team bus",
-   "url": "https://www.standard.co.uk/news/uk/manchester-united-mauricio-pochettino-old-trafford-greater-manchester-police-coventry-b1307801.html"
+   "title": "Late Brentford equaliser holds Man City to 1-1",
+   "url": "https://www.aa.com.tr/en/sports/brentford-hold-manchester-city-to-1-1-draw-with-late-equalizer-in-premier-league/4149236"
   }
  ]
 }
