@@ -20,7 +20,7 @@
 }
 html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font-family: var(--font); overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 /* Pages sit side by side; swipe left/right (or tap the dots) to move between them. */
-#pages { position: absolute; inset: 0; overflow: hidden; transition: opacity 2s; }
+#pages { position: absolute; inset: var(--barH, 0px) 0 0 0; overflow: hidden; transition: opacity 2s; }
 #track { position: absolute; top: 0; left: 0; height: 100%; display: flex; transition: transform .55s cubic-bezier(.25,.8,.25,1), opacity .35s ease; will-change: transform; }
 #track.fade { opacity: 0; }   /* long jumps (tab tap, auto-turn back to page 1) fade instead of flying past every page */
 #track.drag { transition: none; }
@@ -1072,15 +1072,15 @@ body:not(.penergy) #energy * { animation-play-state: paused !important; }
 #etips .wide { grid-column: 1 / -1; }
 #night { position: fixed; inset: 0; z-index: 50; background: #000; display: none; color: #b98a5e; }
 body.night #night { display: block; }
-/* Top bar of page tabs: a tap shows it, another tap hides it; it also hides itself after 8 s without use. */
-#tabs { position: absolute; top: max(10px, env(safe-area-inset-top)); left: 50%; max-width: calc(100vw - 32px); z-index: 20; display: flex; gap: 2px; padding: 5px; box-sizing: border-box; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; background: rgba(22,26,34,.88); border: 1px solid rgba(255,255,255,.08); border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.35); opacity: 0; pointer-events: none; transform: translate(-50%, -24px); transition: opacity .3s ease, transform .35s cubic-bezier(.25,.8,.25,1); }
+/* Top bar of page tabs: always shown; the pages sit below it (--barH), so it never covers them. */
+#tabs { position: absolute; top: max(6px, env(safe-area-inset-top)); left: 50%; max-width: calc(100vw - 24px); z-index: 20; display: flex; gap: 2px; padding: 4px; box-sizing: border-box; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; background: rgba(22,26,34,.88); border: 1px solid rgba(255,255,255,.08); border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.35); transform: translateX(-50%); }
 #tabs::-webkit-scrollbar, #tabs .tgrp::-webkit-scrollbar, #tabs .tpg::-webkit-scrollbar { display: none; }
-#tabs { flex-direction: column; align-items: center; gap: 4px; border-radius: 26px; overflow: visible; }
+#tabs { flex-direction: column; align-items: center; gap: 3px; border-radius: 21px; overflow: visible; }
 #tabs .tgrp, #tabs .tpg { display: flex; gap: 2px; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
-#tabs .tgrp button { font-size: 24px; padding: 8px 12px; }
-#tabs .tpg button { font-size: 20px; padding: 7px 10px; }
+#tabs .tgrp button { font-size: 19px; padding: 6px 10px; }
+#tabs .tpg button { font-size: 16px; padding: 5px 8px; }
 #tabs .tgrp button.on { background: #f3c46b; color: #1a1406; }
-#tabs .tpg { padding-top: 4px; border-top: 1px solid rgba(255,255,255,.08); }
+#tabs .tpg { padding-top: 3px; border-top: 1px solid rgba(255,255,255,.08); }
 /* A new page's tiles come in one by one, quickly (title, then the rows, left to right). */
 .pcIn { animation: pieceIn .42s cubic-bezier(.2,.8,.2,1) backwards; }
 .pcFade { animation: pieceFade .42s ease backwards; }
@@ -1091,7 +1091,6 @@ body.night #night { display: block; }
 .grX { transform-origin: 0 50%; animation: growX .8s cubic-bezier(.2,.8,.2,1) backwards; }
 @keyframes growY { from { transform: scaleY(0); } }
 @keyframes growX { from { transform: scaleX(0); } }
-#tabs.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
 #tabs button { flex: none; border: 0; background: none; color: #aeb7c4; font: 500 13px/1 -apple-system, sans-serif; padding: 9px 8px; border-radius: 999px; white-space: nowrap; -webkit-tap-highlight-color: transparent; transition: background .25s, color .25s; }
 #tabs button.on { background: #eef1f5; color: #141820; }
 body.night #pages, body.night #dots, body.night #tabs { display: none; }   /* hidden pages stop their animations: easy on the old iPad */
@@ -1675,22 +1674,28 @@ function wx(code, isDay) {
 /* iPhone held upright: the dashboard (page 1) gets a tall one-column layout (body.phone CSS);
    the other pages keep the iPad design, shrunk to fit - turn the phone sideways to see them bigger. */
 var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp', 'morn'];   /* pages with an upright-phone layout */
+function barH() {   // height the top bar takes; the pages sit below it
+  var t = document.getElementById('tabs');
+  return t && t.children.length && !document.body.classList.contains('night') ? Math.ceil(t.getBoundingClientRect().bottom) + 4 : 0;
+}
 function fitStage() {
-  var k = Math.min(innerWidth / 1366, innerHeight / 1024), st = document.querySelectorAll('.stage');
+  var bh = barH(); document.documentElement.style.setProperty('--barH', bh + 'px');
+  var PH = innerHeight - bh;
+  var k = Math.min(innerWidth / 1366, PH / 1024), st = document.querySelectorAll('.stage');
   var phone = innerWidth < 600 && innerHeight > innerWidth;
   document.body.classList.toggle('phone', phone);
   document.body.classList.toggle('small', Math.min(innerWidth, innerHeight) < 600);
   for (var i = 0; i < st.length; i++) {
     if (phone && PHONE_STAGES.indexOf(st[i].id) >= 0) {
       var pk = innerWidth / 760;
-      st[i].style.width = '760px'; st[i].style.height = (innerHeight / pk) + 'px';
+      st[i].style.width = '760px'; st[i].style.height = (PH / pk) + 'px';
       st[i].style.transform = 'scale(' + pk + ')'; st[i].style.left = '0px'; st[i].style.top = '0px';
       continue;
     }
     st[i].style.width = ''; st[i].style.height = '';
     st[i].style.transform = 'scale(' + k + ')';
     st[i].style.left = ((innerWidth - 1366 * k) / 2) + 'px';
-    st[i].style.top = ((innerHeight - 1024 * k) / 2) + 'px';
+    st[i].style.top = ((PH - 1024 * k) / 2) + 'px';
   }
   if (window.goPage) goPage(PAGE, true);
 }
@@ -1726,7 +1731,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
   window.ROTATE_PAGES = CONFIG.rotate && CONFIG.rotate.pages ? CONFIG.rotate.pages.map(function (id) { return idx[id]; }).filter(function (k) { return k >= 0; })
     : [].concat.apply([], GROUPS.filter(function (g) { return g.rotate; }).map(function (g) { return g.pages; }));
   function iconOnly(btn, label) { btn.textContent = label.split(' ')[0]; btn.setAttribute('aria-label', label); btn.title = label; }   // the bar shows icons only
-  var tabs = $('tabs'), tabsTimer = 0, gRow = document.createElement('div'), pRow = document.createElement('div'), pBtn = [];
+  var tabs = $('tabs'), gRow = document.createElement('div'), pRow = document.createElement('div'), pBtn = [];
   gRow.className = 'tgrp'; pRow.className = 'tpg'; tabs.appendChild(gRow); tabs.appendChild(pRow);
   GROUPS.forEach(function (g, gi) {
     var b = document.createElement('button'); b.type = 'button'; iconOnly(b, g.n);
@@ -1745,23 +1750,9 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
     list.forEach(function (k) { pBtn[k].className = k === PAGE ? 'on' : ''; pRow.appendChild(pBtn[k]); });
     for (var j = 0; j < n; j++) dots.children[j].style.display = GROUP_OF[j] === g ? '' : 'none';   // dots: only this group's pages
   }
-  function showTabs() {
-    tabs.classList.add('show');
+  function showTabs() {   // the bar is always up: keep this group's button in view
     var on = gRow.children[GROUP_OF[PAGE]]; if (on) gRow.scrollLeft = on.offsetLeft - (gRow.clientWidth - on.offsetWidth) / 2;
-    clearTimeout(tabsTimer); tabsTimer = setTimeout(function () { tabs.classList.remove('show'); }, 8000);
   }
-  function hideTabs() { clearTimeout(tabsTimer); tabs.classList.remove('show'); }
-  // A tap shows the bar; another tap (outside the bar) hides it. Swipes keep it up. It also hides 8 s after the last touch.
-  var tapWasShown = false, tapX = 0, tapY = 0, tapMoved = false;
-  document.addEventListener('touchstart', function (e) {
-    tapWasShown = tabs.classList.contains('show') && !tabs.contains(e.target);
-    tapMoved = e.touches.length !== 1; tapX = e.touches[0].clientX; tapY = e.touches[0].clientY;
-    showTabs();
-  }, { passive: true });
-  document.addEventListener('touchmove', function (e) {
-    if (Math.abs(e.touches[0].clientX - tapX) > 10 || Math.abs(e.touches[0].clientY - tapY) > 10) tapMoved = true;
-  }, { passive: true });
-  document.addEventListener('touchend', function () { if (tapWasShown && !tapMoved) hideTabs(); tapWasShown = false; }, { passive: true });
   // Pick the page's tiles: go down through single wrappers, and split wide rows into their tiles.
   function pieces(pg) {
     var box = pg, out = [], W = pg.offsetWidth || innerWidth;
@@ -1855,6 +1846,8 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = 2, BDAY_PAGE = -1, pageAt = Date.now();
   var start = +new URLSearchParams(location.search).get('page') - 1;
   if (!(start >= 0)) { try { start = +localStorage.getItem('page') || 0; } catch (e) { start = 0; } }
   goPage(start, true);
+  fitStage();   // the bar is built now: fit the pages below it
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitStage);
 
   // Finger follows the swipe; let go past a quarter of the screen (or flick) to change page.
   var x0 = null, y0 = 0, t0 = 0, dx = 0, horiz = null;
@@ -1982,7 +1975,7 @@ function bigNext() {   // pick another photo (not the same one), load it, then l
 function bigFaces(src) { return FACES[src.split('/').pop()] || []; }
 function bigLayout() {
   var img = BIG.img; if (!img) return;
-  var W = innerWidth, H = innerHeight, now = new Date();
+  var W = innerWidth, H = innerHeight - barH(), now = new Date();
   var hh = ('0' + (CONFIG.h12 ? (now.getHours() % 12 || 12) : now.getHours())).slice(-2), mm = ('0' + now.getMinutes()).slice(-2);
   var key = W + 'x' + H + BIG.src + hh + mm;
   if (key === BIG.key) return;

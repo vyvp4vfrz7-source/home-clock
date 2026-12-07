@@ -36,6 +36,9 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.emb .grid{grid-template-columns:1fr;max-width:70vmin}body.emb .card{font-size:5vmin;padding:6vmin}body.emb .card b{font-size:18vmin}
 .play{display:none}body.emb .play{display:block;opacity:1;font-size:3.4vmin;margin-top:3vmin;background:#ffd34d;color:#222;border-radius:3vmin;padding:2vmin;font-weight:800}.hint{display:none;opacity:.5;font-size:2.6vmin;margin-top:2vmin}body.emb .hint{display:block}
 .pad{position:absolute;left:0;right:0;bottom:0;display:flex;gap:2vmin;padding:2vmin;justify-content:center}.pad button{flex:1;max-width:22vmin;font-size:7vmin;padding:2vmin 0;border:0;border-radius:3vmin;background:#ffffff22;color:#fff}.pad button:active{background:#ffffff55}
+.lvs{display:grid;grid-template-columns:repeat(5,1fr);gap:.6vmin;margin-top:1vmin}.lvs button{font:700 2vmin -apple-system,sans-serif;padding:.4vmin 0;border:0;border-radius:1.4vmin;background:#fff2;color:#fff}
+.lvs button.on{background:#ffd34d;color:#222}.lvs button:disabled{opacity:.35}body.emb .lvs{gap:1.4vmin;margin-top:2.4vmin}body.emb .lvs button{font-size:3.6vmin;padding:1.6vmin 0}
+#lv{font-size:3.2vmin;background:#ffd34d;color:#222;border-radius:2vmin;padding:.6vmin 2vmin}#next{background:#7dffb0!important}
 </style></head><body>
 <div id="menu"><h1>一分鐘小遊戲 🎮</h1><div class="grid">
  <div class="card" data-g="pom"><b>🐶</b>捉家人<br>Tap the family<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-pom">0</em></i></div>
@@ -48,22 +51,38 @@ body.emb #back,body.emb #home{display:none}body.emb #menu h1{display:none}body.e
  <div class="card" data-g="bird"><b>🦉</b>嚇嚇鳥<br>Scary Bird<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-bird">0</em></i></div>
  <div class="card" data-g="run"><b>🐕</b>波波跑跑<br>Bobo Dash<i class="play">▶ 撳開始 Tap to play</i><i>最佳 <em id="hs-run">0</em></i></div>
 </div><div class="hint">左右掃去其他頁 · Swipe for other pages</div></div>
-<div id="game"><div id="bar"><button id="back">← 返回</button><span id="score">0</span><span id="time">60</span></div><div id="stage"></div>
-<div id="over"><div id="otxt"></div><big id="ofinal">0</big><div id="obest"></div><button id="again">再玩 Again</button><button id="home" style="background:#fff3;color:#fff">← 選單 Menu</button></div></div>
+<div id="game"><div id="bar"><button id="back">← 返回</button><span id="lv"></span><span id="score">0</span><span id="time">60</span></div><div id="stage"></div>
+<div id="over"><div id="otxt"></div><big id="ofinal">0</big><div id="obest"></div><button id="next">下一關 Next ▶</button><button id="again">再玩 Again</button><button id="home" style="background:#fff3;color:#fff">← 選單 Menu</button></div></div>
 <script>
-var $=function(s){return document.querySelector(s)},stage=$('#stage'),cur=null,score=0,timer=null,left=60,raf=0,cleanup=null;
+var $=function(s){return document.querySelector(s)},stage=$('#stage'),cur=null,score=0,timer=null,left=60,SEC=60,raf=0,cleanup=null;
+/* Levels: each game has levels from easy to hard. Reach the target (or clear the board) to open the next level. */
+var LEVELS={pom:5,mem:5,fruit:5,stack:5,run:5,bird:15},LV=1,D=0,TARGET=0,
+ TG={pom:[15,20,26,32,38],fruit:[15,22,30,38,45],stack:[12,20,30,42,55],run:[12,18,25,32,40]};
+function lv(a,b){return a+(b-a)*D}   /* easy value → hard value for this level */
+function el(){return SEC-left}   /* seconds since the round started */
+function opened(g){return Math.min(LEVELS[g]||1,+(localStorage['lvl-'+g]||1))}
 function best(g){return +(localStorage['game-'+g]||0)}
-function showBest(){['pom','mem','math','gcse','pen','fruit','stack','run','bird'].forEach(function(g){$('#hs-'+g).textContent=best(g)})}
-function setScore(v){score=v;$('#score').textContent=(cur=='pen'?'⚽ ':'⭐ ')+v}
+function showBest(){['pom','mem','math','gcse','pen','fruit','stack','run','bird'].forEach(function(g){$('#hs-'+g).textContent=best(g)});drawLevels()}
+function setScore(v){score=v;$('#score').textContent=(cur=='pen'?'⚽ ':'⭐ ')+v+(TARGET?' / '+TARGET:'')}
 function busy(b){try{if(parent!==window)parent.GAME_BUSY=b}catch(e){}}
 function stop(){busy(false);clearInterval(timer);cancelAnimationFrame(raf);if(cleanup)cleanup();cleanup=null}
-function end(txt){stop();var b=best(cur),nb=score>b;if(nb)localStorage['game-'+cur]=score;
- $('#otxt').textContent=txt||'時間到! Time up!';$('#ofinal').textContent=score;$('#obest').textContent=nb?'🏆 新紀錄! New best!':'最佳 Best: '+b;$('#over').style.display='flex'}
-function clock(sec){left=sec;$('#time').textContent='⏱ '+left;timer=setInterval(function(){left--;$('#time').textContent='⏱ '+left;if(left<=0)end()},1000)}
-function start(g){stop();cur=g;stage.innerHTML='';$('#over').style.display='none';$('#menu').style.display='none';$('#game').style.display='block';setScore(0);busy(true);GAMES[g]()}
+function end(txt,pass){stop();var b=best(cur),nb=score>b;if(nb)localStorage['game-'+cur]=score;
+ var max=LEVELS[cur];if(max){if(pass===undefined)pass=score>=TARGET;
+  if(pass&&LV<max&&opened(cur)<LV+1)localStorage['lvl-'+cur]=LV+1;
+  txt=(txt?txt+'\n':'')+(pass?(LV<max?'🎉 第'+LV+'關過關! Level '+LV+' cleared!':'🏆 全部通關! All '+max+' levels cleared!'):'差少少! 再試吓 Try again'+(TARGET?' (need '+TARGET+')':''))}
+ $('#next').style.display=max&&pass&&LV<max?'':'none';
+ $('#otxt').style.whiteSpace='pre-line';$('#otxt').textContent=txt||'時間到! Time up!';$('#ofinal').textContent=score;$('#obest').textContent=nb?'🏆 新紀錄! New best!':'最佳 Best: '+b;$('#over').style.display='flex'}
+function clock(sec){left=SEC=sec;$('#time').textContent='⏱ '+left;timer=setInterval(function(){left--;$('#time').textContent='⏱ '+left;if(left<=0)end()},1000)}
+function start(g,l){stop();cur=g;var max=LEVELS[g];LV=max?Math.max(1,Math.min(l||opened(g),opened(g))):1;D=max>1?(LV-1)/(max-1):0;TARGET=(TG[g]||[])[LV-1]||0;
+ $('#lv').textContent=max?'第'+LV+'關 Lv '+LV+'/'+max:'';$('#lv').style.display=max?'':'none';stage.innerHTML='';$('#over').style.display='none';$('#menu').style.display='none';$('#game').style.display='block';setScore(0);busy(true);GAMES[g]()}
 function menu(){stop();$('#game').style.display='none';$('#menu').style.display='flex';showBest()}
+/* level buttons on each card: open ones can be picked, the rest stay locked */
+function drawLevels(){document.querySelectorAll('.card').forEach(function(c){var g=c.dataset.g,max=LEVELS[g];if(!max)return;
+ var box=c.querySelector('.lvs');if(!box){box=document.createElement('div');box.className='lvs';c.insertBefore(box,c.querySelector('i:last-child'))}
+ var o=opened(g),h='';for(var i=1;i<=max;i++)h+='<button type="button" data-l="'+i+'"'+(i>o?' disabled':'')+(i==o?' class="on"':'')+'>'+(i>o?'🔒':i)+'</button>';box.innerHTML=h;
+ box.querySelectorAll('button').forEach(function(b){b.onclick=function(e){e.stopPropagation();if(!b.disabled)start(g,+b.dataset.l)}})})}
 document.querySelectorAll('.card').forEach(function(c){c.onclick=function(){start(c.dataset.g)}});
-$('#back').onclick=$('#home').onclick=menu;$('#again').onclick=function(){start(cur)};
+$('#back').onclick=$('#home').onclick=menu;$('#again').onclick=function(){start(cur,LV)};$('#next').onclick=function(){start(cur,LV+1)};
 function rnd(a,b){return a+Math.random()*(b-a)}function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function W(){return stage.clientWidth}function H(){return stage.clientHeight}
 var POM='<svg viewBox="0 0 130 120"><path d="M32 40L36 6l26 22zM98 40L94 6 68 28z" fill="#e39a5c"/><path d="M38 32l2-18 13 12zM92 32l-2-18-13 12z" fill="#f6c3b0"/>'+
@@ -88,20 +107,20 @@ pom:function(){stage.style.background='#3f9a54';var holes=[],cols=W()>H()?4:3,ro
   (function(e){e.addEventListener('touchstart',hit);e.addEventListener('mousedown',hit);function hit(ev){ev.preventDefault();if(e.classList.contains('up')&&!e.classList.contains('hit')){e.classList.add('hit');var pts=e.bonus?3:1;setScore(score+pts);e.querySelector('.pp').setAttribute('data-p','+'+pts);setTimeout(function(){e.className='hole'},250)}}})(e)}
  function go(faces){pop=setInterval(function(){var free=holes.filter(function(x){return !x.classList.contains('up')});if(!free.length)return;var e=pick(free),pp=e.querySelector('.pp');
   e.bonus=!faces.length||Math.random()<.15;pp.innerHTML=e.bonus?POM:'<img src="'+pick(faces)+'">';pp.removeAttribute('data-p');e.className='hole up'+(e.bonus?' bonus':'');
-  var stay=Math.max(450,1100-(60-left)*10);setTimeout(function(){if(!e.classList.contains('hit'))e.className='hole'},stay)},700);clock(60)}
+  var stay=Math.max(lv(800,420),lv(1400,700)-el()*8);setTimeout(function(){if(!e.classList.contains('hit'))e.className='hole'},stay)},lv(950,480));clock(45)}
  cleanup=function(){clearInterval(pop);stage.style.background=''};getFaces(go)},
 /* 2. memory match with family photos */
 mem:function(){stage.style.background='#2a2350';var g=document.createElement('div');g.id='mem';stage.appendChild(g);
  fetch('../photos.json').then(function(r){return r.json()}).then(function(list){
-  var pics=list.filter(function(p){return /\.jpe?g$/i.test(p.src)}).sort(function(){return Math.random()-.5}).slice(0,8).map(function(p){return '../'+p.src});
+  var np=[3,4,6,8,10][LV-1],cols=[3,4,4,4,5][LV-1];var pics=list.filter(function(p){return /\.jpe?g$/i.test(p.src)}).sort(function(){return Math.random()-.5}).slice(0,np).map(function(p){return '../'+p.src});
   var deck=pics.concat(pics).sort(function(){return Math.random()-.5}),open=[],lock=false,found=0;
-  g.style.gridTemplateColumns='repeat('+(W()>H()?4:4)+',1fr)';
+  if(W()<H()&&cols>4)cols=4;g.style.gridTemplateColumns='repeat('+cols+',1fr)';g.style.gridTemplateRows='repeat('+Math.ceil(pics.length*2/cols)+',1fr)';
   deck.forEach(function(src){var m=document.createElement('div');m.className='m';m.innerHTML='<div><span>🐶</span><img src="'+src+'"></div>';m.src=src;g.appendChild(m);
    m.onclick=function(){if(lock||m.classList.contains('open'))return;m.classList.add('open');open.push(m);
     if(open.length==2){lock=true;var a=open[0],b=open[1];open=[];
-     if(a.src==b.src){setTimeout(function(){a.classList.add('done');b.classList.add('done');lock=false;found++;setScore(found);if(found==pics.length){score+=left;end('全部配對! All pairs! (+'+left+' 秒獎勵)')}},400)}
-     else setTimeout(function(){a.classList.remove('open');b.classList.remove('open');lock=false},800)}}});
-  clock(60)})},
+     if(a.src==b.src){setTimeout(function(){a.classList.add('done');b.classList.add('done');lock=false;found++;setScore(found);if(found==pics.length){score+=left;end('全部配對! All pairs! (+'+left+' 秒獎勵)',true)}},400)}
+     else setTimeout(function(){a.classList.remove('open');b.classList.remove('open');lock=false},lv(900,600))}}});
+  clock([30,35,45,55,60][LV-1])})},
 /* 3. quick maths */
 math:function(){stage.style.background='#24305e';stage.innerHTML='<div id="q"></div><div id="ans"></div>';var ans;
  function next(){var lvl=Math.min(3,Math.floor(score/5)),op=pick(lvl<1?['+','−']:['+','−','×']),a,b;
@@ -167,6 +186,7 @@ stack:function(){stage.style.background='#3b2452';var COLS=8,ROWS=14,c=document.
  var cs=Math.floor(Math.min((h-20)/ROWS,(w*.7)/COLS)),ox=(w-cs*COLS)/2,oy=(h-cs*ROWS)/2,board=[],r,cc;for(r=0;r<ROWS;r++){board.push([]);for(cc=0;cc<COLS;cc++)board[r].push(0)}
  var SH=[[[0,0]],[[0,0],[1,0]],[[0,0],[1,0],[2,0]],[[0,0],[1,0],[0,1]],[[0,0],[1,0],[0,1],[1,1]],[[1,0],[0,1],[1,1],[2,1],[1,2]],[[0,0],[1,0],[2,0],[1,1]],[[0,0],[1,1],[2,2]]],
   COL=['#ff6fa5','#ffb347','#7ee081','#6ec6ff','#c792ff','#ffe066','#ff8a65','#4dd0c4'],P=null,fall=0,flash=0;
+ for(r=0;r<[0,0,2,3,4][LV-1];r++){var hole=Math.floor(Math.random()*COLS);for(cc=0;cc<COLS;cc++)if(cc!=hole&&Math.random()<.8)board[ROWS-1-r][cc]='#8a7a9e'}   /* harder levels start with some candy already stacked */
  function fits(cells,px,py){return cells.every(function(q){var a=q[0]+px,b=q[1]+py;return a>=0&&a<COLS&&b<ROWS&&(b<0||!board[b][a])})}
  function spawn(){var i=Math.floor(Math.random()*SH.length);P={cells:SH[i].map(function(q){return q.slice()}),col:COL[i],x:3,y:-1};if(!fits(P.cells,P.x,P.y+1)){end('疊滿咗! Stacked to the top!')}}
  function rot(){var n=P.cells.map(function(q){return[-q[1],q[0]]}),mx=Math.min.apply(0,n.map(function(q){return q[0]})),my=Math.min.apply(0,n.map(function(q){return q[1]}));n=n.map(function(q){return[q[0]-mx,q[1]-my]});
@@ -183,7 +203,7 @@ stack:function(){stage.style.background='#3b2452';var COLS=8,ROWS=14,c=document.
   for(var b=0;b<ROWS;b++)for(var a=0;a<COLS;a++)if(board[b][a])cell(a,b,board[b][a]);else{x.fillStyle='#ffffff10';x.fillRect(ox+a*cs+cs*.45,oy+b*cs+cs*.45,cs*.1,cs*.1)}
   if(P){var gy=P.y;while(fits(P.cells,P.x,gy+1))gy++;x.globalAlpha=.25;P.cells.forEach(function(q){if(q[1]+gy>=0)cell(q[0]+P.x,q[1]+gy,P.col)});x.globalAlpha=1;
    P.cells.forEach(function(q){if(q[1]+P.y>=0)cell(q[0]+P.x,q[1]+P.y,P.col)})}
-  fall+=1+(60-left)/20;if(fall>=40){fall=0;if(P)step()}raf=requestAnimationFrame(draw)}
+  fall+=lv(.8,2.2)+el()/25;if(fall>=40){fall=0;if(P)step()}raf=requestAnimationFrame(draw)}
  spawn();draw();clock(60);cleanup=function(){stage.style.background=''}},
 /* 7. 波波跑跑 Bobo Dash: tap to jump (tap again in the air for a double jump), collect bones and stars, dodge the cones */
 run:function(){var c=document.createElement('canvas');stage.appendChild(c);var x=c.getContext('2d'),dpr=window.devicePixelRatio||1,w=W(),h=H();c.width=w*dpr;c.height=h*dpr;x.scale(dpr,dpr);
@@ -191,11 +211,11 @@ run:function(){var c=document.createElement('canvas');stage.appendChild(c);var x
  var gy=h*.8,ps=h*.16,py=gy-ps,vy=0,jumps=0,things=[],t=0,hurt=0,msg='',msgT=0,bgx=0,g=h*.0016;
  function jump(e){if(e)e.preventDefault();if(jumps<2){vy=-h*.032;jumps++}}
  c.addEventListener('touchstart',jump);c.addEventListener('mousedown',jump);
- function draw(){t++;var sp=w*.006*(1+(60-left)/40);bgx=(bgx+sp*.3)%w;
+ function draw(){t++;var sp=w*.006*lv(.8,1.5)*(1+el()/40);bgx=(bgx+sp*.3)%w;
   var g2=x.createLinearGradient(0,0,0,h);g2.addColorStop(0,'#7ec8ff');g2.addColorStop(1,'#ffe3b3');x.fillStyle=g2;x.fillRect(0,0,w,h);
   x.fillStyle='#9fd88a';for(var i=-1;i<3;i++){x.beginPath();x.arc(i*w*.5-bgx+w*.25,gy+h*.05,w*.3,Math.PI,0);x.fill()}
   x.fillStyle='#6b4b2e';x.fillRect(0,gy,w,h-gy);x.fillStyle='#5fb548';x.fillRect(0,gy,w,h*.03);
-  if(t%Math.max(40,90-Math.floor((60-left)))==0){var k=Math.random();things.push(k<.45?{e:'🚧',x:w+40,y:gy-h*.05,s:h*.09,bad:1}:k<.8?{e:'🦴',x:w+40,y:gy-h*(.12+Math.random()*.3),s:h*.07,v:1}:{e:'⭐',x:w+40,y:gy-h*(.3+Math.random()*.2),s:h*.07,v:5})}
+  if(t%Math.round(Math.max(lv(45,28),lv(95,55)-el()))==0){var k=Math.random();things.push(k<lv(.35,.55)?{e:'🚧',x:w+40,y:gy-h*.05,s:h*.09,bad:1}:k<.8?{e:'🦴',x:w+40,y:gy-h*(.12+Math.random()*.3),s:h*.07,v:1}:{e:'⭐',x:w+40,y:gy-h*(.3+Math.random()*.2),s:h*.07,v:5})}
   vy+=g;py+=vy;if(py>gy-ps){py=gy-ps;vy=0;jumps=0}
   var px=w*.15;x.textAlign='center';x.textBaseline='middle';
   things=things.filter(function(o){o.x-=sp;x.font=o.s+'px sans-serif';x.fillText(o.e,o.x,o.y);
@@ -204,22 +224,22 @@ run:function(){var c=document.createElement('canvas');stage.appendChild(c);var x
    return o.x>-60});
   if(!(hurt>0&&t%8<4))x.drawImage(img,px,py+(jumps?0:Math.sin(t*.4)*ps*.04),ps,ps*.92);if(hurt>0)hurt--;
   if(msgT>0){msgT--;x.fillStyle='#fff';x.font='bold '+(h*.06)+'px sans-serif';x.fillText(msg,px+ps/2,py-h*.05)}
-  if(left>56){x.fillStyle='#234';x.font=(h*.04)+'px sans-serif';x.fillText('撳畫面跳 Tap to jump · 撳兩下跳更高 tap twice = double jump',w/2,h*.25)}
+  if(el()<4){x.fillStyle='#234';x.font=(h*.04)+'px sans-serif';x.fillText('撳畫面跳 Tap to jump · 撳兩下跳更高 tap twice = double jump',w/2,h*.25)}
   raf=requestAnimationFrame(draw)}
- draw();clock(60)},
+ draw();clock(45)},
 fruit:function(){var c=document.createElement('canvas');stage.appendChild(c);var x=c.getContext('2d'),dpr=window.devicePixelRatio||1,w=W(),h=H();c.width=w*dpr;c.height=h*dpr;x.scale(dpr,dpr);
- var bx=w/2,bw=Math.min(w,h)*.2,items=[],tick=0,F=['🍎','🍊','🍌','🍓','🍉','🍇','🥭'],sz=Math.min(w,h)*.08;
+ var bx=w/2,bw=Math.min(w,h)*lv(.24,.15),items=[],tick=0,F=['🍎','🍊','🍌','🍓','🍉','🍇','🥭'],sz=Math.min(w,h)*.08;
  function move(e){e.preventDefault();var t=e.touches?e.touches[0]:e,r=c.getBoundingClientRect();bx=t.clientX-r.left}
  c.addEventListener('touchmove',move);c.addEventListener('touchstart',move);c.addEventListener('mousemove',move);
  function draw(){var g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'#8fd3ff');g.addColorStop(1,'#d9f3ff');x.fillStyle=g;x.fillRect(0,0,w,h);x.fillStyle='#6cc04a';x.fillRect(0,h*.93,w,h*.07);
-  tick++;var speed=1+(60-left)/30;if(tick%Math.max(18,45-Math.floor((60-left)/2))==0)items.push({x:rnd(sz,w-sz),y:-sz,v:rnd(2.5,4.5)*speed*h/700,e:Math.random()<.15?'💣':pick(F)});
+  tick++;var speed=lv(.8,1.6)*(1+el()/40);if(tick%Math.round(Math.max(16,lv(50,26)-el()/2))==0)items.push({x:rnd(sz,w-sz),y:-sz,v:rnd(2.5,4.5)*speed*h/700,e:Math.random()<lv(.08,.28)?'💣':pick(F)});
   x.textAlign='center';x.textBaseline='middle';x.font=sz+'px sans-serif';
   items=items.filter(function(it){it.y+=it.v;x.fillText(it.e,it.x,it.y);var by=h*.86;
    if(it.y>by-sz*.4&&it.y<by+sz*.4&&Math.abs(it.x-bx)<bw/2){if(it.e=='💣'){setScore(Math.max(0,score-3));flash='💥 -3'}else{setScore(score+1)}return false}return it.y<h+sz});
   x.font=(bw*.75)+'px sans-serif';x.fillText('🧺',bx,h*.86);
   if(flash){x.font='bold '+(h*.07)+'px sans-serif';x.fillStyle='#e03';x.fillText(flash,w/2,h*.4);if(tick%40==0)flash=''}
-  if(left>57){x.fillStyle='#234';x.font=(h*.04)+'px sans-serif';x.fillText('拖籃接生果，避開炸彈 💣  Drag the basket',w/2,h*.45)}
-  raf=requestAnimationFrame(draw)}var flash='';draw();clock(60)}
+  if(el()<3){x.fillStyle='#234';x.font=(h*.04)+'px sans-serif';x.fillText('拖籃接生果，避開炸彈 💣  Drag the basket',w/2,h*.45)}
+  raf=requestAnimationFrame(draw)}var flash='';draw();clock(45)}
 };
 showBest();
 /* Inside the dashboard (?g=pom&embed): one game per page, no menu. The dashboard calls pageOn() when its page shows or hides. */
