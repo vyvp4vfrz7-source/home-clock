@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="robots" content="noindex">
+<title>GCSE 溫習 · Revision</title>
+<style>
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;font-family:-apple-system,"PingFang HK",sans-serif;background:#1d2440;color:#fff}
+button{font-family:inherit;cursor:pointer}
+#menu{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vmin;padding:3vmin}
+#menu h1{font-size:5.5vmin;margin:0}#menu p{margin:0 0 2vmin;opacity:.6;font-size:2.6vmin}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5vmin;width:100%;max-width:1100px}
+.card{border-radius:3vmin;padding:3vmin;text-align:center;font-size:3.4vmin;font-weight:700;box-shadow:0 1vmin 0 #0006}
+.card b{display:block;font-size:9vmin;line-height:1.2}.card i{display:block;font-style:normal;font-weight:400;opacity:.7;font-size:2.4vmin;margin-top:1vmin}
+.go{display:none}
+body.emb #menu h1,body.emb #menu p{display:none}body.emb .grid{grid-template-columns:1fr;max-width:72vmin}
+body.emb .card{font-size:5vmin;padding:5vmin}body.emb .card b{font-size:16vmin}
+body.emb .go{display:block;opacity:1;font-size:3.4vmin;margin-top:3vmin;background:#ffd34d;color:#222;border-radius:3vmin;padding:2vmin;font-weight:800}
+.hint{display:none;opacity:.5;font-size:2.6vmin;margin-top:2vmin}body.emb .hint{display:block}
+#quiz{position:absolute;inset:0;display:none;flex-direction:column}
+#bar{flex:none;height:8vmin;display:flex;align-items:center;gap:3vmin;padding:0 3vmin;font-size:3.4vmin;font-weight:700;background:rgba(0,0,0,.25)}
+#bar button{font-size:3vmin;background:#fff2;color:#fff;border:0;border-radius:2vmin;padding:1vmin 2.5vmin}
+#bar .sp{flex:1}#dots{display:flex;gap:1vmin}#dots i{width:2vmin;height:2vmin;border-radius:50%;background:#fff3}#dots i.ok{background:#3fcf6a}#dots i.no{background:#ff5a5a}#dots i.now{background:#fff}
+#body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:3vmin 5vmin 6vmin}
+#tag{display:inline-block;font-size:2.4vmin;background:#fff2;border-radius:2vmin;padding:.6vmin 2vmin;margin-bottom:2vmin}
+#q{font-size:4.4vmin;line-height:1.35;font-weight:700;margin-bottom:3vmin}
+#opts{display:grid;grid-template-columns:1fr 1fr;gap:2.4vmin}
+#opts button{font-size:3.4vmin;line-height:1.3;padding:3vmin 2.5vmin;border:0;border-radius:2.5vmin;background:#ffffff1c;color:#fff;text-align:left;min-height:13vmin}
+#opts button.ok{background:#2fb35a}#opts button.no{background:#d94848}#opts button.dim{opacity:.45}
+.big{display:block;margin:3vmin auto 0;font-size:3.6vmin;font-weight:800;padding:2.4vmin 6vmin;border:0;border-radius:3vmin;background:#ffd34d;color:#222}
+#model{display:none;margin-top:3vmin;background:#fff;color:#1c1c28;border-radius:3vmin;padding:3vmin 3.5vmin;font-size:3.2vmin;line-height:1.5;-webkit-user-select:text;user-select:text}
+#model h3{margin:0 0 1.5vmin;font-size:3vmin;letter-spacing:.05em;color:#6a5acd}#model h3.ok{color:#1f9a49}#model h3.no{color:#c43b3b}
+#self{display:none;gap:2.4vmin;justify-content:center;margin-top:3vmin}#self button{font-size:3.4vmin;font-weight:800;padding:2.2vmin 5vmin;border:0;border-radius:3vmin;color:#fff}
+#over{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:4vmin;padding:4vmin;background:rgba(10,14,30,.92)}
+#over big{font-size:16vmin;font-weight:800;line-height:1.1}#over small{opacity:.7;font-size:2.8vmin;max-width:80vmin;margin-top:2vmin}
+#over .row{display:flex;gap:3vmin;margin-top:4vmin}#over .row button{font-size:3.6vmin;font-weight:800;padding:2vmin 5vmin;border:0;border-radius:3vmin}
+sup,sub{font-size:.65em}
+</style></head><body>
+<div id="menu"><h1>GCSE 溫習 · Revision 🎓</h1><p>Grade 8-9 questions · 10 per round · model answer after each</p><div class="grid" id="grid"></div>
+<div class="hint">左右掃去其他科 · Swipe for other subjects</div></div>
+<div id="quiz"><div id="bar"><button id="back">← 返回</button><span id="subj"></span><span class="sp"></span><div id="dots"></div><span id="sc">⭐ 0</span></div>
+<div id="body"><div id="tag"></div><div id="q"></div><div id="opts"></div><button class="big" id="reveal">💡 Show model answer</button>
+<div id="model"></div><div id="self"><button id="yes" style="background:#2fb35a">✓ I got it</button><button id="nope" style="background:#d94848">✗ Not yet</button></div>
+<button class="big" id="next" style="display:none">Next →</button></div>
+<div id="over"><div id="otxt"></div><big id="ofinal"></big><div id="obest"></div><small id="omiss"></small><div class="row"><button id="again" style="background:#ffd34d;color:#222">再嚟 Again</button><button id="tomenu" style="background:#fff3;color:#fff">← 選單 Menu</button></div></div></div>
+<script src="bank.js"></script>
+<script>
+var $=function(s){return document.querySelector(s)},S=null,round=[],qi=0,score=0,marks=[],playing=false,N=10;
+var EMB=/[?&]embed/.test(location.search),ONLY=(location.search.match(/[?&]s=(\w+)/)||[])[1];
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage['gcse-'+k]||'null');localStorage['gcse-'+k]=JSON.stringify(v)}catch(e){}}
+function busy(b){try{if(parent!==window)parent.GAME_BUSY=b}catch(e){}}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+/* menu */
+var grid=$('#grid');
+Object.keys(GCSE).forEach(function(k){if(EMB&&ONLY&&k!=ONLY)return;var s=GCSE[k],nm=s.n.split(' '),d=document.createElement('div');
+ d.className='card';d.style.background=s.c;d.innerHTML='<b>'+nm[0]+'</b>'+nm.slice(1).join(' ')+'<i>'+s.q.length+' questions · best <em>'+(store('best-'+k)||0)+'</em>/10</i><i class="go">▶ 撳開始 Tap to start</i>';
+ d.onclick=function(){start(k)};grid.appendChild(d)});
+if(EMB)document.body.classList.add('emb');
+/* a round: up to 4 questions you got wrong before come back first, then new ones */
+function start(k){S=k;var all=GCSE[k].q,miss=(store('miss-'+k)||[]).filter(function(i){return i<all.length}),ids=shuffle(miss).slice(0,4);
+ shuffle(all.map(function(_,i){return i})).forEach(function(i){if(ids.length<N&&ids.indexOf(i)<0)ids.push(i)});
+ round=shuffle(ids);qi=0;score=0;marks=[];$('#subj').textContent=GCSE[k].n;$('#menu').style.display='none';$('#over').style.display='none';$('#quiz').style.display='flex';
+ $('#quiz').style.background='linear-gradient(160deg,'+GCSE[k].c+',#141a30)';playing=true;busy(true);show()}
+function dots(){$('#dots').innerHTML=round.map(function(_,i){return '<i class="'+(i<marks.length?(marks[i]?'ok':'no'):i==qi?'now':'')+'"></i>'}).join('');$('#sc').textContent='⭐ '+score}
+function show(){var q=GCSE[S].q[round[qi]];dots();$('#body').scrollTop=0;
+ $('#tag').textContent=q.t+' · '+q.k+' mark'+(q.k>1?'s':'')+(q.o?'':' · written');$('#q').innerHTML=q.q;$('#opts').innerHTML='';
+ $('#model').style.display='none';$('#self').style.display='none';$('#next').style.display='none';$('#reveal').style.display=q.o?'none':'block';
+ if(q.o)shuffle(q.o.map(function(t,i){return{t:t,ok:i==0}})).forEach(function(o){var b=document.createElement('button');b.innerHTML=o.t;b.ok=o.ok;
+  b.onclick=function(){if($('#next').style.display=='block')return;var all=$('#opts').children;
+   for(var j=0;j<all.length;j++){all[j].className=all[j].ok?'ok':'dim'}if(!o.ok)b.className='no';answered(o.ok)};$('#opts').appendChild(b)})}
+function model(h,cls){var q=GCSE[S].q[round[qi]];$('#model').innerHTML='<h3 class="'+cls+'">'+h+'</h3>'+q.m;$('#model').style.display='block'}
+function answered(ok){marks.push(ok);if(ok)score++;dots();model(ok?'✓ CORRECT · MODEL ANSWER':'✗ NOT QUITE · MODEL ANSWER',ok?'ok':'no');$('#next').style.display='block';
+ setTimeout(function(){$('#model').scrollIntoView({behavior:'smooth',block:'nearest'})},50)}
+$('#reveal').onclick=function(){$('#reveal').style.display='none';model('MODEL ANSWER · mark yourself','');$('#self').style.display='flex';setTimeout(function(){$('#self').scrollIntoView({behavior:'smooth',block:'nearest'})},50)};
+$('#yes').onclick=function(){$('#self').style.display='none';answered(true)};$('#nope').onclick=function(){$('#self').style.display='none';answered(false)};
+$('#next').onclick=function(){qi++;if(qi<round.length)show();else finish()};
+function finish(){playing=false;busy(false);var miss=store('miss-'+S)||[];
+ round.forEach(function(id,i){var at=miss.indexOf(id);if(marks[i]&&at>=0)miss.splice(at,1);if(!marks[i]&&at<0)miss.push(id)});store('miss-'+S,miss);
+ var b=store('best-'+S)||0,nb=score>b;if(nb)store('best-'+S,score);
+ $('#otxt').textContent=score>=9?'🌟 Grade 9 form!':score>=7?'💪 Grade 7-8 — nearly there':score>=5?'📈 Keep going':'📚 Read the model answers again';
+ $('#ofinal').textContent=score+' / '+round.length;$('#obest').textContent=nb?'🏆 新紀錄 New best!':'最佳 Best: '+Math.max(b,score)+' / 10';
+ $('#omiss').textContent=miss.length?'溫返 '+miss.length+' 條錯咗嘅題目 — they come back next round until you get them right.':'冇錯題 No wrong answers saved — great!';
+ $('#over').style.display='flex';dots()}
+function menu(){playing=false;busy(false);$('#quiz').style.display='none';$('#menu').style.display='flex';
+ document.querySelectorAll('.card em').forEach(function(e,i){var k=EMB&&ONLY?ONLY:Object.keys(GCSE)[i];e.textContent=store('best-'+k)||0})}
+$('#back').onclick=menu;$('#tomenu').onclick=menu;$('#again').onclick=function(){start(S)};
+/* dashboard: pageOn(false) when the page is swiped away; the round is kept, rotation is only paused while it is showing */
+window.pageOn=function(on){busy(on&&playing)};
+if(EMB){var sx=null,sy=0;document.addEventListener('touchstart',function(e){var t=e.touches[0];sx=($('#menu').style.display!='none'||$('#over').style.display=='flex')?t.clientX:null;sy=t.clientY},{passive:true});
+ document.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;
+  if(Math.abs(dx)>innerWidth/5&&Math.abs(dx)>Math.abs(dy)*1.5)try{parent.goPage(parent.PAGE+(dx<0?1:-1))}catch(er){}})}
+</script></body></html>
