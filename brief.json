@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-06T17:50+00:00",
+ "updated": "2026-12-07T05:41+00:00",
  "en": {
-  "greeting": "Good evening — Sunday 6 December",
+  "greeting": "Good morning — Monday 7 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Iran says five oil tankers ablaze in Strait of Hormuz",
-      "d": "Iran's Revolutionary Guards say tankers were hit while making illicit transfers; separate attacks off the UAE injured crew. Gulf shipping and energy supplies remain at risk as the US-Israel war on Iran drags on.",
-      "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+      "t": "US jet downed near Hormuz was hit by its own side",
+      "d": "The US military says an F-16 lost over the Strait of Hormuz was likely struck by another US aircraft; the pilot was rescued. US forces also disabled a tanker trying to breach the blockade of Iranian ports.",
+      "u": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
      },
      {
-      "t": "Eisenkot's deadline to form Israeli government ends tonight",
-      "d": "Gadi Eisenkot's mandate to build a coalition replacing Netanyahu expires at midnight. He still lacks a Knesset majority; failure could hand the task to another MP or lead to fresh elections.",
-      "u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+      "t": "Eisenkot says he has formed a government to oust Netanyahu",
+      "d": "Gadi Eisenkot told Israel's president before Sunday's midnight deadline that he has a coalition, after courting ultra-Orthodox and Arab-led parties. He now has a week to win a Knesset confidence vote.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
      },
      {
-      "t": "Israel says it killed head of Hamas's military wing",
-      "d": "Israel says its forces killed Nafez Sabih, Hamas's armed-wing chief in Gaza, the fifth such commander targeted since 2023, as Gaza faces flooding and disease.",
-      "u": "https://www.euronews.com/video/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza"
+      "t": "Israel says it killed Hamas military chief in Gaza City",
+      "d": "An Israeli air strike on a Gaza City apartment block killed Hamas armed-wing head Nafez Sabih, Israel says; hospital sources report at least four dead. Israel vows to keep operating until Hamas is gone.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
      }
     ]
    },
@@ -27,24 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Saudi Arabia, Iran and others back more diplomacy in Doha",
-      "d": "Top diplomats from six regional powers met at the Doha Forum and urged intensified talks to cool the Iran war; Iran called for new Gulf security arrangements.",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+      "t": "Houthi drone strikes Riyadh's landmark Faisaliah Tower",
+      "d": "A Houthi drone hit one of Riyadh's best-known skyscrapers, the latest in a string of attacks on the Saudi capital as the Yemen war spills over. No injuries were initially reported.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
      },
      {
-      "t": "Fears of new rebel takeover as DR Congo fighting nears Uvira",
-      "d": "Clashes in eastern Congo are edging toward the city of Uvira, displacing tens of thousands and raising fears of another rebel capture.",
-      "u": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+      "t": "Chuck Schumer to retire from the US Senate in 2029",
+      "d": "The Senate Democratic leader says he will not seek re-election in 2028, days after beating off a leadership challenge from Senator Chris Van Hollen.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029"
      },
      {
-      "t": "Poland intercepts Russian spy plane over the Baltic",
-      "d": "Polish jets shadowed a Russian Il-20 reconnaissance aircraft, the latest in a string of tense Russian flights near NATO airspace.",
-      "u": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
-     },
-     {
-      "t": "France to halve tourist visas for Russians in 2027",
-      "d": "Paris will sharply cut visas for Russian tourists next year, adding pressure on Moscow over the war in Ukraine.",
-      "u": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027"
+      "t": "Brazil's top court backs law that could cut Bolsonaro's sentence",
+      "d": "A majority of Supreme Court justices voted to uphold a law that could shorten Jair Bolsonaro's 27-year coup-plot sentence. Votes can still change before a 15 December deadline.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
      }
     ]
    },
@@ -52,19 +47,14 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "US economy unexpectedly loses 6,000 jobs in November",
-      "d": "Economists had expected about 90,000 new jobs. Layoffs are still low and wages grew about 3%, but the miss adds to signs of a cooling economy.",
-      "u": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+      "t": "AI stocks slide on report OpenAI missed revenue goals",
+      "d": "A Wall Street Journal report that OpenAI's revenue has stalled near a $50bn annual run rate hit Oracle, CoreWeave, SoftBank, Nvidia and AMD, reviving fears of an AI bubble before OpenAI's planned IPO.",
+      "u": "https://globalnews.ca/news/11820255/ai-stocks-fall-openai-growth-report/"
      },
      {
-      "t": "Fed expected to raise rates again on Wednesday",
-      "d": "Markets see a near-certain quarter-point hike under Fed chair Kevin Warsh, with US inflation data on Thursday and Broadcom earnings also in focus.",
-      "u": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
-     },
-     {
-      "t": "Bitcoin slides below $50,000 for first time since 2024",
-      "d": "Fears that AI and quantum computing could weaken encryption helped drive more than $1 billion of liquidations; bitcoin is down nearly half in a year.",
-      "u": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+      "t": "US lost 6,000 jobs in November, but Fed still set to hike",
+      "d": "Payrolls unexpectedly fell and unemployment edged to 4.0%, yet markets still price a near-certain quarter-point Fed rate rise at this month's meeting as it fights rising prices.",
+      "u": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
      }
     ]
    },
@@ -72,29 +62,24 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI and Anthropic say AI found flaws in web encryption",
-      "d": "Unreleased models uncovered long-standing mathematical weaknesses in some internet cryptography. The labs say there is no immediate threat and will move to post-quantum encryption by mid-2027.",
-      "u": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+      "t": "OpenAI and Anthropic say AI found weaknesses in internet encryption",
+      "d": "Both labs found cryptography flaws while testing unreleased models and reported them to the US government. They say there is no immediate risk but are rushing their own post-quantum upgrades to early 2027.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
      },
      {
-      "t": "FBI warns hackers use AI to automate cyberattacks",
-      "d": "After its alert on the ARTEX tool, the FBI says AI agents now run whole intrusions, and urges defenders to automate responses such as revoking credentials.",
-      "u": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+      "t": "Apple, Google and Microsoft urge faster switch to post-quantum encryption",
+      "d": "Eight tech firms backed US guidance to speed up the move to quantum-safe encryption. For ordinary users the advice is simple: keep phones, browsers and banking apps updated.",
+      "u": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-issue-rare-020300245.html"
      },
      {
-      "t": "Report: OpenAI revenue stalls around $50bn a year",
-      "d": "The WSJ reports OpenAI's run rate is flat and about 20% below target after a lukewarm GPT-6.2 launch, knocking chip stocks.",
-      "u": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+      "t": "DoorDash says hackers used AI tools to steal customer data",
+      "d": "Names, emails, phone numbers and delivery addresses of users in four countries were exposed in a November breach that DoorDash says was AI-assisted. Passwords and payment details were not taken.",
+      "u": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
      },
      {
-      "t": "Nvidia's Huang admits chips were smuggled into China",
-      "d": "At a Senate hearing, Jensen Huang conceded for the first time that Nvidia hardware reached China illegally and faced questions over links to a suspected spy.",
-      "u": "https://www.ibtimes.co.uk/jensen-huang-nvidia-chips-smuggled-megaspeed-hearing-1836778"
-     },
-     {
-      "t": "SpaceX launches spy satellites for US NRO",
-      "d": "A Falcon 9 from California was set to carry the NROL-132 batch of reconnaissance satellites, part of a growing US spy constellation in low orbit.",
-      "u": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+      "t": "YouTube stops paying subscription royalties for fully AI-made songs",
+      "d": "YouTube will keep AI-generated music on the platform but exclude it from subscription payouts, add voice-likeness detection for artists and push low-quality AI tracks down recommendations.",
+      "u": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
      }
     ]
    },
@@ -102,19 +87,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "WHO: Congo violence derailing Ebola fight",
-      "d": "The outbreak has killed over 6,200 people since May, the country's worst ever. WHO chief Tedros warns attacks on health workers could make it nearly impossible to contain.",
-      "u": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
+      "t": "WHO warns fighting in Congo makes Ebola nearly impossible to contain",
+      "d": "The outbreak, Congo's worst, has passed 12,200 cases and 6,000 deaths, mostly in North Kivu. Two drivers carrying WHO supplies were killed in an attack.",
+      "u": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
      },
      {
-      "t": "El Niño rains bring floods and landslides to Ecuador",
-      "d": "Heavy downpours linked to a strengthening El Niño have flooded towns and triggered landslides, a sign of wider weather disruption to come.",
-      "u": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+      "t": "Wearable reveals hidden, curable cause of high blood pressure",
+      "d": "Bristol-led researchers tracked hormones round the clock and found night-time surges linked to primary aldosteronism, which may affect up to one in five people with hypertension and is often missed.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
      },
      {
-      "t": "Flash floods hit Portugal's Azores",
-      "d": "At least five people were hurt and dozens displaced after intense rain swept the Atlantic islands.",
-      "u": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores"
+      "t": "New theory predicts power needed for better fusion plasma",
+      "d": "EPFL scientists can now predict the heating needed for a tokamak to enter high-confinement mode. ITER looks to have enough; the SPARC reactor may fall slightly short.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
      }
     ]
    },
@@ -122,39 +107,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Record 823 migrants cross Channel in one day",
-      "d": "It is the highest daily total of 2026, though this year's 25,109 arrivals are down over a third on 2025. Three people died, including an 11-year-old girl.",
-      "u": "https://www.euronews.com/2026/12/06/823-migrants-cross-from-france-to-britain-in-13-boats-in-a-single-day-a-record-for-2026-so"
+      "t": "MPs debate Burnham's new EU deal bill today",
+      "d": "The European Partnership Bill, which would end most post-Brexit food checks by aligning with some EU rules, has its Commons second reading. Reform, the Tories and the TUV want it rejected.",
+      "u": "https://www.irishnews.com/news/uk/mps-to-be-given-first-vote-on-andy-burnhams-new-eu-deal-next-month-JDSIY362ARPVHOXL5GG3XVAYLE/"
      },
      {
-      "t": "MI6 chief warns of 'catastrophic' AI risks",
-      "d": "Blaise Metreweli told the Doha Forum AI could fuel cyberattacks and new weapons, urging global safeguards and human control.",
-      "u": "https://www.euronews.com/video/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats"
+      "t": "Commons to vote on £3bn first phase of Parliament repairs",
+      "d": "MPs debate on Tuesday a plan for up to seven years of initial restoration work on the crumbling Palace of Westminster, capped at £3bn, with Tories pushing for a 90-day review.",
+      "u": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-7-december-2026"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月6日星期日",
+  "greeting": "早晨 — 12月7日星期一",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "伊朗稱荷姆茲海峽五艘油輪起火",
-      "d": "伊朗革命衞隊稱油輪違規轉運原油時遇爆炸起火；阿聯酋對開另有油輪遇襲，船員受傷。美以對伊朗戰事持續，海灣航運及能源供應受威脅。",
-      "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+      "t": "美軍F-16於霍爾木茲海峽墜毀　疑遭己方誤擊",
+      "d": "美軍表示，在霍爾木茲海峽上空墜毀的F-16戰機，相信是被另一架美軍戰機擊中，機師已獲救。美軍另擊癱一艘企圖突破伊朗港口封鎖的油輪。",
+      "u": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
      },
      {
-      "t": "艾森科特組閣限期今晚屆滿",
-      "d": "前軍隊總長艾森科特獲授權組成取代內塔尼亞胡的政府，限期今晚午夜屆滿，但仍未取得議會過半數；若失敗，總統或改委他人組閣，甚至重新大選。",
-      "u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+      "t": "艾森科特稱已組成政府　擬取代內塔尼亞胡",
+      "d": "以色列前軍隊總長艾森科特在周日限期前通知總統已組成聯合政府，他早前拉攏極端正統派及阿拉伯政黨，現須於一周內在國會通過信任投票。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
      },
      {
-      "t": "以色列稱擊斃哈馬斯軍事部門首領",
-      "d": "以軍稱在加沙擊斃哈馬斯武裝派別首領薩比赫，是2023年以來第五名被針對的同職指揮官；加沙同時面對水浸及疾病。",
-      "u": "https://www.euronews.com/video/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza"
+      "t": "以軍稱擊斃哈馬斯軍事部門首領",
+      "d": "以色列表示空襲加沙城一幢住宅大廈，擊斃哈馬斯武裝部門首領薩比赫，醫院消息指最少四人死亡。以方揚言會繼續行動直至哈馬斯撤出加沙。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
      }
     ]
    },
@@ -162,24 +147,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "沙特、伊朗等國在多哈支持加強外交",
-      "d": "六個地區大國外長在多哈論壇會面，呼籲加緊外交為伊朗戰事降溫；伊朗提出海灣需要新的集體安全安排。",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+      "t": "胡塞武裝無人機擊中利雅得地標費薩利亞大廈",
+      "d": "也門胡塞武裝的無人機擊中沙特首都利雅得著名摩天大廈，是近期連串襲擊利雅得事件的最新一宗，初步未有人受傷。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
      },
      {
-      "t": "剛果東部戰火逼近烏維拉 憂叛軍再奪城",
-      "d": "戰事向烏維拉推進，數以萬計居民流離失所，外界擔心叛軍再度攻佔城市。",
-      "u": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+      "t": "舒默宣布2029年退出美國參議院",
+      "d": "參議院民主黨領袖舒默表示不會在2028年競選連任，數日前他剛擊退參議員范霍倫對其領袖職位的挑戰。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029"
      },
      {
-      "t": "波蘭攔截波羅的海上空俄偵察機",
-      "d": "波蘭戰機監視一架俄羅斯Il-20偵察機，是俄機接近北約空域的最新事件。",
-      "u": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
-     },
-     {
-      "t": "法國明年將俄羅斯旅遊簽證減半",
-      "d": "巴黎明年大削發給俄羅斯遊客的簽證，就烏克蘭戰事向莫斯科加壓。",
-      "u": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027"
+      "t": "巴西最高法院支持或可減博索納羅刑期的法例",
+      "d": "巴西最高法院多數法官投票支持一條法例，或可大幅縮短前總統博索納羅因策劃政變被判的27年刑期，法官在12月15日前仍可改票。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
      }
     ]
    },
@@ -187,19 +167,14 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美國11月意外流失6000個職位",
-      "d": "經濟學家原預期新增約9萬個職位；裁員仍少、工資按年升約3%，但數據遜預期顯示經濟降溫。",
-      "u": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+      "t": "傳OpenAI收入未達標　AI股下挫",
+      "d": "《華爾街日報》報道OpenAI年化收入停滯於約500億美元，Oracle、CoreWeave、軟銀、Nvidia及AMD股價受壓，在OpenAI計劃上市前再引發AI泡沫憂慮。",
+      "u": "https://globalnews.ca/news/11820255/ai-stocks-fall-openai-growth-report/"
      },
      {
-      "t": "聯儲局料周三再加息",
-      "d": "市場幾乎肯定主席華殊領導下的聯儲局加息四分一厘；周四通脹數據及Broadcom業績亦受關注。",
-      "u": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
-     },
-     {
-      "t": "比特幣兩年來首跌穿5萬美元",
-      "d": "市場憂慮AI及量子電腦削弱加密技術，觸發逾10億美元平倉；比特幣一年跌近一半。",
-      "u": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+      "t": "美國11月職位減少6000個　聯儲局仍料加息",
+      "d": "非農職位意外減少，失業率微降至4.0%，但市場仍預期聯儲局本月會議幾乎肯定加息四分之一厘，以壓抑物價上升。",
+      "u": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
      }
     ]
    },
@@ -207,29 +182,24 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI與Anthropic稱AI發現網絡加密弱點",
-      "d": "兩家公司未公開的模型找出部分網絡加密技術存在已久的數學弱點，稱暫無即時威脅，並會在2027年中前轉用後量子加密。",
-      "u": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+      "t": "OpenAI及Anthropic稱AI發現網絡加密漏洞",
+      "d": "兩間公司測試未發布模型時發現密碼學弱點，已通報美國政府。它們表示目前沒有即時風險，但會把自家後量子加密升級提前至2027年上半年完成。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
      },
      {
-      "t": "FBI警告黑客用AI自動化網絡攻擊",
-      "d": "繼早前就ARTEX工具發出警報後，FBI指AI代理已能執行整個入侵過程，呼籲防守方自動化應對，例如即時撤銷登入憑證。",
-      "u": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+      "t": "Apple、Google及Microsoft促加快轉用後量子加密",
+      "d": "八間科技公司支持美國政府指引，加快轉用可抵禦量子電腦的加密技術。對一般用戶來說，最重要是保持手機、瀏覽器及銀行應用程式更新。",
+      "u": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-issue-rare-020300245.html"
      },
      {
-      "t": "報道指OpenAI年收入停滯約500億美元",
-      "d": "《華爾街日報》指OpenAI收入連月持平，較內部目標低約兩成，因GPT-6.2反應冷淡，拖累晶片股。",
-      "u": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+      "t": "DoorDash稱黑客利用AI工具盜取客戶資料",
+      "d": "DoorDash表示，11月一宗借助AI的入侵事件中，四個國家用戶的姓名、電郵、電話及送貨地址外洩，密碼及付款資料未受影響。",
+      "u": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
      },
      {
-      "t": "Nvidia黃仁勳承認晶片被走私到中國",
-      "d": "黃仁勳在參議院聽證會上首次承認Nvidia硬件被非法運往中國，並被追問與一名涉嫌間諜的關係。",
-      "u": "https://www.ibtimes.co.uk/jensen-huang-nvidia-chips-smuggled-megaspeed-hearing-1836778"
-     },
-     {
-      "t": "SpaceX為美國偵察局發射間諜衞星",
-      "d": "獵鷹9號火箭在加州升空，運送NROL-132偵察衞星，擴充美國低軌道間諜衞星群。",
-      "u": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+      "t": "YouTube停止向全AI生成歌曲分發訂閱版稅",
+      "d": "YouTube會保留AI生成音樂，但不再讓其分享訂閱收入，又為歌手推出聲音模仿偵測工具，並減少推薦低質素AI歌曲。",
+      "u": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
      }
     ]
    },
@@ -237,19 +207,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "世衞：剛果暴力阻礙抗伊波拉工作",
-      "d": "疫情自5月以來已奪逾6200命，是當地史上最嚴重；世衞總幹事譚德塞警告，襲擊醫護令疫情幾乎無法控制。",
-      "u": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
+      "t": "世衞警告剛果戰亂令伊波拉幾乎無法控制",
+      "d": "剛果史上最嚴重的伊波拉疫情已錄得逾12,200宗個案、6000多人死亡，大部分在北基伍省。兩名運送世衞物資的司機遇襲身亡。",
+      "u": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
      },
      {
-      "t": "厄爾尼諾帶來暴雨 厄瓜多爾水浸山泥傾瀉",
-      "d": "增強中的厄爾尼諾現象引發暴雨，多個城鎮水浸並發生山泥傾瀉，預示更廣泛的天氣影響。",
-      "u": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+      "t": "穿戴裝置揭高血壓隱藏而可治癒的成因",
+      "d": "布里斯托大學牽頭的研究全日追蹤荷爾蒙，發現原發性醛固酮增多症患者夜間出現荷爾蒙急升，此病常被忽略，或影響多達五分之一高血壓患者。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
      },
      {
-      "t": "葡萄牙亞速爾群島暴發山洪",
-      "d": "大雨襲擊大西洋群島，最少五人受傷，數十人要撤離。",
-      "u": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores"
+      "t": "新理論預測核聚變裝置所需加熱功率",
+      "d": "瑞士洛桑聯邦理工學院科學家可預測托卡馬克進入高約束模式所需的加熱功率，ITER似乎足夠，SPARC反應堆則可能稍為不足。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
      }
     ]
    },
@@ -257,14 +227,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "單日823人偷渡英倫海峽 創今年新高",
-      "d": "今年至今共25109人抵英，較去年少逾三分之一；今次有三人死亡，包括一名11歲女童。",
-      "u": "https://www.euronews.com/2026/12/06/823-migrants-cross-from-france-to-britain-in-13-boats-in-a-single-day-a-record-for-2026-so"
+      "t": "下議院今日辯論賓咸的新歐盟協議法案",
+      "d": "《歐洲夥伴關係法案》建議在部分範疇跟隨歐盟規則，以取消脫歐後大部分食品檢查，今日進行二讀。改革黨、保守黨及傳統統一派要求否決。",
+      "u": "https://www.irishnews.com/news/uk/mps-to-be-given-first-vote-on-andy-burnhams-new-eu-deal-next-month-JDSIY362ARPVHOXL5GG3XVAYLE/"
      },
      {
-      "t": "軍情六處處長警告AI或帶來災難性風險",
-      "d": "梅特雷韋利在多哈論壇表示，AI可能助長網絡攻擊及新型武器，呼籲國際加強保障、由人類保持控制。",
-      "u": "https://www.euronews.com/video/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats"
+      "t": "下議院將表決30億英鎊國會大樓維修首階段",
+      "d": "議員周二辯論為殘舊的西敏宮進行最多七年首階段修復工程，上限30億英鎊，保守黨要求先作90日檢討。",
+      "u": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-7-december-2026"
      }
     ]
    }
@@ -272,36 +242,40 @@
  },
  "sources": [
   {
+   "title": "Euronews",
+   "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
+  },
+  {
    "title": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/"
   },
   {
-   "title": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening"
+   "title": "Global News",
+   "url": "https://globalnews.ca/news/11820255/ai-stocks-fall-openai-growth-report/"
   },
   {
-   "title": "Yahoo Finance – week ahead",
-   "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
-  },
-  {
-   "title": "Engadget",
-   "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+   "title": "ABC News",
+   "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
   },
   {
    "title": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+   "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
   },
   {
-   "title": "Fortune",
-   "url": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+   "title": "Axios",
+   "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
   },
   {
-   "title": "Fox Business",
-   "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   "title": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/"
   },
   {
-   "title": "The Block",
-   "url": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+   "title": "Irish News (PA)",
+   "url": "https://www.irishnews.com/news/uk/mps-to-be-given-first-vote-on-andy-burnhams-new-eu-deal-next-month-JDSIY362ARPVHOXL5GG3XVAYLE/"
+  },
+  {
+   "title": "Hansard Society",
+   "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-7-december-2026"
   }
  ]
 }
