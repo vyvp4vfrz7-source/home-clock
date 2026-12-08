@@ -37,8 +37,8 @@ GAMES.bird = function () {
   function load() { bird = { x: sx, y: sy, vx: 0, vy: 0, fly: false, screech: 0, used: false, life: 0, a: 0 } }
   function txt(s, X, Y, col) { pops.push({ s: s, x: X, y: Y, t: 50, c: col || '#fff' }) }
   function puff(X, Y, col, n) { for (var i = 0; i < n; i++) bits.push({ x: X, y: Y, vx: rnd(-1, 1) * U * .6, vy: rnd(-1.2, .3) * U * .6, t: 40, c: col }) }
-  function knock(b, vx, vy) { if (b.dyn) return; b.dyn = true; b.vx = vx; b.vy = vy; b.va = rnd(-.08, .08); setScore(score + MAT[b.m].p) }
-  function popGhost(g) { if (g.dead) return; g.dead = true; setScore(score + 5); puff(g.x, g.y, '#fff', 14); txt('Boo! +5', g.x, g.y - g.r * 2, '#ffe66b') }
+  function knock(b, vx, vy) { if (b.dyn) return; b.dyn = true; b.vx = vx; b.vy = vy; b.va = rnd(-.08, .08); SFX('crash'); setScore(score + MAT[b.m].p) }
+  function popGhost(g) { if (g.dead) return; g.dead = true; SFX('boo'); setScore(score + 5); puff(g.x, g.y, '#fff', 14); txt('Boo! +5', g.x, g.y - g.r * 2, '#ffe66b') }
   function hitBox(px, py, r, b) { var cx = Math.max(b.x, Math.min(px, b.x + b.w)), cy = Math.max(b.y, Math.min(py, b.y + b.h)); return (px - cx) * (px - cx) + (py - cy) * (py - cy) < r * r }
   function over(a, b) { return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y }
   function under(X, bottom, half) {   /* is something standing under this spot? */
@@ -55,7 +55,7 @@ GAMES.bird = function () {
       blocks.forEach(function (b) {
         if (!hitBox(bird.x, bird.y, BR, b)) return;
         var M = MAT[b.m];
-        if (b.m == 'ice' && sp > .5 * U) { b.dead = true; setScore(score + 1); puff(b.x + b.w / 2, b.y + b.h / 2, '#bfe6ff', 10); bird.vx *= .8; bird.vy *= .8; return }
+        if (b.m == 'ice' && sp > .5 * U) { b.dead = true; SFX('shatter'); setScore(score + 1); puff(b.x + b.w / 2, b.y + b.h / 2, '#bfe6ff', 10); bird.vx *= .8; bird.vy *= .8; return }
         if (!b.dyn && sp > M.k * U) { knock(b, bird.vx * .7 / M.k, bird.vy * .7 / M.k - .3 * U); bird.vx *= b.m == 'stone' ? -.3 : .5; bird.vy *= .5 }
         else if (!b.dyn) {   /* too slow: bounce off */
           var dx = bird.x - (b.x + b.w / 2), dy = bird.y - (b.y + b.h / 2);
@@ -95,7 +95,7 @@ GAMES.bird = function () {
     /* level ends when every ghost is gone (win) or the birds run out and everything has stopped (try again) */
     var moving = bird.fly || blocks.some(function (b) { return b.dyn }) || ghosts.some(function (g) { return g.fall });
     idle = moving ? 0 : idle + 1;
-    if (!done && !ghosts.length) { done = steps + 70; var extra = (BIRDS - shots) * 10; setScore(score + 10 + extra); txt('全清! Cleared! +' + (10 + extra), w * .6, h * .3, '#7dffb0') }
+    if (!done && !ghosts.length) { done = steps + 70; var extra = (BIRDS - shots) * 10; SFX('star'); setScore(score + 10 + extra); txt('全清! Cleared! +' + (10 + extra), w * .6, h * .3, '#7dffb0') }
     if (!done && shots >= BIRDS && idle > 60) done = steps + 30;
     if (done && steps >= done) { done = -1; setTimeout(function () { end(ghosts.length ? '鬼仔仲有 ' + ghosts.length + ' 隻 · ' + ghosts.length + ' ghost(s) left' : '全部鬼仔趕走晒! All ghosts gone!', !ghosts.length) }, 0) }
   }
@@ -165,8 +165,8 @@ GAMES.bird = function () {
   function pos(e) { var p = e.changedTouches ? e.changedTouches[0] : e, r = c.getBoundingClientRect(); return [p.clientX - r.left, p.clientY - r.top] }
   function down(e) {
     e.preventDefault(); var p = pos(e);
-    if (bird.fly) { if (!bird.used) { bird.used = true; bird.screech = 40; var s = Math.hypot(bird.vx, bird.vy) || 1; bird.vx = bird.vx / s * Math.max(s * 1.6, 2.5 * U); bird.vy = bird.vy / s * Math.max(s * 1.6, 2.5 * U) } return }
-    if (shots < BIRDS && !done && Math.hypot(p[0] - sx, p[1] - sy) < 16 * U) { aim = { p: 0 }; move(e) }
+    if (bird.fly) { if (!bird.used) { bird.used = true; bird.screech = 40; SFX('screech'); var s = Math.hypot(bird.vx, bird.vy) || 1; bird.vx = bird.vx / s * Math.max(s * 1.6, 2.5 * U); bird.vy = bird.vy / s * Math.max(s * 1.6, 2.5 * U) } return }
+    if (shots < BIRDS && !done && Math.hypot(p[0] - sx, p[1] - sy) < 16 * U) { aim = { p: 0 }; SFX('stretch'); move(e) }
   }
   function move(e) {
     if (!aim) return; e.preventDefault(); var p = pos(e), dx = p[0] - sx, dy = p[1] - sy, d = Math.hypot(dx, dy) || 1, k = Math.min(d, MAXP) / d;
@@ -175,7 +175,7 @@ GAMES.bird = function () {
   function up(e) {
     if (!aim) return; e.preventDefault(); var p = aim.p; aim = null;
     if (p < 2 * U) { bird.x = sx; bird.y = sy; return }
-    bird.vx = (sx - bird.x) * K; bird.vy = (sy - bird.y) * K; bird.fly = true; shots++; birdsLeft();
+    bird.vx = (sx - bird.x) * K; bird.vy = (sy - bird.y) * K; bird.fly = true; shots++; birdsLeft(); SFX('launch');
   }
   c.addEventListener('touchstart', down); c.addEventListener('touchmove', move); c.addEventListener('touchend', up); c.addEventListener('touchcancel', up);
   c.addEventListener('mousedown', down); c.addEventListener('mousemove', move); c.addEventListener('mouseup', up);
