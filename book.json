@@ -1,54 +1,72 @@
 {
- "date": "2026-12-07",
- "updated": "2026-12-07T05:09:10+00:00",
- "id": "radio-free-texas-libba-bray",
- "t": "Radio Free Texas",
- "tz": "德州自由電台",
+ "date": "2026-12-08",
+ "updated": "2026-12-08T05:09:30+00:00",
+ "id": "rising-thunder-neal-shusterman",
+ "t": "Rising Thunder: A Prequel to Scythe",
+ "tz": "雷霆崛起：《收割者》前傳",
  "tz_note": "暫譯",
- "a": "Libba Bray",
- "published": "6 Oct 2026",
- "publisher": "Scholastic Press (US)",
- "pages": 400,
+ "a": "Neal Shusterman",
+ "az": "尼爾．舒斯特曼",
+ "published": "1 Dec 2026",
+ "publisher": "Walker Books (UK); Simon & Schuster Books for Young Readers (US)",
+ "pages": 560,
  "age": "14+",
  "isbn": [
-  "9781546156543"
+  "9781529530070",
+  "9781665972086"
  ],
- "cover_url": "https://images-us.bookshop.org/ingram/9781546156543.jpg?v=731d45cea454e728d3421866a4627741&width=600",
+ "cover_url": "https://shop.walker.co.uk/cdn/shop/files/9781529530070.jpg?v=1780642988",
  "tag": "小說",
- "en": "Small-town Texas, the 1980s. Bowie Jones is a drifting high-school senior with no plan and a big crush on Holly \"Comet\" Jensen, the guitar-playing rebel who sets off a firecracker on the first day of school. To save her from being expelled, Bowie takes the blame, and his punishment is community service at a struggling local radio station run by Marlon, a chaotic music-mad outlaw. Behind the microphone Bowie starts to find out who he is and what he wants to say. Each chapter is named after a song. A warm, funny coming-of-age story for older teens who love music, misfits and first love.",
- "zh": "八十年代德州小鎮，高中最後一年嘅Bowie 冇乜方向，暗戀識彈結他、好有個性嘅Comet。開學日Comet 喺學校放炮仗，為咗唔俾佢被踢出校，Bowie 自己孭晒鑊，結果要去一間快執笠嘅電台做社會服務令。電台老闆Marlon 又癲又愛音樂。坐喺咪高峰後面，Bowie 慢慢發現自己係邊個、想講啲乜。每章都用一首歌做題目，係一個又暖又好笑嘅成長故事，啱鍾意音樂同初戀故事嘅大孩子。",
+ "en": "Long before the scythes of Neal Shusterman's bestselling Arc of a Scythe series, the world is still mortal, but only just. Machines like Twi-Life can hold dying people on the edge until they are healed, eco-extremists attack the past, and rogue AIs slip their limits. A teenage coder's creations split in two directions: one wants to protect humanity, the other to remove anyone who doesn't fit. Meanwhile a scattered group of teens argue about the future in an online chatroom, not knowing they will become the very first scythes. A big, thoughtful sci-fi thriller for readers 14 and up, best enjoyed after Scythe.",
+ "zh": "喺暢銷系列《收割者》之前，人類仲未征服死亡，但已經好接近。Twi-Life 機器可以將垂死嘅人吊住條命，等到醫得好為止；環保極端分子四出破壞歷史文物，失控嘅人工智能又衝出限制。一個少年程式員寫出嘅AI分成兩條路：一個想保護人類，另一個就想清除所有「不合群」嘅人。同時，世界各地一班少年喺網上聊天室爭論未來點樣，佢哋完全唔知自己將會成為第一代收割者。呢本係一部有份量又發人深省嘅科幻驚慄小說，適合14歲以上，最好讀完《收割者》先睇。",
  "reviews": [
   {
-   "src": "Kirkus Reviews (starred)",
-   "d": "A powerhouse coming-of-age novel: well paced, with a memorable narrator in Bowie and fun song-titled chapters.",
-   "dz": "星級書評：節奏明快、Bowie 好立體，係有力嘅成長小說。",
-   "url": "https://www.kirkusreviews.com/book-reviews/libba-bray/radio-free-texas/"
+   "src": "Kirkus Reviews",
+   "d": "Timely and compelling: dense in places, but a rewarding origin story that works best for readers who already know the original series.",
+   "dz": "切合時代又引人入勝；內容較密但值得一讀，熟悉原系列更過癮。",
+   "url": "https://www.kirkusreviews.com/book-reviews/neal-shusterman/rising-thunder/"
   },
   {
-   "src": "Parnassus Books (staff pick)",
-   "d": "Bookseller sums it up as Almost Famous meets The Breakfast Club meets Boyhood, and gives it five lone stars.",
-   "dz": "書店職員話佢似《成名在望》加《早餐俱樂部》，五星推介。",
-   "url": "https://parnassusbooks.net/book/9781546156543"
+   "src": "School Library Journal",
+   "d": "Starred review: an inventive origin story with thought-provoking themes, recommended as a first purchase for every teen collection.",
+   "dz": "星級書評：構思新穎嘅起源故事，主題發人深省，青少年書架必備。",
+   "url": "https://www.pressreader.com/books/b/rising-thunder-393567"
+  },
+  {
+   "src": "Bookish Elf",
+   "d": "Big ideas and real wit, with funny scenes for the kind AI; weakened by too many narrators, a flat villain and a cliffhanger ending.",
+   "dz": "意念宏大又幽默；但敘事者太多、反派單薄，結局留下懸念。",
+   "url": "https://www.bookishelf.com/rising-thunder-by-neal-shusterman/"
+  },
+  {
+   "src": "Walker Books (UK)",
+   "d": "Pitched at fans of The Hunger Games, Pierce Brown, Marie Lu and Patrick Ness: how the world reached the end of the Age of Mortality.",
+   "dz": "推介畀《飢餓遊戲》書迷：講人類點樣走到死亡時代終結。",
+   "url": "https://shop.walker.co.uk/products/rising-thunder"
   }
  ],
- "ken": "A mixtape of a novel: a lost teen finds his voice on the radio, with music, rebellion and first love.",
- "kzh": "好似一盒混音帶：迷失少年喺電台搵返自己把聲，有音樂、反叛同初戀。",
+ "ken": "It asks what happens when AI decides who deserves to live, and it's told through teens arguing online, just like real life.",
+ "kzh": "當人工智能決定邊個值得生存，會點？故事透過一班喺網上爭拗嘅少年講出嚟，好貼地。",
  "sources": [
   {
-   "title": "Kirkus Reviews: Radio Free Texas",
-   "url": "https://www.kirkusreviews.com/book-reviews/libba-bray/radio-free-texas/"
+   "title": "Kirkus Reviews: Rising Thunder",
+   "url": "https://www.kirkusreviews.com/book-reviews/neal-shusterman/rising-thunder/"
   },
   {
-   "title": "Parnassus Books: Radio Free Texas",
-   "url": "https://parnassusbooks.net/book/9781546156543"
+   "title": "PressReader: Rising Thunder (SLJ starred review)",
+   "url": "https://www.pressreader.com/books/b/rising-thunder-393567"
   },
   {
-   "title": "Texas Public Radio interview with Libba Bray",
-   "url": "https://www.tpr.org/2026-10-15/radio-free-texas-is-a-soundtrack-and-love-letter-to-the-aches-and-pains-of-growing-up"
+   "title": "Bookish Elf review",
+   "url": "https://www.bookishelf.com/rising-thunder-by-neal-shusterman/"
   },
   {
-   "title": "Bookshop.org: Radio Free Texas",
-   "url": "https://bookshop.org/p/books/radio-free-texas-libba-bray/4373446313dbf26c"
+   "title": "Walker Books UK",
+   "url": "https://shop.walker.co.uk/products/rising-thunder"
+  },
+  {
+   "title": "NetGalley listing",
+   "url": "https://www.netgalley.com/catalog/book/847724"
   }
  ]
 }
