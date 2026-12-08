@@ -141,16 +141,16 @@
 
   /* sleepy cat curled up on the clock: Zzz, wakes, stretches, trots off */
   var CAT = '<svg viewBox="0 0 130 86"><g class="bd">' +
-    '<path d="M104 72c18 2 22-16 10-20" fill="none" stroke="#e8964a" stroke-width="9" stroke-linecap="round"/>' +
-    '<ellipse class="bth" cx="74" cy="60" rx="40" ry="22" fill="#f2a65a"/>' +
-    '<path d="M62 42q4 12 0 24M76 40q4 13 0 26M90 43q3 11 0 22" stroke="#d9823a" stroke-width="4" fill="none" stroke-linecap="round"/>' +
-    '<path d="M18 40l4-20 14 12zM46 34l2-20-15 9z" fill="#f2a65a"/><path d="M22 35l2-9 7 6zM43 30l1-10-7 5z" fill="#ffc9b5"/>' +
-    '<circle cx="34" cy="50" r="22" fill="#f6b46c"/>' +
-    '<g class="shut" stroke="#5a3a26" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M22 50q4 4 8 0M38 50q4 4 8 0"/></g>' +
-    '<g class="open"><circle cx="26" cy="49" r="4.2" fill="#3a2a20"/><circle cx="42" cy="49" r="4.2" fill="#3a2a20"/><circle cx="27.4" cy="47.6" r="1.4" fill="#fff"/><circle cx="43.4" cy="47.6" r="1.4" fill="#fff"/></g>' +
-    '<path d="M32 57l2 2 2-2" fill="#e57373"/><path d="M34 59q-3 4-6 1M34 59q3 4 6 1" stroke="#5a3a26" stroke-width="1.6" fill="none"/>' +
+    '<path d="M104 72c18 2 22-16 10-20" fill="none" stroke="#26262b" stroke-width="9" stroke-linecap="round"/>' +
+    '<ellipse class="bth" cx="74" cy="60" rx="40" ry="22" fill="#26262b"/>' +
+    '<path d="M62 42q4 12 0 24M76 40q4 13 0 26M90 43q3 11 0 22" stroke="#121215" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+    '<path d="M18 40l4-20 14 12zM46 34l2-20-15 9z" fill="#26262b"/><path d="M22 35l2-9 7 6zM43 30l1-10-7 5z" fill="#ffc9b5"/>' +
+    '<circle cx="34" cy="50" r="22" fill="#2e2e34"/>' +
+    '<g class="shut" stroke="#c9c9c9" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M22 50q4 4 8 0M38 50q4 4 8 0"/></g>' +
+    '<g class="open"><circle cx="26" cy="49" r="4.2" fill="#f5cf3a"/><circle cx="42" cy="49" r="4.2" fill="#f5cf3a"/><ellipse cx="26" cy="49" rx="1.3" ry="3.4" fill="#111"/><ellipse cx="42" cy="49" rx="1.3" ry="3.4" fill="#111"/><circle cx="27.4" cy="47.6" r="1.4" fill="#fff"/><circle cx="43.4" cy="47.6" r="1.4" fill="#fff"/></g>' +
+    '<path d="M32 57l2 2 2-2" fill="#e57373"/><path d="M34 59q-3 4-6 1M34 59q3 4 6 1" stroke="#c9c9c9" stroke-width="1.6" fill="none"/>' +
     '<circle cx="20" cy="58" r="4" fill="#ffb3b3" opacity=".6"/><circle cx="48" cy="58" r="4" fill="#ffb3b3" opacity=".6"/>' +
-    '<ellipse cx="42" cy="76" rx="10" ry="6" fill="#f6b46c"/><ellipse cx="60" cy="79" rx="10" ry="6" fill="#f6b46c"/>' +
+    '<ellipse cx="42" cy="76" rx="10" ry="6" fill="#2e2e34"/><ellipse cx="60" cy="79" rx="10" ry="6" fill="#2e2e34"/>' +
     '</g></svg>';
   SHOW.cat = function () {
     var r = clockBox(), w = 130, h = 86, x, y;
