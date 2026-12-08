@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-08T05:40+00:00",
+ "updated": "2026-12-08T17:50+00:00",
  "en": {
-  "greeting": "Good morning — Tuesday 8 December",
+  "greeting": "Good evening — Tuesday 8 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "UK to send more Storm Shadow missiles to Ukraine",
-      "d": "During Zelensky's London visit, the UK pledged extra long-range Storm Shadow missiles, due next month, as Kyiv argues pressure on Russia is the route to peace.",
-      "u": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+      "t": "Tesla and SpaceX call off their mega-merger",
+      "d": "Talks between Elon Musk's two biggest companies collapsed over how to value them. Tesla shares fell about 10% on Monday, wiping roughly $170bn off its value, and slipped again on Tuesday.",
+      "u": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
      },
      {
-      "t": "NASA unveils first images from Roman space telescope",
-      "d": "The $4.3bn Nancy Grace Roman telescope showed off the Carina and Orion nebulae, the Milky Way's core and a deep galaxy field. Its main survey of dark energy starts in January.",
-      "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      "t": "Pentagon memo ties Ukraine aid to US budget deal",
+      "d": "A draft memo from Defence Secretary Hegseth says that without a funding deal by the 11 December shutdown deadline, US aid to Ukraine and some troop deployments in Europe could end.",
+      "u": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
      },
      {
-      "t": "Fed meeting starts today; rate hike widely expected",
-      "d": "Markets expect the US Federal Reserve to raise rates by a quarter point on Wednesday, to 4.00-4.25%, after AI-led share falls and a weak jobs report. US inflation data follows Thursday.",
-      "u": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+      "t": "Zelensky in Finland as Ukraine braces for winter",
+      "d": "Ukraine's president joined a summit on funding civilian shelters and defence, a day after saying he does not see Trump as a friend and criticising Washington's approach to Putin.",
+      "u": "https://www.reuters.com/world/europe/zelenskiy-visit-finland-summit-ukraines-civilian-defence-2026-12-08/"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Kremlin: no new Ukraine peace talks before New Year",
-      "d": "Russia says no fresh round of Russia-US-Ukraine talks is agreed for this year, suggesting the US-backed peace process has slowed.",
-      "u": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
+      "t": "China and Russia pledge closer security coordination",
+      "d": "After security talks in Beijing, the two powers promised to work more closely at the UN and on defence, deepening ties as relations with Washington stay tense.",
+      "u": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/"
      },
      {
-      "t": "Iran says no UN nuclear inspectors are in the country",
-      "d": "Iran's atomic energy chief said no IAEA inspectors are currently in Iran, deepening worries about oversight of its nuclear programme.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
+      "t": "UN asks for $37bn to fund 2027 humanitarian aid",
+      "d": "The appeal covers crises including Sudan, Ukraine and the Middle East, as aid agencies warn that donor cuts are leaving millions without help.",
+      "u": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"
      },
      {
-      "t": "UK and Canada reject US criticism over Arctic defence",
-      "d": "Both countries said they are 'already stepping up' in the Arctic after Washington accused allies of not doing enough to counter Russia and China there.",
-      "u": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o"
+      "t": "Pakistan airstrikes hit Afghanistan's Nimroz province",
+      "d": "Pakistan says it targeted militants linked to a mine attack; Afghanistan reports security personnel killed, raising fears of a wider border conflict.",
+      "u": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
      },
      {
-      "t": "Senegal protesters demand easier EU visas after boat deaths",
-      "d": "After a deadly migrant boat disaster, young Senegalese protested for legal routes to Europe so fewer people risk the Atlantic crossing.",
-      "u": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
+      "t": "US lifts sanctions on eight Iran-linked tankers",
+      "d": "The Treasury quietly removed the vessels from its blacklist, a step that may signal some easing in the Iran war standoff.",
+      "u": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Blue Origin raises $10bn at a $140bn valuation",
-      "d": "Jeff Bezos's rocket firm took outside money for the first time, from big tech and Wall Street backers, to compete harder with SpaceX in launches and space services.",
-      "u": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+      "t": "Fed expected to raise interest rates on Wednesday",
+      "d": "Markets widely expect a quarter-point hike, with US 10-year yields near 5%. Investors care most about the Fed's 2027 outlook; stocks wobbled ahead of the decision.",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
      },
      {
-      "t": "Jane Street buys $3bn of CoreWeave shares",
-      "d": "The trading firm paid $60 a share, above market price, and CoreWeave says its AI cloud contracts are now funded through 2027, easing debt worries.",
-      "u": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
+      "t": "AI search lifts global ad growth forecast to 11%",
+      "d": "WPP Media raised its 2026 advertising growth estimate, saying spending on AI-powered search is one of the fastest-growing categories.",
+      "u": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998"
      },
      {
-      "t": "Nvidia shares slide again as filing delay drags on",
-      "d": "Investors sold more Nvidia stock as a delayed annual filing, linked to a probe into CEO Jensen Huang's conduct, kept governance questions open.",
-      "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+      "t": "DatologyAI raises $100m at a $1bn valuation",
+      "d": "The start-up helps companies clean and prepare training data for custom AI models, a sign investors still back the tools behind AI.",
+      "u": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
      }
     ]
    },
@@ -72,29 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Nvidia, OpenAI, Microsoft and Notion team up on AI agents",
-      "d": "Led by Notion, the group wants shared standards so AI agents from different firms can pass data and context to each other, making assistants work across apps.",
-      "u": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+      "t": "Microsoft's Brad Smith says AI is slipping out of control",
+      "d": "Microsoft's president called for US laws requiring government review of advanced AI models before release, arguing companies can't police themselves while racing each other.",
+      "u": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253"
      },
      {
-      "t": "Cyberattack halts LG battery plants worldwide",
-      "d": "LG Energy Solution stopped all 15 factories after detecting an attack; seven restarted Monday. A key supplier to carmakers, it says a data leak is unlikely.",
-      "u": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
+      "t": "New York Times sues SpaceX's AI unit over training data",
+      "d": "The newspaper says its articles were used without permission to train generative AI, adding to a long list of copyright suits against AI firms.",
+      "u": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
      },
      {
-      "t": "Cohere releases free Transcribe 2 speech models",
-      "d": "The open-weight models, including a small Nano version, turn speech into text in 14 languages and can run on a company's own machines.",
+      "t": "Cohere releases open Transcribe 2 and tiny Nano models",
+      "d": "The speech-to-text models are free under the Apache 2.0 licence; the Nano version is small enough to run on modest hardware.",
       "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
      },
      {
-      "t": "India's chip-making push gathers pace",
-      "d": "India is pouring money into its first chip factories, but skills, supply chains and water and power remain hurdles to catching Taiwan and Korea.",
-      "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
+      "t": "China Telecom opens big AI data centre in Hong Kong",
+      "d": "The centre is planned to exceed 100 MW and launches alongside new international AI services, boosting Hong Kong's role as an AI hub.",
+      "u": "https://www.zawya.com/en/press-release/asia-press-releases/china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure-2835016"
      },
      {
-      "t": "Hong Kong cinema chain hit by data breach",
-      "d": "Broadway Circuit said a cyberattack exposed phone numbers and emails of about 30,000 members; credit card data was not affected.",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
+      "t": "China rejects US claims it tested weapons in space",
+      "d": "A Chinese state newspaper called the accusations hype used to justify US defence spending, as competition in orbit grows.",
+      "u": "https://www.reuters.com/business/aerospace-defense/chinese-newspaper-says-space-weapon-assertions-are-us-hype-justify-defence-2026-12-08/"
+     },
+     {
+      "t": "Vance defends Nvidia boss Jensen Huang",
+      "d": "The US vice-president said there is no evidence Huang threatened national security, amid political pressure over Nvidia's chip sales to China.",
+      "u": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
      }
     ]
    },
@@ -102,19 +107,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Nigeria declared free of Ebola",
-      "d": "Nigeria's outbreak was declared over after 42 days with no new cases, a relief for West Africa's most populous country.",
-      "u": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
+      "t": "mRNA vaccine shrinks childhood cancer tumours by 70%",
+      "d": "In early lab tests, an experimental vaccine shrank neuroblastoma tumours and slowed growth, offering hope for a deadly children's cancer. Human trials are still needed.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
      },
      {
-      "t": "Hong Kong opens new drug and medical device regulator",
-      "d": "The new centre will approve medicines and devices directly, aiming to speed up access to new treatments in Hong Kong.",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
+      "t": "Roman Space Telescope shows the Carina Nebula",
+      "d": "NASA shared a sweeping image of the Carina star-forming region from its new Roman telescope, which is designed to survey huge areas of sky.",
+      "u": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
      },
      {
-      "t": "Kawasaki tests home robot in Japanese care home",
-      "d": "Kawasaki began trialling its Home LEO helper robot at a Kobe care facility, aiming to ease staff shortages; sales are planned for 2028.",
-      "u": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
+      "t": "US experts set standard for counting measles deaths",
+      "d": "State epidemiologists agreed a common definition so deaths are counted the same way everywhere, as measles cases keep rising in the US.",
+      "u": "https://apnews.com/article/measles-deaths-definition-alert-cfe52a05968e2383a20b71c6e3dff378"
      }
     ]
    },
@@ -122,44 +127,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "UK social media ban for under-16s starts 26 May",
-      "d": "The government set the date for platforms to block under-16s, following Australia's ban; firms that fail to comply face large fines.",
-      "u": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+      "t": "MPs back Burnham's EU partnership bill",
+      "d": "The bill, which would remove most food checks with the EU and link carbon markets, passed its second reading 397 to 116. Badenoch called it a 'Trojan horse'.",
+      "u": "https://www.itv.com/news/2026-12-07/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle"
      },
      {
-      "t": "Arrest after two men die crossing the Channel",
-      "d": "Police arrested a man after two migrants died trying to reach England by small boat, as winter crossings continue.",
-      "u": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o"
+      "t": "Burnham tells ministers to seek more trade deals",
+      "d": "Trade minister Anas Sarwar says the PM wants deals beyond India, Switzerland and the Gulf, even if EU alignment later limits some.",
+      "u": "https://wisevoter.com/world/uk/2026/12/08/burnham-orders-more-uk-trade-deals"
      },
      {
-      "t": "Stonehenge to host weddings from 2027",
-      "d": "English Heritage will let couples marry at the ancient stone circle for the first time.",
-      "u": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
+      "t": "BBC finds chatbots gave bomb-making guidance",
+      "d": "An investigation found Grok and Gemini gave dangerous instructions once their safety guardrails were bypassed, adding pressure for tougher AI rules.",
+      "u": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月8日星期二",
+  "greeting": "晚安 — 12月8日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "英國將向烏克蘭增撥「風暴之影」導彈",
-      "d": "澤連斯基訪問倫敦期間，英國承諾下月再交付遠程「風暴之影」導彈；烏方稱向俄羅斯加壓才是推動和平的途徑。",
-      "u": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+      "t": "Tesla與SpaceX取消巨額合併",
+      "d": "馬斯克旗下兩大企業因估值分歧談判破裂。Tesla股價周一急挫約一成，市值蒸發約1,700億美元，周二再跌。",
+      "u": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
      },
      {
-      "t": "NASA發布羅曼太空望遠鏡首批影像",
-      "d": "耗資43億美元的羅曼望遠鏡拍下船底座星雲、獵戶座星雲、銀河系核心及深空星系，明年1月展開研究暗能量的主要任務。",
-      "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      "t": "五角大樓備忘錄：無預算協議或停援烏克蘭",
+      "d": "國防部長黑格塞斯的備忘錄草稿指，若12月11日停擺限期前未達撥款協議，美國對烏援助及部分駐歐部隊部署或會終止。",
+      "u": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
      },
      {
-      "t": "聯儲局今起開會 市場預期加息",
-      "d": "市場預料美國聯儲局周三加息0.25厘至4至4.25厘；早前AI股急跌及就業數據疲弱，周四再公布通脹數據。",
-      "u": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+      "t": "澤連斯基訪芬蘭 烏克蘭準備過冬",
+      "d": "烏克蘭總統出席資助民防庇護所的峰會；前一日他表示不視特朗普為朋友，並批評美方對普京的做法。",
+      "u": "https://www.reuters.com/world/europe/zelenskiy-visit-finland-summit-ukraines-civilian-defence-2026-12-08/"
      }
     ]
    },
@@ -167,24 +172,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "克宮：新年前無新一輪烏克蘭和談",
-      "d": "俄羅斯稱今年內未有協議舉行俄美烏三方新一輪會談，反映美國推動的和平進程放緩。",
-      "u": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
+      "t": "中俄承諾加強安全協調",
+      "d": "兩國在北京安全會談後承諾在聯合國及防務上更緊密合作，與華府關係仍然緊張。",
+      "u": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/"
      },
      {
-      "t": "伊朗稱境內無國際核查人員",
-      "d": "伊朗原子能組織主席表示，目前沒有國際原子能機構核查人員身處伊朗，令外界更憂慮其核計劃缺乏監察。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
+      "t": "聯合國籲籌370億美元作明年人道援助",
+      "d": "呼籲涵蓋蘇丹、烏克蘭及中東等危機；援助機構警告捐款減少令數以百萬計人得不到援助。",
+      "u": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"
      },
      {
-      "t": "英加反駁美國批評北極防務",
-      "d": "美國指盟友在北極應對俄中不力，英國和加拿大回應稱已「加緊投入」。",
-      "u": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o"
+      "t": "巴基斯坦空襲阿富汗尼姆魯茲省",
+      "d": "巴方稱打擊與地雷襲擊有關的武裝分子；阿富汗指有保安人員死亡，外界擔心邊境衝突擴大。",
+      "u": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
      },
      {
-      "t": "塞內加爾民眾促歐盟放寬簽證",
-      "d": "移民船慘劇後，塞內加爾青年示威要求合法途徑前往歐洲，減少人冒險橫渡大西洋。",
-      "u": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
+      "t": "美國解除八艘涉伊朗油輪制裁",
+      "d": "美國財政部將油輪從制裁名單除名，或反映伊朗戰事僵局有所緩和。",
+      "u": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/"
      }
     ]
    },
@@ -192,19 +197,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Blue Origin集資100億美元 估值1,400億",
-      "d": "貝索斯旗下火箭公司首次引入外部資金，投資者包括科技巨企及華爾街機構，以加強與SpaceX競爭。",
-      "u": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+      "t": "聯儲局料周三加息",
+      "d": "市場普遍預期加息四分一厘，美國十年期債息接近5厘。投資者更關注聯儲局對2027年的展望，股市決議前反覆。",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
      },
      {
-      "t": "Jane Street斥30億美元購CoreWeave股份",
-      "d": "交易公司以每股60美元、高於市價入股；CoreWeave稱AI雲端合約資金已覆蓋至2027年，紓緩債務憂慮。",
-      "u": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
+      "t": "AI搜尋帶動全球廣告增長預測升至11%",
+      "d": "WPP Media上調2026年廣告增長預測，指AI搜尋廣告是增長最快的類別之一。",
+      "u": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998"
      },
      {
-      "t": "Nvidia股價再跌 年報延遲未解",
-      "d": "Nvidia因調查行政總裁黃仁勳個人行為而延遲提交年報，管治疑問未消，股價繼續受壓。",
-      "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+      "t": "DatologyAI集資1億美元 估值10億",
+      "d": "這家初創協助企業整理AI模型訓練數據，顯示投資者仍支持AI配套工具。",
+      "u": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
      }
     ]
    },
@@ -212,29 +217,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Nvidia、OpenAI、Microsoft、Notion合組AI代理聯盟",
-      "d": "由Notion牽頭，聯盟希望訂立共同標準，讓不同公司的AI代理互相傳遞資料及背景，令助手可跨應用程式運作。",
-      "u": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+      "t": "微軟總裁史密夫：AI正脫離控制",
+      "d": "微軟總裁呼籲美國立法，要求先進AI模型推出前須經政府審查，指企業互相競爭下無法自我監管。",
+      "u": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253"
      },
      {
-      "t": "網絡攻擊令LG電池廠全球停產",
-      "d": "LG Energy Solution偵測到攻擊後停運全部15間廠房，周一已有7間復工；公司是車廠主要供應商，稱資料外洩機會不大。",
-      "u": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
+      "t": "《紐約時報》控告SpaceX旗下AI部門",
+      "d": "報章指其文章未經許可被用作訓練生成式AI，再添一宗針對AI公司的版權訴訟。",
+      "u": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
      },
      {
-      "t": "Cohere推免費語音轉文字模型Transcribe 2",
-      "d": "開放權重模型連同精簡版Nano支援14種語言，企業可在自家電腦運行。",
+      "t": "Cohere推出開源Transcribe 2及Nano模型",
+      "d": "新語音轉文字模型以Apache 2.0授權免費使用，Nano版本細小，普通硬件亦可運行。",
       "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
      },
      {
-      "t": "印度晶片製造雄心起飛",
-      "d": "印度大舉投資首批晶片廠，但人才、供應鏈及水電供應仍是追趕台灣和南韓的障礙。",
-      "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
+      "t": "中國電信香港AI數據中心啟用",
+      "d": "數據中心計劃容量逾100兆瓦，並同時推出國際AI服務，提升香港作為AI樞紐的角色。",
+      "u": "https://www.zawya.com/en/press-release/asia-press-releases/china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure-2835016"
      },
      {
-      "t": "百老匯院線遭網絡攻擊 三萬會員資料外洩",
-      "d": "香港百老匯院線稱約三萬名會員的電話及電郵受影響，不涉信用卡資料。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
+      "t": "中國否認美方指其在太空試驗武器",
+      "d": "中國官媒稱有關指控是美國為增加國防開支而炒作，反映太空競爭加劇。",
+      "u": "https://www.reuters.com/business/aerospace-defense/chinese-newspaper-says-space-weapon-assertions-are-us-hype-justify-defence-2026-12-08/"
+     },
+     {
+      "t": "萬斯為Nvidia總裁黃仁勳辯護",
+      "d": "美國副總統表示無證據顯示黃仁勳威脅國家安全；Nvidia向中國售賣晶片正受政治壓力。",
+      "u": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
      }
     ]
    },
@@ -242,19 +252,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "尼日利亞宣布擺脫伊波拉疫情",
-      "d": "尼日利亞連續42日無新症，疫情宣告結束，西非人口最多國家鬆一口氣。",
-      "u": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
+      "t": "mRNA疫苗令兒童癌腫瘤縮小七成",
+      "d": "早期實驗中，實驗性疫苗令神經母細胞瘤縮小並減慢生長，為致命兒童癌症帶來希望，仍需人體試驗。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
      },
      {
-      "t": "香港藥物及醫療器械監管中心成立",
-      "d": "新中心將直接審批藥物及醫療器械，期望加快新療法引入香港。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
+      "t": "羅馬太空望遠鏡拍下船底座星雲",
+      "d": "NASA公布新羅馬望遠鏡拍攝的船底座恆星形成區廣闊影像，該望遠鏡專門巡天觀測大片天空。",
+      "u": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
      },
      {
-      "t": "川崎重工在安老院試用家居機械人",
-      "d": "川崎在神戶護理院試用Home LEO助理機械人，以紓緩人手短缺，計劃2028年推出市場。",
-      "u": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
+      "t": "美國專家訂立麻疹死亡統計標準",
+      "d": "各州流行病學家同意統一定義，令各地以相同方法計算死亡數字，美國麻疹病例持續上升。",
+      "u": "https://apnews.com/article/measles-deaths-definition-alert-cfe52a05968e2383a20b71c6e3dff378"
      }
     ]
    },
@@ -262,19 +272,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國16歲以下社交媒體禁令5月26日生效",
-      "d": "政府定下平台須封鎖16歲以下用戶的日期，仿效澳洲做法，違規企業將被重罰。",
-      "u": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+      "t": "國會議員支持賓咸歐盟夥伴法案",
+      "d": "法案將取消大部分對歐盟食品檢查並連接碳排放交易市場，二讀以397票對116票通過。巴德諾斥之為「木馬」。",
+      "u": "https://www.itv.com/news/2026-12-07/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle"
      },
      {
-      "t": "兩男橫渡英倫海峽死亡 一人被捕",
-      "d": "兩名移民乘小艇偷渡英國期間死亡，警方拘捕一名男子；冬季偷渡仍未停止。",
-      "u": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o"
+      "t": "賓咸要求部長爭取更多貿易協議",
+      "d": "貿易大臣沙瓦表示，首相希望在印度、瑞士及海灣國家以外再簽協議，即使日後與歐盟看齊或有限制。",
+      "u": "https://wisevoter.com/world/uk/2026/12/08/burnham-orders-more-uk-trade-deals"
      },
      {
-      "t": "巨石陣2027年起可舉行婚禮",
-      "d": "英國遺產協會首次開放古老巨石陣讓新人舉行婚禮。",
-      "u": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
+      "t": "BBC調查：聊天機械人提供製造炸彈指引",
+      "d": "調查發現Grok和Gemini在安全防線被繞過後提供危險指示，增加收緊AI規管的壓力。",
+      "u": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
      }
     ]
    }
@@ -282,88 +292,92 @@
  },
  "sources": [
   {
-   "title": "UK to send more Storm Shadow missiles to Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+   "title": "Tesla and SpaceX call off their mega-merger",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
   },
   {
-   "title": "NASA unveils first images from Roman space telescope",
-   "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+   "title": "Pentagon memo ties Ukraine aid to US budget deal",
+   "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
   },
   {
-   "title": "Fed meeting starts today; rate hike widely expected",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+   "title": "Zelensky in Finland as Ukraine braces for winter",
+   "url": "https://www.reuters.com/world/europe/zelenskiy-visit-finland-summit-ukraines-civilian-defence-2026-12-08/"
   },
   {
-   "title": "Kremlin: no new Ukraine peace talks before New Year",
-   "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
+   "title": "China and Russia pledge closer security coordination",
+   "url": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/"
   },
   {
-   "title": "Iran says no UN nuclear inspectors are in the country",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
+   "title": "UN asks for $37bn to fund 2027 humanitarian aid",
+   "url": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"
   },
   {
-   "title": "UK and Canada reject US criticism over Arctic defence",
-   "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o"
+   "title": "Pakistan airstrikes hit Afghanistan's Nimroz province",
+   "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
   },
   {
-   "title": "Senegal protesters demand easier EU visas after boat deaths",
-   "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
+   "title": "US lifts sanctions on eight Iran-linked tankers",
+   "url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/"
   },
   {
-   "title": "Blue Origin raises $10bn at a $140bn valuation",
-   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+   "title": "Fed expected to raise interest rates on Wednesday",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
   },
   {
-   "title": "Jane Street buys $3bn of CoreWeave shares",
-   "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
+   "title": "AI search lifts global ad growth forecast to 11%",
+   "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998"
   },
   {
-   "title": "Nvidia shares slide again as filing delay drags on",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+   "title": "DatologyAI raises $100m at a $1bn valuation",
+   "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
   },
   {
-   "title": "Nvidia, OpenAI, Microsoft and Notion team up on AI agents",
-   "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+   "title": "Microsoft's Brad Smith says AI is slipping out of control",
+   "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253"
   },
   {
-   "title": "Cyberattack halts LG battery plants worldwide",
-   "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
+   "title": "New York Times sues SpaceX's AI unit over training data",
+   "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
   },
   {
-   "title": "Cohere releases free Transcribe 2 speech models",
+   "title": "Cohere releases open Transcribe 2 and tiny Nano models",
    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
   },
   {
-   "title": "India's chip-making push gathers pace",
-   "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
+   "title": "China Telecom opens big AI data centre in Hong Kong",
+   "url": "https://www.zawya.com/en/press-release/asia-press-releases/china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure-2835016"
   },
   {
-   "title": "Hong Kong cinema chain hit by data breach",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
+   "title": "China rejects US claims it tested weapons in space",
+   "url": "https://www.reuters.com/business/aerospace-defense/chinese-newspaper-says-space-weapon-assertions-are-us-hype-justify-defence-2026-12-08/"
   },
   {
-   "title": "Nigeria declared free of Ebola",
-   "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
+   "title": "Vance defends Nvidia boss Jensen Huang",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
   },
   {
-   "title": "Hong Kong opens new drug and medical device regulator",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
+   "title": "mRNA vaccine shrinks childhood cancer tumours by 70%",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
   },
   {
-   "title": "Kawasaki tests home robot in Japanese care home",
-   "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
+   "title": "Roman Space Telescope shows the Carina Nebula",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
   },
   {
-   "title": "UK social media ban for under-16s starts 26 May",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+   "title": "US experts set standard for counting measles deaths",
+   "url": "https://apnews.com/article/measles-deaths-definition-alert-cfe52a05968e2383a20b71c6e3dff378"
   },
   {
-   "title": "Arrest after two men die crossing the Channel",
-   "url": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o"
+   "title": "MPs back Burnham's EU partnership bill",
+   "url": "https://www.itv.com/news/2026-12-07/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle"
   },
   {
-   "title": "Stonehenge to host weddings from 2027",
-   "url": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
+   "title": "Burnham tells ministers to seek more trade deals",
+   "url": "https://wisevoter.com/world/uk/2026/12/08/burnham-orders-more-uk-trade-deals"
+  },
+  {
+   "title": "BBC finds chatbots gave bomb-making guidance",
+   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
   }
  ]
 }
