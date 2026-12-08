@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-07T17:40+00:00",
+ "updated": "2026-12-08T05:40+00:00",
  "en": {
-  "greeting": "Good evening — Monday 7 December",
+  "greeting": "Good morning — Tuesday 8 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Eisenkot forms Israeli government; Netanyahu vows to topple it",
-      "d": "Gadi Eisenkot told the president he has a minority coalition to replace Netanyahu's bloc. Netanyahu urged MPs to vote it down in a confidence vote due within days.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880545-20261207.htm"
+      "t": "UK to send more Storm Shadow missiles to Ukraine",
+      "d": "During Zelensky's London visit, the UK pledged extra long-range Storm Shadow missiles, due next month, as Kyiv argues pressure on Russia is the route to peace.",
+      "u": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
      },
      {
-      "t": "Zelensky, visiting UK, warns Russia 'hates you'",
-      "d": "Ukraine's president told Britain to expect more Russian hybrid attacks, including on financial markets, as Kyiv says it has drawn up a list of 600 deep-strike targets inside Russia.",
-      "u": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+      "t": "NASA unveils first images from Roman space telescope",
+      "d": "The $4.3bn Nancy Grace Roman telescope showed off the Carina and Orion nebulae, the Milky Way's core and a deep galaxy field. Its main survey of dark energy starts in January.",
+      "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
      },
      {
-      "t": "Deep-sea search for MH370 resumes in Indian Ocean",
-      "d": "Malaysia has restarted a 60-day search of the southern Indian Ocean for the jet that vanished in 2014 with 239 people aboard. Families say they still hope for answers.",
-      "u": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+      "t": "Fed meeting starts today; rate hike widely expected",
+      "d": "Markets expect the US Federal Reserve to raise rates by a quarter point on Wednesday, to 4.00-4.25%, after AI-led share falls and a weak jobs report. US inflation data follows Thursday.",
+      "u": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Pakistan blames India's spy agency for deadly mine attack",
-      "d": "Islamabad says Indian intelligence was behind a militant raid on a copper mine that killed eight, including three foreigners. India calls the claim baseless, raising tension between the nuclear neighbours.",
-      "u": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+      "t": "Kremlin: no new Ukraine peace talks before New Year",
+      "d": "Russia says no fresh round of Russia-US-Ukraine talks is agreed for this year, suggesting the US-backed peace process has slowed.",
+      "u": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
      },
      {
-      "t": "Ukraine lists 600 Russian targets for long-range strikes",
-      "d": "Ukraine's army chief says 123 key sites and about 500 others are earmarked to cut Russia's income and arms output, adding the front line has stabilised this year.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880555-20261207.htm"
+      "t": "Iran says no UN nuclear inspectors are in the country",
+      "d": "Iran's atomic energy chief said no IAEA inspectors are currently in Iran, deepening worries about oversight of its nuclear programme.",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
      },
      {
-      "t": "Gambia's Barrow narrowly wins third term",
-      "d": "President Adama Barrow beat former vice-president Ousainou Darboe in a tight race, extending his rule of the small West African state.",
-      "u": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo"
+      "t": "UK and Canada reject US criticism over Arctic defence",
+      "d": "Both countries said they are 'already stepping up' in the Arctic after Washington accused allies of not doing enough to counter Russia and China there.",
+      "u": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o"
+     },
+     {
+      "t": "Senegal protesters demand easier EU visas after boat deaths",
+      "d": "After a deadly migrant boat disaster, young Senegalese protested for legal routes to Europe so fewer people risk the Atlantic crossing.",
+      "u": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
      }
     ]
    },
@@ -47,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Tesla and SpaceX call off merger; Tesla shares slide",
-      "d": "Both companies dissolved their merger committees after failing to agree on valuation and terms. Tesla fell around 11% in early trading, while SpaceX barely moved.",
-      "u": "https://www.nprillinois.org/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+      "t": "Blue Origin raises $10bn at a $140bn valuation",
+      "d": "Jeff Bezos's rocket firm took outside money for the first time, from big tech and Wall Street backers, to compete harder with SpaceX in launches and space services.",
+      "u": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
      },
      {
-      "t": "Tech sell-off hits markets ahead of expected Fed hike",
-      "d": "Nasdaq opened down 1.4% and Europe's Stoxx 600 slipped, with Nvidia, memory chips and Vestas hit hard. A quarter-point Fed rate rise on Wednesday is fully priced in.",
-      "u": "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026"
+      "t": "Jane Street buys $3bn of CoreWeave shares",
+      "d": "The trading firm paid $60 a share, above market price, and CoreWeave says its AI cloud contracts are now funded through 2027, easing debt worries.",
+      "u": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
      },
      {
-      "t": "Wall Street shares now tradable 23 hours a day from Asia",
-      "d": "A new near-round-the-clock session lets investors in Asian hubs, including Hong Kong, trade US stocks during their own working day.",
-      "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+      "t": "Nvidia shares slide again as filing delay drags on",
+      "d": "Investors sold more Nvidia stock as a delayed annual filing, linked to a probe into CEO Jensen Huang's conduct, kept governance questions open.",
+      "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
      }
     ]
    },
@@ -67,29 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Nvidia shares drop after delayed filing and control weaknesses",
-      "d": "Nvidia missed its SEC quarterly deadline, citing material weaknesses in financial controls while it investigates matters around Jensen Huang. The US attorney general says there is no evidence of crime.",
-      "u": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+      "t": "Nvidia, OpenAI, Microsoft and Notion team up on AI agents",
+      "d": "Led by Notion, the group wants shared standards so AI agents from different firms can pass data and context to each other, making assistants work across apps.",
+      "u": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
      },
      {
-      "t": "NSA weighs limits on AI-powered cryptography research",
-      "d": "After OpenAI and Anthropic said their models found weaknesses in internet encryption, the US agency is considering clearances and other restrictions on such work.",
-      "u": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+      "t": "Cyberattack halts LG battery plants worldwide",
+      "d": "LG Energy Solution stopped all 15 factories after detecting an attack; seven restarted Monday. A key supplier to carmakers, it says a data leak is unlikely.",
+      "u": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
      },
      {
-      "t": "UK rejects calls for new law to slow frontier AI",
-      "d": "The business secretary says tougher rules could cost Britain access to the most advanced AI models, despite pressure after the encryption findings.",
-      "u": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+      "t": "Cohere releases free Transcribe 2 speech models",
+      "d": "The open-weight models, including a small Nano version, turn speech into text in 14 languages and can run on a company's own machines.",
+      "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
      },
      {
-      "t": "Apple reportedly weighs an App Store for AI agents",
-      "d": "Bloomberg reports Apple is discussing a dedicated store for AI agents that act on users' behalf, a sign of how assistants may reshape iPhone apps.",
-      "u": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+      "t": "India's chip-making push gathers pace",
+      "d": "India is pouring money into its first chip factories, but skills, supply chains and water and power remain hurdles to catching Taiwan and Korea.",
+      "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
      },
      {
-      "t": "Cyber threat disrupts South Africa's ports again",
-      "d": "A contained cyber threat has added pressure on the country's struggling port network, days after Greece took its tax website offline over a hack.",
-      "u": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go"
+      "t": "Hong Kong cinema chain hit by data breach",
+      "d": "Broadway Circuit said a cyberattack exposed phone numbers and emails of about 30,000 members; credit card data was not affected.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
      }
     ]
    },
@@ -97,19 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Strongest El Niño on record pushes global heat higher",
-      "d": "The UN weather agency says this year's El Niño is the strongest since records began in 1950, driving global temperatures to new highs.",
-      "u": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+      "t": "Nigeria declared free of Ebola",
+      "d": "Nigeria's outbreak was declared over after 42 days with no new cases, a relief for West Africa's most populous country.",
+      "u": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
      },
      {
-      "t": "Potatoes grow well in simulated Moon soil",
-      "d": "NASA-funded Oregon State researchers found that adding 30% worm compost to fake lunar soil let potatoes grow as well as on Earth, without extra toxins.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+      "t": "Hong Kong opens new drug and medical device regulator",
+      "d": "The new centre will approve medicines and devices directly, aiming to speed up access to new treatments in Hong Kong.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
      },
      {
-      "t": "Otters return to Welsh rivers after 50 years",
-      "d": "Legal protection, cleaner water and conservation work have brought a 'remarkable' recovery of otters across Wales, an environmental body says.",
-      "u": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo"
+      "t": "Kawasaki tests home robot in Japanese care home",
+      "d": "Kawasaki began trialling its Home LEO helper robot at a Kobe care facility, aiming to ease staff shortages; sales are planned for 2028.",
+      "u": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
      }
     ]
    },
@@ -117,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Hospitals told to plan end of corridor care within a month",
-      "d": "NHS trusts in England get targets and league tables, aiming to stop treating patients in corridors by December 2028.",
-      "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo"
+      "t": "UK social media ban for under-16s starts 26 May",
+      "d": "The government set the date for platforms to block under-16s, following Australia's ban; firms that fail to comply face large fines.",
+      "u": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
      },
      {
-      "t": "Man City judgement: chairman 'knew' of disguised funding",
-      "d": "A 958-page independent commission ruling into Manchester City's financial breaches says there is no doubt the chairman knew of disguised funding.",
-      "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
+      "t": "Arrest after two men die crossing the Channel",
+      "d": "Police arrested a man after two migrants died trying to reach England by small boat, as winter crossings continue.",
+      "u": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o"
      },
      {
-      "t": "Met Police asked to review part of Letby investigation",
-      "d": "Scotland Yard will examine one specific aspect of the original police inquiry into nurse Lucy Letby.",
-      "u": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
+      "t": "Stonehenge to host weddings from 2027",
+      "d": "English Heritage will let couples marry at the ancient stone circle for the first time.",
+      "u": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月7日星期一",
+  "greeting": "早晨 — 12月8日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "艾森科特組成以色列新政府 內塔尼亞胡誓言推翻",
-      "d": "艾森科特向總統表示已組成少數派政府，取代內塔尼亞胡陣營；內塔尼亞胡呼籲議員在日內舉行的信任投票中投反對票。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880545-20261207.htm"
+      "t": "英國將向烏克蘭增撥「風暴之影」導彈",
+      "d": "澤連斯基訪問倫敦期間，英國承諾下月再交付遠程「風暴之影」導彈；烏方稱向俄羅斯加壓才是推動和平的途徑。",
+      "u": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
      },
      {
-      "t": "澤連斯基訪英 警告「俄羅斯憎恨英國」",
-      "d": "烏克蘭總統提醒英國，俄羅斯將加強混合式攻擊，包括針對金融市場；烏軍又稱已擬定俄境內約600個縱深打擊目標。",
-      "u": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+      "t": "NASA發布羅曼太空望遠鏡首批影像",
+      "d": "耗資43億美元的羅曼望遠鏡拍下船底座星雲、獵戶座星雲、銀河系核心及深空星系，明年1月展開研究暗能量的主要任務。",
+      "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
      },
      {
-      "t": "馬航MH370深海搜索重啟",
-      "d": "馬來西亞在南印度洋重啟為期60日的搜索，尋找2014年失蹤、載有239人的客機殘骸，家屬表示仍抱希望。",
-      "u": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+      "t": "聯儲局今起開會 市場預期加息",
+      "d": "市場預料美國聯儲局周三加息0.25厘至4至4.25厘；早前AI股急跌及就業數據疲弱，周四再公布通脹數據。",
+      "u": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
      }
     ]
    },
@@ -162,19 +167,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "巴基斯坦指印度情報機構策劃礦場襲擊",
-      "d": "巴基斯坦指印度情報部門策動武裝分子襲擊銅礦，造成8死，包括3名外國人；印度斥指控毫無根據，兩國關係再趨緊張。",
-      "u": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+      "t": "克宮：新年前無新一輪烏克蘭和談",
+      "d": "俄羅斯稱今年內未有協議舉行俄美烏三方新一輪會談，反映美國推動的和平進程放緩。",
+      "u": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
      },
      {
-      "t": "烏軍擬定俄境內縱深打擊清單",
-      "d": "烏軍總司令表示，清單包括123個關鍵設施及約500處其他目標，旨在削減俄羅斯收入和武器生產，並稱前線今年已趨穩定。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880555-20261207.htm"
+      "t": "伊朗稱境內無國際核查人員",
+      "d": "伊朗原子能組織主席表示，目前沒有國際原子能機構核查人員身處伊朗，令外界更憂慮其核計劃缺乏監察。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
      },
      {
-      "t": "岡比亞總統巴羅險勝 取得第三任期",
-      "d": "岡比亞總統巴羅以些微票數擊敗前副總統達博，繼續執政這個西非小國。",
-      "u": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo"
+      "t": "英加反駁美國批評北極防務",
+      "d": "美國指盟友在北極應對俄中不力，英國和加拿大回應稱已「加緊投入」。",
+      "u": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o"
+     },
+     {
+      "t": "塞內加爾民眾促歐盟放寬簽證",
+      "d": "移民船慘劇後，塞內加爾青年示威要求合法途徑前往歐洲，減少人冒險橫渡大西洋。",
+      "u": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
      }
     ]
    },
@@ -182,19 +192,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Tesla與SpaceX放棄合併 Tesla股價急跌",
-      "d": "兩間公司因未能就估值及條款達成協議，解散合併委員會；Tesla早段急跌約11%，SpaceX股價變動不大。",
-      "u": "https://www.nprillinois.org/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+      "t": "Blue Origin集資100億美元 估值1,400億",
+      "d": "貝索斯旗下火箭公司首次引入外部資金，投資者包括科技巨企及華爾街機構，以加強與SpaceX競爭。",
+      "u": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
      },
      {
-      "t": "科技股拋售 市場靜候聯儲局加息",
-      "d": "納斯達克開市跌1.4%，歐洲股市亦回軟，Nvidia、記憶體晶片股及Vestas跌幅顯著；市場已完全反映聯儲局周三加息0.25厘。",
-      "u": "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026"
+      "t": "Jane Street斥30億美元購CoreWeave股份",
+      "d": "交易公司以每股60美元、高於市價入股；CoreWeave稱AI雲端合約資金已覆蓋至2027年，紓緩債務憂慮。",
+      "u": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
      },
      {
-      "t": "美股23小時交易 亞洲投資者日間可買賣",
-      "d": "新推出的近乎全天候交易時段，讓香港等亞洲金融中心的投資者可在當地辦公時間買賣美股。",
-      "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+      "t": "Nvidia股價再跌 年報延遲未解",
+      "d": "Nvidia因調查行政總裁黃仁勳個人行為而延遲提交年報，管治疑問未消，股價繼續受壓。",
+      "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
      }
     ]
    },
@@ -202,29 +212,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Nvidia延遲提交季報 股價下挫",
-      "d": "Nvidia因調查黃仁勳相關事宜，未能如期向美國證監會提交季報，並承認財務監控存在重大缺陷；美國司法部長稱沒有證據顯示涉及犯罪。",
-      "u": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+      "t": "Nvidia、OpenAI、Microsoft、Notion合組AI代理聯盟",
+      "d": "由Notion牽頭，聯盟希望訂立共同標準，讓不同公司的AI代理互相傳遞資料及背景，令助手可跨應用程式運作。",
+      "u": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
      },
      {
-      "t": "美國國家安全局研限制AI密碼學研究",
-      "d": "OpenAI及Anthropic早前表示其模型找到互聯網加密的弱點，美國國家安全局正考慮要求安全審查等措施，限制相關研究。",
-      "u": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+      "t": "網絡攻擊令LG電池廠全球停產",
+      "d": "LG Energy Solution偵測到攻擊後停運全部15間廠房，周一已有7間復工；公司是車廠主要供應商，稱資料外洩機會不大。",
+      "u": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
      },
      {
-      "t": "英國拒絕立新法限制前沿AI",
-      "d": "英國商業大臣表示，收緊規管或令英國失去使用最先進AI模型的機會，因此不會另立新法。",
-      "u": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+      "t": "Cohere推免費語音轉文字模型Transcribe 2",
+      "d": "開放權重模型連同精簡版Nano支援14種語言，企業可在自家電腦運行。",
+      "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
      },
      {
-      "t": "傳Apple考慮推出AI代理程式商店",
-      "d": "據Bloomberg報道，Apple正商討設立專門售賣AI代理的商店，讓AI代用戶辦事，或改變iPhone應用程式生態。",
-      "u": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+      "t": "印度晶片製造雄心起飛",
+      "d": "印度大舉投資首批晶片廠，但人才、供應鏈及水電供應仍是追趕台灣和南韓的障礙。",
+      "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
      },
      {
-      "t": "網絡威脅再擾南非港口",
-      "d": "南非港口網絡雖已控制住網絡威脅，但仍令本已吃力的港口運作再受壓；希臘稅務網站日前亦因黑客攻擊暫停服務。",
-      "u": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go"
+      "t": "百老匯院線遭網絡攻擊 三萬會員資料外洩",
+      "d": "香港百老匯院線稱約三萬名會員的電話及電郵受影響，不涉信用卡資料。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
      }
     ]
    },
@@ -232,19 +242,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "史上最強厄爾尼諾 推高全球氣溫",
-      "d": "世界氣象組織指今年的厄爾尼諾現象是1950年有紀錄以來最強，令全球氣溫再創新高。",
-      "u": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+      "t": "尼日利亞宣布擺脫伊波拉疫情",
+      "d": "尼日利亞連續42日無新症，疫情宣告結束，西非人口最多國家鬆一口氣。",
+      "u": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
      },
      {
-      "t": "模擬月球土壤成功種出薯仔",
-      "d": "美國俄勒岡州立大學獲NASA資助的研究發現，在模擬月壤加入三成蚯蚓堆肥，薯仔生長與地球無異，且毒素沒有增加。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+      "t": "香港藥物及醫療器械監管中心成立",
+      "d": "新中心將直接審批藥物及醫療器械，期望加快新療法引入香港。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
      },
      {
-      "t": "水獺重返威爾斯河流 相隔50年",
-      "d": "環境機構表示，法律保護、污染減少及保育工作，令水獺在威爾斯河流「顯著」回歸。",
-      "u": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo"
+      "t": "川崎重工在安老院試用家居機械人",
+      "d": "川崎在神戶護理院試用Home LEO助理機械人，以紓緩人手短缺，計劃2028年推出市場。",
+      "u": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
      }
     ]
    },
@@ -252,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "醫院限一個月內提交結束走廊病床計劃",
-      "d": "英格蘭各NHS信託將獲訂立目標及排名，目標是在2028年12月前杜絕病人在走廊接受治療。",
-      "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo"
+      "t": "英國16歲以下社交媒體禁令5月26日生效",
+      "d": "政府定下平台須封鎖16歲以下用戶的日期，仿效澳洲做法，違規企業將被重罰。",
+      "u": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
      },
      {
-      "t": "曼城判詞：主席「知悉」隱藏資金",
-      "d": "獨立委員會長達958頁的曼城財務違規判詞指，毫無疑問主席知悉有隱藏注資。",
-      "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
+      "t": "兩男橫渡英倫海峽死亡 一人被捕",
+      "d": "兩名移民乘小艇偷渡英國期間死亡，警方拘捕一名男子；冬季偷渡仍未停止。",
+      "u": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o"
      },
      {
-      "t": "倫敦警察廳受託檢視Letby案部分調查",
-      "d": "倫敦警察廳獲邀審視護士Lucy Letby案原有調查中的一個特定環節。",
-      "u": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
+      "t": "巨石陣2027年起可舉行婚禮",
+      "d": "英國遺產協會首次開放古老巨石陣讓新人舉行婚禮。",
+      "u": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
      }
     ]
    }
@@ -272,84 +282,88 @@
  },
  "sources": [
   {
-   "title": "Eisenkot forms Israeli government; Netanyahu vows to topple it",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880545-20261207.htm"
+   "title": "UK to send more Storm Shadow missiles to Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
   },
   {
-   "title": "Zelensky, visiting UK, warns Russia 'hates you'",
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+   "title": "NASA unveils first images from Roman space telescope",
+   "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
   },
   {
-   "title": "Deep-sea search for MH370 resumes in Indian Ocean",
-   "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+   "title": "Fed meeting starts today; rate hike widely expected",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
   },
   {
-   "title": "Pakistan blames India's spy agency for deadly mine attack",
-   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+   "title": "Kremlin: no new Ukraine peace talks before New Year",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
   },
   {
-   "title": "Ukraine lists 600 Russian targets for long-range strikes",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880555-20261207.htm"
+   "title": "Iran says no UN nuclear inspectors are in the country",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
   },
   {
-   "title": "Gambia's Barrow narrowly wins third term",
-   "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo"
+   "title": "UK and Canada reject US criticism over Arctic defence",
+   "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o"
   },
   {
-   "title": "Tesla and SpaceX call off merger; Tesla shares slide",
-   "url": "https://www.nprillinois.org/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+   "title": "Senegal protesters demand easier EU visas after boat deaths",
+   "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
   },
   {
-   "title": "Tech sell-off hits markets ahead of expected Fed hike",
-   "url": "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026"
+   "title": "Blue Origin raises $10bn at a $140bn valuation",
+   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
   },
   {
-   "title": "Wall Street shares now tradable 23 hours a day from Asia",
-   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+   "title": "Jane Street buys $3bn of CoreWeave shares",
+   "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
   },
   {
-   "title": "Nvidia shares drop after delayed filing and control weaknesses",
-   "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+   "title": "Nvidia shares slide again as filing delay drags on",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
   },
   {
-   "title": "NSA weighs limits on AI-powered cryptography research",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+   "title": "Nvidia, OpenAI, Microsoft and Notion team up on AI agents",
+   "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
   },
   {
-   "title": "UK rejects calls for new law to slow frontier AI",
-   "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+   "title": "Cyberattack halts LG battery plants worldwide",
+   "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
   },
   {
-   "title": "Apple reportedly weighs an App Store for AI agents",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+   "title": "Cohere releases free Transcribe 2 speech models",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
   },
   {
-   "title": "Cyber threat disrupts South Africa's ports again",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go"
+   "title": "India's chip-making push gathers pace",
+   "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
   },
   {
-   "title": "Strongest El Niño on record pushes global heat higher",
-   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+   "title": "Hong Kong cinema chain hit by data breach",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm"
   },
   {
-   "title": "Potatoes grow well in simulated Moon soil",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+   "title": "Nigeria declared free of Ebola",
+   "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
   },
   {
-   "title": "Otters return to Welsh rivers after 50 years",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo"
+   "title": "Hong Kong opens new drug and medical device regulator",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm"
   },
   {
-   "title": "Hospitals told to plan end of corridor care within a month",
-   "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo"
+   "title": "Kawasaki tests home robot in Japanese care home",
+   "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
   },
   {
-   "title": "Man City judgement: chairman 'knew' of disguised funding",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
+   "title": "UK social media ban for under-16s starts 26 May",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
   },
   {
-   "title": "Met Police asked to review part of Letby investigation",
-   "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
+   "title": "Arrest after two men die crossing the Channel",
+   "url": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o"
+  },
+  {
+   "title": "Stonehenge to host weddings from 2027",
+   "url": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
   }
  ]
 }
