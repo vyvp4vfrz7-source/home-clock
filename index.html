@@ -1627,7 +1627,7 @@ var CONFIG = {
   // off: true turns them all off; fish: false hides the night fish tank.
   cute: { every: [6, 12], cold: 4, dog: [5, 10] },
   // Birthday party theme on every page (party.js): eve = countdown, day = celebration. Off on other days.
-  party: { eve: '2026-12-08', day: '2026-12-09', who: '媽媽', en: 'Mum' },
+  party: { eve: '2026-12-08', day: '2026-12-09', who: '媽媽', en: 'Mum', music: ['07:30', '08:00'] },   // music = birthday song times on the day
   // Live football scores (ESPN): a card shows at the top while a match is on.
   // 'follow' = your team (names or ESPN 3-letter code); its cup games show too, and its match day shows a kick-off time.
   football: { follow: ['Man United', 'Manchester United', 'MUN'], leagues: ['eng.1'], cups: ['eng.fa', 'eng.league_cup', 'uefa.champions', 'uefa.europa', 'uefa.europa.conf'] }
@@ -4200,7 +4200,7 @@ function checkUpdate() {
       for (var i = 0, h = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
       var sig = t.length + ':' + h;
       if (PAGE_SIG === null) { PAGE_SIG = sig; return; }
-      if (sig !== PAGE_SIG && !(window.speechSynthesis && speechSynthesis.speaking)) location.replace(freshURL());
+      if (sig !== PAGE_SIG && !(window.speechSynthesis && speechSynthesis.speaking) && !(window.Party && Party.musicTime && Party.musicTime())) location.replace(freshURL());
     })
     .catch(function () {});
 }
@@ -4754,6 +4754,6 @@ setInterval(function () {
 </script>
 <script src="mags.js?v=6"></script>
 <script src="cute.js?v=3"></script>
-<script src="party.js?v=1"></script>
+<script src="party.js?v=2"></script>
 </body>
 </html>

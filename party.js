@@ -23,6 +23,12 @@
     '#party .hello small{display:block;font-size:52px;font-weight:700;margin-top:18px}#party .hello .ck{font-size:150px;animation:pyBob 1s ease-in-out infinite alternate}' +
     'body.phone #party .pill{font-size:17px;padding:8px 16px;top:auto;bottom:calc(env(safe-area-inset-bottom) + 40px)}body.phone #party .pill small{display:block;margin:2px 0 0;font-size:13px;text-align:center}' +
     'body.phone #party .hello{font-size:64px}body.phone #party .hello small{font-size:28px}' +
+    '#party .bl{position:absolute;bottom:-140px;animation:pyRise linear infinite}#party .bl span{display:block;animation:pySw 3.5s ease-in-out infinite alternate}' +
+    '#party .tap{position:absolute;left:50%;bottom:9vh;transform:translateX(-50%);pointer-events:auto!important;font:800 30px/1.2 -apple-system,"PingFang HK",sans-serif;color:#fff;border:0;' +
+      'padding:18px 40px;border-radius:60px;background:linear-gradient(90deg,#d0467f,#f3b649);box-shadow:0 8px 30px rgba(208,70,127,.6);animation:pyBob 1.2s ease-in-out infinite alternate}' +
+    '#party .tap small{display:block;font-size:20px;font-weight:600}' +
+    'body.phone #party .bl{font-size:.6em}' +
+    '@keyframes pyRise{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,calc(-100vh - 200px),0)}}@keyframes pySw{from{transform:translateX(-14px) rotate(-6deg)}to{transform:translateX(14px) rotate(6deg)}}' +
     '@keyframes pySway{from{transform:rotate(-.6deg)}to{transform:rotate(.6deg)}}' +
     '@keyframes pyBob{from{transform:translate(-50%,0)}to{transform:translate(-50%,-6px)}}' +
     '#party .hello .ck{display:inline-block}@keyframes pyGlow{from{opacity:.5}to{opacity:1}}' +
@@ -46,8 +52,16 @@
   }
   function build(m) {
     if (layer) layer.remove();
+    tapBtn = null;
     layer = document.createElement('div'); layer.id = 'party'; document.body.appendChild(layer);
     add('div', 'bunt', bunting());
+    /* balloons drifting up from the bottom, all the time while the party is on */
+    for (var b = 0; b < 9; b++) {
+      var bl = add('div', 'bl', '<span>🎈</span>'), d = rand(16, 26);
+      bl.style.left = (b * 11 + rand(0, 8)) + 'vw'; bl.style.fontSize = rand(44, 72) + 'px';
+      bl.style.filter = 'hue-rotate(' + Math.round(rand(0, 360)) + 'deg)'; bl.style.animationDuration = d + 's'; bl.style.animationDelay = (-rand(0, d)) + 's';
+      bl.firstChild.style.animationDelay = (-rand(0, 3.5)) + 's';
+    }
     if (m === 'day') {
       add('div', 'glow');
       var cols = ['#e85d9b', '#f3b649', '#6ac3e8', '#9b7be8', '#7fd18b', '#fff'];
@@ -73,11 +87,68 @@
     var list = m === 'day' ? ['balloons', 'balloons', 'fireworks', 'pom'] : ['balloons', 'pom'];
     Cute.play(list[Math.floor(Math.random() * list.length)]);
   }
+  /* ---- birthday music on the day, CONFIG.party.music = ['07:30', '08:00'] ----
+     Happy Birthday (traditional tune) as a music box, made with Web Audio, about every 2 minutes in between.
+     iPad Safari only lets a page make sound after a tap, so any tap on the page since it loaded unlocks it;
+     if it isn't unlocked when the music should start, a big "tap for birthday music" button shows.
+     Test now with ?party=day&song=1 */
+  var MW = P.music || ['07:30', '08:00'], ac = null, master = null, songAt = 0, tapBtn = null;
+  function hm(x) { var a = x.split(':'); return +a[0] * 60 + +a[1]; }
+  function musicTime() {
+    if (q === 'day' && new URLSearchParams(location.search).get('song')) return true;
+    if (mode() !== 'day' || q) return false;
+    var d = new Date(), t = d.getHours() * 60 + d.getMinutes();
+    return t >= hm(MW[0]) && t < hm(MW[1]);
+  }
+  function audio() {
+    if (!ac) { var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+      try { ac = new AC(); master = ac.createGain(); master.gain.value = 0.3; master.connect(ac.destination); } catch (e) { ac = null; return null; } }
+    return ac;
+  }
+  function unlock() {
+    if (!mode()) return;
+    var c = audio(); if (!c) return;
+    if (c.resume) c.resume();
+    try { var s = c.createBufferSource(); s.buffer = c.createBuffer(1, 1, 22050); s.connect(c.destination); s.start(0); } catch (e) {}
+    setTimeout(musicCheck, 300);
+  }
+  ['touchend', 'click'].forEach(function (t) { document.addEventListener(t, unlock, true); });
+  function note(m, at, len, lvl) {
+    var f = 440 * Math.pow(2, (m - 69) / 12);
+    [[1, 'sine', 1], [2, 'triangle', 0.25], [4, 'sine', 0.08]].forEach(function (h) {
+      var o = ac.createOscillator(), g = ac.createGain(); o.type = h[1]; o.frequency.value = f * h[0];
+      g.gain.setValueAtTime(0, at); g.gain.linearRampToValueAtTime(lvl * h[2], at + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, at + len + 0.8);
+      o.connect(g); g.connect(master); o.start(at); o.stop(at + len + 0.9);
+    });
+  }
+  var MEL = [[67,.75],[67,.25],[69,1],[67,1],[72,1],[71,2],[67,.75],[67,.25],[69,1],[67,1],[74,1],[72,2],
+             [67,.75],[67,.25],[79,1],[76,1],[72,1],[71,1],[69,2],[77,.75],[77,.25],[76,1],[72,1],[74,1],[72,3]];
+  var BASS = [[0,48],[3,43],[6,43],[9,48],[12,48],[15,53],[18,53],[19,55],[21,48],[24,43],[27,48]];
+  function song() {
+    var beat = 0.55, t0 = ac.currentTime + 0.2, b = 0;
+    MEL.forEach(function (n) { note(n[0] + 12, t0 + b * beat, n[1] * beat, 0.5); b += n[1]; });
+    BASS.forEach(function (n) { note(n[1] + 12, t0 + (n[0] + 1) * beat, 2 * beat, 0.22); note(n[1] + 19, t0 + (n[0] + 1) * beat + 0.02, 2 * beat, 0.12); });
+    [84, 88, 91, 96].forEach(function (m, i) { note(m, t0 + (b + 1.5) * beat + i * 0.12, 0.5, 0.25); });   // little sparkle at the end
+    if (window.Cute && Cute.play) Cute.play(Math.random() < 0.5 ? 'balloons' : 'fireworks');
+  }
+  function showTap(on) {
+    if (on && !tapBtn && layer) { tapBtn = add('button', 'tap', '🎂 撳一下播生日歌 🎵<small>Tap for birthday music</small>'); tapBtn.addEventListener('click', function (e) { e.stopPropagation(); }); }
+    if (!on && tapBtn) { tapBtn.remove(); tapBtn = null; }
+  }
+  function musicCheck() {
+    if (!musicTime()) { showTap(false); return; }
+    var c = audio(); if (c && c.state !== 'running' && c.resume) c.resume();
+    if (!c || c.state !== 'running') { showTap(true); return; }
+    showTap(false);
+    if (Date.now() - songAt > 120e3) { songAt = Date.now(); song(); }
+  }
+  setInterval(musicCheck, 5e3);
+
   function check() {
     var m = mode();
     if (m !== cur) { cur = m; clearInterval(timer); if (layer) { layer.remove(); layer = null; } if (m) { build(m); lastFun = Date.now() - 7.5 * 60e3; } }
     if (m) fun(m);
   }
   check(); setInterval(check, 30e3);
-  window.Party = { build: build };
+  window.Party = { build: build, musicTime: musicTime };
 })();
