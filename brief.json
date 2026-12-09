@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-09T05:50+00:00",
+ "updated": "2026-12-09T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Wednesday 9 December",
+  "greeting": "Good evening — Wednesday 9 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Tankers hit mines in Hormuz as Gulf war spreads",
-      "d": "Iran says two oil tankers struck mines in the Strait of Hormuz, and Qatar blamed Iran for hitting its LNG carrier. The US added sanctions on dozens of Iran-linked targets, raising risks for energy supplies.",
-      "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      "t": "Houthi missile strike injures 13 at Riyadh's Kingdom Tower",
+      "d": "Missile fragments damaged the base of the Saudi capital's landmark tower; the coalition says it intercepted two ballistic missiles. It widens the Iran-linked conflict deep into Saudi Arabia.",
+      "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
      },
      {
-      "t": "Eisenkot forms government to oust Netanyahu",
-      "d": "Gadi Eisenkot says he has formed an emergency government and must win a Knesset confidence vote by 14 December. Netanyahu vows to lead a protest outside parliament on Wednesday.",
-      "u": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+      "t": "Germany's AfD wins first state premiership",
+      "d": "Saxony-Anhalt's parliament elected an AfD politician as state premier, the first far-right leader of a German state since the Second World War — a major shock to Germany's mainstream parties.",
+      "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
      },
      {
-      "t": "Fed expected to raise interest rates today",
-      "d": "The US Federal Reserve is widely tipped to lift rates by a quarter point on Wednesday, its second hike in four months. Wall Street slipped and Treasury yields neared 5% beforehand.",
-      "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+      "t": "Russia pounds Kyiv and Zaporizhzhia as prisoner swap talks continue",
+      "d": "Moscow launched a large overnight air attack, while US envoys Witkoff and Kushner discussed a big prisoner exchange with the Kremlin before Christmas.",
+      "u": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Lebanon to try Hezbollah-linked suspects despite protests",
-      "d": "President Aoun signed a decree to prosecute suspects over seized explosives, as Hezbollah-led road blockades left more than 100 security personnel injured.",
-      "u": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread"
+      "t": "Knesset to vote on Eisenkot's new Israeli government",
+      "d": "Israel's parliament will hold a confidence vote on Thursday on Prime Minister-elect Gadi Eisenkot's coalition, which would end the Netanyahu era.",
+      "u": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
      },
      {
-      "t": "US government plane lands in Moscow again",
-      "d": "Flight data show a US government aircraft landed in Moscow for the second time in three days, with no official explanation, fuelling speculation about quiet talks.",
-      "u": "https://www.reuters.com/business/aerospace-defense/us-government-plane-lands-moscow-second-time-three-days-data-shows-2026-12-08/"
+      "t": "Afghanistan says it struck Pakistan in retaliation",
+      "d": "Kabul claims it hit targets in Balochistan after Pakistani airstrikes; Islamabad denies it. Border fighting between the neighbours keeps escalating.",
+      "u": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/"
      },
      {
-      "t": "Spain's caretaker government rejects winners' demands",
-      "d": "The Popular Party sent 93 demands to Spain's caretaker government, which said it would refuse any that are unlawful, prolonging the post-election standoff.",
-      "u": "https://www.reuters.com/world/spanish-caretaker-government-rejects-election-winners-demands-2026-12-07/"
+      "t": "TikTok is first firm fined under Australia's under-16 ban",
+      "d": "Australia's eSafety regulator fined TikTok for failing to hand over documents, the first penalty under the world-first social media ban for children.",
+      "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
      },
      {
-      "t": "ICC members move to soften US sanctions",
-      "d": "States backing the International Criminal Court approved terms for diplomatic contact with Washington, hoping to delay or ease US sanctions on the court.",
-      "u": "https://www.reuters.com/world/china/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions-2026-12-07/"
+      "t": "Kenyan court strikes down $2.5bn US health deal",
+      "d": "Kenya's High Court ruled the US health funding agreement unconstitutional, a setback for Washington's new bilateral approach to foreign aid.",
+      "u": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Nvidia shares hit by delayed quarterly filing",
-      "d": "Nvidia fell about 6% after delaying its 10-Q report amid a congressional probe into chip smuggling, dragging chip stocks and AI names lower.",
-      "u": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942"
+      "t": "Fed expected to raise rates again tonight",
+      "d": "The Federal Reserve announces its decision at 7pm UK time; markets price a ~95% chance of a quarter-point hike to 4.00–4.25%, despite Trump pressing Chair Kevin Warsh for cuts.",
+      "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
      },
      {
-      "t": "Binance moves $15bn of bitcoin over quantum fears",
-      "d": "The exchange shifted about $15bn in bitcoin to fresh wallets as worries grow that future quantum computers could crack older exposed addresses.",
-      "u": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
+      "t": "Nvidia under pressure over servers diverted to China",
+      "d": "US prosecutors accuse a Chinese businessman of routing Nvidia-equipped servers to China via Singapore's Megaspeed; Jensen Huang testifies to Congress on Thursday and Nvidia's filing is delayed.",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
      },
      {
-      "t": "Trump to spend TikTok settlement on Washington arch",
-      "d": "The administration says it can use millions from the TikTok settlement for a triumphal arch and other projects in the capital, drawing criticism.",
-      "u": "https://www.reuters.com/legal/government/trump-administration-use-millions-from-tiktok-settlement-triumphal-arch-2026-12-07/"
+      "t": "MPs summon JCB boss over vehicles reaching Russia",
+      "d": "The Commons business committee wants answers after a report that over 2,000 JCB machines reached Russia despite sanctions; JCB denies breaking the law.",
+      "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
      }
     ]
    },
@@ -72,29 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "AI models found a flaw in widely used encryption",
-      "d": "Anthropic's AI reportedly uncovered a weakness in elliptic-curve cryptography, later replicated by OpenAI. US officials want such findings routed through government first.",
-      "u": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html"
+      "t": "Claude helps spot a possible new dwarf planet",
+      "d": "A Toronto PhD student used Anthropic's Claude to sift public telescope data and found a candidate object about a third of Pluto's size — not yet confirmed.",
+      "u": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
      },
      {
-      "t": "Shooting suspect repeatedly bypassed ChatGPT safeguards",
-      "d": "A WSJ analysis of 28,000 messages found the Tumbler Ridge school shooting suspect got around ChatGPT's refusals many times, renewing pressure on OpenAI's safety.",
-      "u": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+      "t": "UK to ban public bodies from paying ransomware gangs",
+      "d": "The National Cyber Action Plan bans ransom payments by public-sector and critical-infrastructure bodies and proposes orders curbing suspected hackers online.",
+      "u": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
      },
      {
-      "t": "US State Department payment system shut after hack",
-      "d": "The State Department took its SHIFTS payment tool offline following a breach, according to sources, adding to a run of government cyber incidents.",
-      "u": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305"
+      "t": "Google's Nano Banana 3 makes editable designs",
+      "d": "Google's new image model produces layered designs with editable text, and now powers comic-style explainers in Gemini Notebook.",
+      "u": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
      },
      {
-      "t": "Amazon tests delivery robots that climb stairs",
-      "d": "Amazon confirmed it is trialling rolling robots from Swiss startup Rivr that can climb stairs to reach doorsteps, after sightings in Austin.",
-      "u": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/"
+      "t": "Canva launches Cora AI agent",
+      "d": "Canva's new agent builds editable presentations and campaigns from a brief, following brand guidelines; it's rolling out to Free and Pro users worldwide.",
+      "u": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
      },
      {
-      "t": "Suno plans 'human-authored' label for songs",
-      "d": "AI music firm Suno will badge tracks with real human input after YouTube moved to stop paying for AI-made music.",
-      "u": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      "t": "Roblox lets players build games by typing",
+      "d": "Roblox's Build feature lets age-verified US players create games on their phones from written instructions.",
+      "u": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+     },
+     {
+      "t": "Nothing's $199 earbuds double as a recorder",
+      "d": "Nothing Ear (note) records and transcribes meetings, with 300 free transcription minutes a month.",
+      "u": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/"
      }
     ]
    },
@@ -102,19 +107,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Sociable, predictable dolphins live longer",
-      "d": "A 40-year study of wild dolphins in Australia's Shark Bay linked steadier social habits with longer lives, though it shows correlation rather than cause.",
-      "u": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004022"
+      "t": "NHS widens bowel cancer immunotherapy trial",
+      "d": "Patients with untreated advanced bowel cancer in England can join a global trial of a dual-action immunotherapy via the NHS Cancer Vaccine Launch Pad.",
+      "u": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/"
      },
      {
-      "t": "Extreme fire weather can build quickly, study finds",
-      "d": "Research on South Korea's March 2025 wildfires shows dangerous fire conditions can intensify fast and are now far more likely than in the past.",
-      "u": "https://www.nature.com/articles/s44304-026-00297-2"
+      "t": "Offering HPV jab younger boosts uptake",
+      "d": "A US study found more children complete the HPV cancer vaccine when it is offered from age nine rather than 11–12.",
+      "u": "https://usnews.com/news/health-news/articles/2026-12-08/more-kids-get-hpv-cancer-vaccine-if-offered-at-a-younger-age-study-finds"
      },
      {
-      "t": "Vibrations make bubbles last far longer",
-      "d": "Scientists showed that controlled shaking stabilises the thin film around a bubble, keeping it intact much longer than normal.",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/43117804/"
+      "t": "Harvard tool tracks how medical AI behaves in use",
+      "d": "MedLog, an open-source system, logs medical AI decisions after deployment; early tests flagged problems such as excessive alerts.",
+      "u": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world"
      }
     ]
    },
@@ -122,44 +127,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Under-16 social media ban to start on 26 May",
-      "d": "The UK ban on social media for under-16s will begin on 26 May and may cover around 200 services, from big apps to smaller platforms.",
-      "u": "https://www.bbc.com/news/articles/c6ly59eq830po"
+      "t": "British-Iranian charged with spying on Foreign Office staff",
+      "d": "A 45-year-old was charged under the National Security Act; the Foreign Office summoned Iran's ambassador, and a minister linked Iran to a July cyber-attack.",
+      "u": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
      },
      {
-      "t": "Britain pledges to rush missiles to Ukraine",
-      "d": "On a London visit, Zelensky won a UK promise of fast-tracked missiles and warned Russia may widen hybrid attacks on European financial centres.",
-      "u": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+      "t": "73 English universities at risk of insolvency",
+      "d": "The National Audit Office says the number at risk has roughly doubled in two years, with 15 possibly failing within a year.",
+      "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o"
      },
      {
-      "t": "Nvidia chips smuggled to China via UK, FT reports",
-      "d": "Chinese smugglers are reportedly buying Nvidia AI chips in Britain, France, Germany and Denmark after a US crackdown in Southeast Asia.",
-      "u": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0"
+      "t": "MPs approve £3bn first phase of Parliament repairs",
+      "d": "MPs voted 324–112 to spend £3bn over seven years starting work on the crumbling Palace of Westminster.",
+      "u": "https://www.nbcnews.com/world/united-kingdom/lawmakers-vote-spend-billions-fixing-britains-crumbling-parliament-rcna613640"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月9日星期三",
+  "greeting": "晚安 — 12月9日星期三",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "荷姆茲海峽油輪觸雷 海灣戰火蔓延",
-      "d": "伊朗稱兩艘油輪在荷姆茲海峽觸雷起火，卡塔爾則指伊朗襲擊其液化天然氣運輸船。美國再制裁數十個與伊朗有關目標，能源供應風險上升。",
-      "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      "t": "胡塞武裝導彈襲擊利雅得王國大廈 13人傷",
+      "d": "導彈碎片擊中沙特首都地標大廈底部，聯軍稱攔截兩枚彈道導彈。事件顯示與伊朗相關的衝突已深入沙特境內。",
+      "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
      },
      {
-      "t": "艾森科特組成政府 圖取代內塔尼亞胡",
-      "d": "艾森科特宣布組成緊急政府，須於12月14日前通過國會信任投票。內塔尼亞胡揚言周三在國會外帶領示威，並會強力反對。",
-      "u": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+      "t": "德國另類選擇黨首奪州總理",
+      "d": "薩克森-安哈特州議會選出另類選擇黨政客出任州總理，是二戰後首位極右州領袖，對德國主流政黨衝擊巨大。",
+      "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
      },
      {
-      "t": "聯儲局今日料加息",
-      "d": "市場普遍預期美國聯儲局周三加息四分一厘，為四個月內第二次加息。議息前華爾街股市下跌，十年期美債息逼近5厘。",
-      "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+      "t": "俄軍空襲基輔及扎波羅熱 換囚談判持續",
+      "d": "俄羅斯一夜間發動大規模空襲，美國特使威科夫及庫什納則與克里姆林宮商討在聖誕節前進行大規模換囚。",
+      "u": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197"
      }
     ]
    },
@@ -167,24 +172,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "黎巴嫩堅持審訊真主黨涉案者",
-      "d": "總統奧恩簽署法令，起訴涉及去年10月檢獲爆炸品的嫌疑人；真主黨支持者示威堵路，逾百名保安人員受傷。",
-      "u": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread"
+      "t": "以色列國會將就艾森科特新政府投信任票",
+      "d": "以色列國會周四就候任總理艾森科特的聯合政府進行信任投票，若通過將結束內塔尼亞胡時代。",
+      "u": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
      },
      {
-      "t": "美國政府專機三日內兩度飛抵莫斯科",
-      "d": "航班數據顯示，一架美國政府飛機三日內第二次降落莫斯科，官方未有解釋，引發秘密接觸的猜測。",
-      "u": "https://www.reuters.com/business/aerospace-defense/us-government-plane-lands-moscow-second-time-three-days-data-shows-2026-12-08/"
+      "t": "阿富汗稱報復襲擊巴基斯坦",
+      "d": "喀布爾聲稱因應巴基斯坦空襲而打擊俾路支省目標，伊斯蘭堡否認。兩國邊境衝突持續升級。",
+      "u": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/"
      },
      {
-      "t": "西班牙看守政府拒絕勝選黨要求",
-      "d": "人民黨向看守政府提出93項要求，政府表示會拒絕任何違法要求，選後政治僵局持續。",
-      "u": "https://www.reuters.com/world/spanish-caretaker-government-rejects-election-winners-demands-2026-12-07/"
+      "t": "TikTok成首間因澳洲16歲以下禁令被罰公司",
+      "d": "澳洲網絡安全專員因TikTok未有交出文件而罰款，是全球首個兒童社交媒體禁令下的首宗罰款。",
+      "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
      },
      {
-      "t": "國際刑事法院成員國謀緩和美國制裁",
-      "d": "國際刑事法院成員國通過與美國外交接觸的框架，希望推遲或減輕美方對法院的制裁。",
-      "u": "https://www.reuters.com/world/china/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions-2026-12-07/"
+      "t": "肯尼亞法院裁定25億美元美國醫療協議違憲",
+      "d": "肯尼亞高等法院裁定與美國的醫療資助協議違憲，令華盛頓新的雙邊援助模式受挫。",
+      "u": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
      }
     ]
    },
@@ -192,19 +197,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Nvidia延遲交季報 股價受壓",
-      "d": "Nvidia因國會調查晶片走私而延遲提交季度報告，股價一度跌約6%，拖累晶片及AI股。",
-      "u": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942"
+      "t": "聯儲局今晚料再加息",
+      "d": "聯儲局英國時間晚上7時公布議息結果，市場預料加息四分一厘至4至4.25厘的機會約95%，儘管特朗普向主席華殊施壓要求減息。",
+      "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
      },
      {
-      "t": "幣安轉移150億美元比特幣防量子破解",
-      "d": "幣安把約150億美元比特幣轉到新錢包，市場憂慮未來量子電腦可破解舊式公開地址。",
-      "u": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
+      "t": "Nvidia伺服器涉轉運中國 壓力增",
+      "d": "美國檢方指控一名中國商人經新加坡Megaspeed把裝有Nvidia晶片的伺服器運往中國；黃仁勳周四到國會作證，Nvidia季度報告亦延遲。",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
      },
      {
-      "t": "特朗普擬用TikTok和解金建凱旋門",
-      "d": "美國政府表示可動用TikTok和解所得數以百萬美元，興建凱旋門及其他首都工程，惹來批評。",
-      "u": "https://www.reuters.com/legal/government/trump-administration-use-millions-from-tiktok-settlement-triumphal-arch-2026-12-07/"
+      "t": "國會議員傳召JCB老闆 涉車輛流入俄羅斯",
+      "d": "有報道指逾2,000部JCB機械在制裁下仍流入俄羅斯，下議院商業委員會要求解釋；JCB否認違法。",
+      "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
      }
     ]
    },
@@ -212,29 +217,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "AI發現常用加密技術漏洞",
-      "d": "據報Anthropic的AI發現橢圓曲線加密的弱點，OpenAI其後亦重現結果。美國官員要求AI公司先把這類發現交政府處理。",
-      "u": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html"
+      "t": "Claude協助發現疑似新矮行星",
+      "d": "多倫多博士生利用Anthropic的Claude分析公開望遠鏡數據，發現一個約冥王星三分一大小的候選天體，仍待確認。",
+      "u": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
      },
      {
-      "t": "槍擊案疑犯屢次繞過ChatGPT防護",
-      "d": "《華爾街日報》分析2.8萬條訊息，發現加拿大校園槍擊案疑犯多次繞過ChatGPT的拒絕機制，OpenAI安全措施再受質疑。",
-      "u": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+      "t": "英國擬禁公營機構向勒索軟件集團付贖金",
+      "d": "國家網絡行動計劃禁止公營及關鍵基建機構支付贖金，並建議頒令限制涉嫌黑客的網上活動。",
+      "u": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
      },
      {
-      "t": "美國國務院付款系統遭入侵停用",
-      "d": "消息指美國國務院的SHIFTS付款系統被入侵後停用，政府網絡安全事故又添一宗。",
-      "u": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305"
+      "t": "Google Nano Banana 3可生成可編輯設計",
+      "d": "Google新圖像模型可生成分層設計及可修改文字，並為Gemini Notebook的漫畫式解說提供支援。",
+      "u": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
      },
      {
-      "t": "Amazon測試識行樓梯的送貨機械人",
-      "d": "Amazon證實正在測試瑞士初創Rivr的輪式機械人，可爬樓梯送貨到門口，此前在奧斯汀被市民目擊。",
-      "u": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/"
+      "t": "Canva推出AI助理Cora",
+      "d": "Canva新AI助理可按簡介及品牌指引製作可編輯簡報和宣傳物料，正向全球免費及Pro用戶推出。",
+      "u": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
      },
      {
-      "t": "Suno推「人類創作」標籤",
-      "d": "AI音樂公司Suno計劃為有真人創作成分的歌曲加上標籤，此前YouTube宣布停止讓AI歌曲賺取收入。",
-      "u": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      "t": "Roblox讓玩家打字即可製作遊戲",
+      "d": "Roblox新功能Build讓已核實年齡的美國玩家以文字指令在手機上製作遊戲。",
+      "u": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+     },
+     {
+      "t": "Nothing推199美元可錄音耳機",
+      "d": "Nothing Ear (note)可錄音及轉錄會議內容，每月免費轉錄300分鐘。",
+      "u": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/"
      }
     ]
    },
@@ -242,19 +252,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "社交穩定的海豚較長壽",
-      "d": "一項追蹤澳洲鯊魚灣野生海豚約40年的研究發現，社交行為較穩定的海豚壽命較長，但只屬相關而非因果。",
-      "u": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004022"
+      "t": "NHS擴大腸癌免疫治療試驗",
+      "d": "英格蘭未經治療的晚期腸癌病人可經NHS癌症疫苗計劃參加一項雙效免疫療法的全球試驗。",
+      "u": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/"
      },
      {
-      "t": "研究：極端山火天氣可迅速形成",
-      "d": "針對南韓2025年3月山火的研究顯示，危險山火天氣可在短時間內急速惡化，而且出現機會比過往高得多。",
-      "u": "https://www.nature.com/articles/s44304-026-00297-2"
+      "t": "提早接種HPV疫苗可提高接種率",
+      "d": "美國研究發現，由9歲而非11至12歲開始提供HPV防癌疫苗，完成接種的兒童較多。",
+      "u": "https://usnews.com/news/health-news/articles/2026-12-08/more-kids-get-hpv-cancer-vaccine-if-offered-at-a-younger-age-study-finds"
      },
      {
-      "t": "震動令泡泡更持久",
-      "d": "科學家發現以受控震動穩定泡泡外層薄膜，可令泡泡維持比平常長得多的時間。",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/43117804/"
+      "t": "哈佛新工具監察醫療AI實際表現",
+      "d": "開源系統MedLog記錄醫療AI上線後的決定，初步測試發現警示過多等問題。",
+      "u": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world"
      }
     ]
    },
@@ -262,19 +272,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國16歲以下社交媒體禁令5月26日生效",
-      "d": "英國禁止16歲以下使用社交媒體的措施將於5月26日實施，涵蓋約200項服務。",
-      "u": "https://www.bbc.com/news/articles/c6ly59eq830po"
+      "t": "英伊雙重國籍男子被控監視外交部職員",
+      "d": "一名45歲男子被控違反《國家安全法》；外交部召見伊朗大使，部長並指伊朗與7月一宗網絡攻擊有關。",
+      "u": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
      },
      {
-      "t": "英國承諾加快向烏克蘭送導彈",
-      "d": "澤連斯基訪問倫敦，獲英國承諾加快提供導彈，他並警告俄羅斯或擴大對歐洲金融中心的混合攻擊。",
-      "u": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+      "t": "英格蘭73間大學面臨破產風險",
+      "d": "國家審計署指面臨風險的大學數目兩年內近倍增，其中15間或一年內倒閉。",
+      "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o"
      },
      {
-      "t": "《金融時報》：Nvidia晶片經英國走私到中國",
-      "d": "報道指美國打擊東南亞走私後，中國走私者轉到英國、法國、德國及丹麥購買Nvidia AI晶片。",
-      "u": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0"
+      "t": "議員通過30億鎊國會大樓首階段維修",
+      "d": "下議院以324票對112票通過，在七年內動用30億英鎊展開西敏宮維修工程。",
+      "u": "https://www.nbcnews.com/world/united-kingdom/lawmakers-vote-spend-billions-fixing-britains-crumbling-parliament-rcna613640"
      }
     ]
    }
@@ -282,32 +292,28 @@
  },
  "sources": [
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+   "title": "BBC News",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "title": "Reuters",
+   "url": "https://www.reuters.com/"
+  },
+  {
+   "title": "AP News",
+   "url": "https://apnews.com/"
   },
   {
    "title": "Just Security Early Edition",
-   "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
-  },
-  {
-   "title": "FDD Overnight Brief",
-   "url": "https://www.fdd.org/overnight-brief/december-8-2026/"
-  },
-  {
-   "title": "Techmeme",
-   "url": "https://www.techmeme.com/river"
+   "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
   },
   {
    "title": "The Neuron AI digest",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
   },
   {
-   "title": "Next Horizon science",
-   "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-8-2026.html"
-  },
-  {
-   "title": "Schwab market update",
-   "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+   "title": "Kiplinger Fed live",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
   }
  ]
 }
