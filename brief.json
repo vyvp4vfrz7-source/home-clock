@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-09T17:45+00:00",
+ "updated": "2026-12-10T05:50+00:00",
  "en": {
-  "greeting": "Good evening — Wednesday 9 December",
+  "greeting": "Good morning — Thursday 10 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Houthi missile strike injures 13 at Riyadh's Kingdom Tower",
-      "d": "Missile fragments damaged the base of the Saudi capital's landmark tower; the coalition says it intercepted two ballistic missiles. It widens the Iran-linked conflict deep into Saudi Arabia.",
-      "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+      "t": "Israel's Knesset votes today on Eisenkot-led government",
+      "d": "Opposition parties repealed key parts of Netanyahu's judicial overhaul and set a Thursday vote to install Gadi Eisenkot as PM, which would end Netanyahu's long rule.",
+      "u": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
      },
      {
-      "t": "Germany's AfD wins first state premiership",
-      "d": "Saxony-Anhalt's parliament elected an AfD politician as state premier, the first far-right leader of a German state since the Second World War — a major shock to Germany's mainstream parties.",
-      "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+      "t": "US Fed raises rates again, defying Trump",
+      "d": "The Fed lifted rates by a quarter point to 4-4.25%, its second hike this year, in a unanimous vote. Chair Kevin Warsh said inflation is still too high; the White House called the Fed political.",
+      "u": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
      },
      {
-      "t": "Russia pounds Kyiv and Zaporizhzhia as prisoner swap talks continue",
-      "d": "Moscow launched a large overnight air attack, while US envoys Witkoff and Kushner discussed a big prisoner exchange with the Kremlin before Christmas.",
-      "u": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197"
+      "t": "Saudi-led coalition pounds Houthis after Riyadh tower strike",
+      "d": "Saudi-led and Yemeni government forces stepped up air strikes on Houthi-held areas after a Houthi drone hit Riyadh's landmark Faisaliah Tower, widening the Yemen conflict.",
+      "u": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Knesset to vote on Eisenkot's new Israeli government",
-      "d": "Israel's parliament will hold a confidence vote on Thursday on Prime Minister-elect Gadi Eisenkot's coalition, which would end the Netanyahu era.",
-      "u": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
+      "t": "Rubio calls for immediate 90-day ceasefire in Sudan",
+      "d": "The US secretary of state urged a three-month truce in Sudan's civil war, days after the UAE quit the Quad mediation group.",
+      "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
      },
      {
-      "t": "Afghanistan says it struck Pakistan in retaliation",
-      "d": "Kabul claims it hit targets in Balochistan after Pakistani airstrikes; Islamabad denies it. Border fighting between the neighbours keeps escalating.",
-      "u": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/"
+      "t": "Canada unveils 'North Star' foreign policy to rely less on US",
+      "d": "Canada's first foreign policy update in two decades aims to cut dependence on the US and widen ties with China, India and others.",
+      "u": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
      },
      {
-      "t": "TikTok is first firm fined under Australia's under-16 ban",
-      "d": "Australia's eSafety regulator fined TikTok for failing to hand over documents, the first penalty under the world-first social media ban for children.",
-      "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+      "t": "Iran shuts offices for a day over flu surge and fuel shortage",
+      "d": "Iran closed most government offices and moved schools and universities online for a day to slow a flu outbreak and save winter fuel.",
+      "u": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
      },
      {
-      "t": "Kenyan court strikes down $2.5bn US health deal",
-      "d": "Kenya's High Court ruled the US health funding agreement unconstitutional, a setback for Washington's new bilateral approach to foreign aid.",
-      "u": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
+      "t": "US House passes curbs on officials buying stocks",
+      "d": "A bipartisan bill restricting officeholders from buying individual stocks passed the House, though a broader version failed.",
+      "u": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Fed expected to raise rates again tonight",
-      "d": "The Federal Reserve announces its decision at 7pm UK time; markets price a ~95% chance of a quarter-point hike to 4.00–4.25%, despite Trump pressing Chair Kevin Warsh for cuts.",
-      "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      "t": "Nvidia files late quarterly report, flags control weaknesses",
+      "d": "Nvidia filed its overdue 10-Q after disclosing material weaknesses in financial reporting controls, adding to scrutiny over governance and China chip sales.",
+      "u": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
      },
      {
-      "t": "Nvidia under pressure over servers diverted to China",
-      "d": "US prosecutors accuse a Chinese businessman of routing Nvidia-equipped servers to China via Singapore's Megaspeed; Jensen Huang testifies to Congress on Thursday and Nvidia's filing is delayed.",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+      "t": "Wall Street flat after Fed hike and hint of more",
+      "d": "The S&P 500 closed roughly unchanged as the Fed signalled further rate rises could come in 2027.",
+      "u": "https://www.thestandard.com.hk/finance/article/350944/SP-500-finishes-about-flat-after-Fed-raises-rates-flags-more-hikes"
      },
      {
-      "t": "MPs summon JCB boss over vehicles reaching Russia",
-      "d": "The Commons business committee wants answers after a report that over 2,000 JCB machines reached Russia despite sanctions; JCB denies breaking the law.",
-      "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
+      "t": "AI memory chip squeeze to add $300 to new car prices",
+      "d": "A forecast says data centres' hunger for memory chips will raise average new car prices next year; GM and Ford have signed direct deals with Micron.",
+      "u": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
      }
     ]
    },
@@ -72,34 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Claude helps spot a possible new dwarf planet",
-      "d": "A Toronto PhD student used Anthropic's Claude to sift public telescope data and found a candidate object about a third of Pluto's size — not yet confirmed.",
-      "u": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      "t": "Microsoft's Brad Smith: humanity has 'lost control' of AI",
+      "d": "Microsoft's president urged binding US AI laws by mid-2027, including government testing of frontier models, an unusually stark warning from a big AI player.",
+      "u": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
      },
      {
-      "t": "UK to ban public bodies from paying ransomware gangs",
-      "d": "The National Cyber Action Plan bans ransom payments by public-sector and critical-infrastructure bodies and proposes orders curbing suspected hackers online.",
-      "u": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
+      "t": "Google launches Nano Banana 3 with layered image editing",
+      "d": "Google's new image model, rolling out in Search and Gemini, can split pictures into editable layers, make transparent backgrounds and export SVG files.",
+      "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
      },
      {
-      "t": "Google's Nano Banana 3 makes editable designs",
-      "d": "Google's new image model produces layered designs with editable text, and now powers comic-style explainers in Gemini Notebook.",
-      "u": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
+      "t": "New York Times sues SpaceXAI over Grok training",
+      "d": "The Times alleges Grok was trained on its articles without a licence and can reproduce its text, the latest big copyright fight over AI.",
+      "u": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
      },
      {
-      "t": "Canva launches Cora AI agent",
-      "d": "Canva's new agent builds editable presentations and campaigns from a brief, following brand guidelines; it's rolling out to Free and Pro users worldwide.",
-      "u": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      "t": "US charges three over $2.5bn Nvidia chip diversion to China",
+      "d": "Prosecutors say the men funnelled about $2.5 billion of Nvidia GPU servers to China via a firm called Megaspeed, breaching export controls.",
+      "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
      },
      {
-      "t": "Roblox lets players build games by typing",
-      "d": "Roblox's Build feature lets age-verified US players create games on their phones from written instructions.",
-      "u": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+      "t": "AI-driven attacks hit unemployment systems in 17 US states",
+      "d": "At least seven states took their jobless benefit portals offline after automated AI attacks, a sign of how AI is scaling up cybercrime.",
+      "u": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
      },
      {
-      "t": "Nothing's $199 earbuds double as a recorder",
-      "d": "Nothing Ear (note) records and transcribes meetings, with 300 free transcription minutes a month.",
-      "u": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/"
+      "t": "Fortra revokes all Cobalt Strike licence keys after breach",
+      "d": "The maker of the widely used security-testing tool cancelled every licence key after an 'AI-driven cybersecurity event', saying customer data was unaffected.",
+      "u": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
      }
     ]
    },
@@ -107,19 +107,24 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "NHS widens bowel cancer immunotherapy trial",
-      "d": "Patients with untreated advanced bowel cancer in England can join a global trial of a dual-action immunotherapy via the NHS Cancer Vaccine Launch Pad.",
-      "u": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/"
+      "t": "Roman Space Telescope releases first giant images",
+      "d": "NASA published seven huge first images from its new Roman telescope, one of them 10 gigapixels, inviting the public to zoom in and explore.",
+      "u": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
      },
      {
-      "t": "Offering HPV jab younger boosts uptake",
-      "d": "A US study found more children complete the HPV cancer vaccine when it is offered from age nine rather than 11–12.",
-      "u": "https://usnews.com/news/health-news/articles/2026-12-08/more-kids-get-hpv-cancer-vaccine-if-offered-at-a-younger-age-study-finds"
+      "t": "Webb may have spotted the first moons beyond our solar system",
+      "d": "Webb found three possible young moons around a Jupiter-sized planet in the Orion Nebula; if confirmed, they would be the first known exomoons.",
+      "u": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system"
      },
      {
-      "t": "Harvard tool tracks how medical AI behaves in use",
-      "d": "MedLog, an open-source system, logs medical AI decisions after deployment; early tests flagged problems such as excessive alerts.",
-      "u": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world"
+      "t": "NASA ends record 25-year Mars Odyssey mission",
+      "d": "The longest-serving Mars orbiter has run out of propellant after years of reaction wheel trouble, closing a key relay for rovers.",
+      "u": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+     },
+     {
+      "t": "Reported dengue cases up 34-fold since 1990",
+      "d": "A Nature study across 143 countries finds dengue has spread far faster and more intensely than earlier estimates suggested, a growing burden for health systems.",
+      "u": "https://www.brightsurf.com/news/L7VERD08/dengue-growing-faster-and-more-intensely-than-previously-thought.html"
      }
     ]
    },
@@ -127,44 +132,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "British-Iranian charged with spying on Foreign Office staff",
-      "d": "A 45-year-old was charged under the National Security Act; the Foreign Office summoned Iran's ambassador, and a minister linked Iran to a July cyber-attack.",
-      "u": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+      "t": "Burnham won't rule out new household levy to fund BBC",
+      "d": "At PMQs the PM promised a 'fair deal' on the licence fee but refused to rule out a household charge, saying plans will come soon.",
+      "u": "https://www.standard.co.uk/news/politics/bbc-andy-burnham-lisa-nandy-prime-minister-kemi-badenoch-b1308386.html"
      },
      {
-      "t": "73 English universities at risk of insolvency",
-      "d": "The National Audit Office says the number at risk has roughly doubled in two years, with 15 possibly failing within a year.",
-      "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o"
+      "t": "Party leaders hold cross-party talks on social care",
+      "d": "Burnham hosted Badenoch, Davey, Farage and the Greens on reforming social care; all agreed to keep talking.",
+      "u": "https://www.politico.eu/newsletter/london-playbook/london-playbook-pm-inside-the-social-gathering/"
      },
      {
-      "t": "MPs approve £3bn first phase of Parliament repairs",
-      "d": "MPs voted 324–112 to spend £3bn over seven years starting work on the crumbling Palace of Westminster.",
-      "u": "https://www.nbcnews.com/world/united-kingdom/lawmakers-vote-spend-billions-fixing-britains-crumbling-parliament-rcna613640"
+      "t": "UK study: AI out-persuades champion debaters",
+      "d": "The AI Security Institute found frontier models beat expert debaters and fundraisers at persuasion in tests with 80,000+ people.",
+      "u": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月9日星期三",
+  "greeting": "早晨 — 12月10日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "胡塞武裝導彈襲擊利雅得王國大廈 13人傷",
-      "d": "導彈碎片擊中沙特首都地標大廈底部，聯軍稱攔截兩枚彈道導彈。事件顯示與伊朗相關的衝突已深入沙特境內。",
-      "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+      "t": "以色列國會今日表決艾森科特新政府",
+      "d": "反對派廢除內塔尼亞胡司法改革的主要部分，並定於周四表決由艾森科特出任總理的新政府，若通過將結束內塔尼亞胡的長期執政。",
+      "u": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
      },
      {
-      "t": "德國另類選擇黨首奪州總理",
-      "d": "薩克森-安哈特州議會選出另類選擇黨政客出任州總理，是二戰後首位極右州領袖，對德國主流政黨衝擊巨大。",
-      "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+      "t": "美聯儲再加息 無視特朗普減息要求",
+      "d": "美聯儲一致通過加息四分一厘至4至4.25厘，為今年第二次加息。主席沃什指通脹仍然過高，白宮則批評聯儲局政治化。",
+      "u": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
      },
      {
-      "t": "俄軍空襲基輔及扎波羅熱 換囚談判持續",
-      "d": "俄羅斯一夜間發動大規模空襲，美國特使威科夫及庫什納則與克里姆林宮商討在聖誕節前進行大規模換囚。",
-      "u": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197"
+      "t": "沙特聯軍空襲胡塞 報復利雅得大廈遇襲",
+      "d": "胡塞武裝無人機擊中利雅得地標費薩利亞大廈後，沙特聯軍及也門政府軍加強空襲胡塞控制區，也門衝突進一步升級。",
+      "u": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
      }
     ]
    },
@@ -172,24 +177,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "以色列國會將就艾森科特新政府投信任票",
-      "d": "以色列國會周四就候任總理艾森科特的聯合政府進行信任投票，若通過將結束內塔尼亞胡時代。",
-      "u": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
+      "t": "盧比奧促蘇丹即時停火90日",
+      "d": "美國國務卿盧比奧呼籲蘇丹內戰雙方立即停火三個月，此前數日阿聯酋剛退出四方調停小組。",
+      "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
      },
      {
-      "t": "阿富汗稱報復襲擊巴基斯坦",
-      "d": "喀布爾聲稱因應巴基斯坦空襲而打擊俾路支省目標，伊斯蘭堡否認。兩國邊境衝突持續升級。",
-      "u": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/"
+      "t": "加拿大推「北極星」外交政策 減少依賴美國",
+      "d": "加拿大公布二十年來首份外交政策更新，目標是減少對美國依賴，並擴展與中國、印度等國的關係。",
+      "u": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
      },
      {
-      "t": "TikTok成首間因澳洲16歲以下禁令被罰公司",
-      "d": "澳洲網絡安全專員因TikTok未有交出文件而罰款，是全球首個兒童社交媒體禁令下的首宗罰款。",
-      "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+      "t": "伊朗因流感及燃料短缺停工一日",
+      "d": "伊朗關閉大部分政府部門一日，學校及大學改為網上授課，以減慢流感爆發及節省冬季燃料。",
+      "u": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
      },
      {
-      "t": "肯尼亞法院裁定25億美元美國醫療協議違憲",
-      "d": "肯尼亞高等法院裁定與美國的醫療資助協議違憲，令華盛頓新的雙邊援助模式受挫。",
-      "u": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
+      "t": "美眾議院通過限制官員買股票",
+      "d": "眾議院通過兩黨法案，限制公職人員購買個別股票，但範圍更廣的版本未獲通過。",
+      "u": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
      }
     ]
    },
@@ -197,19 +202,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "聯儲局今晚料再加息",
-      "d": "聯儲局英國時間晚上7時公布議息結果，市場預料加息四分一厘至4至4.25厘的機會約95%，儘管特朗普向主席華殊施壓要求減息。",
-      "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      "t": "Nvidia延遲提交季報 承認內控有重大缺陷",
+      "d": "Nvidia遲交季度報告，並披露財務報告內部監控存在重大缺陷，公司管治及對華晶片銷售再受關注。",
+      "u": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
      },
      {
-      "t": "Nvidia伺服器涉轉運中國 壓力增",
-      "d": "美國檢方指控一名中國商人經新加坡Megaspeed把裝有Nvidia晶片的伺服器運往中國；黃仁勳周四到國會作證，Nvidia季度報告亦延遲。",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+      "t": "美股持平 聯儲局暗示續加息",
+      "d": "標普500指數收市大致持平，聯儲局暗示2027年或再加息。",
+      "u": "https://www.thestandard.com.hk/finance/article/350944/SP-500-finishes-about-flat-after-Fed-raises-rates-flags-more-hikes"
      },
      {
-      "t": "國會議員傳召JCB老闆 涉車輛流入俄羅斯",
-      "d": "有報道指逾2,000部JCB機械在制裁下仍流入俄羅斯，下議院商業委員會要求解釋；JCB否認違法。",
-      "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
+      "t": "AI搶晶片 明年新車平均貴300美元",
+      "d": "報告預測數據中心大量需求記憶體晶片，將令明年新車平均售價上升約300美元，GM及Ford已直接與Micron簽約供貨。",
+      "u": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
      }
     ]
    },
@@ -217,34 +222,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Claude協助發現疑似新矮行星",
-      "d": "多倫多博士生利用Anthropic的Claude分析公開望遠鏡數據，發現一個約冥王星三分一大小的候選天體，仍待確認。",
-      "u": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      "t": "微軟總裁史密斯：人類已「失去對AI的控制」",
+      "d": "微軟總裁史密斯促請美國於2027年中前立法規管AI，包括由政府測試前沿模型，作為AI巨頭罕見地發出嚴厲警告。",
+      "u": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
      },
      {
-      "t": "英國擬禁公營機構向勒索軟件集團付贖金",
-      "d": "國家網絡行動計劃禁止公營及關鍵基建機構支付贖金，並建議頒令限制涉嫌黑客的網上活動。",
-      "u": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
+      "t": "Google推Nano Banana 3 支援圖層編輯",
+      "d": "Google新圖像模型已推至搜尋及Gemini，可將圖片分拆成可編輯圖層、製作透明背景及輸出SVG檔。",
+      "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
      },
      {
-      "t": "Google Nano Banana 3可生成可編輯設計",
-      "d": "Google新圖像模型可生成分層設計及可修改文字，並為Gemini Notebook的漫畫式解說提供支援。",
-      "u": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
+      "t": "《紐約時報》控告SpaceXAI以其文章訓練Grok",
+      "d": "《紐約時報》指Grok未經授權以其文章訓練，並能重現報道內容，是AI版權爭議的最新大案。",
+      "u": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
      },
      {
-      "t": "Canva推出AI助理Cora",
-      "d": "Canva新AI助理可按簡介及品牌指引製作可編輯簡報和宣傳物料，正向全球免費及Pro用戶推出。",
-      "u": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      "t": "美國起訴三人 涉將25億美元Nvidia晶片轉運中國",
+      "d": "檢方指三人透過Megaspeed公司把約25億美元的Nvidia GPU伺服器轉運至中國，違反出口管制。",
+      "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
      },
      {
-      "t": "Roblox讓玩家打字即可製作遊戲",
-      "d": "Roblox新功能Build讓已核實年齡的美國玩家以文字指令在手機上製作遊戲。",
-      "u": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+      "t": "AI網絡攻擊波及美國17州失業救濟系統",
+      "d": "最少七個州因AI自動化攻擊而關閉失業救濟網站，反映AI正令網絡犯罪規模急增。",
+      "u": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
      },
      {
-      "t": "Nothing推199美元可錄音耳機",
-      "d": "Nothing Ear (note)可錄音及轉錄會議內容，每月免費轉錄300分鐘。",
-      "u": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/"
+      "t": "Fortra遇襲後撤銷所有Cobalt Strike授權",
+      "d": "保安測試工具Cobalt Strike開發商Fortra因「AI驅動的網絡保安事件」撤銷全部授權金鑰，稱客戶資料未受影響。",
+      "u": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
      }
     ]
    },
@@ -252,19 +257,24 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "NHS擴大腸癌免疫治療試驗",
-      "d": "英格蘭未經治療的晚期腸癌病人可經NHS癌症疫苗計劃參加一項雙效免疫療法的全球試驗。",
-      "u": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/"
+      "t": "羅曼太空望遠鏡發布首批巨型影像",
+      "d": "NASA公布新羅曼太空望遠鏡首批七幅巨型影像，其中一幅達100億像素，邀請公眾放大探索。",
+      "u": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
      },
      {
-      "t": "提早接種HPV疫苗可提高接種率",
-      "d": "美國研究發現，由9歲而非11至12歲開始提供HPV防癌疫苗，完成接種的兒童較多。",
-      "u": "https://usnews.com/news/health-news/articles/2026-12-08/more-kids-get-hpv-cancer-vaccine-if-offered-at-a-younger-age-study-finds"
+      "t": "韋伯望遠鏡或發現首批太陽系外衛星",
+      "d": "韋伯在獵戶座星雲一顆木星大小的行星周圍發現三個可能的年輕衛星，若獲證實將是首批已知系外衛星。",
+      "u": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system"
      },
      {
-      "t": "哈佛新工具監察醫療AI實際表現",
-      "d": "開源系統MedLog記錄醫療AI上線後的決定，初步測試發現警示過多等問題。",
-      "u": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world"
+      "t": "NASA火星奧德賽號完成25年任務",
+      "d": "服役最久的火星軌道器在反應輪多年故障後燃料耗盡，任務結束，火星車少了一個重要通訊中繼。",
+      "u": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+     },
+     {
+      "t": "登革熱個案自1990年增34倍",
+      "d": "《自然》研究涵蓋143國，發現登革熱擴散速度及嚴重程度遠超以往估計。",
+      "u": "https://www.brightsurf.com/news/L7VERD08/dengue-growing-faster-and-more-intensely-than-previously-thought.html"
      }
     ]
    },
@@ -272,19 +282,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英伊雙重國籍男子被控監視外交部職員",
-      "d": "一名45歲男子被控違反《國家安全法》；外交部召見伊朗大使，部長並指伊朗與7月一宗網絡攻擊有關。",
-      "u": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+      "t": "賓咸不排除向住戶徵費資助BBC",
+      "d": "首相賓咸在首相答問時承諾牌照費會有「公平方案」，但不排除向住戶徵費，指計劃快將公布。",
+      "u": "https://www.standard.co.uk/news/politics/bbc-andy-burnham-lisa-nandy-prime-minister-kemi-badenoch-b1308386.html"
      },
      {
-      "t": "英格蘭73間大學面臨破產風險",
-      "d": "國家審計署指面臨風險的大學數目兩年內近倍增，其中15間或一年內倒閉。",
-      "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o"
+      "t": "各黨領袖就社會護理改革會談",
+      "d": "賓咸邀請貝嘉玲、戴維、法拉奇及綠黨商討社會護理改革，各方同意繼續對話。",
+      "u": "https://www.politico.eu/newsletter/london-playbook/london-playbook-pm-inside-the-social-gathering/"
      },
      {
-      "t": "議員通過30億鎊國會大樓首階段維修",
-      "d": "下議院以324票對112票通過，在七年內動用30億英鎊展開西敏宮維修工程。",
-      "u": "https://www.nbcnews.com/world/united-kingdom/lawmakers-vote-spend-billions-fixing-britains-crumbling-parliament-rcna613640"
+      "t": "英國研究：AI說服力勝辯論冠軍",
+      "d": "英國AI安全研究所逾八萬人參與的測試顯示，前沿AI模型的說服力勝過辯論冠軍及專業籌款人。",
+      "u": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
      }
     ]
    }
@@ -292,28 +302,96 @@
  },
  "sources": [
   {
-   "title": "BBC News",
-   "url": "https://www.bbc.co.uk/news"
+   "title": "Israel's Knesset votes today on Eisenkot-led government",
+   "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
   },
   {
-   "title": "Reuters",
-   "url": "https://www.reuters.com/"
+   "title": "US Fed raises rates again, defying Trump",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
   },
   {
-   "title": "AP News",
-   "url": "https://apnews.com/"
+   "title": "Saudi-led coalition pounds Houthis after Riyadh tower strike",
+   "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
   },
   {
-   "title": "Just Security Early Edition",
-   "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+   "title": "Rubio calls for immediate 90-day ceasefire in Sudan",
+   "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
   },
   {
-   "title": "The Neuron AI digest",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+   "title": "Canada unveils 'North Star' foreign policy to rely less on US",
+   "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
   },
   {
-   "title": "Kiplinger Fed live",
-   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+   "title": "Iran shuts offices for a day over flu surge and fuel shortage",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
+  },
+  {
+   "title": "US House passes curbs on officials buying stocks",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
+  },
+  {
+   "title": "Nvidia files late quarterly report, flags control weaknesses",
+   "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+  },
+  {
+   "title": "Wall Street flat after Fed hike and hint of more",
+   "url": "https://www.thestandard.com.hk/finance/article/350944/SP-500-finishes-about-flat-after-Fed-raises-rates-flags-more-hikes"
+  },
+  {
+   "title": "AI memory chip squeeze to add $300 to new car prices",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+  },
+  {
+   "title": "Microsoft's Brad Smith: humanity has 'lost control' of AI",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+  },
+  {
+   "title": "Google launches Nano Banana 3 with layered image editing",
+   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+  },
+  {
+   "title": "New York Times sues SpaceXAI over Grok training",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  {
+   "title": "US charges three over $2.5bn Nvidia chip diversion to China",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+  },
+  {
+   "title": "AI-driven attacks hit unemployment systems in 17 US states",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+  },
+  {
+   "title": "Fortra revokes all Cobalt Strike licence keys after breach",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+  },
+  {
+   "title": "Roman Space Telescope releases first giant images",
+   "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
+  },
+  {
+   "title": "Webb may have spotted the first moons beyond our solar system",
+   "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system"
+  },
+  {
+   "title": "NASA ends record 25-year Mars Odyssey mission",
+   "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+  },
+  {
+   "title": "Reported dengue cases up 34-fold since 1990",
+   "url": "https://www.brightsurf.com/news/L7VERD08/dengue-growing-faster-and-more-intensely-than-previously-thought.html"
+  },
+  {
+   "title": "Burnham won't rule out new household levy to fund BBC",
+   "url": "https://www.standard.co.uk/news/politics/bbc-andy-burnham-lisa-nandy-prime-minister-kemi-badenoch-b1308386.html"
+  },
+  {
+   "title": "Party leaders hold cross-party talks on social care",
+   "url": "https://www.politico.eu/newsletter/london-playbook/london-playbook-pm-inside-the-social-gathering/"
+  },
+  {
+   "title": "UK study: AI out-persuades champion debaters",
+   "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
   }
  ]
 }
