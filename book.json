@@ -1,64 +1,62 @@
 {
- "date": "2026-12-09",
- "updated": "2026-12-09T05:09:50+00:00",
- "id": "that-which-feeds-us-keala-kendall",
- "t": "That Which Feeds Us: A Hawaiian Gothic",
- "tz": "《滋養我們之物：夏威夷哥德小說》",
+ "date": "2026-12-10",
+ "updated": "2026-12-10T05:09:00+00:00",
+ "id": "the-siren-tomi-adeyemi",
+ "t": "The Siren",
+ "tz": "海妖",
  "tz_note": "暫譯",
- "a": "Keala Kendall",
- "published": "5 May 2026",
- "publisher": "Random House Books for Young Readers (US; available in the UK as an import)",
- "pages": 352,
- "age": "14+",
+ "a": "Tomi Adeyemi",
+ "az": "托米·阿德耶米",
+ "published": "1 Oct 2026",
+ "publisher": "First Ink (Pan Macmillan); Henry Holt (US)",
+ "pages": 400,
+ "age": "16+",
  "isbn": [
-  "9798217117963"
+  "9781035078769",
+  "9781250404756"
  ],
- "cover_url": "https://images3.penguinrandomhouse.com/smedia/9798217117963",
+ "cover_url": "https://ik.imagekit.io/panmac/tr:f-jpg,di-placeholder_portrait_aMjPtD9YZ.jpg,w-350/edition/9781035078790.jpg",
  "tag": "小說",
- "en": "Nineteen-year-old Lehua, a Native Hawaiian, sails to Kōpaʻa Island to find her estranged twin sister, Ohia, who vanished after taking a job at a luxury wellness resort with no phone signal. The manager insists Ohia used a fake name and left after a week. When Lehua misses the last boat and a storm closes in, she is stuck among rich guests and wary staff, troubled by strange dreams and warnings to leave. Digging into the island's sugar-plantation past and the missionary family who took the land, she finds horrors old and new. A gothic mystery for teens and adults who like their scares with real history behind them.",
- "zh": "十九歲嘅夏威夷原住民少女 Lehua，為咗搵失蹤嘅孿生妹妹 Ohia，獨自坐船去到 Kōpaʻa 島上一間冇電話訊號嘅高級養生度假村。經理話 Ohia 用假名打工，做咗一個禮拜就走咗。點知 Lehua 錯過咗最後一班船，風暴又就嚟到，佢被困喺有錢住客同古怪員工之間，晚晚發怪夢，仲有人警告佢快啲走。佢越查越發現，呢個島以前係甘蔗種植園，土地當年俾傳教士家族霸咗，而過去嘅陰影仲未散。一本有歷史深度嘅哥德式恐怖懸疑小說，啱鍾意驚嚇又想認識夏威夷文化嘅青少年同成年讀者。",
+ "en": "Emery Coleman is eighteen, from Detroit, and has just arrived at Dartmouth College on a scholarship. She is hiding a past that includes a stay in a psychiatric ward, and she badly wants to fit in. When the Sirens, a glamorous and secretive circle of women led by the magnetic Roux, choose her as one of four new pledges, it feels like belonging at last. But the group draws on a dark power, and Emery starts to wonder what it will cost her, and whether she might take that power for herself. A tense, stand-alone speculative thriller from the author of Children of Blood and Bone, for older teens and young adults.",
+ "zh": "Emery Coleman 十八歲，由底特律嚟，靠獎學金入讀美國名校 Dartmouth。佢心入面收埋一段過去：曾經因為聽到聲音而入過精神科病房，所以好想重新開始、融入新環境。神秘又耀眼嘅女生組織「Sirens」由充滿魅力嘅 Roux 帶領，竟然揀咗佢做四個新成員之一，佢終於覺得有歸屬感。點知呢班人背後有一股黑暗力量，Emery 開始諗：要付出幾大代價？定係乾脆將呢股力量搶過嚟？《血與骨的子民》作者全新獨立驚悚小說，啱十六歲以上讀者。",
  "reviews": [
   {
    "src": "Kirkus Reviews",
-   "d": "Richly atmospheric supernatural horror that also explores diaspora, colonisation's lasting harm and two sisters' tangled bond; vivid and potent.",
-   "dz": "氣氛濃厚嘅超自然恐怖小說，兼談離散、殖民傷痕同姊妹情，鮮明有力。",
-   "url": "https://www.kirkusreviews.com/book-reviews/keala-kendall/that-which-feeds-us/"
+   "d": "Starred review: a forceful, poetic thriller that faces trauma, grief and death head-on and never romanticises mental illness.",
+   "dz": "星級書評：文字有力又富詩意，直面創傷、哀傷同死亡，冇美化精神病。",
+   "url": "https://www.kirkusreviews.com/book-reviews/tomi-adeyemi/the-siren-2/"
   },
   {
-   "src": "SFF Insiders",
-   "d": "Haunting and dreamily terrifying: lush, eerie prose, tense pacing and a rare, convincing Native Hawaiian heroine. A favourite horror read of 2026.",
-   "dz": "文字詭麗、節奏緊湊，原住民主角真實少見，係年度最愛恐怖書之一。",
-   "url": "https://www.sffinsiders.com/blog/review-that-which-feeds-us-by-keala-kendall"
+   "src": "Publishers Weekly (via BookBrowse)",
+   "d": "A real page-turner, with Emery's friendship with a fellow pledge a highlight, though thin side characters and romance weaken it.",
+   "dz": "追住睇停唔到手，友情線最出色，但配角同愛情線略嫌單薄。",
+   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/26875/title/the-siren"
   },
   {
-   "src": "National Book Award",
-   "d": "A finalist for the 2026 US National Book Award for Young People's Literature.",
-   "dz": "入圍2026年美國國家圖書獎青少年文學類決選。",
-   "url": "https://bookriot.com/2026-national-book-award-shortlist-for-young-peoples-literature/"
+   "src": "Kirkus Best Books of 2026",
+   "d": "Picked for Kirkus's list of the best young adult books of 2026.",
+   "dz": "入選 Kirkus 2026 年度最佳青少年小說。",
+   "url": "https://www.kirkusreviews.com/best-of/2026/young-adult/books/"
   }
  ],
- "ken": "A locked-island mystery that is genuinely creepy, with a heroine fighting to save her sister and reclaim her people's story.",
- "kzh": "孤島懸疑真係令人心寒，主角拼命救妹妹，同時為族人奪回自己嘅故事。",
+ "ken": "A dark, addictive campus thriller about wanting to belong, and what you would give up to get there.",
+ "kzh": "一本黑暗又上癮嘅校園驚悚小說：為咗歸屬感，你肯放棄幾多？",
  "sources": [
   {
-   "title": "Penguin Random House: That Which Feeds Us",
-   "url": "https://www.penguinrandomhouse.com/books/796356/that-which-feeds-us-by-keala-kendall/9798217117970"
+   "title": "Kirkus Reviews: The Siren",
+   "url": "https://www.kirkusreviews.com/book-reviews/tomi-adeyemi/the-siren-2/"
   },
   {
-   "title": "Kirkus Reviews: That Which Feeds Us",
-   "url": "https://www.kirkusreviews.com/book-reviews/keala-kendall/that-which-feeds-us/"
+   "title": "BookBrowse: The Siren (media reviews)",
+   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/26875/title/the-siren"
   },
   {
-   "title": "SFF Insiders review",
-   "url": "https://www.sffinsiders.com/blog/review-that-which-feeds-us-by-keala-kendall"
+   "title": "Pan Macmillan: The Siren",
+   "url": "https://www.panmacmillan.com/authors/tomi-adeyemi/the-siren/9781035078790"
   },
   {
-   "title": "Bookshop.org listing",
-   "url": "https://bookshop.org/p/books/that-which-feeds-us-a-hawaiian-gothic-keala-kendall/20b04d30b2c0098f"
-  },
-  {
-   "title": "Book Riot: 2026 National Book Award shortlist, Young People's Literature",
-   "url": "https://bookriot.com/2026-national-book-award-shortlist-for-young-peoples-literature/"
+   "title": "Kirkus Best YA Books of 2026",
+   "url": "https://www.kirkusreviews.com/best-of/2026/young-adult/books/"
   }
  ]
 }
