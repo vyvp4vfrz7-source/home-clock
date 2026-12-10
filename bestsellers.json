@@ -125,41 +125,11 @@
    "en": "New York Times, fiction",
    "flag": "🇺🇸",
    "c": "#9cc7ff",
-   "asof": "December 6, 2026 · Hardcover fiction Top 10",
+   "asof": "December 13, 2026 · Hardcover fiction Top 10",
    "books": [
     {
-     "id": "nyt-dungeon-crawler-carl",
-     "rank": 1,
-     "t": "Dungeon Crawler Carl",
-     "a": "Matt Dinniman",
-     "tag": "小說",
-     "en": "A Coast Guard vet named Carl and his ex-girlfriend’s cat, Princess Donut, are trapped in a fantasy dungeon.",
-     "zh": "",
-     "isbn": "9798217192199"
-    },
-    {
-     "id": "nyt-birth-of-the-witch",
-     "rank": 2,
-     "t": "Birth of the Witch",
-     "a": "Nora Roberts",
-     "tag": "小說",
-     "en": "Thirteen-year-old Neve McShane learns of her magical heritage and is tasked with stopping a growing darkness.",
-     "zh": "",
-     "isbn": "9781250431363"
-    },
-    {
-     "id": "nyt-peculiar-stars",
-     "rank": 3,
-     "t": "Peculiar Stars",
-     "a": "Rebecca Yarros",
-     "tag": "小說",
-     "en": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin..",
-     "zh": "",
-     "isbn": "9781662545634"
-    },
-    {
      "id": "nyt-a-court-of-splintered-harmony",
-     "rank": 4,
+     "rank": 1,
      "t": "A Court of Splintered Harmony",
      "a": "Sarah J. Maas",
      "tag": "小說",
@@ -168,18 +138,8 @@
      "isbn": "9781037200076"
     },
     {
-     "id": "nyt-the-wrath-gods-reap",
-     "rank": 5,
-     "t": "The Wrath Gods Reap",
-     "a": "Abigail Owen",
-     "tag": "小說",
-     "en": "The third book in the Crucible series. Shifts in power happen at the same time that a hidden enemy poses a threat.",
-     "zh": "",
-     "isbn": "9781682816745"
-    },
-    {
      "id": "nyt-the-calamity-club",
-     "rank": 6,
+     "rank": 2,
      "t": "The Calamity Club",
      "a": "Kathryn Stockett",
      "tag": "小說",
@@ -188,18 +148,18 @@
      "isbn": "9781954118812"
     },
     {
-     "id": "nyt-whale-harbor",
-     "rank": 7,
-     "t": "Whale Harbor",
-     "a": "Mary Beth Keane",
+     "id": "nyt-peculiar-stars",
+     "rank": 3,
+     "t": "Peculiar Stars",
+     "a": "Rebecca Yarros",
      "tag": "小說",
-     "en": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+     "en": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin.",
      "zh": "",
-     "isbn": "9781668224632"
+     "isbn": "9781662545634"
     },
     {
      "id": "nyt-the-french-illusion",
-     "rank": 8,
+     "rank": 4,
      "t": "The French Illusion",
      "a": "John Grisham",
      "tag": "小說",
@@ -208,8 +168,28 @@
      "isbn": "9780385550543"
     },
     {
+     "id": "nyt-dungeon-crawler-carl",
+     "rank": 5,
+     "t": "Dungeon Crawler Carl",
+     "a": "Matt Dinniman",
+     "tag": "小說",
+     "en": "A Coast Guard vet named Carl and his ex-girlfriend’s cat, Princess Donut, are trapped in a fantasy dungeon.",
+     "zh": "",
+     "isbn": "9798217192199"
+    },
+    {
+     "id": "nyt-whale-harbor",
+     "rank": 6,
+     "t": "Whale Harbor",
+     "a": "Mary Beth Keane",
+     "tag": "小說",
+     "en": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+     "zh": "",
+     "isbn": "9781668224632"
+    },
+    {
      "id": "nyt-threshing-day",
-     "rank": 9,
+     "rank": 7,
      "t": "Threshing Day",
      "a": "Rebecca Yarros",
      "tag": "小說",
@@ -218,14 +198,34 @@
      "isbn": "9781682818084"
     },
     {
+     "id": "nyt-yesteryear",
+     "rank": 8,
+     "t": "Yesteryear",
+     "a": "Caro Claire Burke",
+     "tag": "小說",
+     "en": "Natalie Heller Mills, a privileged tradwife social media influencer, wakes up to find she is living in the comparatively difficult reality of 1855.",
+     "zh": "",
+     "isbn": "9798217287857"
+    },
+    {
      "id": "nyt-the-witch",
-     "rank": 10,
+     "rank": 9,
      "t": "The Witch",
      "a": "Freida McFadden",
      "tag": "小說",
      "en": "Circumstances force Julia Barlow to retreat to her family’s estate, which contains the dark energy of a 1692 witchcraft execution.",
      "zh": "Julia Barlow 退隱到家族大宅，呢度同 1692 年一宗處決女巫事件有關，而過去似乎仲未放過佢。《女傭》作者嘅懸疑驚慄小說。",
      "isbn": "9781420540475"
+    },
+    {
+     "id": "nyt-a-married-little-christmas",
+     "rank": 10,
+     "t": "A Married Little Christmas",
+     "a": "Abby Jimenez",
+     "tag": "小說",
+     "en": "A collection of three holiday novellas: Sweater Weather , Stealing Christmas and Marry Little Christmas .",
+     "zh": "",
+     "isbn": "9781538780046"
     }
    ]
   },
@@ -235,7 +235,7 @@
    "en": "US indie bookshops (ABA)",
    "flag": "📚",
    "c": "#f3a6c0",
-   "asof": "December 2, 2026 · Hardcover fiction Top 10",
+   "asof": "December 9, 2026 · Hardcover fiction Top 10",
    "books": [
     {
      "id": "ib-9781954118812",
@@ -248,18 +248,8 @@
      "isbn": "9781954118812"
     },
     {
-     "id": "ib-9781639739134",
-     "rank": 2,
-     "t": "A Court of Splintered Harmony",
-     "a": "Sarah J. Maas",
-     "tag": "小說",
-     "en": "Romance, danger, and intrigue await you in the breathtaking sixth book in the #1 bestselling Court of Thorns and Roses (ACOTAR) series.",
-     "zh": "奇幻系列《荊棘與玫瑰之庭》第六集。舊盟友要重新聯手，對抗不死者 Koschei 嘅威脅。",
-     "isbn": "9781639739134"
-    },
-    {
      "id": "ib-9780385550345",
-     "rank": 3,
+     "rank": 2,
      "t": "The Pirate Queen",
      "a": "Ariel Lawhon",
      "tag": "小說",
@@ -269,13 +259,23 @@
     },
     {
      "id": "ib-9780063577541",
-     "rank": 4,
+     "rank": 3,
      "t": "Partita",
      "a": "Barbara Kingsolver",
      "tag": "小說",
      "en": "A story of a brief, passionate, life-changing love affair, wrapped up in what might be the greatest romance of all: our eternal human longing for art and beauty. An October 2026 Indie Next Pick.",
      "zh": "憑《惡魔銅頭蛇》奪普立茲獎嘅 Barbara Kingsolver 最新小說。",
      "isbn": "9780063577541"
+    },
+    {
+     "id": "ib-9798217438655",
+     "rank": 4,
+     "t": "The End of Everything",
+     "a": "M. John Harrison",
+     "tag": "小說",
+     "en": "Phillip has fished out of the water an object he can't keep. A creature that keeps changing. An artifact he must take inland, before it destroys everything he thinks he knows.",
+     "zh": "",
+     "isbn": "9798217438655"
     },
     {
      "id": "ib-9781538752036",
@@ -298,28 +298,18 @@
      "isbn": "9780063511637"
     },
     {
-     "id": "ib-9781668251065",
+     "id": "ib-9781250284549",
      "rank": 7,
-     "t": "Peck & Peck",
-     "a": "Bonnie Garmus",
+     "t": "Mad Mabel",
+     "a": "Sally Hepworth",
      "tag": "小說",
-     "en": "It’s 1982, New York City. Crime is on the rise, muggings are in the streets, and Batter Gray, recent college graduate with a skill that no one wants — an “ear” for poetry — is worried about his future. An October 2026 Indie Next Pick.",
-     "zh": "《化學課》作者 Bonnie Garmus 嘅第二本小說。",
-     "isbn": "9781668251065"
-    },
-    {
-     "id": "ib-9781538780046",
-     "rank": 8,
-     "t": "A Married Little Christmas (Deluxe Edition)",
-     "a": "Abby Jimenez",
-     "tag": "小說",
-     "en": "Bring on the holiday cheer in this delightful collection of three feel-good novellas from the bestselling author of The Night We Met — with bonus recipes and full-page illustrations, perfect for gifting!",
+     "en": "There are two kinds of people no one ever expects to be murderers: little girls and old ladies. Meet Mad Mabel. A May 2026 Indie Next Pick.",
      "zh": "",
-     "isbn": "9781538780046"
+     "isbn": "9781250284549"
     },
     {
      "id": "ib-9780593804216",
-     "rank": 9,
+     "rank": 8,
      "t": "Yesteryear (Indies Introduce)",
      "a": "Caro Claire Burke",
      "tag": "小說",
@@ -328,14 +318,24 @@
      "isbn": "9780593804216"
     },
     {
-     "id": "ib-9781250462428",
-     "rank": 10,
-     "t": "Murmuration",
-     "a": "TJ Klune",
+     "id": "ib-9781668251065",
+     "rank": 9,
+     "t": "Peck & Peck",
+     "a": "Bonnie Garmus",
      "tag": "小說",
-     "en": "A timeless speculative romance set in a perfect little town with a big dark secret by bestselling author TJ Klune. A December 2026 Indie Next Pick.",
+     "en": "It’s 1982, New York City. Crime is on the rise, muggings are in the streets, and Batter Gray, recent college graduate with a skill that no one wants — an “ear” for poetry — is worried about his future. An October 2026 Indie Next Pick.",
+     "zh": "《化學課》作者 Bonnie Garmus 嘅第二本小說。",
+     "isbn": "9781668251065"
+    },
+    {
+     "id": "ib-9781250481801",
+     "rank": 10,
+     "t": "Red, White & Royal Blue: The Private Correspondence",
+     "a": "Casey McQuiston",
+     "tag": "小說",
+     "en": "A brand-new novella told through notes and letters, continuing the unforgettable love story which captured hearts around the world!",
      "zh": "",
-     "isbn": "9781250462428"
+     "isbn": "9781250481801"
     }
    ]
   }
