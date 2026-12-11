@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-11T05:41+00:00",
+ "updated": "2026-12-11T17:55+00:00",
  "en": {
-  "greeting": "Good morning — Friday 11 December",
+  "greeting": "Good evening — Friday 11 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Eisenkot ousts Netanyahu as Israel's new prime minister",
-      "d": "The Knesset backed Gadi Eisenkot's government 58-50 on Thursday, ending Netanyahu's 19-year run. The fragile coalition relies on Arab party Ra'am, with the Joint List abstaining.",
-      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "t": "Senate votes on stopgap as US shutdown deadline hits",
+      "d": "The Senate is voting today on the House-passed bill funding most of government until 19 March, after Democrats blocked an earlier procedural vote. Schumer now backs it, so a shutdown at midnight looks avoidable.",
+      "u": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
      },
      {
-      "t": "Earth tops 2°C of warming in a month for the first time",
-      "d": "Copernicus says November was more than 2°C above pre-industrial levels, the warmest month on record, driven partly by a record-strength El Niño.",
-      "u": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+      "t": "Foreign hackers breach two US Cyber Command networks",
+      "d": "Sources say an adversary got into two Cyber Command networks, following recent intrusions at the FBI and CIA. The Pentagon took some software development systems offline while it investigates.",
+      "u": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
      },
      {
-      "t": "US shutdown deadline tonight as Senate takes up House stopgap",
-      "d": "The House passed a short-term funding bill 344-74; the Senate is now moving to vote on it before Friday's midnight deadline after its own bigger package stalled.",
-      "u": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
+      "t": "House votes to curb Iran war; oil drops to four-month low",
+      "d": "The House passed a fourth Iran war powers resolution 213-208 with four Republicans joining Democrats. Together with Netanyahu's ouster, it sent Brent crude down more than 5%.",
+      "u": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
      }
     ]
    },
@@ -27,14 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "North Korea fires ballistic missiles for a second day",
-      "d": "Seoul says several short-range missiles flew towards the sea, adding to tension in north-east Asia; Japan also reported possible launches.",
-      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
+      "t": "Eisenkot sworn in as Israel's prime minister",
+      "d": "Gadi Eisenkot took office after winning a Knesset confidence vote that ended Benjamin Netanyahu's long rule. He leads a fragile coalition that includes an ultra-Orthodox party.",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
      },
      {
-      "t": "South Korea's parliament impeaches the chief justice",
-      "d": "Lawmakers voted to impeach the top judge over the handling of martial-law cases, a major test of the country's checks and balances.",
-      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
+      "t": "Japan deploys long-range missiles on Hokkaido near Russia",
+      "d": "Tokyo has stationed long-range missiles on its northern island, close to Russian territory. Moscow called the move utterly unacceptable as tensions between the neighbours rise.",
+      "u": "https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow"
+     },
+     {
+      "t": "US embassy in Kyiv switches to remote work under missile fire",
+      "d": "The American embassy told staff to work remotely as Russia kept up heavy missile and drone attacks on Kyiv. It is a sign of how dangerous the capital has become this winter.",
+      "u": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/"
+     },
+     {
+      "t": "Navi Pillay accepts Nobel Peace Prize, defends ICC",
+      "d": "The South African jurist received the prize in Oslo and used her speech to defend the International Criminal Court against US sanctions and the wider attack on international law.",
+      "u": "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204"
      }
     ]
    },
@@ -42,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Fed raises rates to 4–4.25% and signals more hikes",
-      "d": "The US central bank lifted rates by a quarter point despite Trump's calls for cuts, and pencilled in further rises in 2027 to fight inflation.",
-      "u": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+      "t": "Wall Street rebounds as falling oil eases rate fears",
+      "d": "US stocks rose on Friday, with the Nasdaq up about 1%, as cheaper oil offset worries about more Fed hikes and AI data-centre setbacks. All three indexes still face a weekly loss.",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
      },
      {
-      "t": "Nscale pauses $45bn data-centre build for Anthropic",
-      "d": "The UK-based AI cloud firm halted work on a major US campus for Anthropic, sending partner Aker's shares lower and raising doubts about AI infrastructure plans.",
-      "u": "https://investing.com/news/stock-market-news/aker-shares-slide-after-nscale-pauses-45bn-anthropic-data-centre-project-5078426"
+      "t": "DeepSeek eyes $250bn valuation in Shanghai listing",
+      "d": "China's DeepSeek is weighing an IPO at about $250bn, aiming to file by early February and list around mid-2027, sources say. It would be one of the biggest AI listings ever.",
+      "u": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
      },
      {
-      "t": "Broadcom beats forecasts on surging AI chip demand",
-      "d": "Broadcom reported strong quarterly sales and gave an above-forecast outlook on custom AI chips, while Adobe shares fell on a weak forecast.",
-      "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      "t": "Protests threaten India's $200bn AI data-centre plans",
+      "d": "Local protests over land, water and power are spreading against planned data centres from Ambani, Adani, Google and Amazon, putting India's ambition to be an AI hub at risk.",
+      "u": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
      }
     ]
    },
@@ -62,29 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Time names Anthropic's Dario Amodei Person of the Year",
-      "d": "The magazine cited Anthropic's role in the AI boom and its huge planned IPO, calling Amodei a 'reluctant businessman' and a 'perplexing paradox'.",
-      "u": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+      "t": "Jensen Huang has another rough day in Congress",
+      "d": "Lawmakers were scathing after Nvidia's CEO testified in a closed hearing on chip smuggling and his handling of devices. Scrutiny is widening to how the Commerce Department enforced export controls.",
+      "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
      },
      {
-      "t": "AI-assisted cyberattacks knock US unemployment sites offline",
-      "d": "Seven US states took their unemployment benefit portals offline after attacks that officials say used AI tools, showing how AI is speeding up hacking.",
-      "u": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+      "t": "Nvidia to keep ownership of chips sent to regional clouds",
+      "d": "Huang told Congress Nvidia will change its sales model and retain ownership of some systems so it can track where its chips end up, a response to smuggling worries.",
+      "u": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
      },
      {
-      "t": "Flaws expose passport data of world leaders and executives",
-      "d": "Researchers found weaknesses in six countries' border systems that exposed sensitive passport details, raising identity-fraud and security risks.",
-      "u": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+      "t": "AI-assisted hacks far more common than reported",
+      "d": "Thousands of cyberattacks now use AI tools to find and exploit weaknesses, far more than publicly disclosed, as officials warn defenders are falling behind.",
+      "u": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks"
      },
      {
-      "t": "Republican senator proposes one-year data-centre moratorium",
-      "d": "Josh Hawley's bill would pause new data-centre construction, the first such push from a Republican as power and water worries grow.",
-      "u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      "t": "US Air Force locks down software platform over Chinese code",
+      "d": "The Air Force restricted access to its Platform One software delivery system after an AI firm flagged Chinese-made code inside it, sources say.",
+      "u": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
      },
      {
-      "t": "US chip curbs stall Southeast Asia's data-centre boom",
-      "d": "Construction is halting at sites built partly for Chinese firms seeking Nvidia computing, as Washington tightens export enforcement.",
-      "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+      "t": "Anthropic opens Claude Duet to everyone on paid plans",
+      "d": "Claude Duet has left research preview and is now available without a waitlist in over 150 countries on Pro, Max, Ultra and Team plans.",
+      "u": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
      }
     ]
    },
@@ -92,14 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Nipah virus outbreak kills five in southern India",
-      "d": "Telangana has quarantined nearly 700 people; officials think infections began at a gathering where palm toddy may have been contaminated by fruit bats.",
-      "u": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+      "t": "Blood test spots most bowel cancers",
+      "d": "A new blood test found 89% of colorectal cancer patients and correctly cleared 98% of healthy people. It could spare many people unnecessary colonoscopies and may catch precancerous growths.",
+      "u": "https://www.brightsurf.com/news/L592OXR8/blood-test-could-detect-colorectal-cancer-and-potentially-prevent-thousands-of-unnecessary-colonoscopies.html"
      },
      {
-      "t": "Met Office: 2027 likely to be hottest year on record",
-      "d": "Forecasters expect global temperatures about 1.7°C above pre-industrial levels next year, as warming nears the 1.5°C Paris threshold.",
-      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+      "t": "Tired junior doctors as impaired as drink-drivers",
+      "d": "Up to a third of overnight shifts left trainee doctors with alertness as poor as someone over the legal alcohol limit, raising safety concerns about the drive home.",
+      "u": "https://www.brightsurf.com/news/1ZZPDGR1/study-shows-up-to-a-third-of-overnight-trainee-doctor-shifts-results-in-impaired-awareness-for-driving-home-similar-to-that-caused-by-unsafe-blood-alcohol-levels.html"
+     },
+     {
+      "t": "Tougher perovskite solar cell keeps 97% power for months",
+      "d": "Researchers made a perovskite cell that kept 97% of its performance for three months without protective sealing, a step towards cheaper, longer-lasting solar panels.",
+      "u": "https://www.brightsurf.com/news/8Y4GOEZL/a-perovskite-solar-cell-built-to-last.html"
      }
     ]
    },
@@ -107,44 +122,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Hackers access Hargreaves Lansdown client data",
-      "d": "The investment platform says names, birth dates and account balances were exposed, but client money is safe; the ICO has been informed.",
-      "u": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
+      "t": "UK economy flatlines in October",
+      "d": "GDP showed no growth in October as a dip in services and a 4.6% fall in car sales cancelled out gains elsewhere. Economists had expected 0.1% growth; the three-month picture is still up 0.6%.",
+      "u": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-in-october-with-no-growth-recorded"
      },
      {
-      "t": "£70m plan promises named midwife for every pregnancy",
-      "d": "The health secretary announced a maternity care package for England, aiming for full rollout by 2029 after a string of scandals.",
-      "u": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
-     },
-     {
-      "t": "UK blocks visas for Eritrean nationals in returns row",
-      "d": "The government is restricting visits from Eritrea as it tries to force the country to take back migrants with no right to stay.",
-      "u": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+      "t": "Burnham faces big calls before Christmas",
+      "d": "The PM must decide on BBC funding, attend the G20 in Miami, receive Baroness Casey's social care review and launch a 10-year 'Plan for Britain' before the break.",
+      "u": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月11日星期五",
+  "greeting": "晚安 — 12月11日星期五",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "艾森科特取代內塔尼亞胡 出任以色列總理",
-      "d": "以色列國會周四以58票對50票通過艾森科特政府，結束內塔尼亞胡19年執政。新聯合政府依賴阿拉伯政黨拉姆黨支持，基礎脆弱。",
-      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "t": "美國停擺限期屆滿 參議院表決臨時撥款",
+      "d": "參議院今日表決眾議院通過的臨時撥款案，為大部分政府部門提供資金至3月19日。民主黨早前阻撓程序投票，但舒默現已表態支持，午夜停擺料可避免。",
+      "u": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
      },
      {
-      "t": "全球單月升溫首超攝氏2度",
-      "d": "哥白尼氣候變化服務指，11月全球氣溫較工業化前高出逾2度，是有紀錄以來最熱月份，部分源於史上最強厄爾尼諾。",
-      "u": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+      "t": "外國黑客入侵美軍網絡司令部兩個網絡",
+      "d": "消息指敵對國家入侵網絡司令部兩個網絡，此前聯邦調查局及中央情報局亦曾遭入侵。五角大樓已將部分軟件開發系統下線調查。",
+      "u": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
      },
      {
-      "t": "美國政府停擺限期今晚屆滿 參院審議臨時撥款",
-      "d": "眾議院以344票對74票通過短期撥款法案；參議院本身的大型方案受阻後，正趕在周五午夜限期前表決眾院版本。",
-      "u": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
+      "t": "眾議院通過限制伊朗戰爭決議 油價跌至四個月低",
+      "d": "眾議院以213票對208票通過第四項伊朗戰爭權力決議，四名共和黨議員倒戈。加上內塔尼亞胡下台，布蘭特期油急跌逾5%。",
+      "u": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
      }
     ]
    },
@@ -152,14 +162,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "北韓連續第二日試射彈道導彈",
-      "d": "南韓指北韓向海面發射多枚短程導彈，日本亦報告可能有發射，東北亞局勢再趨緊張。",
-      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
+      "t": "艾森科特宣誓出任以色列總理",
+      "d": "艾森科特在議會信任投票中勝出後就任，結束內塔尼亞胡的長期執政。他領導的聯合政府包括一個極端正統派政黨，基礎脆弱。",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
      },
      {
-      "t": "南韓國會彈劾大法院院長",
-      "d": "國會就戒嚴案件處理表決彈劾最高法官，被視為南韓制衡機制的重大考驗。",
-      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
+      "t": "日本在北海道部署遠程導彈 鄰近俄國",
+      "d": "東京在北部島嶼部署遠程導彈，接近俄國領土。莫斯科形容此舉「完全不可接受」，兩國關係日趨緊張。",
+      "u": "https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow"
+     },
+     {
+      "t": "美國駐基輔大使館改為遙距辦公",
+      "d": "俄羅斯持續以導彈及無人機猛烈攻擊基輔，美國大使館要求職員在家工作，反映首都今冬危險程度。",
+      "u": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/"
+     },
+     {
+      "t": "皮萊領取諾貝爾和平獎 力撐國際刑事法院",
+      "d": "南非法學家皮萊在奧斯陸領獎，致辭時為國際刑事法院辯護，反對美國制裁及對國際法的衝擊。",
+      "u": "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204"
      }
     ]
    },
@@ -167,19 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "聯儲局加息至4至4.25厘 預示再加",
-      "d": "美國聯儲局不理特朗普減息要求，加息四分一厘，並預示2027年會再加息以壓抑通脹。",
-      "u": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+      "t": "油價回落紓緩加息憂慮 美股反彈",
+      "d": "美股周五上升，納指升約1%，油價下跌抵銷市場對聯儲局再加息及AI數據中心受挫的憂慮，但三大指數全周仍錄跌幅。",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
      },
      {
-      "t": "Nscale暫停為Anthropic興建450億美元數據中心",
-      "d": "英國AI雲端公司Nscale暫停美國一個大型數據中心工程，合作夥伴Aker股價下挫，引發市場質疑AI基建計劃。",
-      "u": "https://investing.com/news/stock-market-news/aker-shares-slide-after-nscale-pauses-45bn-anthropic-data-centre-project-5078426"
+      "t": "DeepSeek擬上海上市 估值2500億美元",
+      "d": "消息指中國AI公司DeepSeek考慮以約2500億美元估值上市，目標明年2月初遞表、2027年中掛牌，將成史上最大AI招股之一。",
+      "u": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
      },
      {
-      "t": "AI晶片需求強勁 Broadcom業績勝預期",
-      "d": "Broadcom季度銷售強勁，定製AI晶片前景勝預期；Adobe則因預測疲弱股價下跌。",
-      "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      "t": "印度反對聲浪威脅2000億美元AI數據中心計劃",
+      "d": "地方居民就土地、水及電力問題抗議Ambani、Adani、Google及Amazon的數據中心計劃，印度成為AI樞紐的目標受威脅。",
+      "u": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
      }
     ]
    },
@@ -187,29 +207,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "《時代》選Anthropic行政總裁Amodei為年度風雲人物",
-      "d": "雜誌表揚Anthropic在AI熱潮中的角色及其龐大上市計劃，形容Amodei是「不情願的商人」和「令人困惑的矛盾」。",
-      "u": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+      "t": "黃仁勳再於國會受猛烈批評",
+      "d": "Nvidia行政總裁就晶片走私及處理裝置問題出席閉門聆訊後，議員措辭嚴厲，調查更擴大至商務部執行出口管制的情況。",
+      "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
      },
      {
-      "t": "AI輔助網絡攻擊癱瘓美國失業救濟網站",
-      "d": "美國七個州在遭受攻擊後關閉失業救濟網站，官員指黑客利用AI工具，顯示AI正加快網絡攻擊。",
-      "u": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+      "t": "Nvidia將保留區域雲端晶片擁有權",
+      "d": "黃仁勳向國會表示，Nvidia會改變銷售模式，保留部分系統的擁有權，以追蹤晶片去向，回應走私憂慮。",
+      "u": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
      },
      {
-      "t": "系統漏洞洩露各國領袖及高管護照資料",
-      "d": "研究人員發現六個國家的邊境系統有漏洞，令敏感護照資料外洩，增加身份盜用及保安風險。",
-      "u": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+      "t": "AI輔助黑客攻擊遠比公開數字多",
+      "d": "數以千計網絡攻擊已利用AI工具尋找及利用漏洞，數量遠超公開披露，官員警告防守方正落後。",
+      "u": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks"
      },
      {
-      "t": "美國共和黨參議員提案暫停建數據中心一年",
-      "d": "霍利的法案要求暫停興建新數據中心，是首個由共和黨人提出的同類法案，反映各界憂慮用電用水。",
-      "u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      "t": "美國空軍發現中國編寫程式碼 封鎖軟件平台",
+      "d": "消息指一間AI公司在空軍Platform One軟件交付系統內發現中國製程式碼，空軍隨即限制存取。",
+      "u": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
      },
      {
-      "t": "美國晶片管制令東南亞數據中心熱潮受挫",
-      "d": "部分為尋求Nvidia算力的中國企業而建的工地停工，因華府收緊出口管制執法。",
-      "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+      "t": "Anthropic向所有付費用戶開放Claude Duet",
+      "d": "Claude Duet結束研究預覽，在逾150個國家向Pro、Max、Ultra及Team用戶開放，毋須輪候。",
+      "u": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
      }
     ]
    },
@@ -217,14 +237,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "印度南部爆發立百病毒 五人死亡",
-      "d": "特倫甘納邦隔離近700人；當局相信感染源於一次聚會，飲用的棕櫚酒可能受果蝠污染。",
-      "u": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+      "t": "血液測試可驗出大部分大腸癌",
+      "d": "新血液測試找出89%大腸癌病人，並正確排除98%健康人士，可減少不必要的大腸鏡檢查，亦可能發現癌前病變。",
+      "u": "https://www.brightsurf.com/news/L592OXR8/blood-test-could-detect-colorectal-cancer-and-potentially-prevent-thousands-of-unnecessary-colonoscopies.html"
      },
      {
-      "t": "英國氣象局：2027年料成最熱一年",
-      "d": "預測明年全球氣溫較工業化前高約1.7度，升溫已接近《巴黎協定》1.5度門檻。",
-      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+      "t": "疲倦實習醫生狀態如醉駕",
+      "d": "研究發現多達三分之一夜更後，實習醫生的警覺程度差如超過法定酒精限度，駕車回家構成安全隱憂。",
+      "u": "https://www.brightsurf.com/news/1ZZPDGR1/study-shows-up-to-a-third-of-overnight-trainee-doctor-shifts-results-in-impaired-awareness-for-driving-home-similar-to-that-caused-by-unsafe-blood-alcohol-levels.html"
+     },
+     {
+      "t": "更耐用鈣鈦礦太陽能電池 數月保持97%效能",
+      "d": "研究人員製成的鈣鈦礦電池在無封裝下三個月仍保持97%效能，有助製造更便宜耐用的太陽能板。",
+      "u": "https://www.brightsurf.com/news/8Y4GOEZL/a-perovskite-solar-cell-built-to-last.html"
      }
     ]
    },
@@ -232,19 +257,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "黑客入侵Hargreaves Lansdown客戶資料",
-      "d": "投資平台指客戶姓名、出生日期及戶口結餘外洩，但資金安全，已通報資訊專員辦公室。",
-      "u": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
+      "t": "英國10月經濟零增長",
+      "d": "10月國內生產總值零增長，服務業下跌及汽車銷售跌4.6%抵銷其他增長。經濟學家原預期增長0.1%，但三個月計仍增0.6%。",
+      "u": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-in-october-with-no-growth-recorded"
      },
      {
-      "t": "7000萬鎊計劃 每名孕婦獲指定助產士",
-      "d": "衞生大臣公布英格蘭產科護理方案，目標2029年全面推行，回應連串醜聞。",
-      "u": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
-     },
-     {
-      "t": "英國停發厄立特里亞人簽證 爭遣返",
-      "d": "政府限制厄立特里亞國民訪英，以施壓該國接收無權留英的移民。",
-      "u": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+      "t": "賓咸聖誕前面對多項重大決定",
+      "d": "首相須就BBC資助作決定、出席邁阿密G20峰會、接收凱西女爵的社會護理檢討，並在休會前推出十年「英國大計」。",
+      "u": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo"
      }
     ]
    }
@@ -252,76 +272,84 @@
  },
  "sources": [
   {
-   "title": "Al Jazeera",
+   "title": "Senate votes on stopgap as US shutdown deadline hits",
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+  },
+  {
+   "title": "Foreign hackers breach two US Cyber Command networks",
+   "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
+  },
+  {
+   "title": "House votes to curb Iran war; oil drops to four-month low",
+   "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+  },
+  {
+   "title": "Eisenkot sworn in as Israel's prime minister",
    "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+   "title": "Japan deploys long-range missiles on Hokkaido near Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow"
   },
   {
-   "title": "Washington Times",
-   "url": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
+   "title": "US embassy in Kyiv switches to remote work under missile fire",
+   "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/"
   },
   {
-   "title": "Japan Times",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
+   "title": "Navi Pillay accepts Nobel Peace Prize, defends ICC",
+   "url": "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204"
   },
   {
-   "title": "Japan Times",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
+   "title": "Wall Street rebounds as falling oil eases rate fears",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   },
   {
-   "title": "OPB / AP",
-   "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+   "title": "DeepSeek eyes $250bn valuation in Shanghai listing",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
   },
   {
-   "title": "Investing.com",
-   "url": "https://investing.com/news/stock-market-news/aker-shares-slide-after-nscale-pauses-45bn-anthropic-data-centre-project-5078426"
+   "title": "Protests threaten India's $200bn AI data-centre plans",
+   "url": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
   },
   {
-   "title": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   "title": "Jensen Huang has another rough day in Congress",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
   },
   {
-   "title": "TIME",
-   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+   "title": "Nvidia to keep ownership of chips sent to regional clouds",
+   "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
   },
   {
-   "title": "AP",
-   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+   "title": "AI-assisted hacks far more common than reported",
+   "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks"
   },
   {
-   "title": "Wired",
-   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+   "title": "US Air Force locks down software platform over Chinese code",
+   "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
   },
   {
-   "title": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+   "title": "Anthropic opens Claude Duet to everyone on paid plans",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
   },
   {
-   "title": "SCMP",
-   "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+   "title": "Blood test spots most bowel cancers",
+   "url": "https://www.brightsurf.com/news/L592OXR8/blood-test-could-detect-colorectal-cancer-and-potentially-prevent-thousands-of-unnecessary-colonoscopies.html"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+   "title": "Tired junior doctors as impaired as drink-drivers",
+   "url": "https://www.brightsurf.com/news/1ZZPDGR1/study-shows-up-to-a-third-of-overnight-trainee-doctor-shifts-results-in-impaired-awareness-for-driving-home-similar-to-that-caused-by-unsafe-blood-alcohol-levels.html"
   },
   {
-   "title": "Met Office",
-   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+   "title": "Tougher perovskite solar cell keeps 97% power for months",
+   "url": "https://www.brightsurf.com/news/8Y4GOEZL/a-perovskite-solar-cell-built-to-last.html"
   },
   {
-   "title": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
+   "title": "UK economy flatlines in October",
+   "url": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-in-october-with-no-growth-recorded"
   },
   {
-   "title": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
-  },
-  {
-   "title": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+   "title": "Burnham faces big calls before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo"
   }
  ]
 }
