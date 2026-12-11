@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-10T17:41+00:00",
+ "updated": "2026-12-11T05:41+00:00",
  "en": {
-  "greeting": "Good evening — Thursday 10 December",
+  "greeting": "Good morning — Friday 11 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Knesset votes tonight on Eisenkot government, ending Netanyahu era",
-      "d": "Israel's parliament is debating ex-army chief Gadi Eisenkot's minority coalition, now backed by ultra-Orthodox UTJ. He is expected to narrowly win, which would remove Benjamin Netanyahu as prime minister.",
-      "u": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166"
+      "t": "Eisenkot ousts Netanyahu as Israel's new prime minister",
+      "d": "The Knesset backed Gadi Eisenkot's government 58-50 on Thursday, ending Netanyahu's 19-year run. The fragile coalition relies on Arab party Ra'am, with the Joint List abstaining.",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
      },
      {
-      "t": "Fed raises rates again; markets fall as US inflation hits 3.7%",
-      "d": "The Fed lifted rates a quarter point to 4.00-4.25% and signalled more hikes in 2027. November US inflation came in at 3.7%, and the Dow fell 2.2% while the FTSE 100 dropped 0.9%.",
-      "u": "https://www.lbc.co.uk/article/c93b7802b0d44cb79437b536fab3d5fa-5HjdpHR_2/"
+      "t": "Earth tops 2°C of warming in a month for the first time",
+      "d": "Copernicus says November was more than 2°C above pre-industrial levels, the warmest month on record, driven partly by a record-strength El Niño.",
+      "u": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
      },
      {
-      "t": "Wave of cyberattacks hits Australia Post, Woolworths and others",
-      "d": "At least 11 Australian firms say hackers exposed millions of customers' data, and Woolworths' online shop is down for a third day. Ministers warn AI is speeding up attacks and are holding daily crisis talks.",
-      "u": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+      "t": "US shutdown deadline tonight as Senate takes up House stopgap",
+      "d": "The House passed a short-term funding bill 344-74; the Senate is now moving to vote on it before Friday's midnight deadline after its own bigger package stalled.",
+      "u": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
      }
     ]
    },
@@ -27,29 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Rubio keeps 2028 door open, says Ukraine deal not close",
-      "d": "At his year-end press conference, Secretary of State Marco Rubio did not rule out a presidential run. He also criticised Zelensky and warned that a Ukraine peace deal was not imminent.",
-      "u": "https://www.bbc.com/news/articles/c68943jnvq82o"
+      "t": "North Korea fires ballistic missiles for a second day",
+      "d": "Seoul says several short-range missiles flew towards the sea, adding to tension in north-east Asia; Japan also reported possible launches.",
+      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
      },
      {
-      "t": "EU proposes fast-track powers to hit back in trade wars",
-      "d": "The Commission's 'ReadyEU' plan would let it impose tariffs and export controls quickly on countries that retaliate against EU trade policy. Aimed mainly at China, it could also apply to the US.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-09/eu-targets-china-and-us-with-robust-new-trade-defense-powers"
-     },
-     {
-      "t": "Canada's 'North Star' plan aims to cut reliance on the US",
-      "d": "Canada's first full foreign policy strategy in two decades targets doubling exports to non-US markets to C$600bn a year by 2035, with Europe as a cornerstone.",
-      "u": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8"
-     },
-     {
-      "t": "Merz denies his party helped far-right AfD win state premiership",
-      "d": "The AfD's Ulrich Siegmund became Saxony-Anhalt's premier in a secret ballot. Chancellor Merz says there is no evidence CDU members backed him, but has moved to expel one who joined his cabinet.",
-      "u": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
-     },
-     {
-      "t": "FBI chief Kash Patel makes surprise visit to Moscow",
-      "d": "Patel reportedly met the head of Russia's FSB. The US attorney general said cybersecurity and counter-terrorism were on the agenda, though the FBI still sees Russia as a major spy threat.",
-      "u": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+      "t": "South Korea's parliament impeaches the chief justice",
+      "d": "Lawmakers voted to impeach the top judge over the handling of martial-law cases, a major test of the country's checks and balances.",
+      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
      }
     ]
    },
@@ -57,14 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Melrose jumps 22% on £8.8bn private equity bid",
-      "d": "Advent and Bain Capital have proposed buying the FTSE 100 aerospace parts maker, owner of GKN Aerospace. Takeover interest also lifted other aerospace shares across Europe.",
-      "u": "https://www.sharecast.com/news/news-and-announcements/ftse-melrose-industries-takeover-advent-bain-capital--24417560.html"
+      "t": "Fed raises rates to 4–4.25% and signals more hikes",
+      "d": "The US central bank lifted rates by a quarter point despite Trump's calls for cuts, and pencilled in further rises in 2027 to fight inflation.",
+      "u": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
      },
      {
-      "t": "Nvidia cuts Jensen Huang's pay to $1 and flags legal risks",
-      "d": "Delayed filings reveal a grand jury subpoena over chips allegedly diverted to China, possible export-control fines and weak internal controls, as several US agencies investigate.",
-      "u": "https://www.bbc.com/news/articles/cw62pd2vdv0go"
+      "t": "Nscale pauses $45bn data-centre build for Anthropic",
+      "d": "The UK-based AI cloud firm halted work on a major US campus for Anthropic, sending partner Aker's shares lower and raising doubts about AI infrastructure plans.",
+      "u": "https://investing.com/news/stock-market-news/aker-shares-slide-after-nscale-pauses-45bn-anthropic-data-centre-project-5078426"
+     },
+     {
+      "t": "Broadcom beats forecasts on surging AI chip demand",
+      "d": "Broadcom reported strong quarterly sales and gave an above-forecast outlook on custom AI chips, while Adobe shares fell on a weak forecast.",
+      "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
      }
     ]
    },
@@ -72,24 +62,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Google launches Gemini agent and 'minis' AI coworkers for business",
-      "d": "Google's Gemini agent can now run long, multi-step tasks in the cloud for firms worldwide. 'Minis' are AI teammates with their own Workspace accounts, and admins can also pick Anthropic or OpenAI models.",
-      "u": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      "t": "Time names Anthropic's Dario Amodei Person of the Year",
+      "d": "The magazine cited Anthropic's role in the AI boom and its huge planned IPO, calling Amodei a 'reluctant businessman' and a 'perplexing paradox'.",
+      "u": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
      },
      {
-      "t": "OpenAI adds three-step safety interventions to ChatGPT",
-      "d": "ChatGPT will now warn users, end conversations with crisis-support links, or restrict accounts for 24 hours in the most serious cases. It follows a court filing linking ChatGPT content to a Canadian attack.",
-      "u": "https://www.businesstoday.in/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10"
+      "t": "AI-assisted cyberattacks knock US unemployment sites offline",
+      "d": "Seven US states took their unemployment benefit portals offline after attacks that officials say used AI tools, showing how AI is speeding up hacking.",
+      "u": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
      },
      {
-      "t": "New York Times sues SpaceX's AI unit over Grok",
-      "d": "The newspaper says Grok was trained on millions of its articles and can repeat them almost word for word. It wants damages and for Grok models built on its work to be destroyed.",
-      "u": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+      "t": "Flaws expose passport data of world leaders and executives",
+      "d": "Researchers found weaknesses in six countries' border systems that exposed sensitive passport details, raising identity-fraud and security risks.",
+      "u": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
      },
      {
-      "t": "Microsoft's December patch fixes a record 1,329 security flaws",
-      "d": "The update includes a critical .NET bug affecting Exchange and SharePoint that was found with the help of OpenAI's AI tools, showing how AI is now hunting software holes at scale.",
-      "u": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+      "t": "Republican senator proposes one-year data-centre moratorium",
+      "d": "Josh Hawley's bill would pause new data-centre construction, the first such push from a Republican as power and water worries grow.",
+      "u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+     },
+     {
+      "t": "US chip curbs stall Southeast Asia's data-centre boom",
+      "d": "Construction is halting at sites built partly for Chinese firms seeking Nvidia computing, as Washington tightens export enforcement.",
+      "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
      }
     ]
    },
@@ -97,14 +92,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "New study eases fears of deep freeze if Atlantic current weakens",
-      "d": "Research in Nature finds global warming would mostly offset cooling in Europe if the AMOC current slows, though Britain and Ireland could still get colder. Iceland calls the risk existential.",
-      "u": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
+      "t": "Nipah virus outbreak kills five in southern India",
+      "d": "Telangana has quarantined nearly 700 people; officials think infections began at a gathering where palm toddy may have been contaminated by fruit bats.",
+      "u": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
      },
      {
-      "t": "Reddit posts reveal unexpected side effects of grey-market weight-loss drug",
-      "d": "Penn researchers used AI to study posts by people taking unapproved retatrutide. They reported more appetite, sleep and heart-rate changes than in trials, though the study cannot prove cause.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+      "t": "Met Office: 2027 likely to be hottest year on record",
+      "d": "Forecasters expect global temperatures about 1.7°C above pre-industrial levels next year, as warming nears the 1.5°C Paris threshold.",
+      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
      }
     ]
    },
@@ -112,44 +107,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Flu hospital patients in England hit record high",
-      "d": "An average of 5,793 flu patients a day were in English hospitals last week, up 51% in a week and the highest since records began in 2021, adding to winter pressure on the NHS.",
-      "u": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o"
+      "t": "Hackers access Hargreaves Lansdown client data",
+      "d": "The investment platform says names, birth dates and account balances were exposed, but client money is safe; the ICO has been informed.",
+      "u": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
      },
      {
-      "t": "Senior ministers urge Burnham to tread carefully on Brexit reset",
-      "d": "Six cabinet ministers reportedly warned the PM against reopening the Brexit debate. He is due on 17 December to set out options for a new EU relationship, possibly including the single market.",
-      "u": "https://londonlovesbusiness.com/burnham-faces-cabinet-mutiny-over-plans-to-reopen-brexit-as-ministers-fear-voter-backlash/"
+      "t": "£70m plan promises named midwife for every pregnancy",
+      "d": "The health secretary announced a maternity care package for England, aiming for full rollout by 2029 after a string of scandals.",
+      "u": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
      },
      {
-      "t": "Badenoch demands Burnham publish Man City meetings dossier",
-      "d": "The Tory leader says the PM has held for four weeks a record of 14 undisclosed meetings with Manchester City officials from his time as mayor. Downing Street says it is checking records.",
-      "u": "https://wisevoter.com/world/uk/2026/12/10/badenoch-demands-burnham-publish-city-dossier"
+      "t": "UK blocks visas for Eritrean nationals in returns row",
+      "d": "The government is restricting visits from Eritrea as it tries to force the country to take back migrants with no right to stay.",
+      "u": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月10日星期四",
+  "greeting": "早晨 — 12月11日星期五",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "以色列國會今晚表決艾森科特政府 內塔尼亞胡時代將結束",
-      "d": "以色列國會正辯論前軍隊總長艾森科特組成的少數派聯合政府，極端正統派政黨聯合托拉猶太教已加入支持。他預料以些微優勢過關，內塔尼亞胡將下台。",
-      "u": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166"
+      "t": "艾森科特取代內塔尼亞胡 出任以色列總理",
+      "d": "以色列國會周四以58票對50票通過艾森科特政府，結束內塔尼亞胡19年執政。新聯合政府依賴阿拉伯政黨拉姆黨支持，基礎脆弱。",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
      },
      {
-      "t": "美聯儲再加息 美國通脹升至3.7%拖累股市",
-      "d": "美聯儲加息四分之一厘至4.00至4.25厘，並暗示2027年會再加息。美國11月通脹達3.7%，道指跌2.2%，富時100指數跌0.9%。",
-      "u": "https://www.lbc.co.uk/article/c93b7802b0d44cb79437b536fab3d5fa-5HjdpHR_2/"
+      "t": "全球單月升溫首超攝氏2度",
+      "d": "哥白尼氣候變化服務指，11月全球氣溫較工業化前高出逾2度，是有紀錄以來最熱月份，部分源於史上最強厄爾尼諾。",
+      "u": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
      },
      {
-      "t": "澳洲遭連串網絡攻擊 澳洲郵政及Woolworths受影響",
-      "d": "最少11間澳洲企業稱黑客外洩數以百萬計客戶資料，Woolworths網上購物服務連續第三日癱瘓。部長警告AI令攻擊加快，政府每日召開危機會議。",
-      "u": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+      "t": "美國政府停擺限期今晚屆滿 參院審議臨時撥款",
+      "d": "眾議院以344票對74票通過短期撥款法案；參議院本身的大型方案受阻後，正趕在周五午夜限期前表決眾院版本。",
+      "u": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
      }
     ]
    },
@@ -157,29 +152,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "盧比奧不排除參選2028 稱烏克蘭和約未近",
-      "d": "美國國務卿盧比奧在年終記者會上沒有排除競選總統，又批評澤連斯基，並警告烏克蘭和平協議並非指日可待。",
-      "u": "https://www.bbc.com/news/articles/c68943jnvq82o"
+      "t": "北韓連續第二日試射彈道導彈",
+      "d": "南韓指北韓向海面發射多枚短程導彈，日本亦報告可能有發射，東北亞局勢再趨緊張。",
+      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
      },
      {
-      "t": "歐盟建議賦予快速反制權 應對貿易戰",
-      "d": "歐盟委員會的「ReadyEU」方案讓其可迅速向報復歐盟貿易政策的國家徵收關稅及實施出口管制，主要針對中國，但亦可用於美國。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-09/eu-targets-china-and-us-with-robust-new-trade-defense-powers"
-     },
-     {
-      "t": "加拿大推「北極星」策略 減少依賴美國",
-      "d": "加拿大二十多年來首份全面外交政策，目標是2035年前把對美國以外市場的出口倍增至每年6,000億加元，並以歐洲為重心。",
-      "u": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8"
-     },
-     {
-      "t": "默茨否認基民盟助極右另類選擇黨奪州長",
-      "d": "另類選擇黨的西格蒙德在不記名投票中當選薩克森-安哈爾特州州長。總理默茨稱無證據顯示基民盟議員投票支持，但已啟動開除一名入閣黨員的程序。",
-      "u": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
-     },
-     {
-      "t": "聯邦調查局局長帕特爾突訪莫斯科",
-      "d": "據報帕特爾與俄羅斯聯邦安全局局長會面。美國司法部長稱議題包括網絡安全及反恐，但聯邦調查局仍視俄羅斯為重大間諜威脅。",
-      "u": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+      "t": "南韓國會彈劾大法院院長",
+      "d": "國會就戒嚴案件處理表決彈劾最高法官，被視為南韓制衡機制的重大考驗。",
+      "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
      }
     ]
    },
@@ -187,14 +167,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Melrose獲私募基金88億英鎊收購建議 股價飆22%",
-      "d": "Advent與貝恩資本建議收購這家擁有GKN Aerospace的富時100航空零件商，收購熱潮亦帶動歐洲其他航空股上升。",
-      "u": "https://www.sharecast.com/news/news-and-announcements/ftse-melrose-industries-takeover-advent-bain-capital--24417560.html"
+      "t": "聯儲局加息至4至4.25厘 預示再加",
+      "d": "美國聯儲局不理特朗普減息要求，加息四分一厘，並預示2027年會再加息以壓抑通脹。",
+      "u": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
      },
      {
-      "t": "Nvidia將黃仁勳底薪減至1美元 披露法律風險",
-      "d": "延遲提交的文件披露，公司就涉嫌晶片轉運中國接獲大陪審團傳票，可能因違反出口管制被罰，內部監控亦有重大缺陷，多個美國部門正調查。",
-      "u": "https://www.bbc.com/news/articles/cw62pd2vdv0go"
+      "t": "Nscale暫停為Anthropic興建450億美元數據中心",
+      "d": "英國AI雲端公司Nscale暫停美國一個大型數據中心工程，合作夥伴Aker股價下挫，引發市場質疑AI基建計劃。",
+      "u": "https://investing.com/news/stock-market-news/aker-shares-slide-after-nscale-pauses-45bn-anthropic-data-centre-project-5078426"
+     },
+     {
+      "t": "AI晶片需求強勁 Broadcom業績勝預期",
+      "d": "Broadcom季度銷售強勁，定製AI晶片前景勝預期；Adobe則因預測疲弱股價下跌。",
+      "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
      }
     ]
    },
@@ -202,24 +187,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Google推出Gemini agent及「minis」AI同事",
-      "d": "Google的Gemini agent現可為全球企業在雲端持續執行多步驟任務。「minis」是擁有獨立Workspace帳戶的AI同事，管理員亦可選用Anthropic或OpenAI模型。",
-      "u": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      "t": "《時代》選Anthropic行政總裁Amodei為年度風雲人物",
+      "d": "雜誌表揚Anthropic在AI熱潮中的角色及其龐大上市計劃，形容Amodei是「不情願的商人」和「令人困惑的矛盾」。",
+      "u": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
      },
      {
-      "t": "OpenAI為ChatGPT加入三級安全干預",
-      "d": "ChatGPT會向用戶發出警告、中止對話並提供危機支援資訊，最嚴重情況下限制帳戶24小時。此舉緊接一份將ChatGPT內容與加拿大一宗襲擊扯上關係的法庭文件。",
-      "u": "https://www.businesstoday.in/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10"
+      "t": "AI輔助網絡攻擊癱瘓美國失業救濟網站",
+      "d": "美國七個州在遭受攻擊後關閉失業救濟網站，官員指黑客利用AI工具，顯示AI正加快網絡攻擊。",
+      "u": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
      },
      {
-      "t": "《紐約時報》就Grok控告SpaceX旗下AI部門",
-      "d": "該報指Grok以其數以百萬計文章訓練，並可幾乎逐字複述內容，要求賠償及銷毀以其作品訓練的Grok模型。",
-      "u": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+      "t": "系統漏洞洩露各國領袖及高管護照資料",
+      "d": "研究人員發現六個國家的邊境系統有漏洞，令敏感護照資料外洩，增加身份盜用及保安風險。",
+      "u": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
      },
      {
-      "t": "微軟12月更新修補創紀錄1,329個漏洞",
-      "d": "更新包括一個影響Exchange及SharePoint的嚴重.NET漏洞，該漏洞借助OpenAI的AI工具發現，反映AI已大規模搜尋軟件漏洞。",
-      "u": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+      "t": "美國共和黨參議員提案暫停建數據中心一年",
+      "d": "霍利的法案要求暫停興建新數據中心，是首個由共和黨人提出的同類法案，反映各界憂慮用電用水。",
+      "u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+     },
+     {
+      "t": "美國晶片管制令東南亞數據中心熱潮受挫",
+      "d": "部分為尋求Nvidia算力的中國企業而建的工地停工，因華府收緊出口管制執法。",
+      "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
      }
     ]
    },
@@ -227,14 +217,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "新研究：大西洋洋流減弱未必令歐洲急凍",
-      "d": "《自然》期刊研究指，若大西洋經向翻轉環流減慢，全球暖化大致會抵銷歐洲的降溫，但英國及愛爾蘭仍可能變冷。冰島形容風險攸關存亡。",
-      "u": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
+      "t": "印度南部爆發立百病毒 五人死亡",
+      "d": "特倫甘納邦隔離近700人；當局相信感染源於一次聚會，飲用的棕櫚酒可能受果蝠污染。",
+      "u": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
      },
      {
-      "t": "Reddit帖文揭灰色市場減肥藥意外副作用",
-      "d": "賓夕法尼亞大學研究人員用AI分析服用未獲批retatrutide人士的帖文，發現食慾、睡眠及心跳變化較臨床試驗多，但研究未能證明因果關係。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+      "t": "英國氣象局：2027年料成最熱一年",
+      "d": "預測明年全球氣溫較工業化前高約1.7度，升溫已接近《巴黎協定》1.5度門檻。",
+      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
      }
     ]
    },
@@ -242,19 +232,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英格蘭流感住院人數創新高",
-      "d": "上周英格蘭醫院平均每日有5,793名流感病人，按周急升51%，是2021年有紀錄以來最高，令NHS冬季壓力加劇。",
-      "u": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o"
+      "t": "黑客入侵Hargreaves Lansdown客戶資料",
+      "d": "投資平台指客戶姓名、出生日期及戶口結餘外洩，但資金安全，已通報資訊專員辦公室。",
+      "u": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
      },
      {
-      "t": "多名內閣大臣促賓咸重啟脫歐議題須謹慎",
-      "d": "據報六名內閣大臣警告首相勿重燃脫歐爭論。賓咸將於12月17日公布與歐盟建立新關係的方案，或包括重返單一市場。",
-      "u": "https://londonlovesbusiness.com/burnham-faces-cabinet-mutiny-over-plans-to-reopen-brexit-as-ministers-fear-voter-backlash/"
+      "t": "7000萬鎊計劃 每名孕婦獲指定助產士",
+      "d": "衞生大臣公布英格蘭產科護理方案，目標2029年全面推行，回應連串醜聞。",
+      "u": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
      },
      {
-      "t": "巴德諾赫要求賓咸公開曼城會面檔案",
-      "d": "保守黨領袖指首相已持有四星期的檔案，記錄他任市長時與曼城高層14次未披露的會面。唐寧街稱正翻查紀錄。",
-      "u": "https://wisevoter.com/world/uk/2026/12/10/badenoch-demands-burnham-publish-city-dossier"
+      "t": "英國停發厄立特里亞人簽證 爭遣返",
+      "d": "政府限制厄立特里亞國民訪英，以施壓該國接收無權留英的移民。",
+      "u": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
      }
     ]
    }
@@ -262,44 +252,76 @@
  },
  "sources": [
   {
-   "title": "BBC News",
-   "url": "https://www.bbc.com/news/articles/c68943jnvq82o"
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
   },
   {
-   "title": "AP News",
-   "url": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8"
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+  },
+  {
+   "title": "Washington Times",
+   "url": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
+  },
+  {
+   "title": "Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
+  },
+  {
+   "title": "Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
+  },
+  {
+   "title": "OPB / AP",
+   "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+  },
+  {
+   "title": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/aker-shares-slide-after-nscale-pauses-45bn-anthropic-data-centre-project-5078426"
+  },
+  {
+   "title": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  },
+  {
+   "title": "TIME",
+   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+  },
+  {
+   "title": "AP",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+  },
+  {
+   "title": "Wired",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  {
+   "title": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+  },
+  {
+   "title": "SCMP",
+   "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+  },
+  {
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+  },
+  {
+   "title": "Met Office",
+   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
   },
   {
    "title": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
   },
   {
-   "title": "ABC News (AP)",
-   "url": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166"
+   "title": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
   },
   {
-   "title": "LBC",
-   "url": "https://www.lbc.co.uk/article/c93b7802b0d44cb79437b536fab3d5fa-5HjdpHR_2/"
-  },
-  {
-   "title": "Axios",
-   "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
-  },
-  {
-   "title": "Google Workspace Blog",
-   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
-  },
-  {
-   "title": "CyberScoop",
-   "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
-  },
-  {
-   "title": "Sharecast",
-   "url": "https://www.sharecast.com/news/news-and-announcements/ftse-melrose-industries-takeover-advent-bain-capital--24417560.html"
-  },
-  {
-   "title": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+   "title": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
   }
  ]
 }
