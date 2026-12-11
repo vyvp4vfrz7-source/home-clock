@@ -1,62 +1,65 @@
 {
- "date": "2026-12-10",
- "updated": "2026-12-10T05:09:00+00:00",
- "id": "the-siren-tomi-adeyemi",
- "t": "The Siren",
- "tz": "海妖",
+ "date": "2026-12-11",
+ "updated": "2026-12-11T05:13:13+00:00",
+ "id": "just-between-us-adeline-kon",
+ "t": "Just Between Us: A Graphic Novel",
+ "tz": "只屬於我們",
  "tz_note": "暫譯",
- "a": "Tomi Adeyemi",
- "az": "托米·阿德耶米",
- "published": "1 Oct 2026",
- "publisher": "First Ink (Pan Macmillan); Henry Holt (US)",
- "pages": 400,
- "age": "16+",
+ "a": "Adeline Kon",
+ "published": "24 Feb 2026",
+ "publisher": "Dial Books (Penguin Random House US; import in UK)",
+ "pages": 320,
+ "age": "14+",
  "isbn": [
-  "9781035078769",
-  "9781250404756"
+  "9780593696958",
+  "9780593696965"
  ],
- "cover_url": "https://ik.imagekit.io/panmac/tr:f-jpg,di-placeholder_portrait_aMjPtD9YZ.jpg,w-350/edition/9781035078790.jpg",
+ "cover_url": "https://images3.penguinrandomhouse.com/smedia/9780593696958",
  "tag": "小說",
- "en": "Emery Coleman is eighteen, from Detroit, and has just arrived at Dartmouth College on a scholarship. She is hiding a past that includes a stay in a psychiatric ward, and she badly wants to fit in. When the Sirens, a glamorous and secretive circle of women led by the magnetic Roux, choose her as one of four new pledges, it feels like belonging at last. But the group draws on a dark power, and Emery starts to wonder what it will cost her, and whether she might take that power for herself. A tense, stand-alone speculative thriller from the author of Children of Blood and Bone, for older teens and young adults.",
- "zh": "Emery Coleman 十八歲，由底特律嚟，靠獎學金入讀美國名校 Dartmouth。佢心入面收埋一段過去：曾經因為聽到聲音而入過精神科病房，所以好想重新開始、融入新環境。神秘又耀眼嘅女生組織「Sirens」由充滿魅力嘅 Roux 帶領，竟然揀咗佢做四個新成員之一，佢終於覺得有歸屬感。點知呢班人背後有一股黑暗力量，Emery 開始諗：要付出幾大代價？定係乾脆將呢股力量搶過嚟？《血與骨的子民》作者全新獨立驚悚小說，啱十六歲以上讀者。",
+ "en": "Lydia Chen is the world's top-ranked teenage figure skater: technically flawless, fiercely competitive, and a little cold on the ice. Then her coach starts training her biggest rival, Malaysian skater Elaine Yee, who has all the artistry Lydia lacks but can't land her jumps cleanly. With months to go before the Winter Olympics, the two clash, get into trouble, then slowly start to learn from each other, and something like romance grows. Drawn in manga-inspired black and white with flashes of gold, this debut graphic novel is for teens who love sport stories, rivals-to-lovers romance and the pressure of chasing a dream.",
+ "zh": "Lydia Chen 係世界排名第一嘅少年花式溜冰選手，技術近乎完美，但表演欠少少感情。點知教練開始訓練佢最大對手——馬來西亞選手 Elaine Yee：表演好有感染力，跳躍就成日失手。離冬季奧運得返幾個月，兩人冰上冰下鬥氣，仲搞到停賽；之後慢慢互相學習，關係亦變得唔同。全書用漫畫風黑白畫面加金色點綴，溜冰場面好有動感，啱鍾意運動、死對頭變戀人題材嘅年輕讀者。",
  "reviews": [
   {
+   "src": "Publishers Weekly",
+   "d": "A stirring look at competitive skating built around a magnetic romance; a moving love letter to the sport for newcomers and fans alike.",
+   "dz": "深刻描寫花式溜冰比賽，愛情線好吸引，係寫俾呢項運動嘅情書。",
+   "url": "https://www.publishersweekly.com/978-0-593-69695-8"
+  },
+  {
    "src": "Kirkus Reviews",
-   "d": "Starred review: a forceful, poetic thriller that faces trauma, grief and death head-on and never romanticises mental illness.",
-   "dz": "星級書評：文字有力又富詩意，直面創傷、哀傷同死亡，冇美化精神病。",
-   "url": "https://www.kirkusreviews.com/book-reviews/tomi-adeyemi/the-siren-2/"
+   "d": "The artwork is the standout: skating scenes full of reverence for the sport's beauty and athleticism, alongside themes of ambition and pining.",
+   "dz": "畫功最出色，溜冰場面展現運動嘅美感同力量。",
+   "url": "https://www.kirkusreviews.com/book-reviews/adeline-kon/just-between-us-2"
   },
   {
-   "src": "Publishers Weekly (via BookBrowse)",
-   "d": "A real page-turner, with Emery's friendship with a fellow pledge a highlight, though thin side characters and romance weaken it.",
-   "dz": "追住睇停唔到手，友情線最出色，但配角同愛情線略嫌單薄。",
-   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/26875/title/the-siren"
-  },
-  {
-   "src": "Kirkus Best Books of 2026",
-   "d": "Picked for Kirkus's list of the best young adult books of 2026.",
-   "dz": "入選 Kirkus 2026 年度最佳青少年小說。",
-   "url": "https://www.kirkusreviews.com/best-of/2026/young-adult/books/"
+   "src": "School Library Journal",
+   "d": "An essential purchase: engrossing and representative, with striking manga-style art, though the shifting viewpoints can distract a little.",
+   "dz": "必備之選，故事引人入勝，漫畫風格突出；視角轉換略為分散。",
+   "url": "https://www.schoollibraryjournal.com/review/just-between-us-100006420"
   }
  ],
- "ken": "A dark, addictive campus thriller about wanting to belong, and what you would give up to get there.",
- "kzh": "一本黑暗又上癮嘅校園驚悚小說：為咗歸屬感，你肯放棄幾多？",
+ "ken": "Rival skaters, Olympic pressure and gorgeous ice-rink art: a winter read that feels like watching a free skate.",
+ "kzh": "死對頭、奧運壓力加上靚到爆嘅溜冰畫面，睇落好似睇緊一場自由滑。",
  "sources": [
   {
-   "title": "Kirkus Reviews: The Siren",
-   "url": "https://www.kirkusreviews.com/book-reviews/tomi-adeyemi/the-siren-2/"
+   "title": "Penguin Random House: Just Between Us",
+   "url": "https://www.penguinrandomhouse.com/books/734761/just-between-us-a-graphic-novel-by-adeline-kon/9780593696958/"
   },
   {
-   "title": "BookBrowse: The Siren (media reviews)",
-   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/26875/title/the-siren"
+   "title": "Kirkus Reviews",
+   "url": "https://www.kirkusreviews.com/book-reviews/adeline-kon/just-between-us-2"
   },
   {
-   "title": "Pan Macmillan: The Siren",
-   "url": "https://www.panmacmillan.com/authors/tomi-adeyemi/the-siren/9781035078790"
+   "title": "Publishers Weekly",
+   "url": "https://www.publishersweekly.com/978-0-593-69695-8"
   },
   {
-   "title": "Kirkus Best YA Books of 2026",
-   "url": "https://www.kirkusreviews.com/best-of/2026/young-adult/books/"
+   "title": "School Library Journal",
+   "url": "https://www.schoollibraryjournal.com/review/just-between-us-100006420"
+  },
+  {
+   "title": "Five Books: best books for teens 2026",
+   "url": "https://fivebooks.com/best-books/best-books-teens-2026-jacqueline-bush/"
   }
  ]
 }
