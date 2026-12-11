@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-10T06:20+00:00",
+ "updated": "2026-12-11T05:55+00:00",
  "morning": {
-  "title_en": "Thursday 10 December",
-  "title_zh": "12月10日 星期四",
+  "title_en": "Friday 11 December",
+  "title_zh": "12月11日 星期五",
   "top": [
    {
-    "f": "🇺🇸",
-    "en": "US Federal Reserve raises rates, signals more hikes",
-    "es": "The Fed raised its key interest rate by a quarter point to 4–4.25%, ignoring President Trump's public calls for a cut, and hinted at more rises next year.",
-    "d": "The Federal Reserve's rate-setting committee voted 12–0 on Wednesday for the increase, its second in three months. Officials' own forecasts put the rate at about 4.6% by the end of 2027, which implies two more quarter-point rises.\n\nThe reason is stubborn inflation. The Fed's preferred price measure rose 3.8% in the year to October, far above its 2% target, and 'core' inflation, which leaves out volatile food and energy prices, climbed to 3.3%. The Fed said the economy is still growing strongly and unemployment has barely changed. Higher rates are meant to cool borrowing and spending, but they also make mortgages, car loans and business loans more expensive.\n\nThe move defies the White House. A close aide to Trump emailed Fed governors at the weekend arguing rates were too high, and Trump posted that 'the Rates should go down, not up.' One strategist said rates could approach 5% next year and might not fall until 2029. The effect spreads abroad: Hong Kong's de facto central bank raised its own rate within hours, because the Hong Kong dollar is pegged to the US dollar.",
-    "zh": "美聯儲加息 預告明年再加",
-    "zs": "美國聯儲局加息四分一厘至4至4.25厘，無視特朗普要求減息，並暗示明年會再加。",
-    "zd": "聯儲局議息委員會周三以12比0通過加息，係三個月內第二次。官員自己嘅預測顯示，到2027年底利率約為4.6厘，即係仲會再加兩次、每次四分一厘。\n\n原因係通脹頑固。聯儲局最重視嘅物價指標截至10月按年升3.8%，遠高於2%目標；剔除食品同能源嘅核心通脹亦升至3.3%。聯儲局話經濟仍然強勁增長，失業率變化不大。加息目的係為借貸同消費降溫，但同時令按揭、車貸同企業貸款成本上升。\n\n今次決定同白宮唱反調。特朗普一名親信助手周末電郵聯儲局理事，指利率太高，特朗普其後發文話「利率應該跌，唔係升」。有分析師估計明年利率可能接近5厘，或者要到2029年先會回落。影響亦波及海外：由於港元與美元掛鈎，香港金管局數小時內亦跟隨加息。",
-    "u": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
-    "src": "Euronews"
-   },
-   {
     "f": "🇮🇱",
-    "en": "Israel votes today on Eisenkot's government",
-    "es": "Israel's parliament holds a confidence vote on Thursday on a new government led by Gadi Eisenkot, which would replace Benjamin Netanyahu.",
-    "d": "Opposition leader Gadi Eisenkot, who heads the Yashar party, has put his proposed 26-member 'emergency government' to a vote in the Knesset, Israel's parliament, well before Monday's deadline. The session starts at 5.30pm Israeli time (3.30pm UK time). If approved, it will be Israel's 38th government.\n\nThe numbers are very tight. October's election gave no side a majority of the 120 seats. Eisenkot's bloc may have about 54 seats, short of the 61 needed for a majority, but enough to rule as a minority government if others abstain or back it; Arab-led parties are expected to support him. He won over United Torah Judaism, an ultra-Orthodox party and long-time Netanyahu ally, after a deal on the fierce dispute over military service for religious students. Avigdor Lieberman would be defence minister and Yair Lapid foreign minister.\n\nNetanyahu called it a 'government of destruction' and urged supporters to protest. His defence minister accused Eisenkot of rushing to stop another US-Israeli attack on Iran, which Eisenkot's camp denied. The result could hinge on a single lawmaker.",
-    "zh": "以色列今表決艾森科特政府",
-    "zs": "以色列國會周四就艾森科特組成嘅新政府進行信任投票，若通過將取代內塔尼亞胡。",
-    "zd": "反對派Yashar黨領袖艾森科特，提早喺周一限期前，將佢26人嘅「緊急政府」交國會表決。會議喺以色列時間下晝5時半（英國時間3時半）開始，如獲通過，將係以色列第38屆政府。\n\n票數非常接近。10月大選冇任何一方取得120席中嘅過半數。艾森科特陣營約有54席，未夠61席過半，但如果其他人棄權或支持，可以組成少數派政府；阿拉伯人政黨預料會支持佢。佢就宗教學生服兵役呢個爭議同極端正統派政黨「聯合托拉猶太教」達成協議，令呢個內塔尼亞胡長期盟友轉軚。利伯曼將出任國防部長，拉皮德任外長。\n\n內塔尼亞胡批評新政府係「破壞性政府」，呼籲支持者抗議。現任國防部長指艾森科特急於阻止美以再次攻擊伊朗，艾森科特陣營否認。結果可能取決於一票之差。",
-    "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
-    "src": "Al Jazeera"
+    "en": "Eisenkot replaces Netanyahu as Israel's prime minister",
+    "es": "Israel's parliament approved a new government led by former army chief Gadi Eisenkot, ending Benjamin Netanyahu's time as prime minister.",
+    "d": "The Knesset, Israel's parliament, voted in Gadi Eisenkot's government on Thursday, hours after he gave his opening speech over loud heckling from right-wing MPs. It follows inconclusive elections on 27 October. His coalition stretches from left to right, includes secular and ultra-Orthodox parties, and relies on outside support from Arab-Israeli lawmakers. To win ultra-Orthodox backing he agreed to protect an exemption from military service for religious students, which upset some of his own side because army reservists are already stretched.\n\nEisenkot, 66, is a former general and the son of working-class Moroccan immigrants, making him Israel's first prime minister not of European Jewish (Ashkenazi) origin. He promised to \"close the chapter\" of the 7 October 2023 Hamas attack, set up an independent inquiry into the security failures, repair Israel's standing in Europe and the US, and stop Iran getting nuclear weapons. He said the Gaza war is not over. Avigdor Liberman becomes defence minister and Yair Lapid foreign minister.\n\nNetanyahu, Israel's longest-serving leader, is now opposition leader and has vowed to bring the government down. He still faces a corruption trial and an international arrest warrant over Gaza, both of which he denies. Donald Trump, who had backed Netanyahu, called Eisenkot \"excellent\".",
+    "zh": "艾森科特接替內塔尼亞胡任以色列總理",
+    "zs": "以色列國會通過前軍隊總參謀長艾森科特領導的新政府，內塔尼亞胡下台。",
+    "zd": "以色列國會周四通過艾森科特組成的新政府，佢發表施政演說時不斷被右翼議員起哄。今次組閣源於10月27日選舉結果未分勝負。新聯盟由左派橫跨到右派，包括世俗及極端正統派政黨，並獲阿拉伯裔議員在外支持。為爭取極端正統派，佢同意保留宗教學生免服兵役的安排，令部分盟友不滿，因為後備軍人已經疲於奔命。\n\n66歲的艾森科特是退役將軍，父母是來自摩洛哥的勞工階層移民，是以色列首位非歐洲猶太裔總理。佢承諾為2023年10月7日哈馬斯襲擊「翻開新一頁」，成立獨立委員會調查保安失誤，修補與歐美關係，並阻止伊朗擁有核武；佢亦表示加沙戰爭仍未結束。利伯曼出任國防部長，拉皮德任外長。\n\n在任最長的內塔尼亞胡轉任反對派領袖，揚言要推倒新政府。佢仍面對貪污審訊及國際刑事法院就加沙發出的拘捕令，佢否認所有指控。曾支持內塔尼亞胡的特朗普則稱艾森科特會是「出色」的總理。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1881099-20261211.htm",
+    "src": "RTHK"
    },
    {
-    "f": "🇸🇦",
-    "en": "Houthi missile hits Riyadh's Kingdom Tower, 13 hurt",
-    "es": "A missile fired by Yemen's Houthi rebels struck the Kingdom Tower, one of Saudi Arabia's best-known skyscrapers, in central Riyadh, injuring 13 people.",
-    "d": "Saudi civil defence said seven Saudi citizens and six foreign residents were hurt, and the building was damaged. The Saudi-led military coalition said its air defences shot down two ballistic missiles aimed at the capital. Police and ambulances filled the Olaya business district and nearby streets were closed after an emergency phone alert.\n\nThe Houthis, an armed group in Yemen, had warned people to leave the tower, calling it a 'legitimate target'. Fighting between them and Yemen's Saudi-backed government resumed in the summer, and Riyadh has been hit repeatedly since: a drone damaged the Faisaliah Tower on Sunday, falling missile debris wounded four people on 3 December, and buildings of the state investment fund and oil giant Aramco were targeted in November.\n\nPrince Alwaleed bin Talal, whose business is linked to the tower, said repairs would start immediately. The attack comes amid a wider war in the region involving the US, Israel and Iran, and raises the question of how Saudi Arabia and its coalition will respond to the growing attacks on its capital.",
-    "zh": "胡塞導彈擊中利雅得王國塔",
-    "zs": "也門胡塞武裝發射導彈，擊中沙特首都利雅得地標王國塔，13人受傷。",
-    "zd": "沙特民防部門表示，傷者包括七名沙特公民同六名外籍居民，大廈亦有損毀。沙特領導嘅聯軍話防空系統擊落兩枚射向首都嘅彈道導彈。事發後當局發出緊急警報，商業區Olaya一帶警車救護車雲集，附近街道封閉。\n\n也門武裝組織胡塞，事前已警告民眾撤離大廈，稱之為「合法目標」。佢哋同沙特支持嘅也門政府今年夏天恢復交戰，之後利雅得屢次受襲：周日一架無人機令費薩利亞大廈輕微受損；12月3日攔截導彈嘅碎片令最少四人受傷；11月主權基金同石油巨企阿美嘅大樓亦成為目標。\n\n同大廈有關嘅阿勒瓦利德王子表示會即時展開維修。事件發生喺美國、以色列同伊朗捲入嘅地區戰爭期間，外界關注沙特同聯軍點樣回應首都接連受襲。",
-    "u": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-    "src": "Al Jazeera"
+    "f": "🇺🇸",
+    "en": "US House votes to demand end of Iran war",
+    "es": "The House of Representatives narrowly passed a resolution telling President Trump to pull US forces out of the war with Iran unless Congress authorises it.",
+    "d": "The vote on Thursday was 213 to 208, with four Republicans joining Democrats. The measure, sponsored by Republican Thomas Massie and Democrat Ro Khanna, directs the president to withdraw US forces from fighting Iran unless Congress gives explicit permission, while still allowing action to defend the US or its allies from an imminent attack. Because it is a \"concurrent resolution\", it does not go to Trump to sign, so it is largely symbolic; the White House says such measures unlawfully limit the commander-in-chief.\n\nThe war is now in its tenth month. It began in February with US and Israeli strikes on Iran. It has shaken global energy markets: both sides are restricting shipping through the Strait of Hormuz, and the IMF says Iran's oil exports by sea have fallen to almost zero under a US naval blockade. Inside Iran, gas and power shortages are so bad that schools in at least five provinces are closing to save energy, and inflation has topped 80%.\n\nThe vote was the first test of anti-war feeling since Democrats won control of both houses of Congress in November's midterms. They take over in January and are already pushing to limit money for attacks on Iran in talks to avoid a government shutdown.",
+    "zh": "美眾議院要求結束伊朗戰爭",
+    "zs": "美國眾議院以些微票數通過決議，要求特朗普除非獲國會授權，否則撤出對伊朗的戰事。",
+    "zd": "眾議院周四以213票對208票通過決議，有4名共和黨人跟民主黨站在同一陣線。決議由共和黨議員馬西與民主黨議員卡納提出，要求總統在未獲國會明確授權下，撤出對伊朗的軍事行動，但保留在美國或盟友面臨即時襲擊時自衛的權力。由於屬「共同決議」，毋須總統簽署，法律效力有爭議，基本上是象徵式；白宮認為這類決議違憲限制三軍總司令的權力。\n\n這場戰爭已踏入第十個月，2月由美國及以色列空襲伊朗揭開序幕，嚴重衝擊全球能源市場。雙方都限制船隻經霍爾木茲海峽，國際貨幣基金組織指，在美國海上封鎖下，伊朗海運石油出口幾乎歸零。伊朗國內電力和天然氣短缺嚴重，最少五個省份要停課慳電，通脹率超過八成。\n\n這是民主黨在11月中期選舉奪得國會兩院控制權後，首次測試反戰聲音。民主黨明年1月接掌國會，並正在避免政府停擺的撥款談判中，爭取限制用於攻擊伊朗的經費。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1881113-20261211.htm",
+    "src": "RTHK"
    },
    {
-    "f": "🇺🇦",
-    "en": "Putin vows to take all of Zaporizhzhia",
-    "es": "Vladimir Putin said Russia intends to capture the whole Zaporizhzhia region of southern Ukraine, undercutting US efforts to broker peace talks.",
-    "d": "At a televised meeting on Wednesday, Russia's top general Valery Gerasimov told Putin that troops were nearing the city of Zaporizhzhia, an industrial hub that had about 800,000 people before the war, and preparing to storm it. He gave no evidence, and independent battlefield maps contradict him, including his claim to have taken the nearby town of Orikhiv. Putin said Ukraine now holds only 15% of Zaporizhzhia region and 8% of Donetsk; Western analysts estimate about a quarter and a fifth.\n\nThis clashes with Washington's peace plans. Control of Donetsk is the main sticking point in US-brokered talks, and the US has suggested simply freezing the front line in Zaporizhzhia. President Trump says Putin wants a deal, but Secretary of State Marco Rubio reportedly told NATO allies Russia is not serious. CIA director John Ratcliffe says Putin is fed over-optimistic reports and the war is close to a 'strategic stalemate'.\n\nRatcliffe thinks Moscow is unlikely to consider a deal before spring 2027. Meanwhile Rubio backed Trump's threat to cut aid to Ukraine if Congress lets the US government shut down this weekend.",
-    "zh": "普京誓言奪取整個扎波羅熱",
-    "zs": "普京表示俄羅斯要攻佔烏克蘭南部整個扎波羅熱州，打擊美國推動和談嘅努力。",
-    "zd": "俄軍總參謀長格拉西莫夫周三喺電視直播會議上向普京表示，俄軍正逼近戰前約有80萬人口嘅工業城市扎波羅熱，準備強攻。佢冇提出證據，獨立戰場地圖亦同佢講法不符，包括佢聲稱已攻下附近嘅奧里希夫鎮。普京話烏克蘭而家只控制扎波羅熱州15%同頓涅茨克8%土地；西方分析估計分別約四分一同五分一。\n\n呢個立場同美國和平方案相違。頓涅茨克控制權係美國斡旋談判嘅最大癥結，美方亦提議凍結扎波羅熱前線。特朗普話普京想達成協議，但據報國務卿盧比奧對北約盟友表示俄羅斯冇誠意。中情局局長拉特克利夫話普京收到過分樂觀嘅匯報，戰事接近「戰略僵局」。\n\n拉特克利夫認為莫斯科2027年春天之前難以認真考慮協議。另外，盧比奧支持特朗普嘅威脅：如果國會令政府本周末停擺，就削減對烏克蘭援助。",
-    "u": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
+    "f": "🇺🇸",
+    "en": "Trump says US-China trade truce will be extended",
+    "es": "Donald Trump said the US will extend its trade truce with China, ahead of meeting Chinese President Xi Jinping at the G20 summit in Florida next week.",
+    "d": "Asked whether the truce would be renewed, Trump said: \"We'll extend it, yeah.\" He added that China is \"going to buy a lot more soybeans and other things\" and that Beijing has \"already promised\" to do so. The current truce, which pauses the worst of the two countries' tariff fight, runs out on 10 January.\n\nTrump and Xi are due to meet next week at the Group of 20 summit of major economies, reported to be in Miami. It will be their fourth meeting this year; the last was in Shenzhen last month. Relations between the world's two biggest economies have grown tense. The US limits exports of advanced artificial intelligence chips made by Nvidia and others to China, and Washington accuses China of \"overcapacity\", meaning it makes far more goods than it needs and floods world markets with cheap exports. Beijing denies this.\n\nTariff rises Trump proposed earlier this month stay within the limits of the truce, but the US has left room to raise them further. That makes the Miami meeting important for businesses and markets on both sides, and for China's economic growth next year.",
+    "zh": "特朗普稱中美貿易休戰將延長",
+    "zs": "特朗普表示美國會延長與中國的貿易休戰，下周他將在美國佛州G20峰會與習近平會面。",
+    "zd": "被問到休戰會否延長時，特朗普說：「會延長，係。」佢又話中國「會買多好多大豆同其他貨品」，北京「已經承諾」。現時暫緩雙方最激烈關稅戰的休戰協議，將於1月10日屆滿。\n\n特朗普與習近平下周將在二十國集團峰會會面，報道指地點在邁阿密，是兩人今年第四次見面，上次在上月於深圳舉行。全球兩大經濟體關係日趨緊張：美國限制輝達等公司向中國出口先進人工智能晶片，華府又指中國「產能過剩」，即生產遠超所需、以廉價貨品衝擊全球市場，北京否認。\n\n特朗普本月較早時提出的加徵關稅仍在休戰框架之內，但美方保留再加關稅的空間，令邁阿密會面對兩國企業、市場以至中國明年經濟表現都十分關鍵。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1881086-20261210.htm",
+    "src": "RTHK"
+   },
+   {
+    "f": "🇷🇺",
+    "en": "Putin gives no end date for Ukraine war",
+    "es": "In his long end-of-year news conference, Vladimir Putin refused to say when the war in Ukraine would end and promised more troops for Kaliningrad.",
+    "d": "Asked when the war would finish, Putin spoke at length about failed peace talks since Russia's 2022 invasion but gave no timeline. He claimed Russia holds the \"strategic initiative\", although analysts describe a stalemate along the roughly 1,200km front line. He said Russia would take all of Ukraine's Donetsk region, adding: \"The question, of course, is when.\" Russia keeps its losses secret, but leaked official data suggest 500,000 to 700,000 casualties.\n\nHe also promised to strengthen Russia's forces in Kaliningrad, a Russian territory squeezed between NATO members Poland and Lithuania, after the Kremlin claimed, using what Euronews calls a fabricated transcript, that Britain and France planned to attack it. Ukraine's President Volodymyr Zelenskyy says Russian documents show a planned build-up there from about 3,000 to over 40,000 troops. Putin boasted about Russia's nuclear arsenal and mocked the idea that France could protect Europe in place of America.\n\nAt home, Putin said the economy would grow only about 1% this year. More than a third of the budget now goes on the war, inflation could reach 7.7%, and Ukrainian drone attacks have left nearly half of Russia's main oil refining capacity idle, causing fuel shortages.",
+    "zh": "普京未有交代俄烏戰爭何時結束",
+    "zs": "普京在年終記者會上拒絕說明烏克蘭戰爭何時結束，並承諾增兵加里寧格勒。",
+    "zd": "被問到戰爭何時結束，普京長篇大論講述自2022年入侵以來和談如何失敗，但無提出時間表。佢聲稱俄軍掌握「戰略主動權」，但分析指約1,200公里長的戰線陷入僵局。佢說俄羅斯會奪取烏克蘭整個頓涅茨克州，「問題只是何時」。俄方傷亡屬機密，但外洩的官方數據顯示傷亡達50萬至70萬人。\n\n佢又承諾加強加里寧格勒駐軍。當地是夾在北約成員國波蘭與立陶宛之間的俄羅斯領土，克里姆林宮早前引用一份被指偽造的文字紀錄，聲稱英法計劃攻擊當地。烏克蘭總統澤連斯基說，俄方文件顯示當地兵力將由約3,000人增至超過4萬人。普京亦炫耀核武庫，並嘲諷法國可代替美國為歐洲提供核保護傘的說法。\n\n經濟方面，普京承認今年增長只有約1%。超過三分之一國家預算用於戰爭，通脹或達7.7%，烏克蘭無人機襲擊令俄羅斯近半主要煉油產能停頓，燃油出現短缺。",
+    "u": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
     "src": "Euronews"
    },
    {
-    "f": "🇮🇳",
-    "en": "Deadly Nipah virus outbreak kills five in India",
-    "es": "At least five people have died in an outbreak of the rare but deadly Nipah virus in Telangana state, southern India, and nearly 700 people are in quarantine.",
-    "d": "Nipah is a virus carried by fruit bats that can also pass between people through close contact. According to the World Health Organization it kills 40 to 75% of those infected, and there is no approved vaccine. This is the first outbreak in Telangana, making it the third Indian state to record cases; Kerala is seen as one of the world's highest-risk areas.\n\nA government health bulletin reported the deaths in Jagtial and Karimnagar districts. Two more suspected deaths with similar symptoms have not been confirmed. In all, 692 people have been quarantined, 294 of them isolated in hospitals, and officials say all known contacts have been traced.\n\nOfficials believe the outbreak began at a gathering in Jagtial last month where people drank palm toddy, an alcoholic drink made from fermented palm sap, which may have been contaminated by bats. India's national health authorities have sent an outbreak response team and set up a mobile laboratory near the state capital, Hyderabad, for fast testing. Residents have been told not to eat fruit that may have been bitten by bats or other animals.",
-    "zh": "印度爆發尼帕病毒 五人死",
-    "zs": "印度南部特倫甘納邦爆發罕見而致命嘅尼帕病毒，最少五人死亡，近700人被隔離。",
-    "zd": "尼帕病毒由果蝠攜帶，亦可以透過密切接觸人傳人。世衞指感染者死亡率達40%至75%，而且冇獲批疫苗。今次係特倫甘納邦首次爆發，令佢成為印度第三個有病例嘅邦；喀拉拉邦被視為全球高風險地區之一。\n\n政府衞生通報指，死者來自賈格蒂亞爾同卡林姆納加爾兩個縣，另有兩宗症狀相似嘅懷疑死亡個案未經證實。當局共隔離692人，其中294人喺醫院隔離，並表示已追蹤所有已知接觸者。\n\n官員相信疫情源於上月喺賈格蒂亞爾舉行嘅一次聚會，參加者飲用棕櫚酒，即由棕櫚樹汁發酵而成嘅酒，可能受果蝠污染。印度中央衞生部門已派出應變小組，並喺首府海德拉巴附近設立流動實驗室快速檢測，亦呼籲居民唔好食可能被蝙蝠或其他動物咬過嘅水果。",
-    "u": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
-    "src": "Al Jazeera"
+    "f": "🌍",
+    "en": "Navi Pillay receives Nobel Peace Prize in Oslo",
+    "es": "South African human rights lawyer Navi Pillay, 85, received the 2026 Nobel Peace Prize at a ceremony in Oslo City Hall on Thursday.",
+    "d": "The Norwegian Nobel Committee honoured Pillay \"for her efforts to promote peace and international law\". Committee chair Jørgen Watne Frydnes gave the presentation speech and handed her the Nobel diploma and gold medal, and Pillay then gave the traditional Nobel Lecture reflecting on her life's work for peace and justice.\n\nPillay, a former UN High Commissioner for Human Rights, first became known for defending the rights of Nelson Mandela while he was imprisoned under apartheid. She later served as a judge at the International Criminal Court and is now an ad hoc (temporary, case-specific) judge at the International Court of Justice, the UN's top court. More recently she chaired a UN commission of inquiry that concluded Israel had committed genocide in Gaza. Her lecture reflected on decades spent pursuing justice through the courts.",
+    "zh": "皮萊奧斯陸領取諾貝爾和平獎",
+    "zs": "85歲南非人權律師皮萊周四在奧斯陸市政廳領取2026年諾貝爾和平獎。",
+    "zd": "挪威諾貝爾委員會表揚皮萊「致力促進和平與國際法」。委員會主席弗里德內斯致辭後，向佢頒發證書及金牌，皮萊其後發表諾貝爾演講，回顧畢生追求和平與公義的工作。\n\n皮萊曾任聯合國人權事務高級專員，早年因在種族隔離時期為身陷囹圄的曼德拉爭取權利而成名，之後出任國際刑事法院法官，現時是聯合國最高法院國際法院的專案法官。佢近年主持聯合國調查委員會，認定以色列在加沙犯下種族滅絕罪。",
+    "u": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+    "src": "Euronews"
    }
   ],
   "regions": [
@@ -67,33 +67,33 @@
     "nz": "英國",
     "s": [
      {
-      "en": "Man charged with spying on Foreign Office staff for Iran",
-      "es": "Police charged a British-Iranian man from Borehamwood with helping Iran's intelligence service by watching staff of the UK Foreign Office.",
-      "d": "Siavash Rastinifard, 45, an Iranian-born British citizen from Borehamwood, just north of London, is accused of 'engaging in conduct likely to assist a foreign intelligence service' under the National Security Act 2023. Police allege he carried out surveillance of staff from the Foreign, Commonwealth and Development Office between May 2025 and March this year. He was arrested about a week earlier and was due in a London court on Wednesday. A 28-year-old woman arrested in the same investigation was released on bail.\n\nThe case is the latest in a run of Iran-linked security cases in Britain. In November two Iranian men were convicted of spying for Iran; in July the UK banned Iran's Revolutionary Guards as a national security threat; and the government blamed the Guards for a scare at RAF Fairford, an airbase used by the US. Iran denies the accusations.\n\nForeign minister Ed Miliband summoned Iran's ambassador, saying he was 'appalled' and that targeting British staff was 'totally unacceptable'. He said Britain would oppose Iran's hostile actions at home and abroad.",
-      "zh": "英國男子被控為伊朗監視外交部職員",
-      "zs": "警方落案起訴一名住喺Borehamwood嘅英籍伊朗裔男子，指佢監視英國外交部職員，協助伊朗情報機構。",
-      "zd": "45歲、伊朗出生嘅英國公民Siavash Rastinifard住喺倫敦北面嘅Borehamwood，被控違反2023年《國家安全法》，「作出可能協助外國情報機構嘅行為」。警方指佢喺2025年5月至今年3月期間監視外交、聯邦及發展事務部職員。佢約一星期前被捕，周三喺倫敦法院提堂。同案被捕嘅一名28歲女子獲准保釋。\n\n今次係英國一連串同伊朗有關嘅保安案件中最新一宗。11月有兩名伊朗男子被裁定為伊朗從事間諜活動罪成；7月英國以國家安全威脅為由取締伊朗革命衞隊；政府亦指革命衞隊策劃美軍使用嘅費爾福德空軍基地一場虛驚。伊朗否認所有指控。\n\n外交大臣文立彬召見伊朗大使，表示「震驚」，指針對英國職員嘅行為「完全不能接受」，並話英國會喺國內外對抗伊朗嘅敵對行為。",
-      "u": "https://www.euronews.com/2026/12/09/uk-police-charge-iranian-british-man-with-spying-on-foreign-office-staff-for-iran",
+      "en": "UK bans visitor visas for Eritreans over returns",
+      "es": "Britain has stopped issuing visitor visas to Eritrean citizens because Eritrea refuses to take back failed asylum seekers and convicted criminals.",
+      "d": "The ban took effect on Thursday and covers visits of up to six months, including family trips and business travel. It is the first time the UK has imposed a blanket visa restriction on a country for not cooperating on returns. Home Secretary Shabana Mahmood had warned Eritrea in October and said the move was \"no empty threat\". It will stay until Eritrea shows sustained cooperation, including accepting escorted, enforced returns, with limited exemptions to meet Britain's international obligations.\n\nEritrea says it does not accept forced returns of its citizens. The Home Office says Eritreans are the largest single nationality crossing the Channel in small boats, about one in six arrivals. Mahmood has used the threat of visa curbs before to win cooperation from Angola, Namibia and the Democratic Republic of the Congo, and said this should be a warning to other countries.\n\nThe Refugee Council opposes the ban, pointing to political repression in Eritrea and the high share of Eritreans granted protection in the UK. In the year to September, Britain returned over 41,000 people, while about 26,600 crossed the Channel in small boats. Migration remains a big political issue, with Reform UK rising in the polls.",
+      "zh": "英國停發厄立特里亞人訪客簽證",
+      "zs": "英國停止向厄立特里亞公民發出訪客簽證，原因是該國拒絕接收被拒庇護者及罪犯。",
+      "zd": "禁令周四生效，涵蓋最長六個月的探親及商務訪問，是英國首次因一個國家不合作遣返而全面限制簽證。內政大臣馬哈茂德10月已發出警告，今次說這「並非空言恐嚇」。限制會維持至厄立特里亞持續合作，包括接收強制及押解遣返人士，並設有限度豁免以符合國際責任。\n\n厄立特里亞表示不接受強制遣返國民。內政部指，厄立特里亞人是乘小艇橫渡英倫海峽人數最多的國籍，約佔六分之一。馬哈茂德早前亦以簽證限制作威脅，令安哥拉、納米比亞及剛果民主共和國增加合作，並說今次是對其他國家的警告。\n\n難民協會反對禁令，指厄立特里亞政治打壓嚴重，在英國獲批庇護的比率亦高。截至9月的一年內，英國遣返超過41,000人，同期約26,600人乘小艇偷渡。移民仍是重大政治議題，改革英國黨民望上升。",
+      "u": "https://www.euronews.com/2026/12/10/uk-imposes-sweeping-visa-ban-on-eritrea-over-refusal-to-accept-migrant-returns",
       "src": "Euronews"
      },
      {
-      "en": "UK bans ransom payments in new cyber plan",
-      "es": "The government launched a National Cyber Action Plan with over 40 measures, including banning schools, hospitals and key infrastructure from paying ransoms to hackers.",
-      "d": "Security Minister Dan Jarvis called the plan a 'national reckoning', telling business leaders in London that cyber security is everyone's responsibility. He named Iran and Russia as major threats and said Iranian state hackers were 'highly likely' behind a July attack on industrial equipment worldwide that disrupted a British company; The Telegraph reported a UK power station was shut for four days. MI6 chief Blaise Metreweli recently warned that AI is speeding up attacks on Europe.\n\nThe key change targets ransomware, software that locks up computer systems or steals data until a payment is made. Schools, hospitals and operators of critical national infrastructure will be banned from paying ransoms, to make them less attractive targets, and medium and large businesses must report ransomware attacks to the government.\n\nThe government will also spend £60 million on an AI-powered 'cyber shield' and open an AI cyber security centre in Manchester, on top of £2.5 billion over four years for the Ministry of Defence's cyber capabilities. The plan follows an AI-assisted attack on the Department for Work and Pensions last month and several damaging hacks on big British companies.",
-      "zh": "英國推網絡防衞計劃 禁付贖金",
-      "zs": "政府推出「國家網絡行動計劃」，有40多項措施，包括禁止學校、醫院同關鍵基建向黑客支付贖金。",
-      "zd": "保安事務大臣賈維斯向倫敦商界表示，計劃係一次「全國性反思」，網絡安全係每個人嘅責任。佢點名伊朗同俄羅斯係主要威脅，指伊朗國家黑客「極有可能」策動7月一宗針對全球工業設備嘅攻擊，令一間英國公司受影響；《每日電訊報》報道一間英國發電站因此停運四日。軍情六處處長早前亦警告，人工智能令針對歐洲嘅攻擊加速。\n\n最大改變針對勒索軟件，即鎖住電腦系統或者偷取資料、要求付款先歸還嘅惡意軟件。學校、醫院同重要國家基建營運者將被禁止支付贖金，令佢哋唔再係吸引嘅目標；中大型企業遭勒索軟件攻擊亦要向政府通報。\n\n政府亦會投資6,000萬英鎊建立人工智能「網絡盾牌」，並喺曼徹斯特設立人工智能網絡安全中心，另外四年內撥25億英鎊加強國防部網絡能力。計劃推出之前，工作及退休保障部上月遭人工智能輔助嘅攻擊，多間大型英國企業近年亦相繼被黑客入侵。",
-      "u": "https://www.euronews.com/2026/12/09/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-threats",
-      "src": "Euronews"
+      "en": "Burnham's EU deal clears Commons as Cabinet urges caution",
+      "es": "Andy Burnham's European Partnership Bill passed its first Commons vote by a big majority, but some senior ministers are uneasy about his wider plans to reopen Brexit.",
+      "d": "MPs backed the European Partnership Bill by 397 votes to 116 at its second reading, the first major vote on a new law. It puts into effect the deal agreed at last month's UK-EU summit in Brussels: ending most post-Brexit checks on food and drink, and linking the UK and EU carbon trading systems, where companies buy permits to pollute. Business Secretary Jonathan Reynolds said it would make trade \"simpler, faster and cheaper\" and that Labour's red lines (no single market, customs union or free movement) remain.\n\nConservative leader Kemi Badenoch called it a \"Trojan horse\" to rejoin the EU \"through the back door\", and her party says it would repeal it. Reform UK's Nigel Farage said Britain does well when it diverges from EU rules. Talks on steel and on tuition fees for European students continue.\n\nMeanwhile, the i newspaper reports that six senior ministers, including Chancellor John Healey and Home Secretary Shabana Mahmood, have urged caution about reopening the Brexit debate, fearing voters have no appetite for it. Burnham is expected on 17 December to set out options for a longer-term relationship with the EU, reportedly including the single market or even membership.",
+      "zh": "賓咸歐盟協議過首關 內閣促審慎",
+      "zs": "賓咸的《歐洲夥伴關係法案》在下議院首輪表決大比數通過，但有內閣大臣對他重開脫歐議題有保留。",
+      "zd": "下議院在法案二讀以397票對116票通過，這是新法例首個重要表決。法案落實上月英歐布魯塞爾峰會的協議，取消大部分脫歐後的食品及飲品檢查，並把英國與歐盟的碳排放交易制度（企業購買排放許可的市場）掛鈎。商業大臣雷諾茲說法案令貿易「更簡單、更快、更便宜」，工黨不重返單一市場、關稅同盟及人員自由流動的底線不變。\n\n保守黨領袖貝登諾形容法案是「木馬」，想「走後門」重返歐盟，保守黨揚言會廢除。改革英國黨的法拉奇則認為英國與歐盟規則分道揚鑣才有優勢。鋼鐵及歐洲學生學費問題仍在談判。\n\n另外，《i報》報道，包括財相希利及內政大臣馬哈茂德在內的六名資深大臣，勸賓咸重開脫歐辯論要審慎，擔心選民無興趣再爭拗。賓咸預計12月17日提出與歐盟長遠關係的選項，據報包括重返單一市場甚至重新入盟。",
+      "u": "https://www.itv.com/news/2026-12-07/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle",
+      "src": "ITV News"
      },
      {
-      "en": "UK watchdog probes Meta over AI rivals on WhatsApp",
-      "es": "The Competition and Markets Authority opened an investigation into whether Meta is unfairly keeping rival AI assistants such as ChatGPT off WhatsApp.",
-      "d": "WhatsApp is used by almost everyone in Britain: Ofcom puts its UK market share at 92%. In January Meta barred general-purpose AI chatbots and 'agents' from other companies, such as ChatGPT, Microsoft Copilot and Perplexity, from the app. After the EU opened its own investigation, Meta replaced the ban with a steep access fee in March, and in June the European Commission ordered it to restore free access in Europe while it investigates.\n\nThe UK regulator is taking a similar line. It has told Meta it will impose 'interim measures' requiring the old terms to be restored while its inquiry runs. The move follows the UK launch on 23 November of Meta's own AI agent, Muse, which reached EU users this week. CMA chief executive Sarah Cardell said Meta 'may be preventing consumers from accessing competing AI agents through WhatsApp', reducing choice at a critical time.\n\nThe CMA will first decide whether Meta is dominant in a UK market and, if so, whether its conduct is an abuse under the Competition Act 1998. It will gather evidence from Meta and the affected companies before deciding.",
-      "zh": "英國監管機構調查Meta排擠AI對手",
-      "zs": "競爭及市場管理局展開調查，研究Meta有冇不公平咁將ChatGPT等對手AI助手拒於WhatsApp門外。",
-      "zd": "WhatsApp喺英國幾乎人人用，通訊管理局估計佢市佔率達92%。Meta今年1月禁止ChatGPT、微軟Copilot同Perplexity等其他公司嘅通用AI聊天機械人同「代理」使用WhatsApp。歐盟隨即展開調查，Meta喺3月改為收取高昂接入費；6月歐盟委員會下令佢喺調查期間恢復歐洲免費接入。\n\n英國監管機構採取類似做法，已通知Meta會實施「臨時措施」，要求調查期間恢復舊有條款。事件發生喺Meta自家AI代理Muse於11月23日喺英國推出之後，Muse本周亦登陸歐盟。管理局行政總裁卡德爾表示，Meta「可能阻止消費者透過WhatsApp使用競爭對手嘅AI代理」，喺關鍵時刻減少選擇。\n\n管理局會先判斷Meta喺英國市場是否具支配地位，再研究佢嘅行為有冇違反1998年《競爭法》構成濫用，並會向Meta同受影響公司搜集證據後作出決定。",
-      "u": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp",
+      "en": "Simeon Barclay wins the 2026 Turner Prize",
+      "es": "Huddersfield-born artist Simeon Barclay won Britain's best-known contemporary art prize for The Ruin, a spoken-word work about identity, class and the M62 motorway.",
+      "d": "The £25,000 prize was presented on Thursday at the Middlesbrough Institute of Modern Art by Skin, singer of the band Skunk Anansie. The other three shortlisted artists, Kira Freije, Marguerite Humeau and Tanoa Sasraku, each receive £10,000.\n\nThe Ruin mixes spoken word, video, sound and installation. It draws on Barclay's upbringing in Huddersfield and the industrial landscape of northern England, using the M62, the motorway across the Pennines, as a symbol of memory, identity and the wish to escape and find opportunity. The jury praised its distinctive language and immersive atmosphere; it is a notable win for performance-based art.\n\nBarclay's route was unusual. He worked in manufacturing for 16 years, studied art at night school, graduated from Leeds Metropolitan University in 2010 and took a master's at Goldsmiths in 2014. Accepting the prize, he dedicated it to anyone who has been dismissed or made to feel inadequate. Asked about the money, he joked it would probably go on bills, \"maybe a trip to Blackpool\" for the lights. The four shortlisted works are on show at MIMA until 29 March.",
+      "zh": "巴克萊奪2026年特納獎",
+      "zs": "出身哈德斯菲爾德的藝術家巴克萊憑探討身份、階級與M62公路的口語作品《The Ruin》奪得特納獎。",
+      "zd": "這個獎金25,000英鎊的英國頂尖當代藝術獎，周四在米德爾斯堡現代藝術館頒發，由樂隊Skunk Anansie主音Skin頒獎。另外三位入圍藝術家各得10,000英鎊。\n\n《The Ruin》結合口語、錄像、聲音及裝置，取材自巴克萊在哈德斯菲爾德成長的經歷及英格蘭北部工業景觀，以橫越奔寧山脈的M62高速公路象徵記憶、身份，以及渴望離開、尋找機會。評審讚揚作品語言獨特、氣氛令人投入，亦是表演形式藝術難得獲獎。\n\n巴克萊的路並不尋常：他在工廠做了16年，夜校學藝術，2010年於列斯都會大學畢業，2014年取得金匠學院碩士。他把獎項獻給所有曾被看輕、被令人覺得自己不夠好的人，又笑說獎金大概用來交帳單，「或者去黑池睇燈飾」。四件入圍作品在館內展出至明年3月29日。",
+      "u": "https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity",
       "src": "Euronews"
      }
     ]
@@ -104,23 +104,33 @@
     "nz": "美國",
     "s": [
      {
-      "en": "House passes stopgap bill as shutdown deadline nears",
-      "es": "The House of Representatives voted 344-74 for a temporary funding bill to keep the government open past Friday midnight, but the Senate's plans are unclear.",
-      "d": "The 'stopgap' bill would fund most of the federal government until March and put off bigger budget decisions. Without a deal by just before midnight on Friday, US time, the government partly shuts down: non-essential services stop, federal workers' pay is delayed and, in past shutdowns, air travel has been disrupted as air traffic controllers and airport security staff called in sick.\n\nSenate Republicans would rather pass several larger bills instead, including the annual defence bill and a five-year farm bill, and want to renew a surveillance power that lets spy agencies collect foreigners' communications abroad without a warrant. House Speaker Mike Johnson said the House would accept whichever expanded version the Senate can pass. Democrats, led by Senator Tammy Duckworth, want to use the deadline to limit funding for the US-Israel war with Iran, including the US naval blockade; she said they were 'very close' to a deal.\n\nThe stakes are high: President Trump has threatened to pull US troops from Europe, Asia and Africa and stop aid to Ukraine if there is a shutdown. Democrats take control of Congress in January after November's midterms.",
-      "zh": "美眾院通過臨時撥款 避免停擺",
-      "zs": "美國眾議院以344票對74票通過臨時撥款法案，希望避免政府周五午夜停擺，但參議院取態未明。",
-      "zd": "呢個臨時法案會為聯邦政府大部分部門撥款至明年3月，將較大嘅預算決定押後。如果美國時間周五午夜前未有協議，政府會部分停擺：非必要服務暫停、聯邦僱員延遲出糧；以往停擺期間，空管同機場保安人員請病假增加，曾經影響航空交通。\n\n參議院共和黨人寧願通過幾條較大嘅法案，包括年度國防授權法同五年農業法案，又想延續一項監控權力，容許情報機構無需手令收集境外外國人嘅通訊。眾議院議長約翰遜表示，參議院通過咩擴大版本，眾議院都會接受。由參議員達克沃斯帶領嘅民主黨人，想借限期限制美以對伊朗戰爭嘅撥款，包括美國海軍封鎖；佢話雙方「好接近」達成協議。\n\n事關重大：特朗普威脅如果政府停擺，就會由歐洲、亞洲同非洲撤軍，並停止援助烏克蘭。民主黨經過11月中期選舉，明年1月將控制國會。",
-      "u": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+      "en": "Congress races to avoid shutdown at Friday deadline",
+      "es": "The House passed a short-term funding bill to keep the government open past Friday's deadline, but the Senate is pushing a much bigger rival package.",
+      "d": "Federal funding runs out on Friday 11 December. The House passed a \"continuing resolution\", a stopgap that keeps most programmes funded at current levels, until 19 March, plus full-year budgets for veterans' affairs, military construction and Congress itself. House Speaker Mike Johnson said this \"clean\" bill removes the risk of a shutdown and gives more time for the rest.\n\nThe Senate failed on Wednesday to advance its own, bigger package, which also includes the annual defence policy bill, a five-year farm bill and renewal of FISA, a surveillance law. Senate Majority Leader John Thune said he still believes the government will stay open, and reports say the Senate will now take up the House bill. Democrats Tammy Duckworth and Tim Kaine want an amendment cutting off money for attacks on Iran, which Thune said he would consider.\n\nA shutdown would mean many federal workers being sent home or working unpaid; Democrat Rosa DeLauro warned it would disrupt air travel and cybersecurity. Republicans want to finish before Democrats take control of Congress in January.",
+      "zh": "美國會趕在周五限期前避免停擺",
+      "zs": "眾議院通過臨時撥款法案，讓政府在周五限期後繼續運作，但參議院推動另一個規模更大的方案。",
+      "zd": "聯邦政府撥款周五（12月11日）屆滿。眾議院通過「持續決議」臨時撥款，按現有水平維持大部分項目至3月19日，並包括退伍軍人事務、軍事建設及國會本身的全年預算。眾議院議長約翰遜說，這個「乾淨」的法案消除停擺風險，讓國會有更多時間處理其他法案。\n\n參議院周三未能推進其規模更大的方案，當中還包括年度國防授權法、五年農業法案及監控法例FISA續期。參議院多數黨領袖圖恩仍相信政府不會停擺，有報道指參議院將改為審議眾議院的法案。民主黨參議員達克沃斯及凱恩爭取加入修訂，切斷攻擊伊朗的經費，圖恩表示願意考慮。\n\n一旦停擺，大批聯邦僱員要停工或無薪上班，民主黨議員德勞羅警告會影響航空交通及網絡安全。共和黨希望在明年1月民主黨接掌國會前完成。",
+      "u": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/",
+      "src": "Government Executive"
+     },
+     {
+      "en": "Nvidia's Huang promises tighter controls to stop chips reaching China",
+      "es": "Nvidia chief Jensen Huang told a closed House Intelligence hearing the company will keep ownership of its AI systems so restricted chips cannot be smuggled to China.",
+      "d": "In prepared remarks on Wednesday, Huang said Nvidia will supply complete computer systems to cloud companies and keep ownership of them for their whole working life, so it always knows where they are and who uses them. It will carry out physical inspections, use technology to check the identity and location of its chips, require cloud providers to name their end customers and get any US licences, and share intelligence with Washington. The rules apply straight away to its new Vera Rubin systems.\n\nThe hearing follows a scandal over Megaspeed, a company US officials suspect of diverting Nvidia-powered servers to China despite export bans. A New York indictment accuses a Chinese executive, Shuwei \"Sam\" Shao, of conspiring to do so; Megaspeed denies he worked for it. Huang also apologised for what he called \"mistakes\": an affair with Alice Huang, a former Megaspeed executive whom US officials believe spied for Beijing, and using personal devices in China. She has not been accused of wrongdoing, and China calls the spy claims unsubstantiated.\n\nLawmakers were sceptical. Top Democrat Jim Himes called the affair \"a massive counterintelligence failure\", and Republican Pat Fallon said Huang should not lead Nvidia. A Justice Department criminal probe continues.",
+      "zh": "黃仁勳承諾收緊管控防晶片流入中國",
+      "zs": "輝達行政總裁黃仁勳在眾議院情報委員會閉門聆訊表示，公司會保留AI系統擁有權，防止受管制晶片流入中國。",
+      "zd": "黃仁勳周三在預備發言中說，輝達會向雲端服務商提供完整電腦系統，並在整個使用期內保留擁有權，隨時掌握系統位置及使用者；又會實地檢查、以技術核實晶片身份及位置，要求雲端商申報最終客戶並取得美國牌照，並與華府分享情報。新措施即時適用於新一代Vera Rubin系統。\n\n聆訊源於Megaspeed風波，美國官員懷疑這間公司違反出口禁令，把裝有輝達晶片的伺服器轉運到中國。紐約一份起訴書指控中國高層邵姓男子串謀轉運，Megaspeed否認他是其僱員。黃仁勳亦就「錯誤」道歉，包括與美方懷疑替北京做間諜的Megaspeed前高層Alice Huang有婚外情，以及在中國使用私人裝置。她並未被指控任何罪行，中方指間諜指控毫無根據。\n\n議員反應冷淡，民主黨首席議員海姆斯形容事件是「嚴重反間諜失誤」，共和黨議員法倫更說黃仁勳不應再領導輝達。司法部刑事調查仍在進行。",
+      "u": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
       "src": "Al Jazeera"
      },
      {
-      "en": "Nvidia warns of possible fines, cuts CEO's pay to $1",
-      "es": "Chip giant Nvidia said fines over export-control investigations are 'reasonably possible and could be material', and cut chief executive Jensen Huang's salary to $1 a year.",
-      "d": "Nvidia, the world's leading maker of AI chips, is under investigation by the Securities and Exchange Commission, the Justice and Commerce departments and several states. They are looking at whether its chips were smuggled to China in breach of US export rules, at its dealings with Megaspeed, a Singapore cloud company that bought billions of dollars of Nvidia chips, and at Huang's relationships and the board's decisions about him. In a delayed quarterly report, Nvidia said it could not yet estimate the size of any penalties, and found weaknesses in its internal controls that could cause errors in future accounts.\n\nThe scandal centres on Huang's affair with Alice Huang; US officials have accused a former Megaspeed executive of links to Chinese intelligence, which Beijing denies. Huang resigned last month and was quickly reinstated. He gave up unvested shares worth about $189 million, will get no new share awards or cash bonuses next year, and now earns $1 a year in salary.\n\nNvidia has appointed its first chief compliance officer in 33 years and introduced chip-tracking technology, but warned these steps 'may not be sufficient'. It is also reviewing some deliveries in Taiwan.",
-      "zh": "Nvidia或被罰 黃仁勳減薪至1美元",
-      "zs": "晶片巨企Nvidia表示，出口管制調查「有合理可能」帶來重大罰款，並將行政總裁黃仁勳年薪減至1美元。",
-      "zd": "全球最大AI晶片生產商Nvidia正被美國證監會、司法部、商務部同多個州調查，焦點包括佢嘅晶片有冇違反美國出口管制被走私到中國、同新加坡雲端公司Megaspeed嘅交易（該公司購入數十億美元Nvidia晶片），以及黃仁勳嘅私人關係同董事會對佢嘅決定。Nvidia喺延遲發表嘅季度報告中表示，暫時未能估計罰款規模，並發現內部監控有漏洞，可能令日後賬目出錯。\n\n醜聞圍繞黃仁勳同Alice Huang嘅婚外情；美國官員指Megaspeed一名前高層同中國情報機構有關連，北京否認。黃仁勳上月辭職後好快復職，放棄約1.89億美元未歸屬股票，明年冇新股票獎勵同現金花紅，年薪只得1美元。\n\nNvidia已委任33年來首位首席合規官，並引入晶片追蹤技術，但警告措施「未必足夠」。公司亦正覆查部分台灣付運。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880971-20261210.htm",
+      "en": "Trump orders tougher prosecution of violent juveniles",
+      "es": "President Trump signed an executive order pushing for teenagers who commit serious violent crimes to be prosecuted as adults.",
+      "d": "Speaking at the FBI Academy, Trump said the attorney general will draw up reforms to the youth justice system and work with state governors and legislatures to bring them in. They include charging minors who commit serious violent crimes as adults, and expelling and prosecuting as adults young people who commit violent crimes at school or school events. Trump listed several violent cases and argued that life sentences should be possible for violent young offenders. No timetable was given.\n\nIn the same speech Trump said he had spoken by phone with Chinese leader Xi Jinping to help speed up visas so that about 14 or 15 relatives of a murder victim, Leung Kit-choi, could travel from China to the US for his funeral. Trump said Xi was \"very helpful\" but did not say when the call took place.",
+      "zh": "特朗普下令嚴懲暴力少年犯",
+      "zs": "特朗普簽署行政命令，推動對犯嚴重暴力罪行的未成年人以成年人身份起訴。",
+      "zd": "特朗普在聯邦調查局學院演說時表示，司法部長將制定少年司法改革方案，並與各州州長及州議會合作推行，包括對犯嚴重暴力罪行的未成年人以成年人起訴，以及開除在校園或學校活動中施暴的學生，並以成年人身份檢控。他列舉多宗暴力案件，認為可對兇悍的少年犯判處終身監禁，但未有交代時間表。\n\n同場演說中，特朗普透露曾與國家主席習近平通電話，加快簽證審批，讓遇害者梁傑財約14至15名家屬由中國赴美出席葬禮，他稱習近平「非常幫忙」，但無透露通話時間。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1881142-20261211.htm",
       "src": "RTHK"
      }
     ]
@@ -131,23 +141,33 @@
     "nz": "歐洲",
     "s": [
      {
-      "en": "Far right takes power in a German state",
-      "es": "The AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt, the first time the far right has led a German state government since the Second World War.",
-      "d": "Siegmund won an absolute majority of 44 votes in the state parliament's second round on Tuesday. The AfD has only 39 seats, so at least five members of other parties secretly voted for him. The state's own intelligence agency classifies the regional AfD as 'confirmed right-wing extremist'. His all-male cabinet includes two former members of Chancellor Friedrich Merz's centre-right CDU, one of whom, Mike Mohring, was still in the CDU that morning; the party has started expelling him.\n\nThe outgoing CDU premier, Sven Schulze, told the chamber he hoped those who backed Siegmund would regret it for the rest of their lives. CSU leader Markus Söder suspects CDU and BSW lawmakers helped, which Merz denies for his party. The AfD's national leaders called the hunt for the rebels an attack on the secret ballot.\n\nAfD co-leader Alice Weidel said the next goal is to join Germany's federal government, which she said would bring deep changes for the EU. Several German states want to examine whether the party should be banned, though researchers warn such a case could backfire and help it.",
-      "zh": "極右AfD首次執掌德國州政府",
-      "zs": "另類選擇黨嘅西格蒙德當選薩克森-安哈特州州長，係二戰後極右首次領導德國州政府。",
-      "zd": "西格蒙德周二喺州議會第二輪投票以44票絕對多數當選。另類選擇黨只有39席，即最少有五名其他政黨議員暗中投佢一票。州情報機構將該黨地區分部列為「確認右翼極端組織」。佢嘅內閣全部係男性，包括兩名總理默茨所屬中間偏右基民盟嘅前黨員，其中莫林當日早上仲係基民盟成員，該黨已啟動開除佢黨籍程序。\n\n卸任嘅基民盟州長舒爾策喺議會表示，希望支持西格蒙德嘅人會後悔一世。基社盟主席索德懷疑基民盟同BSW議員有份投票，默茨否認自己黨有人咁做。另類選擇黨全國領袖就批評追查「倒戈者」係侵犯秘密投票。\n\n該黨聯合主席魏德爾話下一個目標係加入聯邦政府，聲稱會為歐盟帶來深遠改變。多個州想研究應否取締該黨，但有學者警告咁做可能適得其反，反而幫到佢。",
-      "u": "https://www.euronews.com/2026/12/09/afds-weidel-sets-sights-on-federal-power-after-saxony-anhalt-win",
+      "en": "Spain's handover derails EU budget summit",
+      "es": "EU Council President António Costa postponed next week's summit on the EU's next seven-year budget after Spain's outgoing prime minister said he could not sign up.",
+      "d": "The summit on 17-18 December was meant to finalise the EU's long-term budget, which pays for farm subsidies, roads and railways, green energy, research and defence. Every one of the 27 member states must agree. But Spain's Pedro Sánchez, who lost last month's election, wrote to Costa saying he could not approve it during the handover of power: Spanish law limits a caretaker government to routine business. His successor, Alberto Núñez Feijóo, must first build a coalition with the far right, and is likely to be sworn in in early January.\n\nTalks will now restart in the second half of January, and a revised draft budget due on Friday has been scrapped. Ambassadors learned of the decision at the same time as journalists. One diplomat called it \"madness\"; another blamed \"toxic\" Spanish party politics. Others said a clean break made sense.\n\nMany think the December deadline was artificial, since the new budget only starts in 2028. France pushed hardest for speed, with Emmanuel Macron calling 31 December \"the absolute limit\", partly because of France's presidential election in the spring. The delay could make a deal harder before a busy 2027 election calendar.",
+      "zh": "西班牙政權交接拖垮歐盟預算峰會",
+      "zs": "歐洲理事會主席科斯塔押後下周討論歐盟七年預算的峰會，因西班牙看守首相表示無法簽署。",
+      "zd": "原定12月17至18日的峰會，目的是敲定歐盟長期預算，用於農業補貼、基建、綠色能源、科研及國防，須27個成員國一致同意。但上月大選落敗的西班牙首相桑切斯致函科斯塔，指在政權交接期間無法批准預算，因西班牙法律規定看守政府只可處理日常事務。繼任的費霍奧要先與極右政黨組成聯盟，料明年1月初才宣誓就職。\n\n談判將延至1月下旬重啟，原定周五公布的修訂預算草案亦告取消。各國大使與記者同時得知消息，有外交官形容「瘋狂」，有人歸咎西班牙「有毒」的黨派政治，亦有人認為乾脆押後是合理做法。\n\n不少人認為12月限期本身是人為的，因新預算2028年才生效。法國最急，總統馬克龍曾稱12月31日是「絕對底線」，部分原因是法國明年春季舉行總統大選。延誤或令2027年選舉年前更難達成協議。",
+      "u": "https://www.euronews.com/2026/12/10/brussels-stunned-as-toxic-spanish-politics-derail-eu-budget-talks",
       "src": "Euronews"
      },
      {
-      "en": "EU unveils trade 'kill switch' aimed at China",
-      "es": "The European Commission presented a trade package to cut Europe's dependence on China, including a fast-acting 'kill switch' to shut foreign firms out of the EU market.",
-      "d": "The trigger is the EU's trade deficit with China, about €1 billion a day: Europe buys far more from China than it sells there. Trade Commissioner Maroš Šefčovič and Executive Vice-President Stéphane Séjourné presented the package in Brussels.\n\nIts flagship tool, called DiversifyEU, would let the Commission tackle reliance on 'high-risk' suppliers with tariffs, quotas and export limits. The key point is speed: it could be switched on by a quick administrative decision rather than a months-long investigation. The most talked-about part is the 'kill switch', which would allow the Commission to shut foreign companies out of the EU's single market in serious cases of economic coercion, meaning pressure by another country through trade. The bar for using it is lower than for the EU's existing anti-coercion tool. Connected cars would also have to go into a 'flight mode' in sensitive areas and be protected from remote control by untrusted countries.\n\nBrussels says the rules are not aimed at any single country, but China is clearly the focus, and Washington will watch too. Businesses worry about costs, and EU governments want more say over the kill switch as the plan goes through the law-making process.",
-      "zh": "歐盟推對華貿易「斷路掣」",
-      "zs": "歐盟委員會提出貿易方案減少對中國依賴，包括可迅速啟動、將外國企業逐出歐盟市場嘅「斷路掣」。",
-      "zd": "背景係歐盟對華貿易逆差每日約10億歐元，即歐洲向中國買嘅遠多過賣嘅。貿易專員謝夫喬維奇同執行副主席塞茹爾內喺布魯塞爾公布方案。\n\n主要工具「DiversifyEU」容許委員會用關稅、配額同出口限制，處理對「高風險」供應商嘅依賴。關鍵在於快：可以透過簡單行政決定啟動，而唔使做幾個月調查。最受關注嘅係「斷路掣」，遇到嚴重經濟脅迫，即係其他國家透過貿易施壓時，委員會可以將外國企業拒於歐盟單一市場之外，門檻低過現有反脅迫工具。聯網汽車亦要喺敏感地區進入「飛行模式」，並防止被不可信國家遙距操控。\n\n布魯塞爾話規則唔係針對任何單一國家，但明顯以中國為主要對象，華盛頓亦會密切留意。商界擔心成本上升，成員國則希望喺立法過程中對斷路掣有更大話語權。",
-      "u": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china",
+      "en": "Von der Leyen rules out a third term",
+      "es": "European Commission President Ursula von der Leyen said she will not seek re-election when her second term ends in 2029, wanting more time with her family.",
+      "d": "Von der Leyen made the announcement on Thursday at a Politico event in Brussels, saying she wants to spend more time with her children and grandchildren. She became the first woman to lead the Commission, the EU's executive arm that proposes laws and runs its policies, in December 2019. The European Parliament re-elected her in July 2024, and her current mandate runs until November 2029, which would mean about ten years in the job. Unlike the European Council president, the Commission president has no two-term limit.\n\nHer remaining years will not be quiet. She faces tough negotiations on the EU's next seven-year budget, which have just been delayed, a string of national elections in member states, and the job of keeping enough support in the European Parliament for her agenda. She has already survived four censure motions, attempts to remove the Commission, all of which fell short of the two-thirds majority needed.\n\nHer successor will be nominated by EU leaders and must then be approved by the European Parliament.",
+      "zh": "馮德萊恩不尋求第三任",
+      "zs": "歐盟委員會主席馮德萊恩表示，2029年第二任期屆滿後不會再參選，希望多陪家人。",
+      "zd": "馮德萊恩周四在布魯塞爾Politico活動上宣布，說想多陪子女和孫兒。她2019年12月成為首位女性歐盟委員會主席，委員會是負責提出法例及執行政策的歐盟行政機關。歐洲議會2024年7月讓她連任，任期至2029年11月，屆時在任約十年。與歐洲理事會主席不同，委員會主席沒有兩屆任期限制。\n\n餘下任期並不輕鬆：她要處理剛剛被押後的歐盟七年預算談判、多個成員國的大選，以及維持歐洲議會對其政策的支持。她已捱過四次不信任動議，全部未達推翻委員會所需的三分之二多數。\n\n繼任人將由歐盟領袖提名，再交歐洲議會批准。",
+      "u": "https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president",
+      "src": "Euronews"
+     },
+     {
+      "en": "EU agrees law to create a digital euro",
+      "es": "EU governments and the European Parliament agreed the legal framework for a digital euro, which the European Central Bank hopes people can use from 2029.",
+      "d": "The deal came after several hours of talks on Thursday, as negotiators tried to finish before the end of the year. The digital euro would be an electronic form of cash for the 21 countries that use the euro, free to use in shops, online and between people. A pilot is planned for the second half of 2027.\n\nThe main aim is to cut Europe's reliance on American payment systems such as Visa, Mastercard, Apple Pay and Google Pay. ECB chief Christine Lagarde said it would \"provide sovereignty to the euro area\", and French MEP Gilles Boyer said payment systems \"are instruments of power\". Europe's banks have already launched their own rival system, Wero, in 2024.\n\nPeople would open a digital euro account with a bank or a public body such as a post office and top it up by transfer or cash. To stop money draining out of ordinary bank accounts, holdings will be capped, at around €3,000 according to Lagarde. The ECB says payers could not be directly identified and that an offline mode would be as private as cash, though privacy concerns remain.",
+      "zh": "歐盟達成協議推出數碼歐元",
+      "zs": "歐盟成員國與歐洲議會就數碼歐元法律框架達成協議，歐洲央行希望2029年可供市民使用。",
+      "zd": "經過周四數小時談判，各方趕在年底前達成協議。數碼歐元是使用歐元的21國的電子現金，在商店、網上及個人之間轉帳均免費使用，2027年下半年將進行試驗。\n\n主要目的是減少歐洲對Visa、萬事達卡、Apple Pay及Google Pay等美國支付系統的依賴。歐洲央行行長拉加德說這會為歐元區「帶來主權」，法國歐洲議員博耶亦指支付系統「是權力工具」。歐洲銀行業2024年已推出自家支付系統Wero。\n\n市民可在銀行或郵局等公共機構開設數碼歐元帳戶，以轉帳或現金增值。為免存款大量流出銀行，持有量設上限，拉加德說約3,000歐元。歐洲央行指付款人不能被直接識別，離線模式會與現金一樣私密，但仍有私隱疑慮。",
+      "u": "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
       "src": "Euronews"
      }
     ]
@@ -158,33 +178,33 @@
     "nz": "香港",
     "s": [
      {
-      "en": "HKMA raises base rate to 4.5% after Fed hike",
-      "es": "Hong Kong's de facto central bank raised its base rate by a quarter point to 4.5%, following the US Federal Reserve within hours.",
-      "d": "Because the Hong Kong dollar is pegged to the US dollar, the Hong Kong Monetary Authority (HKMA) moves its base rate in step with the Fed. The new rate took effect immediately on Thursday. HKMA chief executive Eddie Yue said markets were operating in an orderly way, but warned that if the gap between Hong Kong and US interest rates widens, 'carry trade', where investors borrow in the cheaper currency to invest in the higher-yielding one, could push the Hong Kong dollar towards the weak end of its permitted band.\n\nWhether ordinary borrowers and savers see changes depends on the banks, which set their own deposit and lending rates based on funding costs. Yue said US rate moves are highly uncertain and urged the public to manage interest rate risk carefully, for example on mortgages.\n\nYue also warned people who have switched on overseas cash withdrawals on their bank cards, after several HSBC customers had money taken from foreign ATMs without consent. He said these were not cyberattacks; fraudsters probably copied magnetic stripe data and used old overseas machines. He advised travellers to reset their overseas withdrawal limit to zero when they return home.",
-      "zh": "金管局跟隨加息至4.5厘",
-      "zs": "美聯儲加息後數小時，金管局將基本利率上調四分一厘至4.5厘。",
-      "zd": "由於港元同美元掛鈎，金管局會跟隨聯儲局調整基本利率，新利率周四即時生效。金管局總裁余偉文表示，市場運作有序，但警告如果港美息差擴闊，「套息交易」，即投資者借入息口較低嘅貨幣去投資高息貨幣，可能令港元匯價移向兌換範圍嘅弱方。\n\n市民借貸同存款利率會唔會變，要睇銀行決定，銀行會按資金成本等因素自行調整。余偉文表示美國利率走勢非常不確定，呼籲市民小心管理利率風險，例如按揭。\n\n佢亦提醒開咗銀行卡海外提款功能嘅市民要小心。早前有多名滙豐客戶喺未經同意下被人喺海外櫃員機提款。余偉文話事件唔係網絡攻擊，相信騙徒複製咗磁帶資料，再用海外舊式櫃員機提款，建議市民旅行回港後將海外提款限額重設為零。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm",
+      "en": "ICAC arrests 14 over faulty Tung Chung West pillars",
+      "es": "The ICAC arrested 14 contractor staff accused of hiding defects in concrete pillars at the new Tung Chung West MTR station with foam, sand and gravel.",
+      "d": "The 13 men and one woman, aged 29 to 57, work for the main contractor on the Tung Chung West station project; seven are project supervisors and seven frontline site workers. They were arrested on Wednesday and Thursday on suspicion of conspiracy to offer bribes, using false documents to deceive the MTR Corporation, and conspiracy to defraud.\n\nInvestigators say 24 of the platform's concrete pillars had defects: some did not reach the ceiling, leaving gaps from 0.5cm to more than 20cm and exposing steel reinforcement bars. Instead of reporting this to the MTR, staff allegedly filled the gaps with polystyrene foam, sand and gravel and made unauthorised repairs that did not meet specifications. The ICAC's Director of Investigation, Wong Wai-kit, said the probe continues and more arrests are possible, but there is no evidence MTR staff were involved and the concrete itself was fine.\n\nThe Buildings Department says there is no immediate danger, as the station is supported by temporary props that will stay until engineers confirm repairs are done properly. The MTR must submit a repair plan for approval. The Highways Department says the aim is still to open the station in 2029.",
+      "zh": "東涌西站柱位問題 廉署拘14人",
+      "zs": "廉署拘捕14名承建商員工，涉嫌用發泡膠、沙石掩飾港鐵東涌西站石屎柱的缺陷。",
+      "zd": "被捕的13男1女年齡介乎29至57歲，任職東涌西站工程總承建商，七人是項目督導人員，七人是前線地盤員工。他們周三及周四被捕，涉嫌串謀提供利益、使用虛假文件欺騙港鐵公司及串謀詐騙。\n\n調查發現月台有24條石屎柱有缺陷，部分柱頂未接觸天花，罅隙由0.5厘米至超過20厘米，鋼筋外露。涉案人士沒有向港鐵報告，反而涉嫌用發泡膠、沙及碎石填塞，並進行不符規格的未經授權維修。廉署調查處首長表示調查仍在進行，不排除再有人被捕，但沒有證據顯示港鐵職員涉案，石屎質素亦無問題。\n\n屋宇署指結構沒有即時危險，車站現由臨時支撐承托，須待工程師確認妥善修復才會拆除。港鐵須提交修復方案予屋宇署審批，路政署表示目標仍是2029年通車。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1881146-20261211.htm",
       "src": "RTHK"
      },
      {
-      "en": "First-ever December rainstorm warning for Hong Kong",
-      "es": "The Observatory issued its first Amber Rainstorm Warning for December since the system began in 1998, and recorded December thunder at its headquarters for the first time.",
-      "d": "The Amber warning was raised at 7.50am on Wednesday and cancelled at 11.45am, after nearly four hours. Thunderstorms were logged at the Observatory's headquarters in Tsim Sha Tsui, the first time in December since full records began in 1947. Forecasters warned of flooding in low-lying and poorly drained areas and of possible flash floods. On the same evening a burst water main flooded streets in To Kwa Wan.\n\nAmber warnings are rare in winter: before this, one had been issued in January (2016), two in February (2019 and 2020) and three in November, including one this year.\n\nBenjamin Horton, dean of the School of Energy and Environment at City University of Hong Kong, said several things combined to bring the unusual wet weather: unusual weather patterns in South China meeting weather fronts, a very strong El Niño that is making conditions abnormally warm, and climate change, which is making extreme weather more frequent. Hong Kong has also just recorded its warmest December day on record.",
-      "zh": "香港首次十二月發出暴雨警告",
-      "zs": "天文台發出自1998年設立警告系統以來首個十二月黃色暴雨警告，總部亦首次喺十二月錄得雷暴。",
-      "zd": "黃色暴雨警告周三早上7時50分發出，11時45分取消，生效接近四個鐘。尖沙咀天文台總部錄得雷暴，係1947年有完整紀錄以來十二月首次。天文台提醒低窪及排水欠佳地區可能出現水浸，亦可能有山洪暴發。\n\n冬季發出黃雨非常罕見：之前只有一月一次（2016年）、二月兩次（2019及2020年）同十一月三次，包括今年。\n\n城市大學能源及環境學院院長Benjamin Horton指出，幾個因素令天氣異常潮濕：華南不尋常天氣同鋒面互相影響、非常強嘅厄爾尼諾令天氣異常溫暖，以及氣候變化令極端天氣更頻繁。香港亦剛錄得有紀錄以來最暖嘅十二月日子。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm",
+      "en": "FPS links with UnionPay for payments in 40+ places",
+      "es": "From Monday, Hong Kong users can scan UnionPay QR codes and pay straight from their bank accounts through FPS in more than 40 countries and regions.",
+      "d": "The Hong Kong Monetary Authority and UnionPay will launch the \"FPS x UnionPay QR payment\" service next Monday. Users of participating banking apps and e-wallets will be able to scan QR codes shown by UnionPay merchants, or merchants on its partner networks, and pay instantly from their accounts using FPS, Hong Kong's Faster Payment System. The service covers more than 100 million merchants across over 40 places, including mainland China, Macau, South Korea and Japan.\n\nNine institutions are joining at first, including Bank of China (Hong Kong), Bank of Communications (Hong Kong) and China Construction Bank (Asia). Two banks, Public Bank (Hong Kong) and Shanghai Pudong Development Bank, will not yet support renminbi payments to mainland merchants.\n\nHKMA deputy chief executive Howard Lee called FPS an important part of Hong Kong's financial infrastructure. FPS already links with Thailand's PromptPay system, and the existing cross-boundary payment service is heavily used, showing strong demand for paying across borders. He said he hopes more institutions will join and coverage will keep expanding, giving people more choice and encouraging competition.",
+      "zh": "轉數快下周一接入銀聯",
+      "zs": "由下周一起，香港用戶可掃銀聯二維碼，經轉數快直接從帳戶付款，覆蓋全球逾40個地區。",
+      "zd": "金管局與銀聯下周一推出「轉數快 x 銀聯二維碼支付」服務。用戶以參與機構的手機銀行或電子錢包，掃描銀聯或其合作網絡商戶展示的二維碼，即可經轉數快從帳戶即時付款。服務支援內地、澳門、韓國、日本等全球逾40個地區，覆蓋逾1億商戶。\n\n首批共9家機構參與，包括中銀香港、交銀香港及建行亞洲等；大眾銀行香港及上海浦東發展銀行暫不支援以人民幣向內地商戶付款。\n\n金管局副總裁李達志致辭時說，轉數快是本港重要金融基建，早前已與泰國PromptPay互聯，跨境支付通使用率亦很高，反映市民對跨境支付需求殷切。他希望新服務提供更多選擇、提高效率、促進競爭，並期望日後有更多機構加入，覆蓋範圍繼續擴大。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1881145-20261211.htm",
       "src": "RTHK"
      },
      {
-      "en": "HK businesses broadly upbeat about 2027",
-      "es": "A General Chamber of Commerce survey found most firms optimistic, forecasting 3% economic growth next year, slower than this year's AI-fuelled boom.",
-      "d": "The Hong Kong General Chamber of Commerce polled 245 companies: 42.9% were confident about the year ahead and 20.8% negative, a little less upbeat than last year, when over 48% were optimistic. The chamber forecasts GDP growth of 3% in 2027, down from an estimated 4.9% this year, with retail sales up 4% and unemployment at 3.7% by year end. Its researcher Xiong Weibo said this year's export boom and AI-driven demand set a high base.\n\nBusiness has improved: 39.2% of firms reported higher turnover in the past year, up from 28%, and about 46% expect more next year. But chief executive Patrick Yeung said the recovery is uneven. IT and telecoms firms are most hopeful, followed by financial services and consumer businesses, while 'traditional traders and non-AI manufacturers remain far more cautious'. High operating costs are the top worry, ahead of a global slowdown and geopolitical tension.\n\nNearly two-thirds plan to invest more in AI, and Yeung said those firms are also hiring and raising pay the most. 26% plan to add staff, and ASEAN and the Greater Bay Area are the favourite places to expand.",
-      "zh": "港商對2027年前景普遍樂觀",
-      "zs": "香港總商會調查顯示大部分企業樂觀，預測明年經濟增長3%，較今年人工智能帶動嘅高增長放緩。",
-      "zd": "總商會訪問245間公司，42.9%對來年有信心，20.8%看淡，比去年超過48%樂觀稍為遜色。商會預測2027年本地生產總值增長3%，低於今年估計嘅4.9%；零售銷貨額升4%，年底失業率3.7%。商會研究主管表示，今年出口暢旺加上人工智能需求，基數較高。\n\n生意有改善：39.2%公司過去一年營業額上升，去年只有28%；約46%預期明年再升。但總裁楊立門指復甦並不平均，資訊科技及電訊業最樂觀，其次係金融服務同消費行業，「傳統貿易商同非人工智能製造商就謹慎得多」。營運成本高企係最大憂慮，其次係環球經濟放緩同地緣政治緊張。\n\n近三分二公司計劃增加人工智能投資，楊立門話呢啲公司亦最積極請人同加薪。26%計劃增聘人手，東盟同大灣區係最熱門擴展地點。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1881012-20261210.htm",
+      "en": "HK microelectronics institute opens chip pilot lines",
+      "es": "Chief Executive John Lee opened two pilot production lines at the Hong Kong Microelectronics Research and Development Institute, aimed at turning chip research into products.",
+      "d": "The institute was set up by the government in 2024 to link universities, research centres and industry in work on \"third-generation\" semiconductors, a newer class of chip materials. Its two pilot lines will help companies develop and trial-produce products using these chips, and provide key facilities for testing processes, equipment and materials. A pilot line is the step between a lab invention and mass production, where a design is checked, improved and made in small batches.\n\nJohn Lee thanked the central government for supporting a national manufacturing innovation centre in Hong Kong. He called the chip race \"a marathon, not a sprint\" and described the pilot line as a seed showing Hong Kong's determination. He set out four hopes: an open and neutral platform gradually shared with companies, universities and research bodies to help them afford trial production; cooperation along the whole industry chain; training tech talent; and reaching markets in the Greater Bay Area and Belt and Road countries.\n\nThe report did not give the investment amount, the companies involved or a timetable for opening the platform to outside users.",
+      "zh": "微電子研發院中試線啟動",
+      "zs": "行政長官李家超為香港微電子研發院兩條中試線主持啟動禮，目標縮短研發到量產的距離。",
+      "zd": "政府2024年成立微電子研發院，聯繫大學、研發中心及業界，研究第三代半導體核心技術。兩條中試線將支援業界應用第三代半導體晶片技術開發產品及試產，並提供工藝研發、設備和材料驗證的關鍵設施。中試是科研成果邁向量產的關鍵一步，負責驗證、優化及小批量試產。\n\n李家超感謝中央支持在港建設國家製造業創新中心。他形容半導體競爭是馬拉松而非短跑，中試線如同一顆種子，代表香港發展微電子的決心。他提出四點期望：建立開放、中立的研發平台，逐步與企業、大學及科研機構共享，協助跨越試產成本；促進全鏈條產業協同；培育高新科技人才；以及拓展大灣區和「一帶一路」市場。\n\n報道沒有交代投資金額、參與企業或開放平台的時間表。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1881139-20261211.htm",
       "src": "RTHK"
      }
     ]
@@ -195,24 +215,34 @@
     "nz": "日本",
     "s": [
      {
-      "en": "Russia protests Japan's missile deployment in Hokkaido",
-      "es": "Russia lodged a formal protest after Japan deployed an advanced long-range missile system at a base in Hokkaido, about 200km from a disputed island.",
-      "d": "Japan's Defence Ministry announced on Friday that it had deployed the Type 25 Hyper Velocity Gliding Projectile, a 'standoff' missile designed to hit targets from beyond an enemy's range, at the Ground Self-Defence Force's Camp Kamifurano in Hokkaido. It gives Japan a counterstrike capability, the ability to hit back at an attacker's bases.\n\nThe site is about 200 kilometres from Kunashiri, one of four islands off Hokkaido that the Soviet Union seized at the end of the Second World War. Russia controls them and Japan claims them; the dispute has never been settled.\n\nRussia's Foreign Ministry protested to Japan's embassy in Moscow on Monday and said on Tuesday that the deployment was 'utterly unacceptable', a direct threat to Russian security and harmful to regional peace. It warned it would be forced to take countermeasures if Japan goes ahead. The report did not include a response from Tokyo.",
-      "zh": "俄羅斯抗議日本北海道部署導彈",
-      "zs": "日本喺北海道基地部署先進遠程導彈系統，距離爭議島嶼約200公里，俄羅斯正式抗議。",
-      "zd": "日本防衞省上周五宣布，喺北海道陸上自衞隊上富良野駐地部署「25式高速滑翔彈」。呢種「防區外」導彈可以喺敵方射程以外攻擊目標，令日本具備反擊能力，即係可以還擊攻擊者嘅基地。\n\n部署地點距離國後島約200公里。國後島係北海道對開四個島嶼之一，二戰結束時被蘇聯奪取，現由俄羅斯控制、日本聲索主權；爭議至今未解決。\n\n俄羅斯外交部周一向日本駐莫斯科大使館提出抗議，周二發聲明指部署「完全不能接受」，直接威脅俄羅斯安全，損害地區和平穩定，並警告如果日本堅持，俄方將被迫採取反制措施。報道未有包括日本政府嘅回應。",
-      "u": "https://www.nippon.com/en/articles/-/58619",
-      "src": "Nippon.com"
-     },
-     {
-      "en": "Bank of Japan set to raise rates next week",
-      "es": "Kyodo reports the Bank of Japan has told the government it plans to lift its key interest rate from 1.25% to 1.5% at next week's meeting.",
-      "d": "The rise would come at the central bank's policy meeting on 17–18 December. Reuters has reported that a quarter-point increase is 'all but certain' after hawkish signals, meaning hints of tougher action against inflation, from Governor Kazuo Ueda. Many market players expect the rate to reach 1.75% or 2% by June before the bank pauses.\n\nPeople familiar with the bank's thinking say it expects price pressures to grow next year because of stubbornly high business costs, renewed food inflation, a weak yen that makes imports dearer, and heavy government spending.\n\nHigher rates tend to strengthen the yen and raise borrowing costs for homes and companies. The move comes as the US Federal Reserve and Hong Kong also raised rates this week, and as Japan's unions push for pay rises of more than 5% in next spring's wage talks.",
-      "zh": "日本央行下周料加息",
-      "zs": "共同社報道，日本央行已通知政府，計劃喺下周會議將政策利率由1.25厘加至1.5厘。",
-      "zd": "加息預計喺12月17至18日議息會議落實。路透社早前報道，行長植田和男發出「鷹派」訊號，即暗示會更積極對抗通脹，加息四分一厘「幾乎肯定」。不少市場人士預期，明年6月前利率會升至1.75厘或2厘，之後先暫停。\n\n知情人士話央行預期明年物價壓力會加劇，原因包括企業成本高企、食品通脹再起、日圓疲弱令進口貨更貴，以及政府大手開支。\n\n加息通常會推高日圓，並令置業同企業借貸成本上升。本周美國聯儲局同香港亦已加息，日本工會亦正爭取喺明年春季勞資談判加薪超過5%。",
+      "en": "Bank of Japan set to raise rates to 1.5%",
+      "es": "The Bank of Japan has told the government it plans to lift its key interest rate from 1.25% to 1.5% at its meeting on 17-18 December, Kyodo reports.",
+      "d": "According to Kyodo News, the central bank has informed the government of its plan for a quarter-point rise at next week's policy meeting. Reuters has also reported that the move is \"all but certain\" after hawkish signals, meaning hints of tighter policy, from Governor Kazuo Ueda.\n\nThe BOJ is raising rates because it expects prices to keep climbing next year. Insiders point to stubbornly high costs for producers, a new rise in food prices, a weak yen that makes imports more expensive, and heavy government spending. Wholesale inflation has also been speeding up. Higher interest rates make borrowing more expensive, which tends to cool spending and price rises, and can support the yen.\n\nFor households, that means higher costs on mortgages and loans but better returns on savings. Many market players expect rates to reach 1.75% or 2% by June, after which the bank would pause. Sources also suggest it will avoid raising rates at back-to-back meetings after December.",
+      "zh": "日本央行料加息至1.5厘",
+      "zs": "共同社報道，日本央行已告知政府，計劃在12月17至18日會議把基準利率由1.25厘加至1.5厘。",
+      "zd": "據共同社報道，日本央行已通知政府，計劃在下周議息會議加息0.25厘。路透社亦報道，行長植田和男釋出鷹派訊號（即暗示收緊政策）後，加息已「幾乎肯定」。\n\n央行加息是因為預期明年物價繼續上升，內部人士指生產成本居高不下、食品價格再度上漲、日圓疲弱令進口變貴，加上政府大手開支，批發物價通脹亦在加快。加息令借貸成本上升，有助壓抑消費和物價，亦可支持日圓。\n\n對家庭而言，按揭和貸款負擔會加重，但存款回報會改善。不少市場人士預期明年6月前利率會升至1.75厘或2厘，之後暫停；消息人士亦指12月之後央行不會連續兩次會議加息。",
       "u": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports",
       "src": "The Standard"
+     },
+     {
+      "en": "Food tax cut bill faces upper house showdown",
+      "es": "Japan's ruling LDP wants the upper house to vote on Friday on a bill temporarily cutting consumption tax on food, but the main opposition is resisting.",
+      "d": "On Wednesday, Yoshihiko Isozaki, who handles parliamentary business for the Liberal Democratic Party in the House of Councillors (the upper house), proposed holding a question session and committee vote on Friday afternoon, then putting the bill to the full chamber the same day. His opposite number at the Constitutional Democratic Party, Yoshitaka Saito, rejected the plan, saying the opposition wants a chance to question Prime Minister Sanae Takaichi first.\n\nThe bill would temporarily lower the consumption tax, Japan's sales tax, on food. The article did not give the size of the cut or how long it would last.\n\nTime is tight. The current session of the Diet, Japan's parliament, is due to end on Saturday 12 December. The government and ruling coalition also want to pass a bill cutting the number of seats in the House of Representatives, the lower house, and because of that, the session is increasingly likely to be extended by about a week. Whether the food tax vote happens on Friday depends on a deal between the two parties.",
+      "zh": "食品減稅法案參院表決角力",
+      "zs": "自民黨希望參議院周五表決暫時下調食品消費稅的法案，但最大在野黨反對倉卒表決。",
+      "zd": "自民黨參議院國會對策委員長磯崎仁彥周三建議，周五下午在專責委員會進行質詢及表決，同日再緊急交全體會議表決。立憲民主黨對口人齋藤嘉隆拒絕，要求先讓在野黨質詢首相高市早苗。\n\n法案會暫時下調食品的消費稅（日本的銷售稅），報道未有交代減幅及為期多久。\n\n時間緊迫：今屆國會會期原定周六（12月12日）結束，政府及執政聯盟亦想通過削減眾議院議席的法案，因此會期越來越可能延長約一星期。食品減稅法案能否周五表決，視乎兩黨能否達成共識。",
+      "u": "https://www.nippon.com/en/articles/-/58661",
+      "src": "Nippon.com (Jiji)"
+     },
+     {
+      "en": "Top court to rule on same-sex marriage next spring",
+      "es": "Japan's Supreme Court has set a hearing for 24 March 2027 on six same-sex marriage lawsuits, with a landmark ruling expected in spring.",
+      "d": "The Grand Bench of the Supreme Court, led by Chief Justice Yukihiko Imasaki, set the hearing date this week. The six lawsuits were brought by same-sex couples who argue that parts of the Civil Code and the family registration law, which do not allow two people of the same sex to marry, break Japan's constitution. They are seeking compensation from the government.\n\nThe Supreme Court sent the cases to the Grand Bench in March 2026. At the March hearing it will hear arguments from both the couples and the government, and a single, unified judgment covering all six cases is expected in the spring.\n\nIt would be the first time Japan's top court has ruled on whether the ban on same-sex marriage is constitutional.",
+      "zh": "最高法院明春裁決同性婚姻",
+      "zs": "日本最高法院定於2027年3月24日審理六宗同性婚姻訴訟，預計春季作出具里程碑意義的裁決。",
+      "zd": "由最高法院院長今崎幸彥領導的大法庭本周定出聆訊日期。六宗訴訟由同性伴侶提出，指《民法》及戶籍法中不容許同性結婚的條文違憲，並向政府索償。\n\n最高法院在2026年3月把案件交由大法庭處理。明年3月聆訊會聽取原告及政府雙方陳詞，預計春季就六宗案件作出統一裁決。\n\n這將是日本最高法院首次就禁止同性婚姻是否違憲作出判決。",
+      "u": "https://www.nippon.com/en/articles/-/58669",
+      "src": "Nippon.com (Jiji)"
      }
     ]
    },
@@ -222,23 +252,33 @@
     "nz": "台灣",
     "s": [
      {
-      "en": "Taiwan urges Lithuania not to sacrifice it in name row",
-      "es": "Foreign Minister Lin Chia-lung said Lithuania's new government should not improve ties with China at Taiwan's expense, amid pressure to rename Taiwan's office in Vilnius.",
-      "d": "Taiwan's offices abroad usually carry names like 'Taipei Economic and Cultural Office'. In 2021 Lithuania broke with that and let Taiwan open the 'Taiwanese Representative Office'. Beijing, which claims Taiwan as its territory, retaliated by recalling its ambassador, downgrading ties, expelling Lithuania's ambassador and suspending some trade.\n\nLithuania's new government, in office since July, wants better relations with Beijing and has reportedly urged Taiwan to change the name. Lin told Taiwan's legislature that President Gitanas Nausėda and Prime Minister Mindaugas Sinkevičius did not ask for a change at first but later backed one, probably for domestic political reasons, and that Vilnius has given conflicting views. Taiwan's representative, Constance Wang, said Lithuania had offered several economic agreements in exchange for a new name, which Taiwan has repeatedly refused. Her warning that closing the office would hurt Lithuania's reputation drew criticism from some Lithuanian politicians.\n\nLin said the two sides are negotiating to clarify Lithuania's official position. No outcome or timetable has been announced, and Taiwan says it will not swap the name for trade deals.",
-      "zh": "林佳龍促立陶宛勿犧牲台灣",
-      "zs": "外長林佳龍表示，立陶宛新政府改善對華關係唔應該犧牲台灣利益，對方正施壓要求代表處改名。",
-      "zd": "台灣駐外辦事處通常用「台北經濟文化辦事處」之類名稱。2021年立陶宛打破慣例，讓台灣開設「駐立陶宛台灣代表處」。聲稱台灣係其領土嘅北京隨即報復，召回大使、降低外交關係、驅逐立陶宛大使，並暫停部分貿易。\n\n立陶宛新政府7月上台後希望改善同北京關係，據報要求台灣改名。林佳龍喺立法院表示，總統瑙塞達同總理辛凱維丘斯上任初期冇要求改名，但後來表態支持，相信係出於國內政治考慮，而且維爾紐斯嘅說法前後矛盾。駐立陶宛代表Constance Wang早前透露，立方提出以多項經濟協議換取改名，台灣一再拒絕；佢警告關閉代表處會損害立陶宛國際聲譽，引來部分立陶宛政客批評。\n\n林佳龍表示雙方正磋商以釐清立方正式立場，暫未有結果或時間表，台灣強調唔會以改名換取經貿協議。",
-      "u": "https://focustaiwan.tw/politics/202612090007",
+      "en": "Taiwan exports top US$800 billion on AI boom",
+      "es": "Taiwan's exports rose for a record 37th month in a row in November, and topped US$800 billion for January to November for the first time.",
+      "d": "November exports reached US$92.73 billion, up 44.8% on a year earlier and the second-highest monthly figure ever after October's US$96.76 billion. From January to November, exports totalled US$851.02 billion, up 47.4%. Imports also hit a monthly record of US$76.84 billion, leaving a trade surplus of US$204.47 billion for the first 11 months.\n\nThe Ministry of Finance put the boom down to demand for artificial intelligence, high-performance computing and cloud services, tighter electronics supply chains, a stable world economy and year-end stockpiling by buyers in Europe and the US. Ten of 11 main product groups grew. Electronic components, mostly chips, rose 54.8% to US$33.49 billion, and computer and communications products hit US$41.8 billion.\n\nThe US remains Taiwan's biggest market at US$33.01 billion, up 35.2%. Sales to Southeast Asia jumped 69.8%, the fastest of the major markets, while exports to Europe rose 51.3% and to Japan 34.2%. Exports to the US, Europe and Japan all reached monthly records. Sales to mainland China and Hong Kong grew more slowly, up 22.8%.",
+      "zh": "AI熱潮帶動台灣出口破8000億美元",
+      "zs": "台灣11月出口連續第37個月增長創紀錄，首11個月出口首次突破8,000億美元。",
+      "zd": "11月出口達927.3億美元，按年增44.8%，僅次於10月的967.6億美元，是史上第二高。首11個月出口共8,510.2億美元，增47.4%。11月進口亦創單月新高，達768.4億美元，首11個月貿易順差2,044.7億美元。\n\n財政部統計處處長蔡美娜指，增長源於人工智能、高效能運算及雲端服務需求，電子供應鏈更緊密，全球經濟穩定，以及歐美年底備貨。11大類貨品有10類增長，以晶片為主的電子零組件增54.8%至334.9億美元，資通與視聽產品達418億美元。\n\n美國仍是最大市場，達330.1億美元，增35.2%；東南亞增69.8%，是五大市場中最快；歐洲增51.3%，日本增34.2%，對美、歐、日出口均創單月新高。對中國大陸及香港出口只增22.8%。",
+      "u": "https://focustaiwan.tw/business/202612090019",
       "src": "Focus Taiwan"
      },
      {
-      "en": "Taiwan approves Shanghai delegation for city forum",
-      "es": "Taiwan approved a visit by a delegation led by Shanghai Vice Mayor Lu Shan for the Taipei-Shanghai Twin-City Forum on 16 December.",
-      "d": "The Mainland Affairs Council, Taiwan's top China policy body, announced the decision after an interagency security review. It did not reveal the delegation's size; the Liberty Times newspaper reported that the director and deputy director of Shanghai's Taiwan Affairs Office were refused entry, which the council did not confirm. Council head Chiu Chui-cheng had said the review would take account of Beijing's military activities, 'grey-zone' pressure short of war, and its harassment of critics abroad.\n\nThe forum began in 2010 and alternates between the two cities, focusing on practical city issues. This year two agreements are expected, on the fashion industry and on sharing transport experience. It is one of the few official channels left between the two sides, since Beijing cut formal dialogue with Taiwan's central government after the Democratic Progressive Party, which leans towards independence, returned to power in 2016.\n\nPreparations picked up after Taipei Mayor Chiang Wan-an of the opposition Kuomintang, which favours closer ties with China, won a second term in the 28 November local elections. Taiwan has separately rejected Beijing's accusation that it obstructed the forum.",
-      "zh": "台灣批准上海副市長來台出席雙城論壇",
-      "zs": "台灣批准上海副市長盧山率團來台，出席12月16日舉行嘅台北上海雙城論壇。",
-      "zd": "負責兩岸事務嘅陸委會喺跨部門安全審查後公布決定，但無透露代表團人數；《自由時報》報道上海市台辦正副主任被拒入境，陸委會未有證實。陸委會主委邱垂正早前表示，審查會考慮北京嘅軍事活動、未達戰爭程度嘅「灰色地帶」施壓，以及跨境打壓。\n\n雙城論壇2010年開始，由兩市輪流主辦，集中討論市政事務，今年預計簽署時裝產業合作同交通經驗交流兩份備忘錄。自從傾向獨立嘅民進黨2016年重新執政，北京中斷同台灣中央政府嘅正式對話，論壇成為兩岸少數仲運作嘅官方渠道之一。\n\n主張同中國關係更緊密嘅國民黨籍台北市長蔣萬安，喺11月28日地方選舉成功連任後，論壇籌備工作加快。台灣亦另外駁斥北京指其阻撓論壇嘅指控。",
-      "u": "https://focustaiwan.tw/politics/202612090004",
+      "en": "Morris Chang: TSMC's heart will stay in Taiwan",
+      "es": "TSMC founder Morris Chang said the chipmaker will keep its core operations in Taiwan even as it builds more factories in the US and elsewhere.",
+      "d": "Speaking on the Harvard Business Review podcast IdeaCast, Chang said TSMC will keep \"the heart\" of the company in Taiwan. He said moving more work overseas might help in some ways, but Taiwan's limited electricity supply also weighs on the decision. He admitted he is not coping well with uncertainty over trade policy, tariffs and geopolitics.\n\nChang repeated his famous line that \"globalism is dead\", first said at the groundbreaking of TSMC's Arizona factory in 2022, adding that almost everyone now agrees. He explained that globalisation relied on countries dividing up work to cut costs, but national security and the race for technology leadership have replaced that, and US-China relations are now about competition more than cooperation.\n\nHe disagreed with the common American view that TSMC acts as a \"silicon shield\" protecting Taiwan from a Chinese invasion, saying he doubts China's leaders see it that way. On artificial intelligence, he said it is not a bubble and will be with us for the foreseeable future, but it must be controlled because it could \"get ahead of us\". TSMC's November revenue rose 63.5%, a record for the month.",
+      "zh": "張忠謀：台積電核心留在台灣",
+      "zs": "台積電創辦人張忠謀表示，即使在美國等地擴廠，公司核心營運仍會留在台灣。",
+      "zd": "張忠謀接受《哈佛商業評論》播客IdeaCast訪問時說，台積電會把「心臟」留在台灣。他指把更多業務移到海外在某些方面或有幫助，但台灣電力供應有限亦是考慮因素。他坦言不太適應貿易政策、關稅及地緣政治的不確定性。\n\n他重申2022年在台積電亞利桑那廠動土禮上的名句「全球化已死」，並說現在幾乎人人同意。他解釋全球化建基於各國分工以降低成本，但國家安全及科技領導地位已取而代之，中美關係變成競爭多於合作。\n\n他不同意美國人普遍認為台積電是保護台灣免受中國入侵的「矽盾」，認為中國最高領導層未必這樣看。談到人工智能，他說這不是泡沫，會長期存在，但必須受控，因為它可能「走在我們前面」。台積電11月營收增63.5%，創同月新高。",
+      "u": "https://focustaiwan.tw/business/202612100006",
+      "src": "Focus Taiwan"
+     },
+     {
+      "en": "Taiwan bars Shanghai officials ahead of city forum",
+      "es": "Taiwan rejected Beijing's claims it is blocking exchanges after refusing entry to two senior Shanghai Taiwan-affairs officials before the Taipei-Shanghai Twin-City Forum.",
+      "d": "Taiwan approved a delegation led by Shanghai Vice Mayor Lu Shan to attend the forum in Taipei on 16 December, but refused entry to the director and deputy director of Shanghai's Taiwan Affairs Office, the city's office handling relations with Taiwan. Taiwan's Mainland Affairs Council (MAC) said it supports exchanges based on equality and dignity \"without political preconditions\", and that entry decisions follow an overall assessment of cross-strait relations.\n\nBeijing's Taiwan Affairs Office spokesperson Zhu Fenglian accused the ruling Democratic Progressive Party of deliberately creating obstacles in pursuit of independence, asking: \"Where is the so-called 'mutual respect'?\" Taipei Deputy Mayor Lin Yi-hua said it seemed to be the first time neither official had been allowed in, calling it \"rather regrettable\".\n\nMAC head Chiu Chui-cheng said Taiwan has generally barred such officials since Beijing issued guidelines in June 2024 targeting \"Taiwan independence\" supporters, with exceptions only when recommended through Taiwanese business groups in China, which did not happen here. The forum, begun in 2010 and alternating between the two cities, is one of the few official cross-strait channels still open since Beijing cut formal dialogue with Taiwan's government in 2016.",
+      "zh": "台灣拒上海台辦官員入境",
+      "zs": "台灣拒絕兩名上海台辦高層入境出席雙城論壇，並駁斥北京指其阻撓交流。",
+      "zd": "台灣批准上海副市長盧山率團出席12月16日在台北舉行的論壇，但拒絕上海市台辦主任及副主任入境。陸委會表示支持在對等、尊嚴、「不設政治前提」下的交流，入境與否是綜合評估兩岸關係後的決定。\n\n國台辦發言人朱鳳蓮指執政民進黨蓄意製造障礙、謀求台獨，質問：「所謂『相互尊重』在哪裡？」台北市副市長林奕華說，這似乎是論壇歷來首次正副主任都不獲准入境，形容「相當遺憾」。\n\n陸委會主委邱垂正指，自北京2024年6月發布針對「台獨」人士的指引後，台灣大致不准台辦正副主任來台，除非經台商組織推薦，今次沒有推薦。論壇2010年起由兩市輪流舉辦，是北京2016年中斷與台灣政府正式對話後，少數仍運作的官方兩岸渠道。",
+      "u": "https://focustaiwan.tw/politics/202612090022",
       "src": "Focus Taiwan"
      }
     ]
@@ -247,80 +287,96 @@
  },
  "sources": [
   {
-   "title": "US Federal Reserve raises rates, signals more hikes",
-   "url": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts"
+   "title": "Eisenkot replaces Netanyahu as Israel's prime minister",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1881099-20261211.htm"
   },
   {
-   "title": "Israel votes today on Eisenkot's government",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+   "title": "US House votes to demand end of Iran war",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1881113-20261211.htm"
   },
   {
-   "title": "Houthi missile hits Riyadh's Kingdom Tower, 13 hurt",
-   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+   "title": "Trump says US-China trade truce will be extended",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1881086-20261210.htm"
   },
   {
-   "title": "Putin vows to take all of Zaporizhzhia",
-   "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks"
+   "title": "Putin gives no end date for Ukraine war",
+   "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
   },
   {
-   "title": "Deadly Nipah virus outbreak kills five in India",
-   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+   "title": "Navi Pillay receives Nobel Peace Prize in Oslo",
+   "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo"
   },
   {
-   "title": "Man charged with spying on Foreign Office staff for Iran",
-   "url": "https://www.euronews.com/2026/12/09/uk-police-charge-iranian-british-man-with-spying-on-foreign-office-staff-for-iran"
+   "title": "UK bans visitor visas for Eritreans over returns",
+   "url": "https://www.euronews.com/2026/12/10/uk-imposes-sweeping-visa-ban-on-eritrea-over-refusal-to-accept-migrant-returns"
   },
   {
-   "title": "UK bans ransom payments in new cyber plan",
-   "url": "https://www.euronews.com/2026/12/09/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-threats"
+   "title": "Burnham's EU deal clears Commons as Cabinet urges caution",
+   "url": "https://www.itv.com/news/2026-12-07/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle"
   },
   {
-   "title": "UK watchdog probes Meta over AI rivals on WhatsApp",
-   "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+   "title": "Simeon Barclay wins the 2026 Turner Prize",
+   "url": "https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity"
   },
   {
-   "title": "House passes stopgap bill as shutdown deadline nears",
-   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+   "title": "Congress races to avoid shutdown at Friday deadline",
+   "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
   },
   {
-   "title": "Nvidia warns of possible fines, cuts CEO's pay to $1",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1880971-20261210.htm"
+   "title": "Nvidia's Huang promises tighter controls to stop chips reaching China",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
   },
   {
-   "title": "Far right takes power in a German state",
-   "url": "https://www.euronews.com/2026/12/09/afds-weidel-sets-sights-on-federal-power-after-saxony-anhalt-win"
+   "title": "Trump orders tougher prosecution of violent juveniles",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881142-20261211.htm"
   },
   {
-   "title": "EU unveils trade 'kill switch' aimed at China",
-   "url": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china"
+   "title": "Spain's handover derails EU budget summit",
+   "url": "https://www.euronews.com/2026/12/10/brussels-stunned-as-toxic-spanish-politics-derail-eu-budget-talks"
   },
   {
-   "title": "HKMA raises base rate to 4.5% after Fed hike",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
+   "title": "Von der Leyen rules out a third term",
+   "url": "https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president"
   },
   {
-   "title": "First-ever December rainstorm warning for Hong Kong",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm"
+   "title": "EU agrees law to create a digital euro",
+   "url": "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro"
   },
   {
-   "title": "HK businesses broadly upbeat about 2027",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1881012-20261210.htm"
+   "title": "ICAC arrests 14 over faulty Tung Chung West pillars",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1881146-20261211.htm"
   },
   {
-   "title": "Russia protests Japan's missile deployment in Hokkaido",
-   "url": "https://www.nippon.com/en/articles/-/58619"
+   "title": "FPS links with UnionPay for payments in 40+ places",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881145-20261211.htm"
   },
   {
-   "title": "Bank of Japan set to raise rates next week",
+   "title": "HK microelectronics institute opens chip pilot lines",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881139-20261211.htm"
+  },
+  {
+   "title": "Bank of Japan set to raise rates to 1.5%",
    "url": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports"
   },
   {
-   "title": "Taiwan urges Lithuania not to sacrifice it in name row",
-   "url": "https://focustaiwan.tw/politics/202612090007"
+   "title": "Food tax cut bill faces upper house showdown",
+   "url": "https://www.nippon.com/en/articles/-/58661"
   },
   {
-   "title": "Taiwan approves Shanghai delegation for city forum",
-   "url": "https://focustaiwan.tw/politics/202612090004"
+   "title": "Top court to rule on same-sex marriage next spring",
+   "url": "https://www.nippon.com/en/articles/-/58669"
+  },
+  {
+   "title": "Taiwan exports top US$800 billion on AI boom",
+   "url": "https://focustaiwan.tw/business/202612090019"
+  },
+  {
+   "title": "Morris Chang: TSMC's heart will stay in Taiwan",
+   "url": "https://focustaiwan.tw/business/202612100006"
+  },
+  {
+   "title": "Taiwan bars Shanghai officials ahead of city forum",
+   "url": "https://focustaiwan.tw/politics/202612090022"
   }
  ]
 }
