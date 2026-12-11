@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:06Z",
+ "updated": "2026-12-11T12:09Z",
  "mags": [
   {
    "key": "soho",
@@ -130,14 +130,38 @@
    "where": "UK",
    "color": "#e3120b",
    "site": "https://www.economist.com/weeklyedition",
-   "cover": "https://www.economist.com/content-assets/images/20261205_DE_UK.jpg",
-   "issue": "2026-12-05",
+   "cover": "https://www.economist.com/content-assets/images/20261212_DE_UK.jpg",
+   "issue": "2026-12-12",
    "drawn": false,
    "stories": [
     {
+     "t": "What to do about the increasing risk of war in space",
+     "u": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
+     "d": "The laws of war apply in orbit, too",
+     "img": ""
+    },
+    {
+     "t": "How to stave off a cryptographic crisis",
+     "u": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+     "d": "The world must prepare to replace its encryption methods again and again",
+     "img": ""
+    },
+    {
+     "t": "A surprising, welcome shift in China’s justice system",
+     "u": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
+     "d": "Courts are getting fairer, so long as they don’t threaten the party",
+     "img": ""
+    },
+    {
+     "t": "How Putin’s war is wrecking Russia",
+     "u": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
+     "d": "In trying to destroy Ukraine, Russia’s despot has gravely wounded his own country",
+     "img": ""
+    },
+    {
      "t": "A modest proposal for an immodest president",
      "u": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
-     "d": "How to misappropriate money and defile America’s capital",
+     "d": "How to raise loads of money to beautify America",
      "img": ""
     },
     {
@@ -157,30 +181,6 @@
      "u": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
      "d": "When everything moves faster, catastrophic errors are harder to avoid",
      "img": ""
-    },
-    {
-     "t": "Get a move on, Gadi Eisenkot",
-     "u": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
-     "d": "Israel needs a new government—and fast",
-     "img": ""
-    },
-    {
-     "t": "Spain’s election shows how bad housing policy poisons politics",
-     "u": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
-     "d": "Pedro Sánchez lost because he welcomed immigrants but did not let anyone build homes for them",
-     "img": ""
-    },
-    {
-     "t": "Young people are having less sex. Blame helicopter parenting",
-     "u": "https://www.economist.com/leaders/2026/11/26/young-people-are-having-less-sex-blame-helicopter-parenting",
-     "d": "Overprotective parents are slowing the growing-up process",
-     "img": ""
-    },
-    {
-     "t": "America needs to slash red tape and build",
-     "u": "https://www.economist.com/leaders/2026/11/26/america-needs-to-slash-red-tape-and-build",
-     "d": "What Democrats and Donald Trump must do",
-     "img": ""
     }
    ]
   },
@@ -196,51 +196,51 @@
    "drawn": false,
    "stories": [
     {
-     "t": "Exomoons at last? Astronomers spy three candidates around a single world",
-     "u": "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/",
-     "d": "STORM 58 may be the first known world outside our solar system to host moons. Whether its companions are truly moons, though, is up for debate",
+     "t": "What sound does a meteor make?",
+     "u": "https://www.scientificamerican.com/article/what-sound-does-a-meteor-make/",
+     "d": "Big meteors can make sonic booms as they plunge through Earth’s atmosphere. But those sound waves travel far slower than light across dozens of miles—so why do some eyewitnesses report simultaneous sounds just as meteors",
      "img": ""
     },
     {
-     "t": "Physicists squeeze a tiny mirror toward the quantum realm",
-     "u": "https://www.scientificamerican.com/article/physicists-squeeze-a-tiny-mirror-toward-the-quantum-realm/",
-     "d": "A peculiar effect of measuring tiny motions could help physicists explore the quantum behavior of increasingly massive objects",
+     "t": "Zachary Mason’s Fabrications uses short stories to explore the inner lives of advanced artificial intelligence",
+     "u": "https://www.scientificamerican.com/podcast/episode/zachary-masons-fabrications-uses-short-stories-to-explore-the-inner-lives-of-advanced-artificial-intelligence/",
+     "d": "In his new short story collection, Fabrications , Zachary Mason invents advanced AIs with rich inner lives",
      "img": ""
     },
     {
-     "t": "El Niño is causing Earth’s CO2 levels to rise twice as fast",
-     "u": "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/",
-     "d": "Drought and wildfires are releasing massive amounts of greenhouse gases into the atmosphere",
+     "t": "Unusual twin cyclones spin on opposite sides of the equator",
+     "u": "https://www.scientificamerican.com/article/unusual-twin-cyclones-spin-on-opposite-sides-of-the-equator/",
+     "d": "Two storms have pushed closer to Earth's equator than almost any on record, testing the limits of where cyclones can survive",
      "img": ""
     },
     {
-     "t": "Eating roadkill—why wildlife salvage is growing across the U.S.",
-     "u": "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/",
-     "d": "With up to two million large animal collisions every year, there are a lot of potential calories lying around highways in the U.S.",
+     "t": "THC drinks are everywhere—and about to become illegal. Here’s what to know",
+     "u": "https://www.scientificamerican.com/article/thc-drinks-are-everywhere-and-about-to-become-illegal-heres-what-to-know/",
+     "d": "Experts say we need more research and regulation of these beverages, but the drinks are here to stay",
      "img": ""
     },
     {
-     "t": "SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show",
-     "u": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
-     "d": "Power-hungry data centers are popping up all around the U.S. Researchers are now using satellite measurements to estimate some of the gas emissions from such projects—with worrisome results",
+     "t": "This endangered California fish spotlights controversial changes to Endangered Species Act",
+     "u": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
+     "d": "Advocates say herbicides have driven the southern California steelhead trout to the brink of extinction",
      "img": ""
     },
     {
-     "t": "The Arctic Ocean is in such dire straits that it is becoming ‘corrosive,’ report warns",
-     "u": "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/",
-     "d": "High temperatures, melting sea ice and extreme ocean conditions threaten the northernmost region of our planet as never before",
+     "t": "When the Nobel Prize flops—a brief history of prestigious failures",
+     "u": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
+     "d": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
      "img": ""
     },
     {
-     "t": "Astronomer discovers new dwarf planet with Anthropic’s Claude",
-     "u": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
-     "d": "Called TESS TNO-2, the world had already been claimed by another team—but a single, simple Claude prompt allowed its independent discovery",
+     "t": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+     "u": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+     "d": "The Poincaré conjecture has been disproved in the fourth dimension with the help of math linked to physics’ monopole particles",
      "img": ""
     },
     {
-     "t": "Tomb Raider’s status as an all-time classic video game owes itself to this equation",
-     "u": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/",
-     "d": "In 1843, a mathematician etched an equation on the side of a bridge. More than 100 years later, it helped create Tomb Raider",
+     "t": "This is the math problem that has the NSA and AI start-ups worried",
+     "u": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
+     "d": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI",
      "img": ""
     }
    ]
@@ -287,20 +287,20 @@
      "img": ""
     },
     {
-     "t": "UK Hotel Awards 2026—Where to Stay in the Year Ahead",
+     "t": "Scientists Unearth Oldest Evidence of Ancient Hominins Butchering an Elephant",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFd0bHU3RkExck9mTmJQTEs3M2xVTi1kejlMS0o5QThoa1M5aWFnaTFaem1MNzNsY3VyNUdrX2VfNzJ6cU9fQ3ZaeElBX215Zk9fblVWYjA2NHplZV93WnMtRGdhYmlBaHdQXy1PWm5mZWZ2ZTBnbllna1pvMXlUSmtCdXlWYzA?oc=5",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "Why Polar Bears Are Hunting Reindeer Now",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzJfbjEwajhWOVFYeVlfWlhtZWFFbmFiQVV5bE9lM1A5MzV5MlJUM1pPUko5Q1VsUDZuNzE5dmg5SXcxQjVQazNqNTdvZTdmckNUZW5CdlYxcDBRV2ZWQzUtZnplZ0lWMl9yWEpncktFUXBQQ3RidTRJMzFuV1kxSFVUY29LSEVyWk40RVNMZjR3Zw?oc=5",
+     "d": "",
+     "img": ""
+    },
+    {
+     "t": "UK Hotel Awards 2026: The Best New Hotels in the U.K.",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWlhaEhTdDl0cmx6WDBCYW9ERDRBYU1RWkY2UkdhMG0tNEgwYTdZYTNscExvN1JTNkNvR29NMDZtM09JS184NXRpellfX016VUt4NXpUTXQ1NTFWd0ZObzdLV2lpTmhIWUtmaHdrTGpET1FiZ0FKRmotNlhjZDFwWGhVQVI4U3NHQTlFa2R5by1yNEZnRlp0RFRBbWNHYTVOdGc?oc=5",
-     "d": "",
-     "img": ""
-    },
-    {
-     "t": "The Most Famous Velociraptor Was Never Just One Species",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0Z1cGhjSzFMZVdLMnVqeXU0Sms4dkhXbnRycmNweThqSjdNejNBT0RGRzIzZXdYVkpJQUI3SzNlNFNLa3FiV3NWcmhYQlFZazN3YVdlNmF4Tk1LS2tKQTFkVEg1YlJrb1lOMGxJV0pBNTdxMk5tM0pDYi1YdlJFUmMtR2l0WEpULWVlSVpwLVh6TlU?oc=5",
-     "d": "",
-     "img": ""
-    },
-    {
-     "t": "The Dinosaurs Lost at the Bottom of the Atlantic",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFVmSmZDeERhUjhiMjJtT1pkSUpyZjNlSnZKWU02ZEhfRzdRai1TV0FrMnRZazY5MXB1VEtaYnZOVHJXOWZjeGpoanlnZk9ZZzFvMjJvMzA2MWg4OFdHb082bVZaclprdEFtM1g2YkFhcWZ4V19xdlpVVW8tWVNreDdJUHhOckFlLU12M3JucDk3cGUzcUlxYVRScHhaVE5f?oc=5",
      "d": "",
      "img": ""
     }
@@ -313,57 +313,57 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61199/yellowstone-lake-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61223/heliosphere-ribbon-solar-wind-magnetic-fields-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
     {
-     "t": "A Microphone Beneath Yellowstone Lake Recorded 66 Bubble Sounds That Could Help Explain How Hydrothermal Begin",
-     "u": "https://www.discovermagazine.com/a-microphone-beneath-yellowstone-lake-recorded-66-bubble-sounds-that-could-help-explain-how-hydrothermal-begin-50082",
-     "d": "Learn how recordings of gas bubbles beneath Yellowstone Lake offer clues to what could trigger small hydrothermal explosions.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61199/yellowstone-lake-t.jpg"
+     "t": "NASA's IMAP Finds New Structures in the Windsock-Shaped Bubble That Helps Shield Our Solar System From Cosmic Rays",
+     "u": "https://www.discovermagazine.com/nasa-s-imap-finds-new-structures-in-the-windsock-shaped-bubble-that-helps-shield-our-solar-system-from-cosmic-rays-50102",
+     "d": "Learn about the new findings from a NASA probe that is collecting data on the heliosphere, a windsock-shaped bubble surrounding the sun and solar system.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61223/heliosphere-ribbon-solar-wind-magnetic-fields-t.jpg"
     },
     {
-     "t": "New Snake Species Identified After Student Noticed an Odd Specimen in a 60-Year-Old Museum Collection",
-     "u": "https://www.discovermagazine.com/new-snake-species-identified-after-student-noticed-an-odd-specimen-in-a-60-year-old-museum-collection-50085",
-     "d": "Learn how a student’s curiosity about a snake specimen collected in 1965 helped identify a new garter snake species from Mexico’s cloud forests.",
+     "t": "Your Dog May Fit One of Five Personality Types, With Behavior Offering More Clues Than Breed",
+     "u": "https://www.discovermagazine.com/your-dog-may-fit-one-of-five-personality-types-with-behavior-offering-more-clues-than-breed-50098",
+     "d": "Learn how AI helped researchers identify the five dog personality types and how behavior, not breed, decides where a dog falls.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61222/dog-personality-types-behavior-breed-t.jpg"
+    },
+    {
+     "t": "100-Million-Year-Old Crocodile Relative Was the Size of a House Cat and the First of Its Kind Found in North America",
+     "u": "https://www.discovermagazine.com/100-million-year-old-crocodile-relative-was-the-size-of-a-house-cat-and-the-first-of-its-kind-found-in-north-america-50099",
+     "d": "Learn how a cat-sized crocodile relative discovered in Idaho expands the history of a group previously known only from Asia and Europe.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61218/florencechampsa-bobsimoni-crocodile-relative-idaho-t.jpg"
+    },
+    {
+     "t": "New Clues Could Help Explain How Loggerhead Sea Turtles Can Stay Underwater for 10 Hours",
+     "u": "https://www.discovermagazine.com/new-clues-could-help-explain-how-loggerhead-sea-turtles-can-stay-underwater-for-10-hours-50104",
+     "d": "Learn more about loggerhead sea turtles, their ability to hold their breath for 10 hours, and new research that could help explain why.",
      "img": "https://cdn.discovermagazine.com/undefined"
     },
     {
-     "t": "First Images From Roman Telescope Display the Milky Way's Heart and Other Cosmic Wonders in Stunning Detail",
-     "u": "https://www.discovermagazine.com/first-images-from-roman-telescope-display-the-milky-way-s-heart-and-other-cosmic-wonders-in-stunning-detail-50086",
-     "d": "Learn about the first images taken by the Nancy Grace Roman Space Telescope, showing galaxies and nebulae in high resolution.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61205/carina-nebula-t.jpg"
+     "t": "Bone Tools Reveal Neanderthals Used Red Ochre to Process Animal Hides over 51,000 Years Ago",
+     "u": "https://www.discovermagazine.com/bone-tools-reveal-neanderthals-used-red-ochre-to-process-animal-hides-over-51-000-years-ago-50103",
+     "d": "Researchers have long speculated about what Neanderthals used the iron-rich material for. Learn how they may have confirmed at least one use.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61224/red-ochre-t.jpg"
     },
     {
-     "t": "New \"Planimal\" Cells Are Here — Plant-Animal Hybrid Cells That Can Reproduce",
-     "u": "https://www.discovermagazine.com/new-planimal-cells-are-here-plant-animal-hybrid-cells-that-can-reproduce-50088",
-     "d": "Learn more about planimal cells and what's next, photosynthetic humans? Potentially.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61204/cell-under-microscope-t.jpg"
+     "t": "Tai Chi May Be One of the Best Exercises for Strengthening Bones in Older Adults",
+     "u": "https://www.discovermagazine.com/tai-chi-may-be-one-of-the-best-exercises-for-strengthening-bones-in-older-adults-50101",
+     "d": "​Learn more about exercises that may help keep your bones strong as you age.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61221/older-person-doing-tai-chi-t.jpg"
     },
     {
-     "t": "Radioactive Residue from 1950s Nuclear Tests in Orca Teeth Reveals One of the Oldest Male Orcas Ever Recorded",
-     "u": "https://www.discovermagazine.com/radioactive-residue-from-1950s-nuclear-tests-in-orca-teeth-reveals-one-of-the-oldest-male-orcas-ever-recorded-50087",
-     "d": "Learn more about how this killer whale was swimming the seas when Elvis Presley was topping the charts.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61202/killer-whale-t.jpg"
+     "t": "Citizen Science Project Helps Uncover Over 2,000 Hidden Species Found In Our Homes, Including Insects, Spiders, and Even an Alligator",
+     "u": "https://www.discovermagazine.com/citizen-science-project-helps-uncover-over-2-000-hidden-species-found-in-our-homes-including-insects-spiders-and-even-an-alligator-50100",
+     "d": "Discover just how many wild organisms are living in the homes and indoor spaces across the U.S. and Canada, and why it matters.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61220/jumping-spider-2-t.jpg"
     },
     {
-     "t": "Fourth-Century Tortilla Griddle and Modified Skulls Suggest Teotihuacán's Reach Into the Maya World",
-     "u": "https://www.discovermagazine.com/fourth-century-tortilla-griddle-and-modified-skulls-suggest-teotihuac-n-s-reach-into-the-maya-world-50084",
-     "d": "Learn what the discovery of two royal tombs and a ritual deposit can tell us about life in pre-Hispanic Guatamala.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61193/jade-pendant-t.jpg"
-    },
-    {
-     "t": "Fossils Thought to Be One Single Velociraptor Species May Instead Belong to Four Different Species",
-     "u": "https://www.discovermagazine.com/fossils-thought-to-be-one-single-velociraptor-species-may-instead-belong-to-four-different-species-50083",
-     "d": "Based on a new analytical method, palaeontologists may have found a way to identify subtle traits that distinguish one species from another.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61196/three-velociraptor-species-t.jpg"
-    },
-    {
-     "t": "Extremely Rare Iron Armor Discovered Near the Terracotta Army at the Mausoleum of China's First Emperor",
-     "u": "https://www.discovermagazine.com/extremely-rare-iron-armor-discovered-near-the-terracotta-army-at-the-mausoleum-of-china-s-first-emperor-50079",
-     "d": "Learn more about this discovery and what it reveals about the owner and the Qin society.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61191/terracotta-warriors-t.jpg"
+     "t": "3,000 Years of Sleep Hacks Include Wearing Cuckoos Wrapped in Hare's Fur or Wolves’ Teeth to Bed",
+     "u": "https://www.discovermagazine.com/3-000-years-of-sleep-hacks-include-wearing-cuckoos-wrapped-in-hare-s-fur-or-wolves-teeth-to-bed-50092",
+     "d": "Learn about 3,000 years of humans’ struggle with sleep, including past viral sleep hacks you won’t want to try and those that have endured until today.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61212/eberhart-keilhau-young-girl-sleeping-t.jpg"
     }
    ]
   }
