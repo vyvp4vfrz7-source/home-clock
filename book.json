@@ -1,65 +1,50 @@
 {
- "date": "2026-12-11",
- "updated": "2026-12-11T05:13:13+00:00",
- "id": "just-between-us-adeline-kon",
- "t": "Just Between Us: A Graphic Novel",
- "tz": "只屬於我們",
+ "date": "2026-12-12",
+ "updated": "2026-12-12T05:13:28+00:00",
+ "id": "gone-for-good-sarah-crossan",
+ "t": "Gone for Good",
+ "tz": "一去不返",
  "tz_note": "暫譯",
- "a": "Adeline Kon",
- "published": "24 Feb 2026",
- "publisher": "Dial Books (Penguin Random House US; import in UK)",
- "pages": 320,
+ "a": "Sarah Crossan",
+ "published": "26 Feb 2026",
+ "publisher": "Simon & Schuster Children's UK",
+ "pages": 416,
  "age": "14+",
  "isbn": [
-  "9780593696958",
-  "9780593696965"
+  "9781398549029"
  ],
- "cover_url": "https://images3.penguinrandomhouse.com/smedia/9780593696958",
+ "cover_url": "https://cdn.waterstones.com/override/v3/large/9781/3985/9781398549029.jpg",
  "tag": "小說",
- "en": "Lydia Chen is the world's top-ranked teenage figure skater: technically flawless, fiercely competitive, and a little cold on the ice. Then her coach starts training her biggest rival, Malaysian skater Elaine Yee, who has all the artistry Lydia lacks but can't land her jumps cleanly. With months to go before the Winter Olympics, the two clash, get into trouble, then slowly start to learn from each other, and something like romance grows. Drawn in manga-inspired black and white with flashes of gold, this debut graphic novel is for teens who love sport stories, rivals-to-lovers romance and the pressure of chasing a dream.",
- "zh": "Lydia Chen 係世界排名第一嘅少年花式溜冰選手，技術近乎完美，但表演欠少少感情。點知教練開始訓練佢最大對手——馬來西亞選手 Elaine Yee：表演好有感染力，跳躍就成日失手。離冬季奧運得返幾個月，兩人冰上冰下鬥氣，仲搞到停賽；之後慢慢互相學習，關係亦變得唔同。全書用漫畫風黑白畫面加金色點綴，溜冰場面好有動感，啱鍾意運動、死對頭變戀人題材嘅年輕讀者。",
+ "en": "Connie Ryder is dragged from her bed in the middle of the night and flown to Silver Lake Academy, a remote, locked-down school in America for so-called troubled teens. Still raw from losing her mother, she finds a place run on harsh rules, where kind and dangerous kids are thrown together. Then she learns that the bed she has been given belonged to Belle, a girl who has vanished. Told in Crossan's short, sharp verse, with Belle's own poems slowly adding the missing pieces, this is a fast mystery about grief, control and who gets believed. For readers 14+ who love twisty thrillers.",
+ "zh": "半夜，Connie Ryder 喺自己張床上被人捉走，送去美國一間偏遠、守衛森嚴嘅 Silver Lake Academy，專門「管教」所謂嘅問題少年。佢啱啱失去媽媽，心入面仲好痛，點知呢度規矩嚴苛，有人善良、亦有人好危險。後來佢發現，自己瞓緊嗰張床原本屬於一個失蹤咗嘅女仔 Belle。全書用 Crossan 招牌嘅短句詩體寫成，Belle 嘅詩一首首拼出真相，講哀傷、控制，同埋邊個嘅說話會被人相信。適合十四歲以上、鍾意懸疑轉折嘅讀者。",
  "reviews": [
   {
-   "src": "Publishers Weekly",
-   "d": "A stirring look at competitive skating built around a magnetic romance; a moving love letter to the sport for newcomers and fans alike.",
-   "dz": "深刻描寫花式溜冰比賽，愛情線好吸引，係寫俾呢項運動嘅情書。",
-   "url": "https://www.publishersweekly.com/978-0-593-69695-8"
+   "src": "Books for Keeps",
+   "d": "A gripping thriller full of red herrings and twists; Crossan's verse suits it, and its handling of grief gives real emotional depth.",
+   "dz": "緊張刺激、轉折多多；詩體寫法啱晒，講哀傷都好有深度。",
+   "url": "https://booksforkeeps.co.uk/review/gone-for-good/"
   },
   {
-   "src": "Kirkus Reviews",
-   "d": "The artwork is the standout: skating scenes full of reverence for the sport's beauty and athleticism, alongside themes of ambition and pining.",
-   "dz": "畫功最出色，溜冰場面展現運動嘅美感同力量。",
-   "url": "https://www.kirkusreviews.com/book-reviews/adeline-kon/just-between-us-2"
-  },
-  {
-   "src": "School Library Journal",
-   "d": "An essential purchase: engrossing and representative, with striking manga-style art, though the shifting viewpoints can distract a little.",
-   "dz": "必備之選，故事引人入勝，漫畫風格突出；視角轉換略為分散。",
-   "url": "https://www.schoollibraryjournal.com/review/just-between-us-100006420"
+   "src": "Waterstones",
+   "d": "Picked as YA Book of the Month: a propulsive, razor-sharp thriller in verse, like Girl in Pieces meets One of Us Is Lying.",
+   "dz": "獲選青少年每月好書：節奏明快、鋒利嘅詩體驚慄小說。",
+   "url": "https://www.waterstones.com/book/gone-for-good/sarah-crossan/9781398549029"
   }
  ],
- "ken": "Rival skaters, Olympic pressure and gorgeous ice-rink art: a winter read that feels like watching a free skate.",
- "kzh": "死對頭、奧運壓力加上靚到爆嘅溜冰畫面，睇落好似睇緊一場自由滑。",
+ "ken": "A locked school, a missing girl and short punchy poems: you'll race through it in one sitting.",
+ "kzh": "封閉學校、失蹤女仔、短句詩體，一口氣就睇完。",
  "sources": [
   {
-   "title": "Penguin Random House: Just Between Us",
-   "url": "https://www.penguinrandomhouse.com/books/734761/just-between-us-a-graphic-novel-by-adeline-kon/9780593696958/"
+   "title": "Simon & Schuster UK: Gone for Good",
+   "url": "https://www.simonandschuster.co.uk/books/Gone-for-Good/Sarah-Crossan/9781398549029"
   },
   {
-   "title": "Kirkus Reviews",
-   "url": "https://www.kirkusreviews.com/book-reviews/adeline-kon/just-between-us-2"
+   "title": "Books for Keeps review",
+   "url": "https://booksforkeeps.co.uk/review/gone-for-good/"
   },
   {
-   "title": "Publishers Weekly",
-   "url": "https://www.publishersweekly.com/978-0-593-69695-8"
-  },
-  {
-   "title": "School Library Journal",
-   "url": "https://www.schoollibraryjournal.com/review/just-between-us-100006420"
-  },
-  {
-   "title": "Five Books: best books for teens 2026",
-   "url": "https://fivebooks.com/best-books/best-books-teens-2026-jacqueline-bush/"
+   "title": "Waterstones: Gone for Good",
+   "url": "https://www.waterstones.com/book/gone-for-good/sarah-crossan/9781398549029"
   }
  ]
 }
