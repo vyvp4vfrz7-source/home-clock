@@ -1,70 +1,40 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'Slippery Burnham at 54 events' and 'Princesses return'",
-  "d": "Saturday's papers look at Andy Burnham and his connection to events with Man City, and the return of Princesses Beatrice and Euginie.",
-  "u": "https://www.bbc.co.uk/news/articles/cqp86x7ddnddo",
-  "when": "2026-12-12T05:51:15+00:00"
+  "t": "'My plan will reverse austerity' and 'Levy fears'",
+  "d": "Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.",
+  "u": "https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo",
+  "when": "2026-12-13T06:07:44+00:00"
  },
  "papers": [
-  {
-   "k": "the_times",
-   "en": "The Times",
-   "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/799/cpsprodpb/1c66/live/f1db1ee0-f5ae-11f1-a177-cdd300155b36.jpg",
-   "head": "PM's 54 Man City meetings",
-   "sum": "The Times also headlines on Burnham's \"54 Man City meetings\" which it reports included \"dinner and a one-to-one meeting with the chairman\". Like other papers, it says \"Burnham claimed only one 'significant' event\".",
-   "top": [
-    {
-     "t": "Bid for money-can’t-buy prizes in our Christmas charity auction",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWpnbXp1cl9FZ1RoYXZQQTFWRUF0cE12cW1QWWxMSjcxYjBZaU43azN5X2pWVzdURTBfdGo5amY0NXZVcWs3dnNudXdVMUZIVHd4enNScWl4UFRldURTeThTd0hIMnpXbUZNVFdaOXlRYmVVSy1vdEw5alhOUDVqc0ZFOUE0WV84RVBaR0lRQzRpdnFMRnQzaDVqQTQ3NjA?oc=5"
-    },
-    {
-     "t": "For King Charles, Harry’s betrayal is still raw (and Camilla calls him Boss)",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjI5emV6UWoyY1JrRzFLQk15WXpKeFJKdHNyNVFLd2VrZU40dzlTZEsxSWVncnMtN09HbjJiMmxEZkI3dXpickEySlQzXzhZX2tILXNfTnNnekRLRngtWEZJdlR0cl9YT3dYMGQtY0l5YVZnS2xRejk4dU5mYjlDTU1KRlBBcUJ0czlUYWJMRWtEbTNNcVNpeDhOYWRneG5abTMzeVhwcw?oc=5"
-    },
-    {
-     "t": "Punch the lonely monkey dies in Japanese zoo",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUndsdnlsdFZUUmJ4NFFoZVI1UmFsd19pdEthcW1PaklJWXNjcThaRTFXUXBFRVlGYjBsMXNzdTQ3bm11aXE2bUU0RXJKNDdpNlB0Wm9LeVJEdzU2NHRFbHNQTHV4X0t0YVFHemJLdlpxYkd2a0N0VDhhTDdYN2tuNDlaMU8tTWF5Y3QwLUF3MGZPREoxRXRHRmNVSzluRFNF?oc=5"
-    },
-    {
-     "t": "Brompton cuts jobs for first time as demand wobbles",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWG9BYTZnWVcxbXFEaXlyZXZWWUtYa3VpU0VObWh6V0pPTk9tM1A1NndEOXBrVVpBdDByTF9VWmhyem94Q2xRTmRkWXNSWnlEcll3UU9Ibm1ZNFpWU2R0bVdWVjhYUl9DNGlOaWlERE5nbE44QndzQkdHbHFqZ0pHcElSNldDSVZaWm90cFRMSFpsc2ZFTzhxcHZ3blpQYUNWdHp3WkljQVM5WEFvZzFWeQ?oc=5"
-    },
-    {
-     "t": "Accounting watchdog to investigate BDO audits of Manchester City",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWhEbTB3a3ExRHNrTDdWcUg1Q01vU1o1ODBYbmtYQjNFaFhNRWY1NThROHpVeWRVd1VhbW5PajBsTk8xcFV4RGJEMlFGbHREcUpncnlCaFg5ZXZ2MFRoSHNwRTRYZGxxNVA5azJESUFNc2lkUVFzNGE1UHhOVjVNV3lONHRnTDhyalR4alNNVkc2VnNSLVlDTS1aWVowdVZMMUV6eTNYZXFtcGU5emFlTS01X3lFYTFRWXBDTGNTQjAtU0M2cWhJ?oc=5"
-    }
-   ]
-  },
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/804/cpsprodpb/e52b/live/f92a7ff0-f5af-11f1-a11e-7d1d67700488.jpg",
-   "head": "Burnham: 10-year plan to bring 'profound' change",
-   "sum": "The front of the Guardian also previews Burnham's 10-year plan and reports he has \"promised to provide more cost of living support\" to help \"people who are struggling\". It says the plan will be published next week.",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/the_guardian.jpg",
+   "head": "",
+   "sum": "",
    "top": [
     {
-     "t": "Netflix’s Pride and Prejudice is laden with modern sensibilities. But so what? | Jane Austen",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaS1adDZCUnk1cnBYSDNSZFEtenhoWmxQTDcxVmc2cS1qQWFEeE1adk11cE9lU09GWHQ1MnpWNUItM013UElfbWxidDduV0haTy1kM2N2Q3VqVTFQcFdEVkhOc3lUZmE0MGxHVzgzdHNqZDdBQ3d5ZDRESVhQbmZ4Z1pIWmZpWUYyN01wamlPMUc?oc=5"
+     "t": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2VZUlBFMmFoYm5VcHFETDdUR1BQRHNLZXVTR1NJUG5KOE1oXzZCN0pfb2RvN25yUHp1cjhLcm4yblM5cEtXcGlkdlZIWTVpZTl2V0NtWWhpZDY0YWF5bTF2eGNaclZGVEYtbnJtbldnd1ZrUjZ3bjV1c1ZBUmRqR3NCV2FnUTFP?oc=5"
     },
     {
-     "t": "My father, George Orwell, knew how to defeat misinformation. Of course young people should study his work",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFJqR01BaHZnTnpPWU5CTVNaRmM5WVBfWFV6ZmVhaFpXTENUOHZGZlRZNGNSUXdwSzBJU1N1TTVJZ1pxZEw3ZktUbEdyZkVGX3JybGU5ZEp2UHlWWnBYeUlvYjNjNjhwcFJ2TFhJXzFBZTZNOWMtVXc2SDlCWGp5SHpfVjFpTEpxbDZ6N19ObzRrRU9OUW9LckNRYTZ6VnhVa1Z6UERGWmdaOVVPNzNTZ0Q1QXN6cnNZbDBkNmtDcjI?oc=5"
+     "t": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTVVczJEeXV1bGROX2EtdXNhNEFRUGRmTl91MUNhUnNsTUpManZJdUk4Q29LOWZSOGNPeHdUd3NEemg4N1c5ZlMzb2kzTmFNNUZES3pCLWQ2WVVLOXhDS3NMQmR4eVdaOVlJSXlpWTBUWmZjaVVHZDdFUkVfU000cA?oc=5"
     },
     {
-     "t": "Friedrich Merz laments the AfD’s shocking victory in Germany – but his party enabled it | Jörg Lau",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3pyd3FuT3Y1aEh1RWpHeDhXQ1ZRWkZlQWhNRUVHLVlTR3Z1TUk3OTRxNXpJVzhMXzVkUmVjajhEdmNZVWJOenRIYkVBaUk1ZzJnZUtiWWs4MGpsQ1pXeHpBNFRwU0tzQzAxS19hWnJnaW5IZVF5c3VBczFvMVVTY1lZUXEzS0NMc1NwZEtXY0dqV0dUWC1sLUVSYW9CdzhLNXNLTW4taDduYWdPMmc?oc=5"
+     "t": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEhRTWUzNTEtZ1BkNkJkR1FxX3JVYzNPamlyY1R1dkEyamRlN1BrRWNUd1F5OExTVkdUMDJ4YURKS0FTOG02T0dsdE1uVURyb3Y1MVd3UTJZcDk3di1GaVN3V003c0s0aXFnRUE3MU5EU2NQZURPM0ZlTTN3Y2NwU2pBcDJhc0FjVWZXOWY4ZUJUanIxLUJCcE9SUUp0VFMyWGVNaC1STEVsQQ?oc=5"
     },
     {
-     "t": "‘Remorse? For what?’: podcaster James English sentenced to community work for attacking pregnant woman | Crime",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzZ5WVpvOFNEZDRhOHFtY25NV3BiM1JqdGM2MjZnSU15OTJTYWxsWTgwVkNhTXp4RTA5amRfY19zTmFtSU1LUEJGVl93dExiRmNxU3cyX3ktUTgzRndMLXJwNG1WLVprU3hBelBvS2c0VzJqT0FFQlVZV0JpcTYxd1JwVlBYTndnZFc1WU4tNk9GZHl3RjVOc3Y5N2dlYmdJVTdMWUdVclBPWG5YaUVpc1llbzlvbnpfMlF3eGV1bXdZVnAw?oc=5"
+     "t": "UK’s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5"
     },
     {
-     "t": "Undelivered groceries, frozen accounts and abandoned baskets: how the Woolworths cyber-attack has hit Australia’s most vulnerable",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeEZZa1lZZnE5MWRuOGlBWFo1RGdtMW4yTWhfck1kYnBYc3NHa3pqVDRUMzNTc3A1cG56bEFWN29tc3hqekN5bHZNbWV4VkNjRzVQaEhuZXpqSTFaSU42MlpISmE1Z3BYeldWM2Vtcm9NMTNjQm5fdzBkbkM2d21Ra3Bfc0RIOEZRdTQzSXhHZXZsZ21vNGdvMkxJbnZhdWNwN3ZnLWxtWWp2WndNV3NhdHJzZw?oc=5"
+     "t": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2RfYWtZV05kamVJMWpSNmRZTHMxb2VZZXNLOEtqZ3JBeXJILVpCUFZHNm10Ri1vU1FPQWtrUzY4cTJxZm1wSmwyV2N6cmRfRmN2SGRLcHVqTjBvYXBVQ3lIc2V0WVdFcFpwbURJZmNCMk1rdEZzVDhrZUw2ZU5aYkVGbw?oc=5"
     }
    ]
   },
@@ -72,29 +42,17 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b12/live/07a39900-f5af-11f1-a11e-7d1d67700488.jpg",
-   "head": "PM: I'm stockpiling dog food and water",
-   "sum": "The Daily Telegraph front page also features a piece on Burnham but angles on him telling the paper he is \"stockpiling dog food and water\" to prepare for a \"decade of cyber and weather threats\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a695/live/76f1df60-f677-11f1-a177-cdd300155b36.jpg",
+   "head": "PM to put up taxed on empty shops",
+   "sum": "The Sunday Telegraph devotes a section to a piece headlined \"More than one million will be able to avoid new BBC fee\". The paper cities analysis from the Tories and says \"benefit claimants, asylum seekers and students may be set to dodge paying a new household levy to fund the BBC\". The government is preparing to set out its preferred funding model for the BBC in a white paper next week.",
    "top": [
     {
-     "t": "Joshua beats Fury on points to win ‘boring’ super-heavyweight fight in Cardiff",
+     "t": "Joshua outboxes Fury as decade of rivalry ends in anti-climax",
      "u": "https://www.telegraph.co.uk/boxing/2026/12/11/tyson-fury-vs-anthony-joshua-live-updates-cardiff-fight/"
     },
     {
      "t": "Luke Littler cruises into second round of World Darts Championship",
      "u": "https://www.telegraph.co.uk/darts/2026/12/11/littler-vs-kist-live-score-updates-world-darts-championship/"
-    },
-    {
-     "t": "FTSE slumps as economy flatlines",
-     "u": "https://www.telegraph.co.uk/business/2026/12/11/uk-economy-gdp-energy-prices-oil-ftse-100-markets/"
-    },
-    {
-     "t": "Drone attacks fuel displacement and famine in Sudan’s forgotten civil war",
-     "u": "https://www.telegraph.co.uk/global-health/terror-and-security/drone-attacks-fuel-displacement-and-famine-in-sudan-war/"
-    },
-    {
-     "t": "Milan ease to victory over sloppy Sunderland",
-     "u": "https://www.telegraph.co.uk/football/2026/12/10/ac-milan-vs-sunderland-live-score-updates-europa-league/"
     }
    ]
   },
@@ -102,59 +60,29 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/a443/live/545f4180-f5c4-11f1-8195-9b194497d3ab.jpg",
-   "head": "Putin ramps up war with bridge and bus attacks",
-   "sum": "A \"special dispatch\" from Kyiv leads the Independent, with the headline \"[Russian President Vladimir] Putin ramps up war with bridge and bus attacks\". It runs a large photo of a \"bus hit by Russian missiles in Zaporizhzhia\".",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/the_independent.jpg",
+   "head": "Is this our last chance to control AI?",
+   "sum": "A stark question runs across the front of the Independent, which asks: \"Is this our last chance to control AI?\" The paper's technology editor looks at whether it is too late to \"keep the world safe\".",
    "top": [
     {
-     "t": "Ryanair data breach exposes personal details of 500,000 passengers",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHBtN2ltRGFBN0FIRG0tY29tb0dWTXRDNzV5akNBVTYwd1JuUFhiWFJtOHI3b3ktd1BTMm1ROWdSTk90elUzS0xNR1BQa2pISVVXSDktTDByUkx5SkNIdEZKQ1BQS1VaSXdhS1VabTlTSUk4YkQ0WmNhVnpiS3VUVV9HcDY2TVozRVhKUkowLUMtQjNuclQtbC11ZEk2UklEYlNYQllIcEdjdkk?oc=5"
+     "t": "Killers star’s wife details dramatic window escape with three-month-old baby to flee armed burglars in LA",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU21SLWxhQWhBaFVLUGxBTUNmMm9hUk5GNmZrZDhDc1RvZmwxR2NCVGtQQldVekg4Y2VfMG5nQ1FBeWJMMU93Yndjdi0xNXUzQnFZb2gwQ2J4VjA5alRvcmxneHN3QkxJMkotZ0FpYmF4bDhXd3JicHVkWjk0czNJXzEyVmhmdVpZZ0VfM2tzX3AyWExzTHdwNDlCTU1aQTFuTlRvS1J5V2FuQmFYREVldjk5WkF5R1RiZk9KS1Bn?oc=5"
     },
     {
-     "t": "Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXdLSzlYcnhSLXhoak9sbXVwb0MxYjBTZzVfYnRSektrYVdKQWxTQldGUTFLell1SEZvX2x4ZGlhd19SYjd3Rm5nSmVYbFZleDlsYzJrMG1yb1hxYUdnMmxqVzhTUUxwZHRhV1FWTGJUTldJTTNxenV5RmxQY1ZQd1JmSUpydllTT0NJWUtpSElUM2RmNm0zc2NSRzVOQnRJX2hQZ3dJbE5LcDh2ektnNw?oc=5"
+     "t": "Controversial rapper’s concert axed for ‘deeply racist’ comments over murdered chef",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejZWcXdlSFp2NG5kNzFjXzRUbjRLemtZUWwwQXJiS29ZY0ZGQzNJZDBONWRiS3ZMOHI0eE1pRlhpQm0xZDZjSjRSblQ2OGY1ZE1qVjZ0N1VEZ2NVTFh4RjI5S3VMV3NxcFU3NHBtOThibVJQZzZkN3FNVms4YXlmbTlOSTVCN1o5UEdIZ2ZEeDM4cWp1SGdyV2pIb3JVb3ZWb3JuVUJLYXI?oc=5"
     },
     {
-     "t": "Andy Burnham met Man City bosses 54 times, dossier shows",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEtxc3R0Q2t2TWJXQlotR2pLT05MRThzcEhOQkR5dzVYeXZtLTh4RkpYVGFaTTBqdUtLM1RDWnJOam9XME9oeTNOS3NsUExjRXFDQ1VBaUQ2a0hvQjA0dWpxclJXTUNYTnk5UTllTmtiZ2xJZGFpd21YWGRKT1U4SlV6TjJsdUN4dTRYTks0OFluWmVfRnNrTEpoWnFnUQ?oc=5"
+     "t": "Trump says Putin will ‘stop’ escalation and responds to Ukraine invite",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGt5dmdLVWpPR19pNXZ0YzdtYjVRSlRjMWtZMTZTZVRCS2QtRGh4Q05vY2xwdk9OeG44ZWF6R0hkdk5FR0N1OTloQnNWV000TWdCMXdWX05lSGVrVGl1c1RGVFdUM2x2RTlxOUw4T2NldGllTU1XTnc3UDVfaUNHZWpkckhEVTFEdEpyN2Y2LVppeTMxZ25fdHd1WGFPOUF2UjJGNHM3SnQ4aF94TFk4dlBRTQ?oc=5"
     },
     {
-     "t": "Man City auditors under investigation by watchdog over financial breaches",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMERoYVdNMmdFQUpvLVNLam5XcGJaVWd2RHNnSDZfU1R6UE1pNWg2aHBPSDdGb2F5WDd3NGQ3LW5zZ0VDdXB0NzJ6ejJfYVR6N1FUQmZVT0NqUUxxbmh0RWZLbVpaVzZaWERNSUtQVmlBYk11cWJjNHgtdkllZUVsTV9iMEJLN0cyTlAzeHNXc1EtMnNkZW4tY2dUSXktcU94WGIza2xn?oc=5"
+     "t": "Die Hard star, with string of action roles, dies at 74",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJHek03Y19OM0dZUUo2XzE3TkxYdXl0eE9uYzloeDQtTlZ6Z0ExOFU3YXlFQXR0UnFOSnpZamhKZV9Zek5UbEk1YlZxRHkwcFg0MTVKZm9mR09jeGhHZHE4eTItTWlvc3gxRnNjTFhTejNodFpYdUp5dGt4SmU5cktZTGJ4MXQ2eHdpLXNja0c3UVJKbVpsSmNrMHNvY3N0VFlYd1Zn?oc=5"
     },
     {
-     "t": "Emails and passwords accessed in Gumtree cyber data breach",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0VObHJEcU1oTDlnNFBqc21PQ3dsMDl1dTJDS1RVTmppajNORnNPNE1vaHpqMHlQR1dySkM1NnNoeXVRY1FOcTZQdm1uWWN3OG5RNk4xZ2ktbHRraHJBTmJGVEdzY0dYQ0FRVFdfelVKbUxVOUVqcUJfc0NzWm42aU5ZSjRtRm5HV04yZVRGd0JEOXZlOHpISEhVT2ZBV0tHS2FTV2dnelVOaUlBNHNoWFZPRWVDOEpiSU1R?oc=5"
-    }
-   ]
-  },
-  {
-   "k": "daily_mail",
-   "en": "Daily Mail",
-   "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261212/daily_mail.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "'The greatest gift we can give is to be there': Kate's inspiring message at all-star Christmas carol service as William, Princess Charlotte and Prince Louis join more than 30 royals at Westminster Abbey... but Prince George misses out due to Eton exams",
-     "u": "https://www.dailymail.com/news/royals/article-16362419/Kate-Christmas-carol-concert-Westminster-Abbey.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Christmas shopping chaos on 'car free' Oxford Street: Huge crowds overwhelm London's famous district with shoppers spilling out in front of traffic on nearby roads",
-     "u": "https://www.dailymail.com/news/article-16356831/Christmas-shopping-chaos-car-free-Oxford-Street.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "From 'monster mansion' to 'desolate wasteland': Owner FINALLY demolishes illegal £300k home...but has left behind an overgrown 'eyesore' building site in middle of estate",
-     "u": "https://www.dailymail.com/news/article-16362123/From-monster-mansion-desolate-wasteland-Owner-FINALLY-demolishes-illegal-300k-home-left-overgrown-eyesore-building-site-middle-estate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Five hours of bloodshed in London: Moment gang attack car with samurai swords hours before 'Bangladeshi-British' victim, 23, was shot dead at point blank range in car",
-     "u": "https://www.dailymail.com/news/article-16359993/Five-hours-bloodshed-London-Moment-gang-attack-car-Samurai-swords-hours-Bangladeshi-British-victim-23-shot-dead-point-blank-range-car.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Woman, 87, died 'after falling in pothole which hadn't been assessed for two weeks' - as coroner says Britain's crumbling roads must be fixed more quickly",
-     "u": "https://www.dailymail.com/news/article-16362195/Woman-died-falling-pothole-coroner.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Andy Burnham vows to bring back youth clubs and help fix cost of living in crunch 10-year plan",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFFYMUp1ZDBMQmk3SmRNRTJhU1loR2VmMmZRbmRrNEU2UVNpcHdtbGZRaWZfNTFtY09MdGRUUGIzakVmVEVFazRVVFhFbE5JQ3pISnNLVlpMTjBJcEh5UFZqc1p6alREY2lLMDRVQ1A0N0dNd3I2OEx6Mm8wa2RlcHI1NWk0QUxQek85NjVFOEFKYTRBQl82dm1zYXFHbEF5NFVKS2V4T3JxMFRL?oc=5"
     }
    ]
   },
@@ -162,29 +90,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c924/live/3c8870e0-f5b0-11f1-8195-9b194497d3ab.jpg",
-   "head": "Slippery Burnham at 54 events connected to Man City",
-   "sum": "Details of Andy Burnham's 54 events and meetings involving figures from Manchester City football club are the focus of many of Saturday's papers. The Mail says the prime minister \"initially owned up to one meeting\" but has now \"finally published a dossier showing he had dozens of dealings with them\". Burnham has rejected the suggestion he held 54 \"meetings\" with the club's owners, and said the details he published on Friday afternoon covered \"meetings as part of my day-to-day job as Mayor of Greater Manchester far beyond the club's ownership\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/792/cpsprodpb/9f73/live/131991e0-f677-11f1-a177-cdd300155b36.jpg",
+   "head": "My plan will reverse austerity",
+   "sum": "An \"Andy Burnham exclusive\" runs across most of the front page of the Sunday Mirror. Under the headline \"My plan will reverse austerity\" the paper leads its main article on some of the details to be included in the prime minister's \"10-year plan for Britain\" that is due to be released in the coming week.",
    "top": [
     {
-     "t": "Joshua and Fury fans left fuming over 'embarrassing' fight - 'two massive fellas hugging'",
-     "u": "https://www.mirror.co.uk/news/uk-news/joshua-fury-fans-left-fuming-37970620"
+     "t": "Senior doctor says asking your family four questions could save your life",
+     "u": "https://www.mirror.co.uk/news/uk-news/senior-doctor-says-asking-your-37972795"
     },
     {
-     "t": "Tyson Fury names who is to blame for ruining Anthony Joshua fight with fans let down",
-     "u": "https://www.mirror.co.uk/sport/boxing/tyson-fury-joshua-boxing-result-37970641"
+     "t": "Is Rolling Stones legend Mick Jagger planning solo tour after 'secret gig'?",
+     "u": "https://www.mirror.co.uk/3am/celebrity-news/secret-mick-jagger-gig-stones-37969831"
     },
     {
-     "t": "Maya Jama belts out Wonderwall during Tyson Fury vs Anthony Joshua ring walk",
-     "u": "https://www.mirror.co.uk/3am/celebrity-news/anthony-joshua-maya-jama-wonderwall-37970613"
+     "t": "'I've been writing to a man on death row for 28 years - I consider him family'",
+     "u": "https://www.mirror.co.uk/news/uk-news/murder-death-row-penpal-love-37965857"
     },
     {
-     "t": "Tyson Fury vs Anthony Joshua referee fumes at boxers as fans boo both fighters",
-     "u": "https://www.mirror.co.uk/sport/boxing/tyson-fury-vs-anthony-joshua-37970615"
+     "t": "Your old Beanie Babies could be worth thousands – check to see if you have any",
+     "u": "https://www.mirror.co.uk/money/your-old-beanie-babies-could-37963677"
     },
     {
-     "t": "British Airways flight declares 'emergency' with alert as it descends thousands of feet within minutes",
-     "u": "https://www.mirror.co.uk/news/uk-news/british-airways-emergency-alert-plane-37970601"
+     "t": "Harry enjoys night on the town with aristocrat who set him up with Meghan",
+     "u": "https://www.mirror.co.uk/news/royals/harry-enjoys-night-town-aristocrat-37972654"
     }
    ]
   },
@@ -192,29 +120,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/4089/live/e69e3880-f5c4-11f1-8195-9b194497d3ab.jpg",
-   "head": "Brand's £20 job in jail laundry",
-   "sum": "The Sun says it has an exclusive report about convicted rapist Russell Brand's first job in jail - \"washing lags' dirty clothes for £20 a week.\"",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/bd1c/live/8c1c1db0-f677-11f1-8195-9b194497d3ab.jpg",
+   "head": "Eamonn last call to love",
+   "sum": "The Sun on Sunday runs a piece looking at the \"emotional final phone call\" Eamonn Holmes had with his girlfriend Katie Alexander a week before he died.",
    "top": [
     {
-     "t": "Alien body found in crashed flying saucer near US border and held on Air Force base, bombshell Pentagon letter claims",
-     "u": "https://www.thesun.co.uk/news/41357586/alien-crashed-flying-saucer-us-border-ufo/"
+     "t": "Serbia factory blasts ‘highly suspicious’, ex-PM warns after 11 killed & 1,800 injured as locals return home to rubble",
+     "u": "https://www.thesun.co.uk/news/41375882/serbia-factory-explosion-suspicious-sabotage/"
     },
     {
-     "t": "Bungling cop filmed himself watching video on phone for ‘several minutes’ while driving patrol car at 85mph",
-     "u": "https://www.thesun.co.uk/news/41355498/cop-films-phone-video-driving-police-car-speeding/"
+     "t": "First photos of MP Helen Haines released after brave Aussie lost both legs when ‘left-wing activist rammed her with car’",
+     "u": "https://www.thesun.co.uk/news/41375769/helen-haines-photos-after-car-ramming/"
     },
     {
-     "t": "Britain to simulate terror attacks in war games amid fears AI could be used to strike planes and ships",
-     "u": "https://www.thesun.co.uk/news/41355448/britain-simulate-terror-attacks-war-ai/"
+     "t": "Our town was made famous by reality show…glitzy parties brought A-listers – but iconic club closure was final nail",
+     "u": "https://www.thesun.co.uk/news/41337640/reality-show-town-ruined-club-closure/"
     },
     {
-     "t": "Taxpayers set to fork out £45 amid plans to switch off Freeview piling more pressure on Labour to ditch bid",
-     "u": "https://www.thesun.co.uk/news/41355703/taxpayers-face-freeview-bill-andy-burnham/"
+     "t": "Protests erupt in Israel as thousands riot & hurl rocks at cops after ousted PM Netanyahu vows to ‘set streets on fire’",
+     "u": "https://www.thesun.co.uk/news/41375642/protests-erupt-israel-fire-netanyahu/"
     },
     {
-     "t": "How the air sizzled out of the Trump balloon after Republicans’ Midterm mauling – and gang vying to succeed him",
-     "u": "https://www.thesun.co.uk/news/41355683/trump-losing-grip-gaga-harry-cole/"
+     "t": "Two women, 23 & 22, arrested for ‘murder’ after man, 36, hit by car and killed",
+     "u": "https://www.thesun.co.uk/news/41375659/women-arrested-man-murder/"
     }
    ]
   },
@@ -222,91 +150,238 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/792/cpsprodpb/1133/live/6e2caea0-f5af-11f1-8195-9b194497d3ab.jpg",
-   "head": "Princesses return to royal fold",
-   "sum": "The Daily Express has a smaller front page item on Burnham and his \"Man City meetings\" but its main story is on \"Princesses return to royal fold\". The large headline sits next to a picture of Princesses Beatrice and Eugenie who the paper reports \"returned to the heart of the Royal Family\" when they joined \"the Princess of Wales at her annual carol concert\".",
-   "top": [
-    {
-     "t": "Two people injured as plane crashes near former RAF base as emergency services scrambled",
-     "u": "https://www.express.co.uk/news/uk/2273609/plane-crash-raf-base-injuries"
-    },
-    {
-     "t": "Mum's horror as she returns home to find husband dead alongside their three toddlers",
-     "u": "https://www.express.co.uk/news/uk/2273607/husband-three-children-found-dead"
-    },
-    {
-     "t": "UK households expecting parcels urged to do 1 thing this week",
-     "u": "https://www.express.co.uk/news/uk/2272465/anyone-expecting-festive-parcels-urged-do-1-thing-week"
-    },
-    {
-     "t": "Russell Brand 'lands £20-a-week jail job' - and other inmates 'are seething'",
-     "u": "https://www.express.co.uk/news/uk/2273596/russell-brand-prison-job-inmates"
-    },
-    {
-     "t": "Aldi issues major December update as 1,080 stores close for 63 hours",
-     "u": "https://www.express.co.uk/news/uk/2273591/aldi-december-update-closes-stores"
-    }
-   ]
+   "img": "https://ichef.bbci.co.uk/ace/standard/792/cpsprodpb/8610/live/6030d470-f677-11f1-a177-cdd300155b36.jpg",
+   "head": "Levy fears for homes who don't watch BBC",
+   "sum": "The Sunday Express front page focuses on \"levy fears for homes who don't watch BBC\". It also runs an image of EastEnders star Lacey Turner, who has withdrawn from Strictly Come Dancing after sustaining an injury.",
+   "top": []
   },
   {
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261212/daily_star.jpg",
-   "head": "Face off Crimewatch?",
-   "sum": "A hacker's claims \"to have leaked the real passport details\" of former prime ministers Boris Johnson and Tony Blair \"plus royals Harry, Meg and Edward\" dominates the front of the Daily Star. It runs passport images of the famous people it says were included in the hack.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/792/cpsprodpb/7a83/live/a0c62f80-f677-11f1-a11e-7d1d67700488.jpg",
+   "head": "Make mine a double (top)",
+   "sum": "\"The great British pub\" will be saved by people who \"pack boozers\" to watch and play darts, the Daily Star declares on its sports-heavy front page.",
    "top": [
     {
-     "t": "Maya Jama spotted belting Wonderwall during Anthony Joshua's ring walk before Tyson Fury fight",
-     "u": "https://www.dailystar.co.uk/news/uk-news/anthony-joshua-maya-jama-wonderwall-37970670"
+     "t": "Rare Beanie Babies worth thousands that could you could have at home – check now",
+     "u": "https://www.dailystar.co.uk/news/uk-news/rare-beanie-babies-worth-thousands-37963778"
     },
     {
-     "t": "Inmates 'seething' over Russell Brand's ‘plum jail job' - but 'staff are laughing'",
-     "u": "https://www.dailystar.co.uk/news/latest-news/inmates-seething-over-russell-brands-37970328"
+     "t": "Most infamous lags in Russell Brand’s jail – from Max Clifford to paedo football coach",
+     "u": "https://www.dailystar.co.uk/news/latest-news/most-infamous-lags-russell-brands-37929179"
     },
     {
-     "t": "Donald Trump health fears grow over 'inventing a governor' speech gaffe",
-     "u": "https://www.dailystar.co.uk/news/latest-news/donald-trump-health-fears-grow-37970280"
+     "t": "Adult star dead at 31 as tributes paid by heartbroken boyfriend",
+     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-adult-star-dead-31-37972818"
     },
     {
-     "t": "Teacher who abused boy and swapped naked pics avoids jail despite sick bragging",
-     "u": "https://www.dailystar.co.uk/news/latest-news/teacher-who-abused-boy-swapped-37969321"
+     "t": "Gianni 'Rotten' slammed by the original Johnny Rotten for being 'power mad' Fifa boss",
+     "u": "https://www.dailystar.co.uk/news/latest-news/gianni-rotten-slammed-original-johnny-37963984"
     },
     {
-     "t": "Milwaukee mass shooting with 'multiple victims' as shots fired at Islamic centre",
-     "u": "https://www.dailystar.co.uk/news/latest-news/breaking-milwaukee-mass-shooting-multiple-37970234"
+     "t": "'Real winner' revealed after Anthony Joshua-Tyson Fury 'snooze-fest' boxing match",
+     "u": "https://www.dailystar.co.uk/sport/real-winner-revealed-after-anthony-37972731"
     }
    ]
   },
   {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261212/daily_record.jpg",
-   "head": "",
-   "sum": "",
+   "k": "the_observer",
+   "en": "The Observer",
+   "zh": "觀察家報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/the_observer.jpg",
+   "head": "Into the cold",
+   "sum": "A portrait picture of Evgeny Lebedev, the \"Lord of Siberia\" who was \"frozen out of the British establishment\", sits against an orange background on the front of the Observer.",
    "top": [
     {
-     "t": "Glasgow Airport's three key rules for anyone flying this Christmas",
-     "u": "https://www.dailyrecord.co.uk/lifestyle/travel/glasgow-airports-three-key-rules-37955884"
+     "t": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2VZUlBFMmFoYm5VcHFETDdUR1BQRHNLZXVTR1NJUG5KOE1oXzZCN0pfb2RvN25yUHp1cjhLcm4yblM5cEtXcGlkdlZIWTVpZTl2V0NtWWhpZDY0YWF5bTF2eGNaclZGVEYtbnJtbldnd1ZrUjZ3bjV1c1ZBUmRqR3NCV2FnUTFP?oc=5"
     },
     {
-     "t": "Scottish masked vigilante threatens to 'dig up' dead grandad after false claims",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/masked-vigilante-threatens-dig-up-37969386"
+     "t": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTVVczJEeXV1bGROX2EtdXNhNEFRUGRmTl91MUNhUnNsTUpManZJdUk4Q29LOWZSOGNPeHdUd3NEemg4N1c5ZlMzb2kzTmFNNUZES3pCLWQ2WVVLOXhDS3NMQmR4eVdaOVlJSXlpWTBUWmZjaVVHZDdFUkVfU000cA?oc=5"
     },
     {
-     "t": "Brazil's most powerful criminal organisation inspired drug thug McGill's Tamo Junto gang",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/brazils-most-powerful-criminal-organisation-37969269"
+     "t": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEhRTWUzNTEtZ1BkNkJkR1FxX3JVYzNPamlyY1R1dkEyamRlN1BrRWNUd1F5OExTVkdUMDJ4YURKS0FTOG02T0dsdE1uVURyb3Y1MVd3UTJZcDk3di1GaVN3V003c0s0aXFnRUE3MU5EU2NQZURPM0ZlTTN3Y2NwU2pBcDJhc0FjVWZXOWY4ZUJUanIxLUJCcE9SUUp0VFMyWGVNaC1STEVsQQ?oc=5"
     },
     {
-     "t": "Scots families trapped in poverty are \"one unexpected bill away from crisis\"",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/scots-families-trapped-poverty-one-37968615"
+     "t": "UK’s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5"
     },
     {
-     "t": "\"I snared Paul Ferris in a gangland safehouse - cops had four guns in his face\"",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/i-snared-paul-ferris-gangland-37968387"
+     "t": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2RfYWtZV05kamVJMWpSNmRZTHMxb2VZZXNLOEtqZ3JBeXJILVpCUFZHNm10Ri1vU1FPQWtrUzY4cTJxZm1wSmwyV2N6cmRfRmN2SGRLcHVqTjBvYXBVQ3lIc2V0WVdFcFpwbURJZmNCMk1rdEZzVDhrZUw2ZU5aYkVGbw?oc=5"
     }
    ]
+  },
+  {
+   "k": "sunday_times",
+   "en": "The Sunday Times",
+   "zh": "星期日泰晤士報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d9a6/live/b45a6480-f677-11f1-a177-cdd300155b36.jpg",
+   "head": "Russia's plot to drive UK troops out of Africa",
+   "sum": "The Sunday Times leads with more of an international focus, looking at leaked files it says shows \"Russia's plot to drive UK troops out of Africa\". That sits next to a photo of a man injured in the \"blast horror in Serbia\".",
+   "top": [
+    {
+     "t": "Starmer feels betrayed by Ed Miliband: ‘he stabbed Keir in the chest’",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHNuQUtRZHZJREdITkllVXN5REw3VUp2cDVjd2xBNWNIeHBvaHFBQUFucUZ2MUxTMVNFemJGOEFITVllcnNIRWlVX0ZpY010WFNRSTdWNDdoTVBrM2tWRmgzMGVSeG10Y3Y0N05QS3JnNE9iaFdSLUxOb0QzN01jSzZiankzMG5EeHFLX0xSYnY5dDg3T3Zr?oc=5"
+    },
+    {
+     "t": "Serious Fraud Office considers Man City investigation",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUltYmhOWHllUlpsNWRPWTNGazRSYU45TWxiN1BkaHdrUUlYQ1NrZEs4MktzeU9DY19zUXVRSzQyaWVNelQwVUVQTC0xb3VEUzdhQmJHLWx1eklEaDNidnB0ZGJXZDAwdjdJdXVvZzVzZnlNMzI1aFd1MEd3OTE4YXdxdy0wSW80VzlROVNudDRjSWZUTmNsRkc4eDl4YXBMbGVSQjF0Y2k?oc=5"
+    },
+    {
+     "t": "King Charles to lose his ‘official shoulder-barger’ next year",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTB5MHlTS2gzakZlSkYwN2p5bkZlSVFoZm1ySjBXNmo0c0I0S0NxX2E3Tmc5X25HdEtqWXNzRUFtZ2V4ZVZfdzBuY2JHUFZpMEZwYWxIYjhhN3NEN25nZVR0djYyQUVDMWpFRlpaeXJXWmNrdXpLYkx0UlJxVzVBR1d0TUk0dmxVSDNrcUtxNmxNZS1nMHFLX0k1U2JTcEx5bHEyT3Z5WTlxWkRF?oc=5"
+    },
+    {
+     "t": "St Andrews report exposes ‘endemic’ anti-Scottish classism",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVi0yMjJjLXBUeEt5b2R4WUF3U3pjUm1mZkpkbUFzOXZLV0RUUGtPOW0wTHZFR2ZtS0pBX2NWQjRsOHR0bS1heFJRQTY1RHFsUmtVcFNFQ2d5LU5tMlhMU1hYZVF1NnBJMk9vR3JLMXNZaS1ULXFqQzBQc3o3UkxfeWpnNklFdzcxYVhYNGJ0TV81a3FqRW94ejg0d0x3d1Q1eklrMVdIbks?oc=5"
+    },
+    {
+     "t": "Debbie Harry: ‘Fashion regrets? Of course. I’d be an idiot if I didn’t’",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORENFd3Vuakx0N3hWeEwxVWNIMXR1dWllSHJLQUtfdmxMRW1NZlZ3NndRbjhjTWdJVE9fenFHejNYSnpCZmRLd2hpQ3g0N3RtY25LZDBoWjlPaGdCMDY3WHYyRzRPWVRIanV4VGZudFc5WG5RNGllOGQxb1g0YTk3OTVLeWdQV2VadDJ2eFJWZHNydjlIcEpYOHV3LUttRU9tb1hZZnVuemE?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "mail_on_sunday",
+   "en": "The Mail on Sunday",
+   "zh": "星期日郵報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/mail_on_sunday.jpg",
+   "head": "PM's salvo to soccer chiefs just two days after meeting with Man City",
+   "sum": "The prime minister's \"links to Manchester City\" feature prominently on the front of the Mail on Sunday. Its main article sits under a smaller \"world exclusive\" that quotes the late Virginia Giuffre as saying she \"performed [a] sex act\" on Andrew Mountbatten-Windsor \"in Epstein's 'dungeon'\". Mountbatten-Windsor has always denied any wrongdoing.",
+   "top": [
+    {
+     "t": "Andy Burnham's 'thin, cliched' ten-year plan held back for frantic 11th-hour rewrite",
+     "u": "https://www.dailymail.com/news/article-16365327/Andy-Burnham-ten-year-plan-frantic-11th-hour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Brits brace for T-shirt weather as near-record December temperatures set to hit Britain... but dreams of a white Christmas could be a reality",
+     "u": "https://www.dailymail.com/news/article-16365109/Brits-weather-white-Christmas.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Who Wants To Be A Millionaire? cheat Charles Ingram to appeal fraud conviction - in the hopes that ITV will cough up £1million prize",
+     "u": "https://www.dailymail.com/news/article-16365459/Coughing-Major-Charles-Ingram-appeal-Wants-Millionaire-cheating-scandal-conviction-new-evidence-hopes-hell-awarded-1million-prize.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "RICHARD EDEN: How Harry's rift with William has cost him his Cotswold dream home",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16364997/RICHARD-EDEN-rift-thats-cost-Harry-Cotswold-dream-home.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "The Killers guitarist falls victim to LA home invasion that sends his wife fleeing with their baby out the window",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16365189/killers-guitarist-victim-los-angeles-home-invasion-wife-baby-flee.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    }
+   ]
+  },
+  {
+   "k": "daily_star_sunday",
+   "en": "Daily Star Sunday",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/daily_star_sunday.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "scotland_on_sunday",
+   "en": "Scotland On Sunday",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/scotland_on_sunday.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_express",
+   "en": "Sunday Express",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_express.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_life",
+   "en": "Sunday Life",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_life.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_mail",
+   "en": "Sunday Mail",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_mail.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_mercury",
+   "en": "Sunday Mercury",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_mercury.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_mirror",
+   "en": "Sunday Mirror",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_mirror.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_people",
+   "en": "Sunday People",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_people.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_post",
+   "en": "Sunday Post",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_post.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_sport",
+   "en": "Sunday Sport",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_sport.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_telegraph",
+   "en": "Sunday Telegraph",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/sunday_telegraph.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "wales_on_sunday",
+   "en": "Wales On Sunday",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261213/wales_on_sunday.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
   }
  ]
 }
