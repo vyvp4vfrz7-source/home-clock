@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-13T05:40+00:00",
+ "updated": "2026-12-13T17:40+00:00",
  "en": {
-  "greeting": "Good morning — Sunday 13 December",
+  "greeting": "Good evening — Sunday 13 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Trump says Putin agreed to two holiday ceasefires in Ukraine",
-      "d": "Trump says Russia will pause fighting 31 Dec–2 Jan and 6–8 Jan, and that a swap of 3,404 prisoners is final. Kyiv is wary after deadly Russian strikes on buses this week.",
-      "u": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+      "t": "Serbian explosives factory blast kills 11, injures 1,700+",
+      "d": "A chain of explosions levelled the Prva Iskra plant in Baric near Belgrade early Saturday. A nearby town was evacuated; officials have not ruled out sabotage.",
+      "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
      },
      {
-      "t": "Passport hack exposes Harry, Meghan, Altman and millions more",
-      "d": "A researcher says flaws in six countries' border systems, led by Nigeria, exposed passports and visa files of millions, including Macron and Bill Gates. The UK government is urgently investigating.",
-      "u": "https://aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
+      "t": "Putin agrees holiday ceasefires in Ukraine, Trump says",
+      "d": "Truces would run 31 Dec–2 Jan and 6–8 Jan, alongside a 3,404-person prisoner swap. Kyiv remains wary after past Russian truce violations.",
+      "u": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
      },
      {
       "t": "Eisenkot ousts Netanyahu as Israel's prime minister",
-      "d": "Former army chief Gadi Eisenkot won a Knesset vote and was sworn in with a fragile coalition. Netanyahu vows to return; Washington expects Eisenkot at the White House within weeks.",
-      "u": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "d": "The Knesset backed Gadi Eisenkot's minority government 58-50, ending Netanyahu's long rule. Lapid is foreign minister; an October 7 inquiry is promised within a week.",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
      }
     ]
    },
@@ -27,19 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "UN: Cyprus leaders agree new crossing points",
-      "d": "After New York talks, Guterres said two new crossings at Mia Milia and Athienou will open across the island's dividing line, a small boost for long-stalled reunification hopes.",
-      "u": "https://cyprus-mail.com/2026/12/11/mia-milia-and-athienou-crossing-points-agreed-at-new-york-talks"
+      "t": "US Congress averts shutdown with stopgap funding bill",
+      "d": "The Senate passed a temporary funding bill hours before the deadline and sent it to Trump, but a fresh budget fight still looms.",
+      "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
      },
      {
-      "t": "Thai PM Anutin survives no-confidence vote",
-      "d": "Anutin Charnvirakul won 345 to 148 after the opposition accused him of abusing power and meddling with watchdogs. All 17 ministers targeted also survived.",
-      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869352"
-     },
-     {
-      "t": "Trump to meet Xi at G20 as trade truce is extended",
-      "d": "Trump says the US-China tariff truce due to expire on 10 January will be extended. AI, nuclear safeguards and rare earths top the agenda for their fourth meeting this year.",
-      "u": "https://scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026"
+      "t": "Milwaukee mosque attack called targeted by police",
+      "d": "A 19-year-old gunman killed one person and wounded another at the Islamic Dawah Center before an armed bystander shot him. Police call it a targeted attack on Muslims.",
+      "u": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
      }
     ]
    },
@@ -47,19 +42,14 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Anthropic to join the Nasdaq 100 weeks after its IPO",
-      "d": "Anthropic enters the index on 21 December in the annual reshuffle while CoreWeave drops out, which could trigger billions in buying by index-tracking funds.",
-      "u": "https://www.thestandard.com.hk/finance/article/350434/Anthropic-secures-Nasdaq-100-spot-after-volatile-post-IPO-ride"
+      "t": "Nvidia's Huang apologises to Congress over security lapses",
+      "d": "Jensen Huang admitted 'poor judgment', acknowledged chips were diverted to China and unveiled a compliance model. Nvidia warns of likely large fines.",
+      "u": "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/"
      },
      {
-      "t": "OpenAI reportedly missed enterprise sales target by 42%",
-      "d": "The Wall Street Journal says OpenAI's business product fell well short of its sales goal, a sign of tougher competition for company customers.",
-      "u": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
-     },
-     {
-      "t": "Huawei's Ascend AI chip shipments top 1 million",
-      "d": "Huawei says 2026 shipments of its Ascend AI chips beat expectations, as China builds a home-grown alternative to Nvidia amid US export curbs.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+      "t": "Wall Street ends a losing week despite Friday tech bounce",
+      "d": "Nasdaq rose Friday but all three indexes fell for the week on AI-spending doubts and sticky inflation. Oil slid 5.8% on hopes of Iran de-escalation.",
+      "u": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
      }
     ]
    },
@@ -67,29 +57,24 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Hackers used an AI agent to exploit a Power BI zero-day",
-      "d": "Zscaler says a Chinese-speaking group used an AI agent to attack a previously unknown flaw in Microsoft's Power BI Report Server, hitting 50+ organisations, mostly in Taiwan and Southeast Asia.",
-      "u": "https://zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+      "t": "OpenAI launches GPT-6.3 Astra as ChatGPT flagship",
+      "d": "The new model promises better coding and design and can use audio and screen actions as context. API prices stay flat and paid users get triple usage.",
+      "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
      },
      {
-      "t": "US Air Force restricts software platform over Chinese code",
-      "d": "Reuters reports the Air Force limited access to Platform One after a firm found code from Alibaba, Baidu, Huawei and Tencent in vetted software images. The Pentagon cites planned upgrades.",
-      "u": "https://www.thestar.com.my/tech/tech-news/2026/12/11/exclusive-us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say"
+      "t": "Anthropic mathematician claims Claude helped prove abc conjecture",
+      "d": "Levent Alpöge says AI-assisted work settled major number-theory problems, but full proofs are not yet public and mathematicians call it unverified.",
+      "u": "https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims"
      },
      {
-      "t": "Ex-OpenAI and Anthropic safety staff lobby to slow AI",
-      "d": "Two former safety researchers joined the group Encode to push laws, including California's SB 27, that would let the state cap compute for frontier AI research.",
-      "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      "t": "Swiss Re: Waymo robotaxis cut injury claims by 95%",
+      "d": "Across 220.7 million driverless miles in five US cities, Waymo had far fewer injury and damage claims than comparable human drivers.",
+      "u": "https://waymo.com/blog/2026/12/swissre220milestudy/"
      },
      {
-      "t": "AI models given $1,000 each to run businesses all lost money",
-      "d": "In an Andon Labs test, three leading AI models launched 15 small companies between them; none turned a profit, showing the limits of today's AI agents.",
-      "u": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
-     },
-     {
-      "t": "Maryland calls in National Guard over AI-driven cyberattacks",
-      "d": "The governor declared a state of emergency after officials described coordinated cyber incidents they attribute to AI, which knocked state payroll systems offline.",
-      "u": "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/"
+      "t": "Google's Nano Banana 3 adds layer-by-layer image editing",
+      "d": "Google's new image model in Gemini can edit single objects, separate layers, edit text in pictures and upscale to 8K.",
+      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
      }
     ]
    },
@@ -97,19 +82,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "FDA approves a daily GLP-1 pill for type 2 diabetes",
-      "d": "Orforglipron (Foundayo), already approved for weight loss, can now treat type 2 diabetes. Trials showed lower blood sugar; nausea and diarrhoea were common side effects.",
-      "u": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus"
+      "t": "Experimental drug rebuilds ageing bone in mice",
+      "d": "A UC San Diego nitric oxide compound strengthened bones in elderly mice and slowed bone loss, a possible osteoporosis lead not yet tested in people.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
      },
      {
-      "t": "App-based therapy eased insomnia in Hong Kong teachers",
-      "d": "In a trial of 292 teachers, a step-by-step digital CBT programme cut clinical insomnia to 26%, versus 56% for those given sleep advice only.",
-      "u": "https://doi.org/10.1016/j.sleep.2026.109431"
-     },
-     {
-      "t": "Punch, the viral orphan monkey in Japan, has died",
-      "d": "The young macaque at Ichikawa City Zoo, famous for cuddling a stuffed orangutan, died aged about 16 months, reportedly from a parasitic infection.",
-      "u": "https://www.cp24.com/news/world/2026/12/11/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/"
+      "t": "Drug kills cancer cells by forcing them to burn more sugar",
+      "d": "UT Austin researchers blocked cancer cells' fat use while pushing sugar breakdown, killing most melanoma cells in mice with less harm to healthy cells.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
      }
     ]
    },
@@ -117,44 +97,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham publishes 54 contacts with Manchester City",
-      "d": "The PM released a record of meetings and events with the club from his time as mayor, including a dinner with the chairman, saying he has nothing to hide.",
-      "u": "https://www.irishnews.com/news/uk/andy-burnham-publishes-record-of-manchester-city-meetings-CRDREGI5UJPSHEPCQNY3H4HYNA/"
+      "t": "Burnham's 10-year plan pledges youth clubs and libraries for all",
+      "d": "Due Thursday, the plan promises every postcode a youth club, library and green space by 2036 and lets councils tax long-empty shops. Funding is still unclear.",
+      "u": "https://www.yahoo.com/news/world/articles/burnham-says-plan-address-social-030732762.html"
      },
      {
-      "t": "Burnham's 10-year plan to promise an end to austerity",
-      "d": "Due next week, the plan promises more cost-of-living help, but Burnham admits unpopular choices, such as lower benefits for young people who turn down support.",
-      "u": "https://tafs.uz/en/2026/12/12/andy-burnham-sets-out-10-year-plan-for-britain-and-admits-some-people-may-lose-out-on-payments"
-     },
-     {
-      "t": "Row grows over planned BBC household levy",
-      "d": "Ministers set out the BBC's future funding in a white paper next week. Critics say over a million people could avoid a new levy while non-viewers may pay.",
-      "u": "https://tafs.uz/en/2026/12/13/british-sunday-newspapers-burnhams-plan-to-end-austerity-and-disputes-over-the-new-bbc-levy"
+      "t": "Flat October GDP leaves Bank of England rate call on a knife-edge",
+      "d": "The economy did not grow in October. With Bank Rate at 4%, economists are split on whether Thursday's decision brings a hike to 4.25%.",
+      "u": "https://www.mpamag.com/uk/news/general/flat-gdp-leaves-bank-of-england-with-no-easy-rate-call-next-week/600862"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月13日星期日",
+  "greeting": "晚安 — 12月13日星期日",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "特朗普稱普京同意烏克蘭兩次節日停火",
-      "d": "特朗普表示俄羅斯將於12月31日至1月2日及1月6日至8日停火，並落實交換3,404名戰俘。俄軍本周空襲巴士造成多人死亡，基輔對停火存疑。",
-      "u": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+      "t": "塞爾維亞炸藥廠爆炸 11死逾1700傷",
+      "d": "貝爾格萊德附近巴里奇的Prva Iskra炸藥廠周六凌晨連環爆炸，夷為平地，附近市鎮疏散。當局未排除蓄意破壞。",
+      "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
      },
      {
-      "t": "護照數據外洩　哈里、梅根、Altman等數百萬人受影響",
-      "d": "研究員指尼日利亞等六國邊境系統有漏洞，數百萬人護照及簽證資料外洩，包括馬克龍及蓋茨。英國政府正緊急調查。",
-      "u": "https://aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
+      "t": "特朗普稱普京同意烏克蘭節日停火",
+      "d": "停火期為12月31日至1月2日及1月6日至8日，雙方並交換3,404名戰俘。基輔因俄方過往違反停火而存疑。",
+      "u": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
      },
      {
-      "t": "艾森科特取代內塔尼亞胡任以色列總理",
-      "d": "前軍隊總長艾森科特在國會表決中勝出並宣誓就職，聯合政府基礎脆弱。內塔尼亞胡誓言東山再起，美方預計艾森科特數周內訪問白宮。",
-      "u": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "t": "艾森科特取代內塔尼亞胡 出任以色列總理",
+      "d": "以色列國會以58比50通過艾森科特的少數派政府，結束內塔尼亞胡長期執政。拉皮德任外長，新政府承諾一周內成立十月七日襲擊調查委員會。",
+      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
      }
     ]
    },
@@ -162,19 +137,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "聯合國：塞浦路斯雙方同意開放新過境點",
-      "d": "古特雷斯在紐約會談後宣布，分隔線上將新開Mia Milia及Athienou兩個過境點，為停滯多年的統一談判帶來一點希望。",
-      "u": "https://cyprus-mail.com/2026/12/11/mia-milia-and-athienou-crossing-points-agreed-at-new-york-talks"
+      "t": "美國國會通過臨時撥款 避過政府停擺",
+      "d": "參議院在限期前數小時通過臨時撥款法案並送交特朗普簽署，但新一輪預算角力仍未完結。",
+      "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
      },
      {
-      "t": "泰國總理阿努廷挺過不信任動議",
-      "d": "阿努廷以345票對148票過關，反對派指他濫權及干預監察機構。同遭彈劾的17名閣員亦全部過關。",
-      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869352"
-     },
-     {
-      "t": "特朗普將在G20會晤習近平　延長貿易休戰",
-      "d": "特朗普表示原定1月10日屆滿的中美關稅休戰將會延長。人工智能、核安全及稀土是兩人今年第四次會面的重點。",
-      "u": "https://scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026"
+      "t": "美國密爾沃基清真寺槍擊 警方指針對穆斯林",
+      "d": "19歲槍手在伊斯蘭宣教中心開槍，一死一傷，其後被持槍路人擊斃。警方形容是針對穆斯林社群的襲擊。",
+      "u": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
      }
     ]
    },
@@ -182,19 +152,14 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Anthropic上市數周即獲納入納斯達克100指數",
-      "d": "Anthropic於12月21日年度調整中加入指數，CoreWeave被剔除，指數基金或因此買入數以十億美元計股份。",
-      "u": "https://www.thestandard.com.hk/finance/article/350434/Anthropic-secures-Nasdaq-100-spot-after-volatile-post-IPO-ride"
+      "t": "Nvidia黃仁勳就保安失誤向國會道歉",
+      "d": "黃仁勳承認「判斷失當」，承認晶片被轉運到中國，並推出合規新模式。Nvidia預警或面臨巨額罰款。",
+      "u": "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/"
      },
      {
-      "t": "報道指OpenAI企業產品銷售目標落後42%",
-      "d": "《華爾街日報》指OpenAI企業產品銷售遠遜目標，反映爭奪企業客戶的競爭加劇。",
-      "u": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
-     },
-     {
-      "t": "華為Ascend人工智能晶片出貨量逾100萬",
-      "d": "華為表示今年Ascend晶片出貨量超出預期。在美國出口管制下，中國正加快建立Nvidia以外的本土選擇。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+      "t": "美股周五科技股反彈 全周仍下跌",
+      "d": "納指周五上升，但三大指數全周均跌，市場憂慮AI投資及通脹頑固。油價跌5.8%，因市場憧憬伊朗局勢降溫。",
+      "u": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
      }
     ]
    },
@@ -202,29 +167,24 @@
     "h": "科技",
     "items": [
      {
-      "t": "黑客利用AI代理攻擊Power BI零日漏洞",
-      "d": "Zscaler指一個講中文的黑客組織以AI代理攻擊Microsoft Power BI Report Server未知漏洞，逾50個機構受害，主要在台灣及東南亞。",
-      "u": "https://zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+      "t": "OpenAI推出新旗艦模型GPT-6.3 Astra",
+      "d": "新模型強化編程及設計能力，並可以音訊及螢幕操作作參考。API價格不變，付費用戶用量增至三倍。",
+      "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
      },
      {
-      "t": "美國空軍發現中國程式碼　限制軟件平台",
-      "d": "路透社報道，有公司在經審核的軟件映像中發現阿里巴巴、百度、華為及騰訊的程式碼，美國空軍其後限制Platform One存取。五角大樓稱是計劃中的升級。",
-      "u": "https://www.thestar.com.my/tech/tech-news/2026/12/11/exclusive-us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say"
+      "t": "Anthropic數學家稱Claude協助證明abc猜想",
+      "d": "Levent Alpöge稱借助AI解決多個重大數論難題，但完整證明尚未公開，數學界認為仍未獲證實。",
+      "u": "https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims"
      },
      {
-      "t": "前OpenAI及Anthropic安全研究員游說立法減慢AI",
-      "d": "兩名前安全研究員加入團體Encode，推動包括加州SB 27在內的法例，讓州政府可限制前沿AI研究的運算量。",
-      "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      "t": "瑞再研究：Waymo自動駕駛減少95%傷亡索償",
+      "d": "研究涵蓋美國五城市2.207億英里無人駕駛里程，Waymo的傷亡及財物損毀索償遠低於同區人類司機。",
+      "u": "https://waymo.com/blog/2026/12/swissre220milestudy/"
      },
      {
-      "t": "AI各獲1,000美元開業　15間公司全部虧蝕",
-      "d": "Andon Labs測試中，三個領先AI模型合共開設15間小公司，無一錄得盈利，顯示現時AI代理能力仍有限。",
-      "u": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
-     },
-     {
-      "t": "馬里蘭州因AI網絡攻擊出動國民警衛隊",
-      "d": "州長宣布進入緊急狀態，官員指一連串協調的網絡攻擊由AI驅動，令州政府糧餉系統癱瘓。",
-      "u": "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/"
+      "t": "Google推Nano Banana 3 可逐層編輯圖片",
+      "d": "Gemini新圖像模型可單獨修改物件、分拆圖層、編輯圖中文字，並放大至8K解像度。",
+      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
      }
     ]
    },
@@ -232,19 +192,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "美國批准每日一粒GLP-1藥丸治療二型糖尿病",
-      "d": "已獲批減肥的orforglipron（Foundayo）現可用於二型糖尿病。試驗顯示能降低血糖，常見副作用為噁心及腹瀉。",
-      "u": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus"
+      "t": "實驗藥物令老年小鼠骨骼重建",
+      "d": "加州大學聖地牙哥分校研發的一氧化氮化合物令老年小鼠骨骼變強並減慢骨質流失，有望用於骨質疏鬆，但未在人體測試。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
      },
      {
-      "t": "手機程式療法改善香港教師失眠",
-      "d": "研究讓292名教師參與，接受分階段數碼認知行為治療的一組，臨床失眠比率降至26%，只獲睡眠建議的一組則為56%。",
-      "u": "https://doi.org/10.1016/j.sleep.2026.109431"
-     },
-     {
-      "t": "日本網紅孤兒猴Punch離世",
-      "d": "市川市動植物園的小獼猴Punch因攬着毛公仔紅毛猩猩走紅，約16個月大離世，據報死於寄生蟲感染。",
-      "u": "https://www.cp24.com/news/world/2026/12/11/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/"
+      "t": "新藥迫癌細胞燃燒更多糖分致死",
+      "d": "德州大學奧斯汀分校研究人員阻止癌細胞利用脂肪，同時加速分解糖分，在小鼠身上殺死大部分黑色素瘤細胞，對正常細胞影響較少。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
      }
     ]
    },
@@ -252,19 +207,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸公開與曼城54次接觸紀錄",
-      "d": "首相公開任市長期間與曼城的會面及活動紀錄，包括與主席晚膳，他說自己問心無愧。",
-      "u": "https://www.irishnews.com/news/uk/andy-burnham-publishes-record-of-manchester-city-meetings-CRDREGI5UJPSHEPCQNY3H4HYNA/"
+      "t": "賓咸十年計劃 承諾各區設青年中心及圖書館",
+      "d": "計劃將於周四公布，承諾2036年前每個郵區都有青年中心、圖書館及綠地，並容許地方議會向長期空置舖位徵收更高差餉。資金來源未明。",
+      "u": "https://www.yahoo.com/news/world/articles/burnham-says-plan-address-social-030732762.html"
      },
      {
-      "t": "賓咸十年計劃承諾結束緊縮",
-      "d": "計劃將於下周公布，承諾加強生活成本支援，但賓咸承認須作不受歡迎的決定，例如拒絕支援的年輕人或減領福利。",
-      "u": "https://tafs.uz/en/2026/12/12/andy-burnham-sets-out-10-year-plan-for-britain-and-admits-some-people-may-lose-out-on-payments"
-     },
-     {
-      "t": "BBC住戶徵費方案惹爭議",
-      "d": "政府下周發表白皮書公布BBC未來資助模式。批評者指逾百萬人可避開新徵費，不看BBC的家庭卻可能要付款。",
-      "u": "https://tafs.uz/en/2026/12/13/british-sunday-newspapers-burnhams-plan-to-end-austerity-and-disputes-over-the-new-bbc-levy"
+      "t": "英國10月經濟零增長 央行議息難料",
+      "d": "英國10月GDP零增長。現時利率為4%，經濟師對周四議息會否加息至4.25%意見分歧。",
+      "u": "https://www.mpamag.com/uk/news/general/flat-gdp-leaves-bank-of-england-with-no-easy-rate-call-next-week/600862"
      }
     ]
    }
@@ -272,84 +222,64 @@
  },
  "sources": [
   {
-   "title": "Euronews",
-   "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+   "title": "Serbian explosives factory blast kills 11, injures 1,700+",
+   "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
+   "title": "Putin agrees holiday ceasefires in Ukraine, Trump says",
+   "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+   "title": "Eisenkot ousts Netanyahu as Israel's prime minister",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
   },
   {
-   "title": "Cyprus Mail",
-   "url": "https://cyprus-mail.com/2026/12/11/mia-milia-and-athienou-crossing-points-agreed-at-new-york-talks"
+   "title": "US Congress averts shutdown with stopgap funding bill",
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
   },
   {
-   "title": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869352"
+   "title": "Milwaukee mosque attack called targeted by police",
+   "url": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
   },
   {
-   "title": "SCMP",
-   "url": "https://scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026"
+   "title": "Nvidia's Huang apologises to Congress over security lapses",
+   "url": "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/"
   },
   {
-   "title": "The Standard",
-   "url": "https://www.thestandard.com.hk/finance/article/350434/Anthropic-secures-Nasdaq-100-spot-after-volatile-post-IPO-ride"
+   "title": "Wall Street ends a losing week despite Friday tech bounce",
+   "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
   },
   {
-   "title": "The Next Web",
-   "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
+   "title": "OpenAI launches GPT-6.3 Astra as ChatGPT flagship",
+   "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
   },
   {
-   "title": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+   "title": "Anthropic mathematician claims Claude helped prove abc conjecture",
+   "url": "https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims"
   },
   {
-   "title": "Zscaler",
-   "url": "https://zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+   "title": "Swiss Re: Waymo robotaxis cut injury claims by 95%",
+   "url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
   },
   {
-   "title": "Reuters via The Star",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/11/exclusive-us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say"
+   "title": "Google's Nano Banana 3 adds layer-by-layer image editing",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
   },
   {
-   "title": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   "title": "Experimental drug rebuilds ageing bone in mice",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
   },
   {
-   "title": "The Decoder",
-   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+   "title": "Drug kills cancer cells by forcing them to burn more sugar",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
   },
   {
-   "title": "Unite.AI",
-   "url": "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/"
+   "title": "Burnham's 10-year plan pledges youth clubs and libraries for all",
+   "url": "https://www.yahoo.com/news/world/articles/burnham-says-plan-address-social-030732762.html"
   },
   {
-   "title": "US FDA",
-   "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus"
-  },
-  {
-   "title": "Sleep Medicine",
-   "url": "https://doi.org/10.1016/j.sleep.2026.109431"
-  },
-  {
-   "title": "AP via CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/11/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/"
-  },
-  {
-   "title": "Irish News (PA)",
-   "url": "https://www.irishnews.com/news/uk/andy-burnham-publishes-record-of-manchester-city-meetings-CRDREGI5UJPSHEPCQNY3H4HYNA/"
-  },
-  {
-   "title": "Tafs",
-   "url": "https://tafs.uz/en/2026/12/12/andy-burnham-sets-out-10-year-plan-for-britain-and-admits-some-people-may-lose-out-on-payments"
-  },
-  {
-   "title": "Tafs",
-   "url": "https://tafs.uz/en/2026/12/13/british-sunday-newspapers-burnhams-plan-to-end-austerity-and-disputes-over-the-new-bbc-levy"
+   "title": "Flat October GDP leaves Bank of England rate call on a knife-edge",
+   "url": "https://www.mpamag.com/uk/news/general/flat-gdp-leaves-bank-of-england-with-no-easy-rate-call-next-week/600862"
   }
  ]
 }
