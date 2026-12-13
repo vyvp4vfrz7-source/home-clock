@@ -1,50 +1,68 @@
 {
- "date": "2026-12-12",
- "updated": "2026-12-12T05:13:28+00:00",
- "id": "gone-for-good-sarah-crossan",
- "t": "Gone for Good",
- "tz": "一去不返",
+ "date": "2026-12-13",
+ "updated": "2026-12-13T05:12:57+00:00",
+ "id": "the-dark-frontier-jeffrey-marlow",
+ "t": "The Dark Frontier: Unlocking the Secrets of the Deep Sea",
+ "tz": "黑暗疆界：解開深海之謎",
  "tz_note": "暫譯",
- "a": "Sarah Crossan",
- "published": "26 Feb 2026",
- "publisher": "Simon & Schuster Children's UK",
- "pages": 416,
- "age": "14+",
+ "a": "Jeffrey Marlow",
+ "published": "9 Apr 2026",
+ "publisher": "Faber & Faber (UK); Random House (US)",
+ "pages": 464,
  "isbn": [
-  "9781398549029"
+  "9780571364923",
+  "9780593230183"
  ],
- "cover_url": "https://cdn.waterstones.com/override/v3/large/9781/3985/9781398549029.jpg",
- "tag": "小說",
- "en": "Connie Ryder is dragged from her bed in the middle of the night and flown to Silver Lake Academy, a remote, locked-down school in America for so-called troubled teens. Still raw from losing her mother, she finds a place run on harsh rules, where kind and dangerous kids are thrown together. Then she learns that the bed she has been given belonged to Belle, a girl who has vanished. Told in Crossan's short, sharp verse, with Belle's own poems slowly adding the missing pieces, this is a fast mystery about grief, control and who gets believed. For readers 14+ who love twisty thrillers.",
- "zh": "半夜，Connie Ryder 喺自己張床上被人捉走，送去美國一間偏遠、守衛森嚴嘅 Silver Lake Academy，專門「管教」所謂嘅問題少年。佢啱啱失去媽媽，心入面仲好痛，點知呢度規矩嚴苛，有人善良、亦有人好危險。後來佢發現，自己瞓緊嗰張床原本屬於一個失蹤咗嘅女仔 Belle。全書用 Crossan 招牌嘅短句詩體寫成，Belle 嘅詩一首首拼出真相，講哀傷、控制，同埋邊個嘅說話會被人相信。適合十四歲以上、鍾意懸疑轉折嘅讀者。",
+ "cover_url": "https://cdn.waterstones.com/bookjackets/large/9780/5713/9780571364923.jpg",
+ "tag": "科學",
+ "en": "Most of our planet lies under dark, crushing water, and we have mapped the Moon better than the seabed. Marine microbiologist Jeffrey Marlow takes you down with him in research submersibles to hydrothermal vents, methane seeps and whale falls, where strange fish, worms and metal-breathing microbes thrive without sunlight. He tells how scientists first realised the deep was alive, why some think life on Earth began there, and what is at stake now that companies want to drill and mine the ocean floor. Part adventure, part science lesson, part warning, it suits curious teens and adults who love nature documentaries, space or big questions.",
+ "zh": "地球大部分地方其實藏喺漆黑、高壓嘅深海之下，人類對海床嘅了解甚至比月球仲少。海洋微生物學家 Jeffrey Marlow 帶讀者坐研究潛水器落去熱泉噴口、甲烷冷泉同鯨落，睇吓喺冇陽光嘅地方點樣有怪魚、蟲同「呼吸金屬」嘅微生物生存。佢講科學家點樣發現深海原來充滿生命，點解有人相信地球生命可能喺海底誕生，同埋而家企業想喺海床鑽探同採礦，究竟會帶來咩代價。書入面有冒險、有科學、亦有警告，啱晒鍾意大自然紀錄片、太空同大問題嘅好奇青少年同大人。",
  "reviews": [
   {
-   "src": "Books for Keeps",
-   "d": "A gripping thriller full of red herrings and twists; Crossan's verse suits it, and its handling of grief gives real emotional depth.",
-   "dz": "緊張刺激、轉折多多；詩體寫法啱晒，講哀傷都好有深度。",
-   "url": "https://booksforkeeps.co.uk/review/gone-for-good/"
+   "src": "Kirkus Reviews (starred)",
+   "d": "A romantic, illuminating dive: Marlow blends science with feeling, and warns we have changed the deep sea before understanding it.",
+   "dz": "浪漫又有啟發性，科學與感情並重，警告人類未了解深海已先改變佢。",
+   "url": "https://www.kirkusreviews.com/book-reviews/jeffrey-marlow/the-dark-frontier/"
   },
   {
-   "src": "Waterstones",
-   "d": "Picked as YA Book of the Month: a propulsive, razor-sharp thriller in verse, like Girl in Pieces meets One of Us Is Lying.",
-   "dz": "獲選青少年每月好書：節奏明快、鋒利嘅詩體驚慄小說。",
-   "url": "https://www.waterstones.com/book/gone-for-good/sarah-crossan/9781398549029"
+   "src": "Publishers Weekly (starred)",
+   "d": "A moving debut, \"science writing at its finest\", alive with the author's fascination for methane-eating microbes and odd deep-sea creatures.",
+   "dz": "感人嘅處女作，堪稱頂級科普，作者對深海微生物同怪生物嘅熱情躍然紙上。",
+   "url": "https://www.publishersweekly.com/9780593230183"
+  },
+  {
+   "src": "Literary Review (UK)",
+   "d": "Rose George is glad Marlow made the dive in the submersible Alvin, revealing a rarely seen world that is surprisingly full of life.",
+   "dz": "Rose George 慶幸作者坐 Alvin 潛水器落海，帶我哋睇到罕見又充滿生命嘅世界。",
+   "url": "https://literaryreview.co.uk/way-down-low"
   }
  ],
- "ken": "A locked school, a missing girl and short punchy poems: you'll race through it in one sitting.",
- "kzh": "封閉學校、失蹤女仔、短句詩體，一口氣就睇完。",
+ "ken": "Real-life alien worlds, right here on Earth, explored from inside a tiny submarine.",
+ "kzh": "唔使去外太空，地球海底就有真實版外星世界，跟作者坐潛水器去探險！",
  "sources": [
   {
-   "title": "Simon & Schuster UK: Gone for Good",
-   "url": "https://www.simonandschuster.co.uk/books/Gone-for-Good/Sarah-Crossan/9781398549029"
+   "title": "Kirkus Reviews: The Dark Frontier",
+   "url": "https://www.kirkusreviews.com/book-reviews/jeffrey-marlow/the-dark-frontier/"
   },
   {
-   "title": "Books for Keeps review",
-   "url": "https://booksforkeeps.co.uk/review/gone-for-good/"
+   "title": "Publishers Weekly: The Dark Frontier",
+   "url": "https://www.publishersweekly.com/9780593230183"
   },
   {
-   "title": "Waterstones: Gone for Good",
-   "url": "https://www.waterstones.com/book/gone-for-good/sarah-crossan/9781398549029"
+   "title": "Literary Review: Way Down Low (Rose George)",
+   "url": "https://literaryreview.co.uk/way-down-low"
+  },
+  {
+   "title": "BookBrowse: The Dark Frontier",
+   "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/25289/the-dark-frontier"
+  },
+  {
+   "title": "Smithsonian: The Ten Best Science Books of 2026",
+   "url": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/"
+  },
+  {
+   "title": "Waterstones: The Dark Frontier",
+   "url": "https://www.waterstones.com/book/9780571364923"
   }
  ]
 }
