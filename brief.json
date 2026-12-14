@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-14T05:50+00:00",
+ "updated": "2026-12-14T18:00+00:00",
  "en": {
-  "greeting": "Good morning — Monday 14 December",
+  "greeting": "Good evening — Monday 14 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "G20 summit opens in Miami as Xi and world leaders arrive",
-      "d": "Trump opened the G20 at his Doral resort, saying the focus is \"peace not war\". Xi Jinping has landed for a dinner with Trump on Tuesday; trade, Iran and Cuba top the agenda.",
-      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+      "t": "Putin addresses Trump's G20 by video, denies invading Ukraine",
+      "d": "Speaking remotely to the Miami summit, Putin said Russia is ready to work with the US and Europe on ending the war but rejected calling it an invasion, as European leaders weighed a protest.",
+      "u": "https://www.local10.com/news/florida/2026/12/14/putin-says-by-video-to-g20-that-russia-is-ready-to-work-with-us-europe-on-settling-war-in-ukraine-but-denies-invasion/"
      },
      {
-      "t": "Iran says five tankers hit mines in Strait of Hormuz; US denies it",
-      "d": "Iran's Revolutionary Guards say US-escorted tankers struck mines and caught fire. US Central Command says no ships were hit and the main routes were cleared earlier this year.",
-      "u": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
+      "t": "Iran says more tankers hit mines near Strait of Hormuz",
+      "d": "Iran's navy says eight vessels have struck mines since Sunday; US Central Command denies any ships were hit in cleared lanes. Brent crude traded around $85 a barrel.",
+      "u": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
      },
      {
-      "t": "Canada and India seal sweeping free trade deal",
-      "d": "The pact cuts or removes tariffs on over 95% of trade, aiming for $50bn a year by 2030. It marks a reset after years of strained ties and helps Canada diversify away from the US.",
-      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+      "t": "Deadly earthquake strikes China's Gansu province",
+      "d": "A shallow magnitude 5.8 quake hit Huining county before dawn, killing dozens and injuring more than 100, with rescuers searching rubble in freezing temperatures.",
+      "u": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
      }
     ]
    },
@@ -27,24 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Xi arrives in US for fourth meeting with Trump; Putin joins by Zoom",
-      "d": "China's leader is in Florida for the summit. Few announcements are expected, but the talks set the tone for US-China rivalry on trade and technology.",
-      "u": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
+      "t": "Serbia explosion death toll rises to 14",
+      "d": "The cause of the blast remains unclear as thousands of people are still displaced from their homes.",
+      "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
      },
      {
-      "t": "Houthis say Saudi strike killed six children in Yemen",
-      "d": "The Iran-backed group says an airstrike on a house in Saada killed nine people. The Saudi-Houthi conflict has escalated since the summer; claims could not be independently verified.",
-      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+      "t": "Former Canadian PM Paul Martin dies aged 88",
+      "d": "Martin led Canada from 2003 to 2006 and, as finance minister in the 1990s, was credited with eliminating the federal deficit.",
+      "u": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
      },
      {
-      "t": "Israeli police arrest protesters blocking Tel Aviv highway",
-      "d": "Right-wing demonstrators are trying to topple Gadi Eisenkot's new government; Netanyahu, now in opposition, backed calls to bring it down.",
-      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
-     },
-     {
-      "t": "Magnitude 5.8 earthquake hits China's Gansu province",
-      "d": "The shallow quake struck Huining county early on Monday. There were no immediate reports of casualties.",
-      "u": "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth"
+      "t": "Republicans win last two House seats of the midterms",
+      "d": "Louisiana runoffs completed the results of the US midterm elections, settling the final shape of the new House of Representatives.",
+      "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
      }
     ]
    },
@@ -52,19 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "OpenAI reportedly misses most November revenue targets",
-      "d": "Enterprise sales came in 42% below target, according to a WSJ report, after price cuts and a cool reception for GPT-6.2. OpenAI hopes its new model will turn things around.",
-      "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      "t": "BP agrees $3.6bn sale of North Sea business",
+      "d": "BP is selling its UK North Sea operations to Serica Energy, ending 60 years in the basin; it blamed repeated tax rises. About 1,100 jobs move with the deal.",
+      "u": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575"
      },
      {
-      "t": "Nvidia's Jensen Huang grilled again in Congress over chip smuggling",
-      "d": "Lawmakers left a closed-door hearing more worried, and the probe is widening into how the Commerce Department enforces export controls.",
-      "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+      "t": "Markets steady after last week's AI stock rout",
+      "d": "US futures were mixed as chip stocks stabilised following a Fed rate hike and a sharp sell-off; Nscale paused a data centre over funding worries.",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
      },
      {
-      "t": "Canada pledges more open market for Indian textiles and jewellery",
-      "d": "Canada will drop duties on almost 98% of product lines from India, while India opens 84% of its tariff lines and Canada promises over $100bn in investment.",
-      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+      "t": "Canada and India to cut most bilateral tariffs",
+      "d": "Mark Carney says the two countries will reduce or scrap most tariffs between them, marking a sharp repair in once-ruptured ties.",
+      "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
      }
     ]
    },
@@ -72,29 +67,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI launches GPT-6.3 Astra flagship model",
-      "d": "The new model improves coding and design work, can take in audio and on-screen activity, and adds a long-running \"persistent mode\" for agents. Altman called it a response to GPT-6.2 criticism.",
-      "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+      "t": "AI-powered hacking wave hits dozens of US government sites",
+      "d": "Attackers used an AI hacking tool to exploit an unpatched Microsoft web server flaw, reportedly reaching NASA and the Energy Department; over 1,800 .gov servers remain exposed.",
+      "u": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
      },
      {
-      "t": "Leaked posts hint Baidu trained AI on banned Nvidia chips",
-      "d": "Deleted GitHub lines suggest about 6,144 Nvidia B300-class GPUs, barred from sale to China, were used to train an ERNIE model. Where the chips are is unknown.",
-      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+      "t": "Instagram, Facebook and WhatsApp hit by outages",
+      "d": "Users across Asia, Europe and the US reported problems reaching Meta's apps on Monday, according to Downdetector.",
+      "u": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
      },
      {
-      "t": "Trump orders US agencies to use AI to hunt for security holes",
-      "d": "A new memo gives civilian agencies 30 days to list internet-facing systems and 90 days to assess their risk, after a wave of attacks on state payroll systems.",
-      "u": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+      "t": "Apple reportedly plans four AI devices for 2027",
+      "d": "Bloomberg says smart glasses, camera AirPods, a home security hub and a tabletop robot could launch within months of each other, an unusually fast pace for Apple.",
+      "u": "https://macrumors.com/2026/12/14/apple-plans-four-ai-product-launches"
      },
      {
-      "t": "Google reportedly pauses work with AI data firm Mercor",
-      "d": "Mercor faces accusations it helped Chinese firms copy US AI models, which it denies. Google was one of its largest customers.",
-      "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      "t": "SMIC co-founder: China now 5-6 years behind TSMC",
+      "d": "Xie Zhifeng says US curbs on chipmaking tools widened the gap from about one year, and warned China's AI chip start-ups look like a bubble.",
+      "u": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
      },
      {
-      "t": "Gemini will soon read Apple Health data",
-      "d": "Google added seven connected apps to Gemini and says Gemini and Search will soon use Apple Health data to give fitness insights.",
-      "u": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/"
+      "t": "China's rare earth curbs send prices soaring abroad",
+      "d": "Export limits mean rare earths outside China cost far more than inside, threatening supplies for AI hardware and electronics makers.",
+      "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
      }
     ]
    },
@@ -102,14 +97,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "DeepMind's AlphaFold Kinome maps how cells switch proteins on",
-      "d": "The model predicts which enzyme tags each protein site, releasing 154.7 million predictions. It could speed up cancer and drug research by shortlisting targets.",
-      "u": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+      "t": "Creatine builds strength even without exercise, study finds",
+      "d": "Texas A&M researchers found adults aged 45-65 gained lean tissue and strength in 12 weeks on creatine, and lost more fat when combined with diet and exercise.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
      },
      {
-      "t": "Weight-loss jab users may be missing key nutrients",
-      "d": "A small UK study of Wegovy and Mounjaro patients found they ate about 1,200 calories a day and fell short on fibre, vitamin D and iron.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
+      "t": "NASA's Roman telescope captures 10 million stars",
+      "d": "A calibration image of the Large Magellanic Cloud shows millions of stars; full science operations are due to start on 1 January.",
+      "u": "https://sciencedaily.com/releases/2026/12/261212012810.htm"
      }
     ]
    },
@@ -117,44 +112,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham in Miami for G20 ahead of UK presidency",
-      "d": "The Prime Minister arrived on Sunday and is pushing for a global AI safety deal, which Britain wants to lead when it chairs the G20 next year.",
-      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+      "t": "Grooming gangs inquiry opens public hearings",
+      "d": "The national inquiry heard abuse is 'still happening now' as survivors began giving evidence on how police, councils and schools responded.",
+      "u": "https://www.thestar.co.uk/news/crime/grooming-gangs-dec-14-2026-9504646"
      },
      {
-      "t": "BBC still waiting to learn its funding future",
-      "d": "The government's white paper is due on Thursday, but the PM has reportedly not chosen between a household charge and a streaming licence.",
-      "u": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+      "t": "Burnham vows to stay and challenge Putin at G20",
+      "d": "The prime minister refused to walk out, saying he would condemn Russia's invasion and call for an immediate ceasefire.",
+      "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
      },
      {
-      "t": "Harry Kane wins BBC Sports Personality of the Year",
-      "d": "The England captain took the award at Sunday night's ceremony in Salford, with Amy Hunt as runner-up.",
-      "u": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
+      "t": "Unseasonably mild spell could bring 17C",
+      "d": "Temperatures in parts of the UK may reach 17C this week, far above normal for mid-December.",
+      "u": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月14日星期一",
+  "greeting": "晚安 — 12月14日星期一",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "G20峰會在邁阿密揭幕　習近平等各國領袖抵埗",
-      "d": "特朗普在其Doral度假村主持G20開幕，稱重點是「和平而非戰爭」。習近平已抵達，周二將與特朗普共晉晚餐；貿易、伊朗及古巴是焦點議題。",
-      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+      "t": "普京視像出席特朗普主持的G20 否認入侵烏克蘭",
+      "d": "普京以視像方式在邁阿密峰會發言，稱俄羅斯願與美國及歐洲合作結束戰爭，但否認入侵烏克蘭；歐洲領袖曾考慮離場抗議。",
+      "u": "https://www.local10.com/news/florida/2026/12/14/putin-says-by-video-to-g20-that-russia-is-ready-to-work-with-us-europe-on-settling-war-in-ukraine-but-denies-invasion/"
      },
      {
-      "t": "伊朗稱五艘油輪在荷姆茲海峽觸雷　美方否認",
-      "d": "伊朗革命衞隊稱由美軍護航的油輪觸雷起火。美軍中央司令部表示沒有船隻受襲，主要航道早於今年已完成清雷。",
-      "u": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
+      "t": "伊朗稱再有油輪在霍爾木茲海峽附近觸雷",
+      "d": "伊朗海軍稱自周日以來已有八艘船觸雷起火；美軍中央司令部否認有船隻在已清理航道觸雷。布蘭特期油每桶約85美元。",
+      "u": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
      },
      {
-      "t": "加拿大與印度達成全面自由貿易協定",
-      "d": "協定削減或取消逾95%雙邊貿易的關稅，目標在2030年把年貿易額提升至500億美元，標誌兩國關係重修，亦助加拿大減少依賴美國。",
-      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+      "t": "甘肅發生強烈地震 數十人死亡",
+      "d": "甘肅會寧縣凌晨發生5.8級淺層地震，造成數十人死亡、逾百人受傷，救援人員在嚴寒中搜救。",
+      "u": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
      }
     ]
    },
@@ -162,24 +157,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "習近平抵美與特朗普第四度會面　普京以視像參與",
-      "d": "中國國家主席抵達佛州出席峰會。外界預料不會有重大宣布，但會談將為中美在貿易及科技上的競爭定調。",
-      "u": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
+      "t": "塞爾維亞爆炸死亡人數增至14人",
+      "d": "爆炸原因仍未查明，數以千計居民仍無家可歸。",
+      "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
      },
      {
-      "t": "胡塞武裝稱沙特空襲炸死六名兒童",
-      "d": "伊朗支持的胡塞武裝稱，沙特空襲薩達省一間民居，造成九人死亡。沙特與胡塞衝突自夏季以來升級，有關說法未獲獨立核實。",
-      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+      "t": "加拿大前總理馬田逝世 終年88歲",
+      "d": "馬田於2003至2006年出任加拿大總理，九十年代任財長時成功消除聯邦赤字。",
+      "u": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
      },
      {
-      "t": "以色列警方拘捕堵塞特拉維夫公路示威者",
-      "d": "右翼示威者試圖推翻艾森科特新政府；現為反對派的內塔尼亞胡支持倒閣呼聲。",
-      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
-     },
-     {
-      "t": "甘肅發生5.8級地震",
-      "d": "淺層地震周一清晨襲擊會寧縣，暫未有傷亡報告。",
-      "u": "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth"
+      "t": "共和黨贏得中期選舉最後兩個眾議院議席",
+      "d": "路易斯安那州決選結果出爐，美國中期選舉全部結果塵埃落定，新一屆眾議院組成確定。",
+      "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
      }
     ]
    },
@@ -187,19 +177,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "報道指OpenAI十一月未達大部分收入目標",
-      "d": "據《華爾街日報》報道，企業業務收入較目標低42%，原因包括早前減價及GPT-6.2反應冷淡。OpenAI寄望新模型扭轉形勢。",
-      "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      "t": "BP以36億美元出售北海業務",
+      "d": "BP將英國北海業務售予Serica Energy，結束在當地60年的生產，並歸咎稅項多次上調；約1,100個職位隨交易轉移。",
+      "u": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575"
      },
      {
-      "t": "Nvidia黃仁勳再於國會被質詢晶片走私問題",
-      "d": "議員在閉門聽證後憂慮加深，調查正擴大至商務部執行出口管制的方式。",
-      "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+      "t": "上周AI股急挫後 市場暫時回穩",
+      "d": "聯儲局加息及股市急跌後，晶片股回穩，美股期貨表現好淡紛呈；Nscale因資金問題暫停一個數據中心項目。",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
      },
      {
-      "t": "加拿大向印度紡織品及珠寶進一步開放市場",
-      "d": "加拿大將取消近98%印度產品類別的關稅，印度則開放84%稅目，加方承諾投資逾1,000億美元。",
-      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+      "t": "加拿大與印度將削減大部分雙邊關稅",
+      "d": "加拿大總理卡尼表示，兩國將削減或取消大部分雙邊關稅，標誌曾一度破裂的關係大幅修補。",
+      "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
      }
     ]
    },
@@ -207,29 +197,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI推出旗艦模型GPT-6.3 Astra",
-      "d": "新模型提升編程及設計能力，可理解音訊及螢幕畫面，並新增讓AI代理長時間運作的「持續模式」。Altman稱這是回應外界對GPT-6.2的批評。",
-      "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+      "t": "AI驅動黑客攻擊 數十個美國政府網站中招",
+      "d": "黑客利用AI工具攻擊未修補的Microsoft網頁伺服器漏洞，據報波及NASA及能源部，逾1,800部政府伺服器仍有風險。",
+      "u": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
      },
      {
-      "t": "外洩帖文顯示百度或用禁運Nvidia晶片訓練AI",
-      "d": "已刪除的GitHub內容顯示，約6,144枚禁止售予中國的Nvidia B300級GPU曾用於訓練文心模型，晶片所在地不詳。",
-      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+      "t": "Instagram、Facebook及WhatsApp出現故障",
+      "d": "Downdetector顯示，亞洲、歐洲及美國用戶周一均報告無法正常使用Meta旗下應用程式。",
+      "u": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
      },
      {
-      "t": "特朗普下令聯邦機構用AI搜尋保安漏洞",
-      "d": "新備忘錄要求民事機構30日內列出對外網絡系統，90日內完成風險評估，背景是州政府薪酬系統接連遭網絡攻擊。",
-      "u": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+      "t": "據報Apple明年推出四款AI裝置",
+      "d": "彭博報道，智能眼鏡、附鏡頭AirPods、家居保安中樞及桌面機械人或於數月內相繼推出，步伐之快在Apple罕見。",
+      "u": "https://macrumors.com/2026/12/14/apple-plans-four-ai-product-launches"
      },
      {
-      "t": "報道指Google暫停與AI數據公司Mercor合作",
-      "d": "Mercor被指協助中國企業抄襲美國AI模型，公司否認。Google是其最大客戶之一。",
-      "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      "t": "中芯創辦人之一：中國晶片落後台積電五至六年",
+      "d": "謝志峰表示，美國限制晶片製造設備令差距由約一年擴大，又警告內地AI晶片初創企業存在泡沫。",
+      "u": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
      },
      {
-      "t": "Gemini將可讀取Apple健康數據",
-      "d": "Google為Gemini新增七個連接應用程式，並表示Gemini及搜尋將很快利用Apple健康數據提供健身建議。",
-      "u": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/"
+      "t": "中國稀土出口限制推高海外價格",
+      "d": "出口限制令海外稀土價格遠高於中國國內，威脅AI硬件及電子產品的供應。",
+      "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
      }
     ]
    },
@@ -237,14 +227,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "DeepMind推出AlphaFold Kinome　揭示細胞如何啟動蛋白質",
-      "d": "模型預測哪種酶會標記每個蛋白質位點，公開1.547億項預測，有望加快癌症及藥物研究。",
-      "u": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+      "t": "研究：不運動服用肌酸亦可增強肌力",
+      "d": "美國德州農工大學研究發現，45至65歲成人服用肌酸12周後肌肉量及力量增加，配合節食及運動更能減脂。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
      },
      {
-      "t": "研究指減肥針用家或缺乏重要營養",
-      "d": "英國一項小型研究發現，使用Wegovy及Mounjaro的病人每日只攝取約1,200卡路里，纖維、維他命D及鐵質不足。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
+      "t": "NASA羅曼太空望遠鏡拍下一千萬顆恆星",
+      "d": "望遠鏡為校準拍攝大麥哲倫雲，影像包含逾千萬顆恆星，預計明年1月1日全面展開科學觀測。",
+      "u": "https://sciencedaily.com/releases/2026/12/261212012810.htm"
      }
     ]
    },
@@ -252,19 +242,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸抵邁阿密出席G20　為英國接任主席國鋪路",
-      "d": "首相周日抵達，推動全球AI安全協議；英國明年擔任G20主席國時希望主導此事。",
-      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+      "t": "打擊誘姦集團調查展開公開聆訊",
+      "d": "全國調查開始公開聆訊，主席指侵害「至今仍在發生」，倖存者講述警方、地方議會及學校的處理手法。",
+      "u": "https://www.thestar.co.uk/news/crime/grooming-gangs-dec-14-2026-9504646"
      },
      {
-      "t": "BBC仍未知悉未來經費安排",
-      "d": "政府白皮書預計周四公布，但據報首相仍未在家庭收費與串流牌照費之間作出決定。",
-      "u": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+      "t": "賓咸誓言留場在G20當面譴責普京",
+      "d": "首相拒絕離場，表示會譴責俄羅斯入侵並呼籲即時停火。",
+      "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
      },
      {
-      "t": "哈利堅尼奪BBC年度體育風雲人物",
-      "d": "英格蘭隊長在周日晚於索爾福德舉行的頒獎禮獲獎，Amy Hunt屈居亞軍。",
-      "u": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
+      "t": "天氣異常溫和 氣溫或達17度",
+      "d": "英國部分地區本周氣溫或升至17度，遠高於12月中正常水平。",
+      "u": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo"
      }
     ]
    }
@@ -272,76 +262,80 @@
  },
  "sources": [
   {
-   "title": "g20",
-   "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+   "title": "Putin addresses Trump's G20 by video, denies invading Ukraine",
+   "url": "https://www.local10.com/news/florida/2026/12/14/putin-says-by-video-to-g20-that-russia-is-ready-to-work-with-us-europe-on-settling-war-in-ukraine-but-denies-invasion/"
   },
   {
-   "title": "xi",
-   "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
+   "title": "Iran says more tankers hit mines near Strait of Hormuz",
+   "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
   },
   {
-   "title": "hormuz",
-   "url": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
+   "title": "Deadly earthquake strikes China's Gansu province",
+   "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
   },
   {
-   "title": "mide",
-   "url": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+   "title": "Serbia explosion death toll rises to 14",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
   },
   {
-   "title": "quake",
-   "url": "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth"
+   "title": "Former Canadian PM Paul Martin dies aged 88",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
   },
   {
-   "title": "milw",
-   "url": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
+   "title": "Republicans win last two House seats of the midterms",
+   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
   },
   {
-   "title": "canind",
-   "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+   "title": "BP agrees $3.6bn sale of North Sea business",
+   "url": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575"
   },
   {
-   "title": "oai",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   "title": "Markets steady after last week's AI stock rout",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
   },
   {
-   "title": "huang",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+   "title": "Canada and India to cut most bilateral tariffs",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
   },
   {
-   "title": "astra",
-   "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+   "title": "AI-powered hacking wave hits dozens of US government sites",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
   },
   {
-   "title": "baidu",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+   "title": "Instagram, Facebook and WhatsApp hit by outages",
+   "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
   },
   {
-   "title": "memo",
-   "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+   "title": "Apple reportedly plans four AI devices for 2027",
+   "url": "https://macrumors.com/2026/12/14/apple-plans-four-ai-product-launches"
   },
   {
-   "title": "mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+   "title": "SMIC co-founder: China now 5-6 years behind TSMC",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
   },
   {
-   "title": "gemini",
-   "url": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/"
+   "title": "China's rare earth curbs send prices soaring abroad",
+   "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
   },
   {
-   "title": "kinome",
-   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+   "title": "Creatine builds strength even without exercise, study finds",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
   },
   {
-   "title": "glp",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
+   "title": "NASA's Roman telescope captures 10 million stars",
+   "url": "https://sciencedaily.com/releases/2026/12/261212012810.htm"
   },
   {
-   "title": "bbc",
-   "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+   "title": "Grooming gangs inquiry opens public hearings",
+   "url": "https://www.thestar.co.uk/news/crime/grooming-gangs-dec-14-2026-9504646"
   },
   {
-   "title": "spoty",
-   "url": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
+   "title": "Burnham vows to stay and challenge Putin at G20",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+  },
+  {
+   "title": "Unseasonably mild spell could bring 17C",
+   "url": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo"
   }
  ]
 }
