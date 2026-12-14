@@ -1,68 +1,60 @@
 {
-  "date": "2026-12-13",
-  "updated": "2026-12-13T05:12:57+00:00",
-  "id": "the-dark-frontier-jeffrey-marlow",
-  "t": "The Dark Frontier: Unlocking the Secrets of the Deep Sea",
-  "tz": "黑暗疆界：解開深海之謎",
+  "date": "2026-12-14",
+  "updated": "2026-12-14T05:12:38+00:00",
+  "id": "a-flood-of-memories-nadia-mikail",
+  "t": "A Flood of Memories",
+  "tz": "洪水裡的回憶",
   "tz_note": "暫譯",
-  "a": "Jeffrey Marlow",
-  "published": "9 Apr 2026",
-  "publisher": "Faber & Faber (UK); Random House (US)",
-  "pages": 464,
+  "a": "Nadia Mikail",
+  "published": "Jun 2026",
+  "publisher": "Guppy Books",
+  "pages": 320,
+  "age": "14+",
   "isbn": [
-    "9780571364923",
-    "9780593230183"
+    "9781916558748"
   ],
-  "cover_url": "https://cdn.waterstones.com/bookjackets/large/9780/5713/9780571364923.jpg",
-  "tag": "科學",
-  "en": "Most of our planet lies under dark, crushing water, and we have mapped the Moon better than the seabed. Marine microbiologist Jeffrey Marlow takes you down with him in research submersibles to hydrothermal vents, methane seeps and whale falls, where strange fish, worms and metal-breathing microbes thrive without sunlight. He tells how scientists first realised the deep was alive, why some think life on Earth began there, and what is at stake now that companies want to drill and mine the ocean floor. Part adventure, part science lesson, part warning, it suits curious teens and adults who love nature documentaries, space or big questions.",
-  "zh": "地球大部分地方藏喺漆黑高壓嘅深海之下，人類對海床嘅了解甚至比月球仲少。海洋微生物學家 Jeffrey Marlow 帶讀者坐潛水器落去熱泉噴口、甲烷冷泉同鯨落，睇吓冇陽光嘅地方點樣有怪魚、蟲同「呼吸金屬」嘅微生物生存。佢講科學家點發現深海充滿生命、點解有人相信生命喺海底誕生，同埋企業想喺海床採礦會帶來咩代價。有冒險、有科學、有警告，啱晒好奇嘅青少年同大人。",
+  "cover_url": "https://guppybooks.co.uk/wp-content/uploads/2026/06/A-Flood-of-Memories-final-2-pichi-660x1024.jpg",
+  "tag": "小說",
+  "en": "Eighteen-year-old Leila has built a life in Kuala Lumpur and has avoided going home to Sarawak since her father died. Now heavy rains are flooding the region and her mother needs her, so she goes back. In the family house, memories of her father return: he could be loving, but he also made home a place of fear. The story moves between past and present as the water rises. Arthur, a boy she has known since school, offers her support, but Leila must decide what that will cost her. A tender Malaysian novel about family, climate change and healing. For readers 14 and up.",
+  "zh": "十八歲嘅Leila喺吉隆坡生活，自從爸爸過身，就冇再返過砂拉越屋企。而家大雨令當地水浸，媽媽需要幫手，佢唯有返去。返到老屋，對爸爸嘅回憶湧上心頭：佢有時好疼人，但亦令個家充滿恐懼。故事喺過去同現在之間交錯，水位越升越高。讀書時已識嘅Arthur願意陪住佢，但Leila要諗清楚呢份關心嘅代價。一本關於家庭、氣候變化同療傷嘅馬來西亞小說，適合十四歲以上讀者。",
   "reviews": [
     {
-      "src": "Kirkus Reviews (starred)",
-      "d": "A romantic, illuminating dive: Marlow blends science with feeling, and warns we have changed the deep sea before understanding it.",
-      "dz": "浪漫又有啟發性，科學與感情並重，警告人類未了解深海已先改變佢。",
-      "url": "https://www.kirkusreviews.com/book-reviews/jeffrey-marlow/the-dark-frontier/"
+      "src": "The Guardian",
+      "d": "One of its five best YA books of 2026: a novel about domestic abuse, climate change and the slow, hard work of healing.",
+      "dz": "選為2026年五本最佳青少年小說之一，寫家暴、氣候同療傷。",
+      "url": "https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026"
     },
     {
-      "src": "Publishers Weekly (starred)",
-      "d": "A moving debut, \"science writing at its finest\", alive with the author's fascination for methane-eating microbes and odd deep-sea creatures.",
-      "dz": "感人嘅處女作，堪稱頂級科普，作者對深海微生物同怪生物嘅熱情躍然紙上。",
-      "url": "https://www.publishersweekly.com/9780593230183"
+      "src": "Books for Keeps",
+      "d": "Handles the shifts in time skilfully, keeps Leila's emotional journey at the centre and ends with hope; as good as her debut.",
+      "dz": "時空交錯處理得好，緊扣主角心路，結局有希望，不輸處女作。",
+      "url": "https://booksforkeeps.co.uk/review/a-flood-of-memories/"
     },
     {
-      "src": "Literary Review (UK)",
-      "d": "Rose George is glad Marlow made the dive in the submersible Alvin, revealing a rarely seen world that is surprisingly full of life.",
-      "dz": "Rose George 慶幸作者坐 Alvin 潛水器落海，帶我哋睇到罕見又充滿生命嘅世界。",
-      "url": "https://literaryreview.co.uk/way-down-low"
+      "src": "School Reading List",
+      "d": "Both painful and uplifting: hard subjects treated with sympathy, full of strength, family and resilience. Comes with trigger warnings.",
+      "dz": "沉重又振奮，溫柔處理難題，充滿堅韌同親情；內容或會觸動部分讀者。",
+      "url": "https://schoolreadinglist.co.uk/childrens-book-reviews/a-flood-of-memories/"
     }
   ],
-  "ken": "Real-life alien worlds, right here on Earth, explored from inside a tiny submarine.",
-  "kzh": "唔使去外太空，地球海底就有真實版外星世界，跟作者坐潛水器去探險！",
+  "ken": "A moving story of a girl facing a flood and her own past, with hope at the end.",
+  "kzh": "一個女仔同時面對洪水同自己嘅過去，感人又帶住希望。",
   "sources": [
     {
-      "title": "Kirkus Reviews: The Dark Frontier",
-      "url": "https://www.kirkusreviews.com/book-reviews/jeffrey-marlow/the-dark-frontier/"
+      "title": "Guppy Books: A Flood of Memories",
+      "url": "https://guppybooks.co.uk/book/a-flood-of-memories/"
     },
     {
-      "title": "Publishers Weekly: The Dark Frontier",
-      "url": "https://www.publishersweekly.com/9780593230183"
+      "title": "The Guardian: Five of the best young adult books of 2026 (reprint)",
+      "url": "https://world-today-journal.com/5-best-young-adult-books-of-2026-from-feminist-fantasy-to-metaphysical-mystery/"
     },
     {
-      "title": "Literary Review: Way Down Low (Rose George)",
-      "url": "https://literaryreview.co.uk/way-down-low"
+      "title": "Books for Keeps review",
+      "url": "https://booksforkeeps.co.uk/review/a-flood-of-memories/"
     },
     {
-      "title": "BookBrowse: The Dark Frontier",
-      "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/25289/the-dark-frontier"
-    },
-    {
-      "title": "Smithsonian: The Ten Best Science Books of 2026",
-      "url": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/"
-    },
-    {
-      "title": "Waterstones: The Dark Frontier",
-      "url": "https://www.waterstones.com/book/9780571364923"
+      "title": "School Reading List review",
+      "url": "https://schoolreadinglist.co.uk/childrens-book-reviews/a-flood-of-memories/"
     }
   ]
 }
