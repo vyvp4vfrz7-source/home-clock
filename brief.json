@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-13T17:40+00:00",
+ "updated": "2026-12-14T05:50+00:00",
  "en": {
-  "greeting": "Good evening — Sunday 13 December",
+  "greeting": "Good morning — Monday 14 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Serbian explosives factory blast kills 11, injures 1,700+",
-      "d": "A chain of explosions levelled the Prva Iskra plant in Baric near Belgrade early Saturday. A nearby town was evacuated; officials have not ruled out sabotage.",
-      "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+      "t": "G20 summit opens in Miami as Xi and world leaders arrive",
+      "d": "Trump opened the G20 at his Doral resort, saying the focus is \"peace not war\". Xi Jinping has landed for a dinner with Trump on Tuesday; trade, Iran and Cuba top the agenda.",
+      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
      },
      {
-      "t": "Putin agrees holiday ceasefires in Ukraine, Trump says",
-      "d": "Truces would run 31 Dec–2 Jan and 6–8 Jan, alongside a 3,404-person prisoner swap. Kyiv remains wary after past Russian truce violations.",
-      "u": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+      "t": "Iran says five tankers hit mines in Strait of Hormuz; US denies it",
+      "d": "Iran's Revolutionary Guards say US-escorted tankers struck mines and caught fire. US Central Command says no ships were hit and the main routes were cleared earlier this year.",
+      "u": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
      },
      {
-      "t": "Eisenkot ousts Netanyahu as Israel's prime minister",
-      "d": "The Knesset backed Gadi Eisenkot's minority government 58-50, ending Netanyahu's long rule. Lapid is foreign minister; an October 7 inquiry is promised within a week.",
-      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "t": "Canada and India seal sweeping free trade deal",
+      "d": "The pact cuts or removes tariffs on over 95% of trade, aiming for $50bn a year by 2030. It marks a reset after years of strained ties and helps Canada diversify away from the US.",
+      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
      }
     ]
    },
@@ -27,14 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "US Congress averts shutdown with stopgap funding bill",
-      "d": "The Senate passed a temporary funding bill hours before the deadline and sent it to Trump, but a fresh budget fight still looms.",
-      "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+      "t": "Xi arrives in US for fourth meeting with Trump; Putin joins by Zoom",
+      "d": "China's leader is in Florida for the summit. Few announcements are expected, but the talks set the tone for US-China rivalry on trade and technology.",
+      "u": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
      },
      {
-      "t": "Milwaukee mosque attack called targeted by police",
-      "d": "A 19-year-old gunman killed one person and wounded another at the Islamic Dawah Center before an armed bystander shot him. Police call it a targeted attack on Muslims.",
-      "u": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
+      "t": "Houthis say Saudi strike killed six children in Yemen",
+      "d": "The Iran-backed group says an airstrike on a house in Saada killed nine people. The Saudi-Houthi conflict has escalated since the summer; claims could not be independently verified.",
+      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+     },
+     {
+      "t": "Israeli police arrest protesters blocking Tel Aviv highway",
+      "d": "Right-wing demonstrators are trying to topple Gadi Eisenkot's new government; Netanyahu, now in opposition, backed calls to bring it down.",
+      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+     },
+     {
+      "t": "Magnitude 5.8 earthquake hits China's Gansu province",
+      "d": "The shallow quake struck Huining county early on Monday. There were no immediate reports of casualties.",
+      "u": "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth"
      }
     ]
    },
@@ -42,14 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Nvidia's Huang apologises to Congress over security lapses",
-      "d": "Jensen Huang admitted 'poor judgment', acknowledged chips were diverted to China and unveiled a compliance model. Nvidia warns of likely large fines.",
-      "u": "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/"
+      "t": "OpenAI reportedly misses most November revenue targets",
+      "d": "Enterprise sales came in 42% below target, according to a WSJ report, after price cuts and a cool reception for GPT-6.2. OpenAI hopes its new model will turn things around.",
+      "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
      },
      {
-      "t": "Wall Street ends a losing week despite Friday tech bounce",
-      "d": "Nasdaq rose Friday but all three indexes fell for the week on AI-spending doubts and sticky inflation. Oil slid 5.8% on hopes of Iran de-escalation.",
-      "u": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+      "t": "Nvidia's Jensen Huang grilled again in Congress over chip smuggling",
+      "d": "Lawmakers left a closed-door hearing more worried, and the probe is widening into how the Commerce Department enforces export controls.",
+      "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+     },
+     {
+      "t": "Canada pledges more open market for Indian textiles and jewellery",
+      "d": "Canada will drop duties on almost 98% of product lines from India, while India opens 84% of its tariff lines and Canada promises over $100bn in investment.",
+      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
      }
     ]
    },
@@ -57,24 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI launches GPT-6.3 Astra as ChatGPT flagship",
-      "d": "The new model promises better coding and design and can use audio and screen actions as context. API prices stay flat and paid users get triple usage.",
+      "t": "OpenAI launches GPT-6.3 Astra flagship model",
+      "d": "The new model improves coding and design work, can take in audio and on-screen activity, and adds a long-running \"persistent mode\" for agents. Altman called it a response to GPT-6.2 criticism.",
       "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
      },
      {
-      "t": "Anthropic mathematician claims Claude helped prove abc conjecture",
-      "d": "Levent Alpöge says AI-assisted work settled major number-theory problems, but full proofs are not yet public and mathematicians call it unverified.",
-      "u": "https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims"
+      "t": "Leaked posts hint Baidu trained AI on banned Nvidia chips",
+      "d": "Deleted GitHub lines suggest about 6,144 Nvidia B300-class GPUs, barred from sale to China, were used to train an ERNIE model. Where the chips are is unknown.",
+      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
      },
      {
-      "t": "Swiss Re: Waymo robotaxis cut injury claims by 95%",
-      "d": "Across 220.7 million driverless miles in five US cities, Waymo had far fewer injury and damage claims than comparable human drivers.",
-      "u": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+      "t": "Trump orders US agencies to use AI to hunt for security holes",
+      "d": "A new memo gives civilian agencies 30 days to list internet-facing systems and 90 days to assess their risk, after a wave of attacks on state payroll systems.",
+      "u": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
      },
      {
-      "t": "Google's Nano Banana 3 adds layer-by-layer image editing",
-      "d": "Google's new image model in Gemini can edit single objects, separate layers, edit text in pictures and upscale to 8K.",
-      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "t": "Google reportedly pauses work with AI data firm Mercor",
+      "d": "Mercor faces accusations it helped Chinese firms copy US AI models, which it denies. Google was one of its largest customers.",
+      "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+     },
+     {
+      "t": "Gemini will soon read Apple Health data",
+      "d": "Google added seven connected apps to Gemini and says Gemini and Search will soon use Apple Health data to give fitness insights.",
+      "u": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/"
      }
     ]
    },
@@ -82,14 +102,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Experimental drug rebuilds ageing bone in mice",
-      "d": "A UC San Diego nitric oxide compound strengthened bones in elderly mice and slowed bone loss, a possible osteoporosis lead not yet tested in people.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+      "t": "DeepMind's AlphaFold Kinome maps how cells switch proteins on",
+      "d": "The model predicts which enzyme tags each protein site, releasing 154.7 million predictions. It could speed up cancer and drug research by shortlisting targets.",
+      "u": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
      },
      {
-      "t": "Drug kills cancer cells by forcing them to burn more sugar",
-      "d": "UT Austin researchers blocked cancer cells' fat use while pushing sugar breakdown, killing most melanoma cells in mice with less harm to healthy cells.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+      "t": "Weight-loss jab users may be missing key nutrients",
+      "d": "A small UK study of Wegovy and Mounjaro patients found they ate about 1,200 calories a day and fell short on fibre, vitamin D and iron.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
      }
     ]
    },
@@ -97,39 +117,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham's 10-year plan pledges youth clubs and libraries for all",
-      "d": "Due Thursday, the plan promises every postcode a youth club, library and green space by 2036 and lets councils tax long-empty shops. Funding is still unclear.",
-      "u": "https://www.yahoo.com/news/world/articles/burnham-says-plan-address-social-030732762.html"
+      "t": "Burnham in Miami for G20 ahead of UK presidency",
+      "d": "The Prime Minister arrived on Sunday and is pushing for a global AI safety deal, which Britain wants to lead when it chairs the G20 next year.",
+      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
      },
      {
-      "t": "Flat October GDP leaves Bank of England rate call on a knife-edge",
-      "d": "The economy did not grow in October. With Bank Rate at 4%, economists are split on whether Thursday's decision brings a hike to 4.25%.",
-      "u": "https://www.mpamag.com/uk/news/general/flat-gdp-leaves-bank-of-england-with-no-easy-rate-call-next-week/600862"
+      "t": "BBC still waiting to learn its funding future",
+      "d": "The government's white paper is due on Thursday, but the PM has reportedly not chosen between a household charge and a streaming licence.",
+      "u": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+     },
+     {
+      "t": "Harry Kane wins BBC Sports Personality of the Year",
+      "d": "The England captain took the award at Sunday night's ceremony in Salford, with Amy Hunt as runner-up.",
+      "u": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月13日星期日",
+  "greeting": "早晨 — 12月14日星期一",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "塞爾維亞炸藥廠爆炸 11死逾1700傷",
-      "d": "貝爾格萊德附近巴里奇的Prva Iskra炸藥廠周六凌晨連環爆炸，夷為平地，附近市鎮疏散。當局未排除蓄意破壞。",
-      "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+      "t": "G20峰會在邁阿密揭幕　習近平等各國領袖抵埗",
+      "d": "特朗普在其Doral度假村主持G20開幕，稱重點是「和平而非戰爭」。習近平已抵達，周二將與特朗普共晉晚餐；貿易、伊朗及古巴是焦點議題。",
+      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
      },
      {
-      "t": "特朗普稱普京同意烏克蘭節日停火",
-      "d": "停火期為12月31日至1月2日及1月6日至8日，雙方並交換3,404名戰俘。基輔因俄方過往違反停火而存疑。",
-      "u": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+      "t": "伊朗稱五艘油輪在荷姆茲海峽觸雷　美方否認",
+      "d": "伊朗革命衞隊稱由美軍護航的油輪觸雷起火。美軍中央司令部表示沒有船隻受襲，主要航道早於今年已完成清雷。",
+      "u": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
      },
      {
-      "t": "艾森科特取代內塔尼亞胡 出任以色列總理",
-      "d": "以色列國會以58比50通過艾森科特的少數派政府，結束內塔尼亞胡長期執政。拉皮德任外長，新政府承諾一周內成立十月七日襲擊調查委員會。",
-      "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "t": "加拿大與印度達成全面自由貿易協定",
+      "d": "協定削減或取消逾95%雙邊貿易的關稅，目標在2030年把年貿易額提升至500億美元，標誌兩國關係重修，亦助加拿大減少依賴美國。",
+      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
      }
     ]
    },
@@ -137,14 +162,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "美國國會通過臨時撥款 避過政府停擺",
-      "d": "參議院在限期前數小時通過臨時撥款法案並送交特朗普簽署，但新一輪預算角力仍未完結。",
-      "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+      "t": "習近平抵美與特朗普第四度會面　普京以視像參與",
+      "d": "中國國家主席抵達佛州出席峰會。外界預料不會有重大宣布，但會談將為中美在貿易及科技上的競爭定調。",
+      "u": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
      },
      {
-      "t": "美國密爾沃基清真寺槍擊 警方指針對穆斯林",
-      "d": "19歲槍手在伊斯蘭宣教中心開槍，一死一傷，其後被持槍路人擊斃。警方形容是針對穆斯林社群的襲擊。",
-      "u": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
+      "t": "胡塞武裝稱沙特空襲炸死六名兒童",
+      "d": "伊朗支持的胡塞武裝稱，沙特空襲薩達省一間民居，造成九人死亡。沙特與胡塞衝突自夏季以來升級，有關說法未獲獨立核實。",
+      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+     },
+     {
+      "t": "以色列警方拘捕堵塞特拉維夫公路示威者",
+      "d": "右翼示威者試圖推翻艾森科特新政府；現為反對派的內塔尼亞胡支持倒閣呼聲。",
+      "u": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+     },
+     {
+      "t": "甘肅發生5.8級地震",
+      "d": "淺層地震周一清晨襲擊會寧縣，暫未有傷亡報告。",
+      "u": "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth"
      }
     ]
    },
@@ -152,14 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Nvidia黃仁勳就保安失誤向國會道歉",
-      "d": "黃仁勳承認「判斷失當」，承認晶片被轉運到中國，並推出合規新模式。Nvidia預警或面臨巨額罰款。",
-      "u": "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/"
+      "t": "報道指OpenAI十一月未達大部分收入目標",
+      "d": "據《華爾街日報》報道，企業業務收入較目標低42%，原因包括早前減價及GPT-6.2反應冷淡。OpenAI寄望新模型扭轉形勢。",
+      "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
      },
      {
-      "t": "美股周五科技股反彈 全周仍下跌",
-      "d": "納指周五上升，但三大指數全周均跌，市場憂慮AI投資及通脹頑固。油價跌5.8%，因市場憧憬伊朗局勢降溫。",
-      "u": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+      "t": "Nvidia黃仁勳再於國會被質詢晶片走私問題",
+      "d": "議員在閉門聽證後憂慮加深，調查正擴大至商務部執行出口管制的方式。",
+      "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+     },
+     {
+      "t": "加拿大向印度紡織品及珠寶進一步開放市場",
+      "d": "加拿大將取消近98%印度產品類別的關稅，印度則開放84%稅目，加方承諾投資逾1,000億美元。",
+      "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
      }
     ]
    },
@@ -167,24 +207,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI推出新旗艦模型GPT-6.3 Astra",
-      "d": "新模型強化編程及設計能力，並可以音訊及螢幕操作作參考。API價格不變，付費用戶用量增至三倍。",
+      "t": "OpenAI推出旗艦模型GPT-6.3 Astra",
+      "d": "新模型提升編程及設計能力，可理解音訊及螢幕畫面，並新增讓AI代理長時間運作的「持續模式」。Altman稱這是回應外界對GPT-6.2的批評。",
       "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
      },
      {
-      "t": "Anthropic數學家稱Claude協助證明abc猜想",
-      "d": "Levent Alpöge稱借助AI解決多個重大數論難題，但完整證明尚未公開，數學界認為仍未獲證實。",
-      "u": "https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims"
+      "t": "外洩帖文顯示百度或用禁運Nvidia晶片訓練AI",
+      "d": "已刪除的GitHub內容顯示，約6,144枚禁止售予中國的Nvidia B300級GPU曾用於訓練文心模型，晶片所在地不詳。",
+      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
      },
      {
-      "t": "瑞再研究：Waymo自動駕駛減少95%傷亡索償",
-      "d": "研究涵蓋美國五城市2.207億英里無人駕駛里程，Waymo的傷亡及財物損毀索償遠低於同區人類司機。",
-      "u": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+      "t": "特朗普下令聯邦機構用AI搜尋保安漏洞",
+      "d": "新備忘錄要求民事機構30日內列出對外網絡系統，90日內完成風險評估，背景是州政府薪酬系統接連遭網絡攻擊。",
+      "u": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
      },
      {
-      "t": "Google推Nano Banana 3 可逐層編輯圖片",
-      "d": "Gemini新圖像模型可單獨修改物件、分拆圖層、編輯圖中文字，並放大至8K解像度。",
-      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "t": "報道指Google暫停與AI數據公司Mercor合作",
+      "d": "Mercor被指協助中國企業抄襲美國AI模型，公司否認。Google是其最大客戶之一。",
+      "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+     },
+     {
+      "t": "Gemini將可讀取Apple健康數據",
+      "d": "Google為Gemini新增七個連接應用程式，並表示Gemini及搜尋將很快利用Apple健康數據提供健身建議。",
+      "u": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/"
      }
     ]
    },
@@ -192,14 +237,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "實驗藥物令老年小鼠骨骼重建",
-      "d": "加州大學聖地牙哥分校研發的一氧化氮化合物令老年小鼠骨骼變強並減慢骨質流失，有望用於骨質疏鬆，但未在人體測試。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+      "t": "DeepMind推出AlphaFold Kinome　揭示細胞如何啟動蛋白質",
+      "d": "模型預測哪種酶會標記每個蛋白質位點，公開1.547億項預測，有望加快癌症及藥物研究。",
+      "u": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
      },
      {
-      "t": "新藥迫癌細胞燃燒更多糖分致死",
-      "d": "德州大學奧斯汀分校研究人員阻止癌細胞利用脂肪，同時加速分解糖分，在小鼠身上殺死大部分黑色素瘤細胞，對正常細胞影響較少。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+      "t": "研究指減肥針用家或缺乏重要營養",
+      "d": "英國一項小型研究發現，使用Wegovy及Mounjaro的病人每日只攝取約1,200卡路里，纖維、維他命D及鐵質不足。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
      }
     ]
    },
@@ -207,14 +252,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸十年計劃 承諾各區設青年中心及圖書館",
-      "d": "計劃將於周四公布，承諾2036年前每個郵區都有青年中心、圖書館及綠地，並容許地方議會向長期空置舖位徵收更高差餉。資金來源未明。",
-      "u": "https://www.yahoo.com/news/world/articles/burnham-says-plan-address-social-030732762.html"
+      "t": "賓咸抵邁阿密出席G20　為英國接任主席國鋪路",
+      "d": "首相周日抵達，推動全球AI安全協議；英國明年擔任G20主席國時希望主導此事。",
+      "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
      },
      {
-      "t": "英國10月經濟零增長 央行議息難料",
-      "d": "英國10月GDP零增長。現時利率為4%，經濟師對周四議息會否加息至4.25%意見分歧。",
-      "u": "https://www.mpamag.com/uk/news/general/flat-gdp-leaves-bank-of-england-with-no-easy-rate-call-next-week/600862"
+      "t": "BBC仍未知悉未來經費安排",
+      "d": "政府白皮書預計周四公布，但據報首相仍未在家庭收費與串流牌照費之間作出決定。",
+      "u": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+     },
+     {
+      "t": "哈利堅尼奪BBC年度體育風雲人物",
+      "d": "英格蘭隊長在周日晚於索爾福德舉行的頒獎禮獲獎，Amy Hunt屈居亞軍。",
+      "u": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
      }
     ]
    }
@@ -222,64 +272,76 @@
  },
  "sources": [
   {
-   "title": "Serbian explosives factory blast kills 11, injures 1,700+",
-   "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+   "title": "g20",
+   "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
   },
   {
-   "title": "Putin agrees holiday ceasefires in Ukraine, Trump says",
-   "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+   "title": "xi",
+   "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
   },
   {
-   "title": "Eisenkot ousts Netanyahu as Israel's prime minister",
-   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+   "title": "hormuz",
+   "url": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
   },
   {
-   "title": "US Congress averts shutdown with stopgap funding bill",
-   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+   "title": "mide",
+   "url": "https://www.clickorlando.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
   },
   {
-   "title": "Milwaukee mosque attack called targeted by police",
+   "title": "quake",
+   "url": "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth"
+  },
+  {
+   "title": "milw",
    "url": "https://www.kpbs.org/news/politics/2026/12/11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
   },
   {
-   "title": "Nvidia's Huang apologises to Congress over security lapses",
-   "url": "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/"
+   "title": "canind",
+   "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
   },
   {
-   "title": "Wall Street ends a losing week despite Friday tech bounce",
-   "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+   "title": "oai",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
   },
   {
-   "title": "OpenAI launches GPT-6.3 Astra as ChatGPT flagship",
+   "title": "huang",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  {
+   "title": "astra",
    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
   },
   {
-   "title": "Anthropic mathematician claims Claude helped prove abc conjecture",
-   "url": "https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims"
+   "title": "baidu",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
   },
   {
-   "title": "Swiss Re: Waymo robotaxis cut injury claims by 95%",
-   "url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+   "title": "memo",
+   "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
   },
   {
-   "title": "Google's Nano Banana 3 adds layer-by-layer image editing",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   "title": "mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   },
   {
-   "title": "Experimental drug rebuilds ageing bone in mice",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+   "title": "gemini",
+   "url": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/"
   },
   {
-   "title": "Drug kills cancer cells by forcing them to burn more sugar",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+   "title": "kinome",
+   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
   },
   {
-   "title": "Burnham's 10-year plan pledges youth clubs and libraries for all",
-   "url": "https://www.yahoo.com/news/world/articles/burnham-says-plan-address-social-030732762.html"
+   "title": "glp",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
   },
   {
-   "title": "Flat October GDP leaves Bank of England rate call on a knife-edge",
-   "url": "https://www.mpamag.com/uk/news/general/flat-gdp-leaves-bank-of-england-with-no-easy-rate-call-next-week/600862"
+   "title": "bbc",
+   "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+  },
+  {
+   "title": "spoty",
+   "url": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
   }
  ]
 }
