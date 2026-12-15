@@ -348,6 +348,7 @@
       '<g class="mo"><path d="M56 69q9 13 18 0z" fill="#7a3a3a"/><path class="tg" d="M59 72q6 12 12 0z" fill="' + POM_C.tongue + '"/></g>' +
       '<circle cx="44" cy="66" r="5" fill="#ff9e9e" opacity=".45"/><circle cx="86" cy="66" r="5" fill="#ff9e9e" opacity=".45"/>' +
     '</g></g></svg>';
+  C.pomFront = POM_FRONT;   // used by tiles.js (今日相框)
   var POM_CSS =
     '#cute .pom{position:absolute;left:0;top:0;width:130px;height:104px;will-change:transform}' +
     '#cute .pom.fr{height:140px}' +
