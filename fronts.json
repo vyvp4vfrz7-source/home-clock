@@ -1,40 +1,40 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'I will call out Putin' and 'Kane hits target'",
-  "d": "G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.",
-  "u": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo",
-  "when": "2026-12-14T06:30:51+00:00"
+  "t": "'Burnham challenges Putin' and 'New war plan'",
+  "d": "Confrontations at the G20 and UK \"prepares new war plans\" are Tuesday's top stories.",
+  "u": "https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o",
+  "when": "2026-12-15T05:40:31+00:00"
  },
  "papers": [
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/the_guardian.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/the_guardian.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVpqM3ZqSWQ2c0FQeUZXc3VHN1lacE1jOW1BSEMxTi0xZjBZcTVwQnpMRkpKS1VMNjd4dHBjTU9VU3U3Nk1XcjBPcTRELUF4TmwwMV94OVdvVWZIRVFSSWtmb3gwcVNzOU4tNUpoMnlDUDF4WDlldGpFeTJRb3dHaWNnMk4tU3RuVjd1RnpQODBKZnI0aERUaGNoei1HTmJvWXRnT0IxMjdLcTFraUcwYTN0Y2JWcFly?oc=5"
+     "t": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkpaamowMHNnbWxBemRCNWJ3RHlKSWZuVkVCb0JmNzNydGhZcU1FRzFKNVNBVTd3WXBNV1Y1cm94MW1fN2FoLS1VbWZQTGdpVXJoN2EzNXF5Qm5ZRDlOY0hqNURrYWUtc29ZY2o1a2R4dHRZOFpCdUowU2d6dlV6eHFBeDN5VVBPX2hicl9LeWpoUGhxTFp2NVI2d3lNckRMSjFV?oc=5"
     },
     {
-     "t": "First Thing: G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU14N0Q1T1luRnRVYU1CQlpxY2VWQlZ0dmFYYlM4S2JEaDFpWG1PNzFCQlVVSHFOZFk0aFhKZDFMeW1VTmU4NFB0cW1VVC1iakp6QlAwWVF1Vk5MNEt4dUtfa0pzS05XYmNvSkZMMm9sNjFKanhUNVhYcmxfdHNvYXBmTE52aGZackRTWHdnVWlybjNNaF9FdnZaSE9tV0ppT2c?oc=5"
+     "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEpTelcwQ3JMY0FNamhGNkJybU8yZER1NTFyeUpXLUpmMk1fZEtKUUJYNGJJQ215aERQd2licDhyZzJiZGVaQktkYnhGeS1oLTlhTVlYSTNfUTVpQnUyVi1xVndjWS1qNHlxd2t2bVJ0ZUlWNU5WTXFGZzlwOHF6aHdhX0FXZ3RpT3FJTjB2MVVORHNGX0tzRGp6eWZ1NWIzNWt3dXl5OHlURTQ?oc=5"
     },
     {
-     "t": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSlptdUMxak5PRHk2bko2aEI1UEtaeEtMSEt4a2MtVDNCWGpwNVdSb2IyeFBmQVF4T3lsNWJDazFNZlhHRHkzX2c3T2JsdkNacERnM1lMTmhZcGNyUG5BUExNQnlRRW9OdkU1VlM2Qm84YUNDS0xrakJTSkdyVGw2RzU5VUhhM0llWmRQeWY2NGc1dmJPb1lHZzNJa0t1aXZhUjA4aTFGRUtHSzgwaGhvTk9MV3JIdExEWTlwZHpEM0dGNDg?oc=5"
+     "t": "Ex-Labour MP’s face ‘turned evil’ before allegedly groping colleague, court hears",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0VJaEF2aXZrZ3BLbks2bVZRcXNFSXYxVEZ1NnI4Q2tTem9BczBmNk5TcUg1Y0IzcmpHOEpDZ2RsQ0dmMnVLX3owTUVNRGNxLUw5ZUdqODVVbGdZSURoaFN6S0FqZ1d4RjVkSzQxTFRDSWdWU3RjV0NEUFZicXVQdXZZcG9Hb3Y4cmpvdS1BWGVkTEJnQTFRQ29hd0kzdjk1Y250ZDRsX3ZLWVhTYjdVNjc3bV9wRmVvU3FBeWVCZEVleUk?oc=5"
     },
     {
      "t": "The hill I will die on: Don’t drag out your party exit – there’s nothing wrong with an Irish goodbye | Georgina McNamara",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmNnc3lrSllVcWdnbFUzMFJJTkRscG9MTndVS2ZBYjdva3owcW1CQWxaYWhUb1I5VlQ4a3JHVTAzY3ZEMThPcWRiY2s1c0tQMV9lcENXeEdUYW0yQmVmVW0xTjl1U2xPWUFCTDFweUlzdjJ4R3FjU1d2YjhBTWxvN0wxVkk2RFNIdjFTVUhwbXV5ZEFqblNhS0RyWFpTRjB6bGc?oc=5"
     },
     {
-     "t": "Can we afford to stop growing?",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcy12WHpmWnotZ1Z0TXI0cko2NExuNm5KZDBIY05XYldGUDd4OGdhZndvbEYtVU5ZcExwZzlIVC1hckJ4cEFYMkdzXzB4ajBUVGlRbFlyc3ZTeXdQS0Etb2I2c3JpSWsyM0RhYjRjZFZiU3FaVGhWeVlKYUVaVWxkQQ?oc=5"
+     "t": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGVNenhmVGwzM09zS3Y0R0dpNEozQTBmdk4yNmt2X25HLXU3SmptZEY4aHU4THpnUTFSOEdBRUZ6S1VncjRPRWp1UURiNkZvd2h3d2xBSFB5Nk9XUDR4ak9LakF6QXlGdjRzVW9zTWgwTGZYOVRrc3p2NVRfSnRYcVZB?oc=5"
     }
    ]
   },
@@ -42,10 +42,18 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/daily_telegraph.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/daily_telegraph.jpg",
    "head": "",
    "sum": "",
    "top": [
+    {
+     "t": "About International money transfers",
+     "u": "https://www.telegraph.co.uk/financial-services/currency-exchange/international-money-transfers/about-international-money-transfers/"
+    },
+    {
+     "t": "Telegraph Fantasy Football: Team of the Week Game Week 14",
+     "u": "https://www.telegraph.co.uk/fantasy-sports/fantasy-football/telegraph-fantasy-football-team-of-the-week/"
+    },
     {
      "t": "How to wrap your Christmas gifts like a pro, from bottles to biscuit tins",
      "u": "https://www.telegraph.co.uk/recommended/christmas/how-to-wrap-christmas-gifts/"
@@ -53,18 +61,6 @@
     {
      "t": "‘The big push’: How Bangladeshi midwives transformed dangerous deliveries",
      "u": "https://www.telegraph.co.uk/global-health/women-and-girls/how-bangladeshi-midwives-transformed-dangerous-deliveries/"
-    },
-    {
-     "t": "Desperate Man Utd self-destruct to lose relegation six-pointer",
-     "u": "https://www.telegraph.co.uk/football/2026/12/13/crystal-palace-vs-man-utd-live-score-premier-league-updates/"
-    },
-    {
-     "t": "Harry Kane celebrates Sports Personality of the Year triumph with his children",
-     "u": "https://www.telegraph.co.uk/sport/2026/12/13/bbc-sports-personality-of-the-year-live-harry-kane/"
-    },
-    {
-     "t": "Odegaard the architect as Arsenal go from ‘crisis’ to six points clear",
-     "u": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/"
     }
    ]
   },
@@ -72,29 +68,29 @@
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/financial_times.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/financial_times.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
-     "u": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1"
+     "t": "Burnham denies weakening British support for Ukraine",
+     "u": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1"
     },
     {
-     "t": "North Sea oil is now in the hands of the B-team",
-     "u": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1"
+     "t": "UK wage growth fails to keep up with inflation for the first time since 2023",
+     "u": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1"
     },
     {
-     "t": "Burnham must avoid the consensus trap on social care",
-     "u": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1"
+     "t": "Burnham promises chip investment as part of AI plan",
+     "u": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1"
     },
     {
-     "t": "One Day — David Nicholls’ will-they-won’t-they duo get the musical treatment",
-     "u": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319?syn-25a6b1a6=1"
+     "t": "UK regulator ditches £9.1bn car finance compensation scheme",
+     "u": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1"
     },
     {
-     "t": "Labour misunderstands the challenges facing the high street",
-     "u": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6?syn-25a6b1a6=1"
+     "t": "Reform’s very bad year",
+     "u": "https://www.ft.com/content/2719ff8e-631a-4804-90eb-3d317019585e?syn-25a6b1a6=1"
     }
    ]
   },
@@ -102,7 +98,7 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/the_independent.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/the_independent.jpg",
    "head": "",
    "sum": "",
    "top": []
@@ -111,29 +107,29 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/daily_mail.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/daily_mail.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class",
-     "u": "https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Burnham banished to the back row of G20 leaders AGAIN at Mar-a-Lago dinner - as Trump snaps back at PM's message to Putin",
+     "u": "https://www.dailymail.com/news/article-16370347/Burnham-G20-leaders-dinner-Mar-Lago-Trump-Putin-Ukraine-NATO.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Joanne Young meets Gisèle Pelicot: 'Britain's bravest woman' who was drugged and raped over 13 years by her husband 'forms extraordinary bond' with French survivor",
-     "u": "https://www.dailymail.com/news/article-16367537/Joanne-Young-speaks-Tory-councillor-husband-drugged-raped-her.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Now Sainsbury's customers become victims of cyber attack as hackers steal personal data",
+     "u": "https://www.dailymail.com/money/markets/article-16370747/Now-Sainsburys-customers-victims-cyber-attack-hackers-steal-personal-data.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Meet the new generation of young royals: All the tweens and teenagers in line to the throne step into the spotlight at Kate's carol concert",
-     "u": "https://www.dailymail.com/news/royals/article-16367693/Meet-new-generation-young-royals-tweens-teenagers-line-throne-step-spotlight-Kates-carol-concert.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Eamonn Holmes' girlfriend flies to Belfast to visit his grave and say her final goodbye after avoiding funeral",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16370223/Eamonn-Holmes-girlfriend-flies-Belfast-respects.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Authorities still won't confront questions about race when discussing grooming gangs, inquiry chairman says as Burnham is called to give evidence",
-     "u": "https://www.dailymail.com/news/article-16367773/Grooming-gangs-inquiry-confront-difficult-questions-ethnicity-religion-culture.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "O'Neill's farewell to Britain: BP's North Sea exit is another embarrassment for Labour, says ALEX BRUMMER",
+     "u": "https://www.dailymail.com/money/markets/article-16369217/ONeills-farewell-Britain-BPs-North-Sea-exit-embarrassment-Labour-says-ALEX-BRUMMER.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Teenager, 18, is found guilty of killing girlfriend, 16, who was stabbed to death by her love rival in a fight over him",
-     "u": "https://www.dailymail.com/news/article-16368595/Teenager-18-guilty-killing-girlfriend-16-stabbed-death-love-rival-fight-him.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Fury as GPs are ordered to limit patients to 25 a day in a bid to 'ease pressure' on surgeries - amid NHS's busiest winter ever",
+     "u": "https://www.dailymail.com/health/article-16370407/GPs-patient-cap-25-day-online-outrage.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -141,29 +137,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/daily_mirror.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/daily_mirror.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Eamonn Holmes funeral: Devastated Ruth Langsford walks behind TV legend’s coffin",
+     "t": "GP issues 'alcohol at Christmas' message to people on Wegovy or Mounjaro",
+     "u": "https://www.mirror.co.uk/news/health/gp-issues-alcohol-christmas-message-37980248"
+    },
+    {
+     "t": "'4pm' rule traps heat indoors for warmer home and reduces energy bills this winter",
+     "u": "https://www.mirror.co.uk/news/uk-news/4pm-rule-traps-heat-indoors-37980283"
+    },
+    {
+     "t": "Eamonn Holmes funeral: Devastated girlfriend lands in Belfast to visit grave",
      "u": "https://www.mirror.co.uk/3am/celebrity-news/eamonn-holmes-funeral-live-ruth-37974732"
     },
     {
-     "t": "Judge blasts supporters of teen murdered by love rival in dramatic court scolding",
-     "u": "https://www.mirror.co.uk/news/uk-news/judge-blasts-supporters-teen-murdered-37977491"
+     "t": "Boy, 9, fulfils dream of writing children's book before dying from brain cancer",
+     "u": "https://www.mirror.co.uk/news/uk-news/boy-brain-cancer-book-legacy-37980257"
     },
     {
-     "t": "Wayne Mardle breaks down in tears over wife's death but admits 'I feel so lucky'",
-     "u": "https://www.mirror.co.uk/sport/other-sports/darts/wayne-mardle-wife-death-interview-37977280"
-    },
-    {
-     "t": "UK weather maps turn icy blue as an Arctic blast to send mercury tumbling to -7C",
-     "u": "https://www.mirror.co.uk/news/uk-news/weather-maps-snow-christmas-forecast-37977497"
-    },
-    {
-     "t": "King Charles admits he's 'fed up with talking' about environment and wants action",
-     "u": "https://www.mirror.co.uk/news/royals/king-charles-environment-windsor-castle-37977295"
+     "t": "Every lie 'cunning' murderer told as he pretended to be pal whose body was stashed in his freezer",
+     "u": "https://www.mirror.co.uk/news/uk-news/george-gordon-murder-delia-mcinerney-37980208"
     }
    ]
   },
@@ -171,29 +167,29 @@
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/daily_star.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/daily_star.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Music icon's son died after crashing into van while drunkenly fleeing police",
-     "u": "https://www.dailystar.co.uk/news/latest-news/paul-hardcastles-son-three-times-37977405"
+     "t": "Man, 48, accused of sexually abusing horse in barn now facing 40,000 charges",
+     "u": "https://www.dailystar.co.uk/news/us-news/man-48-accused-sexually-abusing-37979452"
     },
     {
-     "t": "Billionaire Warren Buffett's will revealed in full – including $100,000 per employee",
-     "u": "https://www.dailystar.co.uk/news/latest-news/billionaire-warren-buffetts-revealed-full-37977426"
+     "t": "Christmas shoppers warned as Sainsbury's hit by hackers 'stealing personal data'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/christmas-shoppers-warned-sainsburys-hit-37979896"
     },
     {
-     "t": "Donald Trump snubs Andy Burnham twice at G20 as he flaunts 22ft golden statue of himself",
-     "u": "https://www.dailystar.co.uk/news/latest-news/donald-trump-snubs-andy-burnham-37977328"
+     "t": "Brits reveal formula for 'perfect' Christmas night out as busiest date named",
+     "u": "https://www.dailystar.co.uk/news/latest-news/brits-reveal-formula-perfect-christmas-37979776"
     },
     {
-     "t": "Brits given 'Black Sky event' checklist as Russia blamed for UK attack - see full list",
-     "u": "https://www.dailystar.co.uk/news/latest-news/brits-given-black-sky-event-37976277"
+     "t": "New DWP PIP update before Christmas finally issued after cyber attack",
+     "u": "https://www.dailystar.co.uk/life-style/money/new-dwp-pip-update-before-37979728"
     },
     {
-     "t": "Brits secretly want to skip a quarter of their Christmas social plans",
-     "u": "https://www.dailystar.co.uk/news/uk-news/brits-secretly-want-skip-quarter-37977171"
+     "t": "Man stuffs woman's organs in Wilko bag as she's found inside freezer with her guinea pigs",
+     "u": "https://www.dailystar.co.uk/news/latest-news/man-stuffs-womans-organs-wilko-37979584"
     }
    ]
   },
@@ -201,29 +197,29 @@
    "k": "herald",
    "en": "The Herald",
    "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/herald.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/herald.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Reform U-turns clears way for special Holyrood committee on NHS Grampian",
-     "u": "https://www.heraldscotland.com/news/26817638.reform-u-turn-paves-way-nhs-grampian-holyrood-committee/?ref=rss"
+     "t": "90 arrests in fortnight as 60 officers deployed in Glasgow city centre crackdown",
+     "u": "https://www.heraldscotland.com/news/26820047.90-arrested-glasgow-city-centre-police-crackdown/?ref=rss"
     },
     {
-     "t": "Two men cleared of murder of Glasgow man more than 20 years ago",
-     "u": "https://www.heraldscotland.com/news/26817513.two-men-cleared-darren-birt-murder-glasgows-barlanark-2002/?ref=rss"
+     "t": "Scottish civil servants back strike action over office working crackdown",
+     "u": "https://www.heraldscotland.com/news/26819892.scottish-civil-servants-back-strike-action-office-rules/?ref=rss"
     },
     {
-     "t": "ScotRail commuters face major disruption on line between Glasgow and Edinburgh",
-     "u": "https://www.heraldscotland.com/news/26817395.glasgow-edinburgh-scotrail-trains-disrupted-signalling-fault/?ref=rss"
+     "t": "Outlander fans help fund acquisition of Highland targe belonging to Culloden soldier",
+     "u": "https://www.heraldscotland.com/news/26819733.outlander-fans-help-fund-acquisition-culloden-soldiers-targe/?ref=rss"
     },
     {
-     "t": "Deadly squirrel virus feared to have spread to new area of Scotland",
-     "u": "https://www.heraldscotland.com/news/26817195.deadly-squirrel-pox-virus-feared-spread-fife-forest/?ref=rss"
+     "t": "Long-standing Edinburgh café to close until spring for refurbishment",
+     "u": "https://www.heraldscotland.com/news/26819641.long-standing-cafe-edinburgh-close-refurbishment/?ref=rss"
     },
     {
-     "t": "Homes evacuated as bomb squad called to Scottish town",
-     "u": "https://www.heraldscotland.com/news/26817137.homes-evacuated-suspected-ordnance-found-forfar/?ref=rss"
+     "t": "Rest and Be Thankful traffic returns to A83 following landslides",
+     "u": "https://www.heraldscotland.com/news/26819549.rest-thankful-traffic-returns-a83/?ref=rss"
     }
    ]
   },
@@ -231,29 +227,29 @@
    "k": "daily_record",
    "en": "Daily Record",
    "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261214/daily_record.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261215/daily_record.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Scots taxi driver sacked after sickening audio captures him asking man for oral sex",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/scots-taxi-driver-sacked-after-37976428"
+     "t": "\"I lost my hands and leg to sepsis after my nose turned black\" Dad warns of strange silent killer symptom",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/i-lost-hands-leg-sepsis-37979582"
     },
     {
-     "t": "Paedophile priest who had 491 child abuse images jailed",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/paedophile-priest-who-491-child-37977342"
+     "t": "Scot puzzled by America's view of Scotland after watching 2023 Christmas",
+     "u": "https://www.dailyrecord.co.uk/entertainment/scot-puzzled-americas-view-scotland-37979817"
     },
     {
-     "t": "Trans campaigner probed over Ann Widdecombe death jibes will face no court action",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/trans-campaigner-probed-over-ann-37977223"
+     "t": "Scotland's 'best value family days out' crowned - see full list",
+     "u": "https://www.dailyrecord.co.uk/scotland-now/scotlands-best-value-family-days-37979480"
     },
     {
-     "t": "Rangers star Cammy Devlin attacked by fan in Glasgow nightclub hours after League Cup victory",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/rangers-star-cammy-devlin-attacked-37976493"
+     "t": "Mounjaro and Wegovy users given Christmas warning over 'unnecessary risk'",
+     "u": "https://www.dailyrecord.co.uk/news/health/mounjaro-wegovy-users-given-christmas-37979531"
     },
     {
-     "t": "Scotland's best places for a Sunday roast named as city tops list - see top 10",
-     "u": "https://www.dailyrecord.co.uk/scotland-now/scotlands-best-places-sunday-roast-37976935"
+     "t": "Killer who kept pal's dismembered body in freezer claimed he wanted to bury her heart on Scottish island",
+     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/killer-dismembered-body-scottish-island-37979747"
     }
    ]
   }
