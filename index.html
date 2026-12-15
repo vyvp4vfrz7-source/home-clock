@@ -1355,6 +1355,7 @@ body.phone #etips .wide { grid-column: 1; }
   <div id="status"></div>
 </div>
 </div>
+<div class="page" id="ptile"><div class="stage" id="tilep"></div></div>
 <div class="page" id="pcal">
 <div class="stage" id="week">
   <div class="top"><h1>兩週日程<span>Next 2 weeks</span></h1><div class="rng"><span class="sm" id="ctag" hidden>示範 · sample</span><span id="wrng"></span></div></div>
@@ -1610,7 +1611,7 @@ var CONFIG = {
   // hide = pages taken off the screen (kept in the file, easy to bring back by removing the id here)
   hide: ['p2', 'penergy', 'preview', 'ptips'],
   groups: [
-    { n: '🔄 輪播 Rotating', rotate: true, pages: ['p1', 'pmorn', 'pcal', 'pnews', 'phk', 'pcity'] },
+    { n: '🔄 輪播 Rotating', rotate: true, pages: ['p1', 'ptile', 'pmorn', 'pcal', 'pnews', 'phk', 'pcity'] },
     { n: '🚆 TfL', pages: ['ptfl', 'ptfw'] },
     { n: '📺 影片 Videos', pages: ['pyt', 'pytw'] },
     { n: '📚 書 Books', pages: ['pbook', 'pprize', 'pbest'] },
@@ -1622,7 +1623,7 @@ var CONFIG = {
     { n: '🇬🇧 英語 Phrases', pages: ['pphr'] }
   ],
   // pages = the turning pages in order (they can come from any group); first = the first page (Home) stays 5 min, the others 2 min each
-  rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'pmorn', 'pcal', 'pnews', 'pyt', 'phk', 'pcity', 'pbook', 'pprize', 'pbest'] },
+  rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'ptile', 'pmorn', 'pcal', 'pnews', 'pyt', 'phk', 'pcity', 'pbook', 'pprize', 'pbest'] },
   // Night mode: between these hours (iPad's own clock) a dim, soft clock replaces the pages.
   // A tap shows the dashboard (dimmed) for 'wake' seconds, then the night clock comes back. ?night=1 / ?night=0 to test.
   // Birthday page (page 14): joins the turning pages when the next birthday is this many days away or less.
@@ -1741,6 +1742,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = -1, BDAY_PAGE = -1, pageAt = Date.now()
   var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑', pgbird: '🦉 嚇嚇鳥' };
   Object.assign(NAMES, { pgmath: '📐 Maths', pgphy: '⚛️ Physics', pgbio: '🧬 Biology', pgchem: '🧪 Chemistry', pggeo: '🌍 Geography', pgeng: '📝 English' });   // GCSE group
   NAMES.pphr = '🇬🇧 英國日常用語';
+  NAMES.ptile = '🖼️ 今日相框';
   // Groups (CONFIG.groups): GROUP_OF[page index] = group index. Pages left out of every group join a last "More" group.
   var GROUPS = [], GROUP_OF = [], idx = {};
   for (var q = 0; q < n; q++) idx[pages[q].id] = q;
@@ -4767,7 +4769,8 @@ setInterval(function () {
 }, 8000);
 </script>
 <script src="mags.js?v=6"></script>
-<script src="cute.js?v=3"></script>
+<script src="cute.js?v=4"></script>
+<script src="tiles.js?v=1"></script>
 <script src="party.js?v=2"></script>
 </body>
 </html>
