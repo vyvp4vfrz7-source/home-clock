@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-14T18:00+00:00",
+ "updated": "2026-12-15T05:50+00:00",
  "en": {
-  "greeting": "Good evening — Monday 14 December",
+  "greeting": "Good morning — Tuesday 15 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Putin addresses Trump's G20 by video, denies invading Ukraine",
-      "d": "Speaking remotely to the Miami summit, Putin said Russia is ready to work with the US and Europe on ending the war but rejected calling it an invasion, as European leaders weighed a protest.",
-      "u": "https://www.local10.com/news/florida/2026/12/14/putin-says-by-video-to-g20-that-russia-is-ready-to-work-with-us-europe-on-settling-war-in-ukraine-but-denies-invasion/"
+      "t": "G20 opens at Trump's Doral club as Putin joins by video",
+      "d": "Trump hosted G20 leaders near Miami. Putin, speaking by video, said peace needs Ukraine's leaders to prove their legitimacy first, which Kyiv rejected; Lavrov missed the family photo.",
+      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
      },
      {
-      "t": "Iran says more tankers hit mines near Strait of Hormuz",
-      "d": "Iran's navy says eight vessels have struck mines since Sunday; US Central Command denies any ships were hit in cleared lanes. Brent crude traded around $85 a barrel.",
-      "u": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+      "t": "Israel's new government launches October 7 state inquiry",
+      "d": "Prime Minister Eisenkot's cabinet unanimously approved a state commission into the failures before Hamas's 2023 attack, something Netanyahu had long refused.",
+      "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
      },
      {
-      "t": "Deadly earthquake strikes China's Gansu province",
-      "d": "A shallow magnitude 5.8 quake hit Huining county before dawn, killing dozens and injuring more than 100, with rescuers searching rubble in freezing temperatures.",
-      "u": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+      "t": "Wall Street slides again as chip and AI stocks fall",
+      "d": "US stocks closed lower on Monday, led by chipmakers and AI-linked shares, as investors keep questioning the pace of AI spending.",
+      "u": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
      }
     ]
    },
@@ -27,19 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Serbia explosion death toll rises to 14",
-      "d": "The cause of the blast remains unclear as thousands of people are still displaced from their homes.",
-      "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+      "t": "Trump seeks US crude-for-refining deal with China",
+      "d": "At the G20, Trump said he wants a deal to ship US oil to China for refining while Xi called for open trade. The two dine on Tuesday, with a trade truce expiring in January.",
+      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
      },
      {
-      "t": "Former Canadian PM Paul Martin dies aged 88",
-      "d": "Martin led Canada from 2003 to 2006 and, as finance minister in the 1990s, was credited with eliminating the federal deficit.",
-      "u": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
+      "t": "Former Canadian PM Paul Martin dies at 88",
+      "d": "Martin led Canada from 2003 to 2006 and, as finance minister, was credited with wiping out the federal deficit.",
+      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
      },
      {
-      "t": "Republicans win last two House seats of the midterms",
-      "d": "Louisiana runoffs completed the results of the US midterm elections, settling the final shape of the new House of Representatives.",
-      "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+      "t": "Ecuador declares emergency over El Niño floods",
+      "d": "President Noboa declared a 90-day state of emergency, freeing about US$980 million to deal with deadly flooding.",
+      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
      }
     ]
    },
@@ -47,19 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "BP agrees $3.6bn sale of North Sea business",
-      "d": "BP is selling its UK North Sea operations to Serica Energy, ending 60 years in the basin; it blamed repeated tax rises. About 1,100 jobs move with the deal.",
-      "u": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575"
+      "t": "Boeing shares hit 20-month low over 777X engine fix",
+      "d": "Boeing fell over 5% after GE Aerospace changed its fix for a GE9X engine seal, raising doubts the 777-9 can enter service in 2027.",
+      "u": "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
      },
      {
-      "t": "Markets steady after last week's AI stock rout",
-      "d": "US futures were mixed as chip stocks stabilised following a Fed rate hike and a sharp sell-off; Nscale paused a data centre over funding worries.",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+      "t": "Bank of England expected to raise rates again on Thursday",
+      "d": "Markets expect a second rate rise in about a month as energy-driven inflation climbs.",
+      "u": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397"
      },
      {
-      "t": "Canada and India to cut most bilateral tariffs",
-      "d": "Mark Carney says the two countries will reduce or scrap most tariffs between them, marking a sharp repair in once-ruptured ties.",
-      "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+      "t": "UK economy flat in October",
+      "d": "GDP did not grow in October, though output rose 0.6% over the three months to October.",
+      "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
      }
     ]
    },
@@ -67,29 +67,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "AI-powered hacking wave hits dozens of US government sites",
-      "d": "Attackers used an AI hacking tool to exploit an unpatched Microsoft web server flaw, reportedly reaching NASA and the Energy Department; over 1,800 .gov servers remain exposed.",
-      "u": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+      "t": "OpenAI launches GPT-6.3 Astra reasoning model",
+      "d": "The new model can work towards a goal for hours and handles a 1.05-million-token context window, aimed at long agent tasks.",
+      "u": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
      },
      {
-      "t": "Instagram, Facebook and WhatsApp hit by outages",
-      "d": "Users across Asia, Europe and the US reported problems reaching Meta's apps on Monday, according to Downdetector.",
-      "u": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+      "t": "OpenAI publishes AI-generated proofs of famous maths problems",
+      "d": "OpenAI released 12 papers proposing proofs linked to the extended Riemann hypothesis and abc conjecture; mathematicians are now checking them.",
+      "u": "https://github.com/openai/math/blob/main/history.md"
      },
      {
-      "t": "Apple reportedly plans four AI devices for 2027",
-      "d": "Bloomberg says smart glasses, camera AirPods, a home security hub and a tabletop robot could launch within months of each other, an unusually fast pace for Apple.",
-      "u": "https://macrumors.com/2026/12/14/apple-plans-four-ai-product-launches"
+      "t": "Claude users' top request: safer AI",
+      "d": "Anthropic surveyed about 490,000 Claude users: 32% most wanted safer AI development and 27% wanted better access.",
+      "u": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
      },
      {
-      "t": "SMIC co-founder: China now 5-6 years behind TSMC",
-      "d": "Xie Zhifeng says US curbs on chipmaking tools widened the gap from about one year, and warned China's AI chip start-ups look like a bubble.",
-      "u": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+      "t": "Report claims Baidu trained AI on banned Nvidia chips",
+      "d": "Deleted GitHub posts suggest a cluster of 6,144 export-banned Nvidia B300 GPUs was used, though nothing is proven yet.",
+      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
      },
      {
-      "t": "China's rare earth curbs send prices soaring abroad",
-      "d": "Export limits mean rare earths outside China cost far more than inside, threatening supplies for AI hardware and electronics makers.",
-      "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+      "t": "Microsoft urges Congress to speed up AI rules",
+      "d": "Brad Smith asked lawmakers to act faster, and Microsoft warned of 'neuralese', AI-to-AI messages humans may not understand.",
+      "u": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+     },
+     {
+      "t": "Tetris can slow down AI hacking agents",
+      "d": "Security firm Tracebit found that adding games like Tetris to a test cloud made AI attack agents slower and less effective.",
+      "u": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
      }
     ]
    },
@@ -97,14 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Creatine builds strength even without exercise, study finds",
-      "d": "Texas A&M researchers found adults aged 45-65 gained lean tissue and strength in 12 weeks on creatine, and lost more fat when combined with diet and exercise.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+      "t": "NASA and Northrop work on extra 'kick' for Artemis",
+      "d": "NASA is developing a solid-fuel kick stage with Northrop Grumman to give Orion's service module more push.",
+      "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
      },
      {
-      "t": "NASA's Roman telescope captures 10 million stars",
-      "d": "A calibration image of the Large Magellanic Cloud shows millions of stars; full science operations are due to start on 1 January.",
-      "u": "https://sciencedaily.com/releases/2026/12/261212012810.htm"
+      "t": "Two private ISS missions still lack a ride",
+      "d": "Two of NASA's next three private astronaut missions have no confirmed Crew Dragon seat, clouding plans.",
+      "u": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+     },
+     {
+      "t": "Creatine may build muscle even without exercise",
+      "d": "A new study found creatine supplements boosted muscle and strength in people who did not train.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
      }
     ]
    },
@@ -112,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Grooming gangs inquiry opens public hearings",
-      "d": "The national inquiry heard abuse is 'still happening now' as survivors began giving evidence on how police, councils and schools responded.",
-      "u": "https://www.thestar.co.uk/news/crime/grooming-gangs-dec-14-2026-9504646"
+      "t": "UK says Russia's FSB was behind energy cyber-attack",
+      "d": "The government said FSB Centre 16 'almost certainly' attacked the energy sector in June, with limited impact.",
+      "u": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
      },
      {
-      "t": "Burnham vows to stay and challenge Putin at G20",
-      "d": "The prime minister refused to walk out, saying he would condemn Russia's invasion and call for an immediate ceasefire.",
-      "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+      "t": "BBC funding white paper due this week",
+      "d": "Options reportedly include a council-tax-style charge or extending the fee to streaming; Burnham has ruled out a 'Netflix tax'.",
+      "u": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
      },
      {
-      "t": "Unseasonably mild spell could bring 17C",
-      "d": "Temperatures in parts of the UK may reach 17C this week, far above normal for mid-December.",
-      "u": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo"
+      "t": "Grooming gangs inquiry begins public hearings",
+      "d": "The national inquiry starts a week of hearings, including survivors' testimony.",
+      "u": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月14日星期一",
+  "greeting": "早晨 — 12月15日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "普京視像出席特朗普主持的G20 否認入侵烏克蘭",
-      "d": "普京以視像方式在邁阿密峰會發言，稱俄羅斯願與美國及歐洲合作結束戰爭，但否認入侵烏克蘭；歐洲領袖曾考慮離場抗議。",
-      "u": "https://www.local10.com/news/florida/2026/12/14/putin-says-by-video-to-g20-that-russia-is-ready-to-work-with-us-europe-on-settling-war-in-ukraine-but-denies-invasion/"
+      "t": "G20峰會在特朗普杜拉高球會揭幕 普京視像發言",
+      "d": "特朗普在邁阿密附近主持G20峰會。普京以視像發言稱，和平前烏克蘭領導層須先確認其合法性，遭基輔拒絕；俄外長拉夫羅夫缺席大合照。",
+      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
      },
      {
-      "t": "伊朗稱再有油輪在霍爾木茲海峽附近觸雷",
-      "d": "伊朗海軍稱自周日以來已有八艘船觸雷起火；美軍中央司令部否認有船隻在已清理航道觸雷。布蘭特期油每桶約85美元。",
-      "u": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+      "t": "以色列新政府成立十月七日事件國家調查委員會",
+      "d": "總理艾森科特的內閣一致通過，成立國家調查委員會，徹查2023年哈馬斯襲擊前的失誤；內塔尼亞胡過去一直拒絕此舉。",
+      "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
      },
      {
-      "t": "甘肅發生強烈地震 數十人死亡",
-      "d": "甘肅會寧縣凌晨發生5.8級淺層地震，造成數十人死亡、逾百人受傷，救援人員在嚴寒中搜救。",
-      "u": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+      "t": "晶片及AI股領跌 華爾街再下挫",
+      "d": "美股周一收市下跌，晶片及AI相關股份領跌，投資者持續質疑AI投資步伐過急。",
+      "u": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
      }
     ]
    },
@@ -157,19 +167,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "塞爾維亞爆炸死亡人數增至14人",
-      "d": "爆炸原因仍未查明，數以千計居民仍無家可歸。",
-      "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+      "t": "特朗普尋求向中國輸出原油提煉協議",
+      "d": "特朗普在G20表示希望達成協議，把美國原油運往中國提煉，習近平則呼籲貿易暢通。兩人周二晚宴，中美貿易休戰明年1月屆滿。",
+      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
      },
      {
-      "t": "加拿大前總理馬田逝世 終年88歲",
-      "d": "馬田於2003至2006年出任加拿大總理，九十年代任財長時成功消除聯邦赤字。",
-      "u": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
+      "t": "加拿大前總理馬田終年88歲",
+      "d": "馬田在2003至2006年出任總理，任財長時成功消除聯邦赤字。",
+      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
      },
      {
-      "t": "共和黨贏得中期選舉最後兩個眾議院議席",
-      "d": "路易斯安那州決選結果出爐，美國中期選舉全部結果塵埃落定，新一屆眾議院組成確定。",
-      "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+      "t": "厄瓜多爾因厄爾尼諾水災宣布緊急狀態",
+      "d": "總統諾沃亞宣布90日緊急狀態，動用約9.8億美元應對造成傷亡的水災。",
+      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
      }
     ]
    },
@@ -177,19 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "BP以36億美元出售北海業務",
-      "d": "BP將英國北海業務售予Serica Energy，結束在當地60年的生產，並歸咎稅項多次上調；約1,100個職位隨交易轉移。",
-      "u": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575"
+      "t": "波音股價跌至20個月低位",
+      "d": "GE Aerospace更改GE9X引擎密封件修正方案，波音股價跌逾5%，市場憂慮777-9未能如期於2027年投入服務。",
+      "u": "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
      },
      {
-      "t": "上周AI股急挫後 市場暫時回穩",
-      "d": "聯儲局加息及股市急跌後，晶片股回穩，美股期貨表現好淡紛呈；Nscale因資金問題暫停一個數據中心項目。",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+      "t": "英倫銀行料周四再加息",
+      "d": "能源價格推高通脹，市場預期英倫銀行約一個月內第二度加息。",
+      "u": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397"
      },
      {
-      "t": "加拿大與印度將削減大部分雙邊關稅",
-      "d": "加拿大總理卡尼表示，兩國將削減或取消大部分雙邊關稅，標誌曾一度破裂的關係大幅修補。",
-      "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+      "t": "英國經濟10月零增長",
+      "d": "英國10月國內生產總值零增長，但截至10月的三個月累計增長0.6%。",
+      "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
      }
     ]
    },
@@ -197,29 +207,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "AI驅動黑客攻擊 數十個美國政府網站中招",
-      "d": "黑客利用AI工具攻擊未修補的Microsoft網頁伺服器漏洞，據報波及NASA及能源部，逾1,800部政府伺服器仍有風險。",
-      "u": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+      "t": "OpenAI推出推理模型GPT-6.3 Astra",
+      "d": "新模型可連續數小時朝目標工作，上下文長度達105萬token，主攻長時間AI代理任務。",
+      "u": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
      },
      {
-      "t": "Instagram、Facebook及WhatsApp出現故障",
-      "d": "Downdetector顯示，亞洲、歐洲及美國用戶周一均報告無法正常使用Meta旗下應用程式。",
-      "u": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+      "t": "OpenAI發表AI撰寫的數學難題證明",
+      "d": "OpenAI發表12篇論文，提出與廣義黎曼猜想及abc猜想相關的證明，數學家正在核實。",
+      "u": "https://github.com/openai/math/blob/main/history.md"
      },
      {
-      "t": "據報Apple明年推出四款AI裝置",
-      "d": "彭博報道，智能眼鏡、附鏡頭AirPods、家居保安中樞及桌面機械人或於數月內相繼推出，步伐之快在Apple罕見。",
-      "u": "https://macrumors.com/2026/12/14/apple-plans-four-ai-product-launches"
+      "t": "Claude用戶最大訴求：更安全的AI",
+      "d": "Anthropic訪問約49萬名Claude用戶，32%最希望AI發展更安全，27%希望更容易使用。",
+      "u": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
      },
      {
-      "t": "中芯創辦人之一：中國晶片落後台積電五至六年",
-      "d": "謝志峰表示，美國限制晶片製造設備令差距由約一年擴大，又警告內地AI晶片初創企業存在泡沫。",
-      "u": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+      "t": "報道指百度用禁運Nvidia晶片訓練AI",
+      "d": "已刪除的GitHub帖文顯示，可能有6,144枚受出口管制的Nvidia B300晶片被使用，但仍未證實。",
+      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
      },
      {
-      "t": "中國稀土出口限制推高海外價格",
-      "d": "出口限制令海外稀土價格遠高於中國國內，威脅AI硬件及電子產品的供應。",
-      "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+      "t": "Microsoft促國會加快AI立法",
+      "d": "Microsoft總裁史密夫要求國會加快立法，並警告AI之間可能以人類難以理解的「神經語」溝通。",
+      "u": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+     },
+     {
+      "t": "俄羅斯方塊可拖慢AI黑客",
+      "d": "保安公司Tracebit發現，在測試雲端系統加入俄羅斯方塊等遊戲，會令AI攻擊代理變慢及效率下降。",
+      "u": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
      }
     ]
    },
@@ -227,14 +242,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "研究：不運動服用肌酸亦可增強肌力",
-      "d": "美國德州農工大學研究發現，45至65歲成人服用肌酸12周後肌肉量及力量增加，配合節食及運動更能減脂。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+      "t": "NASA與Northrop為Artemis加推力",
+      "d": "NASA與Northrop Grumman合作研發固體燃料推進級，為Orion服務艙提供額外推力。",
+      "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
      },
      {
-      "t": "NASA羅曼太空望遠鏡拍下一千萬顆恆星",
-      "d": "望遠鏡為校準拍攝大麥哲倫雲，影像包含逾千萬顆恆星，預計明年1月1日全面展開科學觀測。",
-      "u": "https://sciencedaily.com/releases/2026/12/261212012810.htm"
+      "t": "兩個私人太空站任務仍欠載具",
+      "d": "NASA未來三個私人太空人任務中，有兩個仍未確定可乘搭Crew Dragon。",
+      "u": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+     },
+     {
+      "t": "研究：不運動服肌酸亦可增肌",
+      "d": "新研究發現，即使不做運動，服用肌酸補充劑亦能增加肌肉量及力量。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
      }
     ]
    },
@@ -242,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "打擊誘姦集團調查展開公開聆訊",
-      "d": "全國調查開始公開聆訊，主席指侵害「至今仍在發生」，倖存者講述警方、地方議會及學校的處理手法。",
-      "u": "https://www.thestar.co.uk/news/crime/grooming-gangs-dec-14-2026-9504646"
+      "t": "英國指俄聯邦安全局發動能源網絡攻擊",
+      "d": "政府指俄羅斯聯邦安全局第16中心「幾乎肯定」在6月攻擊英國能源業，影響有限。",
+      "u": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
      },
      {
-      "t": "賓咸誓言留場在G20當面譴責普京",
-      "d": "首相拒絕離場，表示會譴責俄羅斯入侵並呼籲即時停火。",
-      "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+      "t": "BBC經費白皮書本周公布",
+      "d": "據報方案包括類似市政稅的收費或把牌照費擴至串流；賓咸已排除「Netflix稅」。",
+      "u": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
      },
      {
-      "t": "天氣異常溫和 氣溫或達17度",
-      "d": "英國部分地區本周氣溫或升至17度，遠高於12月中正常水平。",
-      "u": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo"
+      "t": "性侵兒童集團調查展開公開聆訊",
+      "d": "全國調查展開一星期公開聆訊，包括受害人作供。",
+      "u": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
      }
     ]
    }
@@ -262,80 +282,80 @@
  },
  "sources": [
   {
-   "title": "Putin addresses Trump's G20 by video, denies invading Ukraine",
-   "url": "https://www.local10.com/news/florida/2026/12/14/putin-says-by-video-to-g20-that-russia-is-ready-to-work-with-us-europe-on-settling-war-in-ukraine-but-denies-invasion/"
+   "title": "G20 opens at Trump's Doral club as Putin joins by video",
+   "url": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
   },
   {
-   "title": "Iran says more tankers hit mines near Strait of Hormuz",
-   "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+   "title": "Israel's new government launches October 7 state inquiry",
+   "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
   },
   {
-   "title": "Deadly earthquake strikes China's Gansu province",
-   "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+   "title": "Wall Street slides again as chip and AI stocks fall",
+   "url": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
   },
   {
-   "title": "Serbia explosion death toll rises to 14",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+   "title": "Former Canadian PM Paul Martin dies at 88",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
   },
   {
-   "title": "Former Canadian PM Paul Martin dies aged 88",
-   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
+   "title": "Boeing shares hit 20-month low over 777X engine fix",
+   "url": "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
   },
   {
-   "title": "Republicans win last two House seats of the midterms",
-   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+   "title": "Bank of England expected to raise rates again on Thursday",
+   "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397"
   },
   {
-   "title": "BP agrees $3.6bn sale of North Sea business",
-   "url": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575"
+   "title": "UK economy flat in October",
+   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
   },
   {
-   "title": "Markets steady after last week's AI stock rout",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+   "title": "OpenAI launches GPT-6.3 Astra reasoning model",
+   "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
   },
   {
-   "title": "Canada and India to cut most bilateral tariffs",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+   "title": "OpenAI publishes AI-generated proofs of famous maths problems",
+   "url": "https://github.com/openai/math/blob/main/history.md"
   },
   {
-   "title": "AI-powered hacking wave hits dozens of US government sites",
-   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+   "title": "Claude users' top request: safer AI",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
   },
   {
-   "title": "Instagram, Facebook and WhatsApp hit by outages",
-   "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+   "title": "Report claims Baidu trained AI on banned Nvidia chips",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
   },
   {
-   "title": "Apple reportedly plans four AI devices for 2027",
-   "url": "https://macrumors.com/2026/12/14/apple-plans-four-ai-product-launches"
+   "title": "Microsoft urges Congress to speed up AI rules",
+   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
   },
   {
-   "title": "SMIC co-founder: China now 5-6 years behind TSMC",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+   "title": "Tetris can slow down AI hacking agents",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
   },
   {
-   "title": "China's rare earth curbs send prices soaring abroad",
-   "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+   "title": "NASA and Northrop work on extra 'kick' for Artemis",
+   "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
   },
   {
-   "title": "Creatine builds strength even without exercise, study finds",
+   "title": "Two private ISS missions still lack a ride",
+   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+  },
+  {
+   "title": "Creatine may build muscle even without exercise",
    "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
   },
   {
-   "title": "NASA's Roman telescope captures 10 million stars",
-   "url": "https://sciencedaily.com/releases/2026/12/261212012810.htm"
+   "title": "UK says Russia's FSB was behind energy cyber-attack",
+   "url": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
   },
   {
-   "title": "Grooming gangs inquiry opens public hearings",
-   "url": "https://www.thestar.co.uk/news/crime/grooming-gangs-dec-14-2026-9504646"
+   "title": "BBC funding white paper due this week",
+   "url": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
   },
   {
-   "title": "Burnham vows to stay and challenge Putin at G20",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
-  },
-  {
-   "title": "Unseasonably mild spell could bring 17C",
-   "url": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo"
+   "title": "Grooming gangs inquiry begins public hearings",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
   }
  ]
 }
