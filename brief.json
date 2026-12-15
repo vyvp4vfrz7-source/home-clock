@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-15T05:50+00:00",
+ "updated": "2026-12-15T17:38+00:00",
  "en": {
-  "greeting": "Good morning — Tuesday 15 December",
+  "greeting": "Good evening — Tuesday 15 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "G20 opens at Trump's Doral club as Putin joins by video",
-      "d": "Trump hosted G20 leaders near Miami. Putin, speaking by video, said peace needs Ukraine's leaders to prove their legitimacy first, which Kyiv rejected; Lavrov missed the family photo.",
-      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
+      "t": "G20 opens in Florida as Trump meets Xi for fourth time",
+      "d": "Leaders at Trump's Doral resort split over trade, Ukraine and AI rules. Xi attacked protectionism ahead of his fourth meeting with Trump this year.",
+      "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
      },
      {
-      "t": "Israel's new government launches October 7 state inquiry",
-      "d": "Prime Minister Eisenkot's cabinet unanimously approved a state commission into the failures before Hamas's 2023 attack, something Netanyahu had long refused.",
-      "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+      "t": "Trump: 'takes two to tango' on Ukraine after Putin speaks to G20",
+      "d": "Putin told the summit by video that Russia is open to peace, while denying it invaded Ukraine. Western leaders, including Burnham, urged him to stop the killing now.",
+      "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
      },
      {
-      "t": "Wall Street slides again as chip and AI stocks fall",
-      "d": "US stocks closed lower on Monday, led by chipmakers and AI-linked shares, as investors keep questioning the pace of AI spending.",
-      "u": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
+      "t": "Russia and Ukraine begin biggest prisoner swap of the war",
+      "d": "The exchange, about 1,700 prisoners from each side, began via Belarus. It comes with Russia confirming short ceasefires over Christmas and New Year.",
+      "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Trump seeks US crude-for-refining deal with China",
-      "d": "At the G20, Trump said he wants a deal to ship US oil to China for refining while Xi called for open trade. The two dine on Tuesday, with a trade truce expiring in January.",
-      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
+      "t": "US signs trade deals with Vietnam and India at G20",
+      "d": "Washington used the summit to seal bilateral deals with two fast-growing Asian economies, as it reshapes trade around tariffs and supply chains away from China.",
+      "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
      },
      {
-      "t": "Former Canadian PM Paul Martin dies at 88",
-      "d": "Martin led Canada from 2003 to 2006 and, as finance minister, was credited with wiping out the federal deficit.",
-      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+      "t": "Venezuela pardons over 1,000 political protest detainees",
+      "d": "More than 1,000 people held over anti-government protests are to be freed, one of the largest releases in years amid pressure for political change.",
+      "u": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
      },
      {
-      "t": "Ecuador declares emergency over El Niño floods",
-      "d": "President Noboa declared a 90-day state of emergency, freeing about US$980 million to deal with deadly flooding.",
-      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+      "t": "Israel and EU promise to repair strained relations",
+      "d": "The two sides' top diplomats met and pledged to rebuild ties after a period of sharp tension, a notable shift in tone between Israel and Brussels.",
+      "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
+     },
+     {
+      "t": "South Africa's top court strikes down rape law on consent",
+      "d": "In a landmark ruling, the Constitutional Court found the law was unconstitutional in how it dealt with consent, a ruling seen as a major step for victims' rights.",
+      "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
      }
     ]
    },
@@ -47,19 +52,24 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Boeing shares hit 20-month low over 777X engine fix",
-      "d": "Boeing fell over 5% after GE Aerospace changed its fix for a GE9X engine seal, raising doubts the 777-9 can enter service in 2027.",
-      "u": "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
+      "t": "Oracle jumps about 10% on strong AI cloud results",
+      "d": "Cloud revenue grew about 80% and guidance beat forecasts, easing fears that the AI spending boom is cooling after a bruising tech selloff.",
+      "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
      },
      {
-      "t": "Bank of England expected to raise rates again on Thursday",
-      "d": "Markets expect a second rate rise in about a month as energy-driven inflation climbs.",
-      "u": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397"
+      "t": "Wall Street mixed as sticky inflation clouds rate-cut hopes",
+      "d": "US producer prices dipped 0.1% in November on cheaper energy, but underlying prices kept rising, leaving doubts over how fast the Fed can ease.",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
      },
      {
-      "t": "UK economy flat in October",
-      "d": "GDP did not grow in October, though output rose 0.6% over the three months to October.",
-      "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
+      "t": "Cloudflare signs $8.6bn computing deal with major AI lab",
+      "d": "The seven-year deal with an unnamed US AI lab is Cloudflare's first to dedicate hardware to one customer; its shares rose around 9%.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+     },
+     {
+      "t": "First major redesign of euro banknotes revealed",
+      "d": "The European Central Bank unveiled new designs for euro notes, the first major overhaul of the notes since the currency launched.",
+      "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
      }
     ]
    },
@@ -67,34 +77,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI launches GPT-6.3 Astra reasoning model",
-      "d": "The new model can work towards a goal for hours and handles a 1.05-million-token context window, aimed at long agent tasks.",
-      "u": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+      "t": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+      "d": "Reuters sources say Nvidia stopped shipping four chips designed to meet US export rules to Chinese customers, a further blow to its China business amid US scrutiny.",
+      "u": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
      },
      {
-      "t": "OpenAI publishes AI-generated proofs of famous maths problems",
-      "d": "OpenAI released 12 papers proposing proofs linked to the extended Riemann hypothesis and abc conjecture; mathematicians are now checking them.",
-      "u": "https://github.com/openai/math/blob/main/history.md"
+      "t": "Hackers used Microsoft .NET flaw to hit 80+ US agencies",
+      "d": "Politico reports attackers exploited the bug to breach government bodies reportedly including NASA and the Energy Department, a major cybersecurity scare.",
+      "u": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
      },
      {
-      "t": "Claude users' top request: safer AI",
-      "d": "Anthropic surveyed about 490,000 Claude users: 32% most wanted safer AI development and 27% wanted better access.",
-      "u": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "t": "PM Burnham warns a dangerous AI incident could be weeks away",
+      "d": "Burnham repeated calls for global guardrails, saying powerful AI systems could soon cause serious harm and governments must act together.",
+      "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
      },
      {
-      "t": "Report claims Baidu trained AI on banned Nvidia chips",
-      "d": "Deleted GitHub posts suggest a cluster of 6,144 export-banned Nvidia B300 GPUs was used, though nothing is proven yet.",
-      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+      "t": "OpenAI taps Chinese ad firms to boost revenue before IPO",
+      "d": "Bloomberg says OpenAI is working with agencies that place ads for Chinese companies abroad, as it chases revenue ahead of a planned 2027 listing.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
      },
      {
-      "t": "Microsoft urges Congress to speed up AI rules",
-      "d": "Brad Smith asked lawmakers to act faster, and Microsoft warned of 'neuralese', AI-to-AI messages humans may not understand.",
-      "u": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+      "t": "HK school platform eClass offline after 'malicious attack'",
+      "d": "The system used by about 50 Hong Kong schools went down after a cyberattack; it is expected back on Friday, as a wave of data breaches hits Asia.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"
      },
      {
-      "t": "Tetris can slow down AI hacking agents",
-      "d": "Security firm Tracebit found that adding games like Tetris to a test cloud made AI attack agents slower and less effective.",
-      "u": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "t": "Anthropic backs $5.25bn junk bond for data centre",
+      "d": "Anthropic agreed to cover TeraWulf's interest costs above an 8.6% yield on a bond funding a data centre for it, showing how AI labs finance compute.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
      }
     ]
    },
@@ -102,19 +112,24 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "NASA and Northrop work on extra 'kick' for Artemis",
-      "d": "NASA is developing a solid-fuel kick stage with Northrop Grumman to give Orion's service module more push.",
-      "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+      "t": "Nasa's Roman telescope captures billions of years in one image",
+      "d": "An early image from the Roman Space Telescope shows thousands of galaxies, including colliding and distorted ones, hinting at its power to map the cosmos.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
      },
      {
-      "t": "Two private ISS missions still lack a ride",
-      "d": "Two of NASA's next three private astronaut missions have no confirmed Crew Dragon seat, clouding plans.",
-      "u": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+      "t": "A planet up to twice Earth's mass may lurk beyond Neptune",
+      "d": "Simulations suggest a hidden 'Planet X2' could explain the strange orbits of distant icy objects; telescopes may be able to test the idea.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
      },
      {
-      "t": "Creatine may build muscle even without exercise",
-      "d": "A new study found creatine supplements boosted muscle and strength in people who did not train.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+      "t": "Common diabetes drug cuts heart-damaging inflammation in two weeks",
+      "d": "A human study found an SGLT2 inhibitor quickly reduced inflammation linked to heart damage, helping explain the drugs' heart benefits.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+     },
+     {
+      "t": "Popular osteoarthritis drug fails its biggest trial",
+      "d": "The drug showed no meaningful improvement in knee pain, function or joint inflammation, raising questions about its wide use.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
      }
     ]
    },
@@ -122,44 +137,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "UK says Russia's FSB was behind energy cyber-attack",
-      "d": "The government said FSB Centre 16 'almost certainly' attacked the energy sector in June, with limited impact.",
-      "u": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
+      "t": "Government to cut electric vehicle sales target",
+      "d": "Ministers are easing the zero-emission vehicle mandate after carmakers said buyers are not switching fast enough; critics warn it could slow emissions cuts.",
+      "u": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o"
      },
      {
-      "t": "BBC funding white paper due this week",
-      "d": "Options reportedly include a council-tax-style charge or extending the fee to streaming; Burnham has ruled out a 'Netflix tax'.",
-      "u": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
+      "t": "Social care failings in England 'enough to make blood boil'",
+      "d": "A government-commissioned review sharply criticised the state of adult social care, adding pressure for long-promised reform and funding.",
+      "u": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
      },
      {
-      "t": "Grooming gangs inquiry begins public hearings",
-      "d": "The national inquiry starts a week of hearings, including survivors' testimony.",
-      "u": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
+      "t": "Car finance payouts face delay as compensation scheme axed",
+      "d": "Millions of drivers owed money over unfair car loan commissions may wait longer, after the planned redress scheme was scrapped amid legal challenges.",
+      "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月15日星期二",
+  "greeting": "晚安 — 12月15日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "G20峰會在特朗普杜拉高球會揭幕 普京視像發言",
-      "d": "特朗普在邁阿密附近主持G20峰會。普京以視像發言稱，和平前烏克蘭領導層須先確認其合法性，遭基輔拒絕；俄外長拉夫羅夫缺席大合照。",
-      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
+      "t": "二十國集團峰會在佛州舉行 特朗普今年第四度與習近平會面",
+      "d": "峰會在特朗普旗下多拉爾度假村舉行，各國在貿易、烏克蘭及人工智能規管上分歧明顯。習近平批評保護主義，並將與特朗普進行今年第四次會面。",
+      "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
      },
      {
-      "t": "以色列新政府成立十月七日事件國家調查委員會",
-      "d": "總理艾森科特的內閣一致通過，成立國家調查委員會，徹查2023年哈馬斯襲擊前的失誤；內塔尼亞胡過去一直拒絕此舉。",
-      "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+      "t": "普京向G20發言後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
+      "d": "普京以視像向峰會發言，稱俄羅斯願意和談，但否認入侵烏克蘭。包括賓咸在內的西方領袖促他立即停止殺戮。",
+      "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
      },
      {
-      "t": "晶片及AI股領跌 華爾街再下挫",
-      "d": "美股周一收市下跌，晶片及AI相關股份領跌，投資者持續質疑AI投資步伐過急。",
-      "u": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
+      "t": "俄烏展開開戰以來最大規模換俘",
+      "d": "換俘經白俄羅斯進行，雙方各交換約1,700人。俄方同時確認聖誕及新年期間短暫停火。",
+      "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
      }
     ]
    },
@@ -167,19 +182,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "特朗普尋求向中國輸出原油提煉協議",
-      "d": "特朗普在G20表示希望達成協議，把美國原油運往中國提煉，習近平則呼籲貿易暢通。兩人周二晚宴，中美貿易休戰明年1月屆滿。",
-      "u": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
+      "t": "美國在G20峰會與越南及印度簽貿易協議",
+      "d": "美國借峰會與兩個高增長亞洲經濟體簽訂雙邊協議，繼續以關稅及供應鏈重塑貿易格局，減少依賴中國。",
+      "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
      },
      {
-      "t": "加拿大前總理馬田終年88歲",
-      "d": "馬田在2003至2006年出任總理，任財長時成功消除聯邦赤字。",
-      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+      "t": "委內瑞拉特赦逾千名政治示威被捕人士",
+      "d": "逾千名因反政府示威被拘留的人士獲釋，是多年來最大規模的一次釋囚，反映當局面對政治改革壓力。",
+      "u": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
      },
      {
-      "t": "厄瓜多爾因厄爾尼諾水災宣布緊急狀態",
-      "d": "總統諾沃亞宣布90日緊急狀態，動用約9.8億美元應對造成傷亡的水災。",
-      "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+      "t": "以色列與歐盟承諾修補緊張關係",
+      "d": "雙方外交首長會面，承諾修補近期緊張的關係，雙方語調明顯轉變。",
+      "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
+     },
+     {
+      "t": "南非最高法院就「同意」問題裁定強姦法例違憲",
+      "d": "憲法法院作出里程碑裁決，裁定現行法例處理「同意」的方式違憲，被視為保障受害人權益的重要一步。",
+      "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
      }
     ]
    },
@@ -187,19 +207,24 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "波音股價跌至20個月低位",
-      "d": "GE Aerospace更改GE9X引擎密封件修正方案，波音股價跌逾5%，市場憂慮777-9未能如期於2027年投入服務。",
-      "u": "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
+      "t": "Oracle雲端業績強勁 股價升約一成",
+      "d": "雲端收入增長約八成，業績指引勝預期，紓緩市場憂慮人工智能投資熱潮降溫，科技股早前曾大跌。",
+      "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
      },
      {
-      "t": "英倫銀行料周四再加息",
-      "d": "能源價格推高通脹，市場預期英倫銀行約一個月內第二度加息。",
-      "u": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397"
+      "t": "美股個別發展 通脹黏性影響減息預期",
+      "d": "美國11月生產物價指數因能源價格回落而跌0.1%，但核心物價仍在上升，令聯儲局減息步伐存疑。",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
      },
      {
-      "t": "英國經濟10月零增長",
-      "d": "英國10月國內生產總值零增長，但截至10月的三個月累計增長0.6%。",
-      "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
+      "t": "Cloudflare與大型人工智能公司簽86億美元運算協議",
+      "d": "這份為期七年的協議對象是一間未具名的美國人工智能公司，是Cloudflare首次為單一客戶專用硬件，股價升約9%。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+     },
+     {
+      "t": "歐元紙幣首次大型改版設計亮相",
+      "d": "歐洲央行公布歐元紙幣新設計，是歐元面世以來紙幣首次大型改版。",
+      "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
      }
     ]
    },
@@ -207,34 +232,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI推出推理模型GPT-6.3 Astra",
-      "d": "新模型可連續數小時朝目標工作，上下文長度達105萬token，主攻長時間AI代理任務。",
-      "u": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+      "t": "消息指Nvidia暫停向中國付運合規人工智能晶片",
+      "d": "路透社引述消息指，Nvidia停止向中國客戶付運四款專為符合美國出口規定而設計的晶片，在美方審查下其中國業務再受打擊。",
+      "u": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
      },
      {
-      "t": "OpenAI發表AI撰寫的數學難題證明",
-      "d": "OpenAI發表12篇論文，提出與廣義黎曼猜想及abc猜想相關的證明，數學家正在核實。",
-      "u": "https://github.com/openai/math/blob/main/history.md"
+      "t": "黑客利用Microsoft .NET漏洞入侵逾80個美國政府機構",
+      "d": "Politico報道，黑客利用該漏洞入侵多個政府機構，據報包括NASA及能源部，引起網絡安全憂慮。",
+      "u": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
      },
      {
-      "t": "Claude用戶最大訴求：更安全的AI",
-      "d": "Anthropic訪問約49萬名Claude用戶，32%最希望AI發展更安全，27%希望更容易使用。",
-      "u": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "t": "首相賓咸警告危險的人工智能事故或在數周內發生",
+      "d": "賓咸再次呼籲全球為人工智能設防，指強大的系統或很快造成嚴重損害，各國須共同行動。",
+      "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
      },
      {
-      "t": "報道指百度用禁運Nvidia晶片訓練AI",
-      "d": "已刪除的GitHub帖文顯示，可能有6,144枚受出口管制的Nvidia B300晶片被使用，但仍未證實。",
-      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+      "t": "OpenAI找中國廣告公司增收 為上市鋪路",
+      "d": "彭博報道，OpenAI與替中國企業在海外投放廣告的公司合作，為計劃中的2027年上市增加收入。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
      },
      {
-      "t": "Microsoft促國會加快AI立法",
-      "d": "Microsoft總裁史密夫要求國會加快立法，並警告AI之間可能以人類難以理解的「神經語」溝通。",
-      "u": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+      "t": "香港學校平台eClass遭「惡意攻擊」停機",
+      "d": "約50間香港學校使用的系統遭網絡攻擊後停機，暫定周五恢復；亞洲近日接連發生資料外洩事故。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"
      },
      {
-      "t": "俄羅斯方塊可拖慢AI黑客",
-      "d": "保安公司Tracebit發現，在測試雲端系統加入俄羅斯方塊等遊戲，會令AI攻擊代理變慢及效率下降。",
-      "u": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "t": "Anthropic為52.5億美元高息債券數據中心項目包底",
+      "d": "Anthropic同意承擔TeraWulf債券高於8.6%孳息的利息成本，該債券用以興建供其使用的數據中心，反映人工智能公司如何融資建算力。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
      }
     ]
    },
@@ -242,19 +267,24 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "NASA與Northrop為Artemis加推力",
-      "d": "NASA與Northrop Grumman合作研發固體燃料推進級，為Orion服務艙提供額外推力。",
-      "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+      "t": "NASA羅曼望遠鏡一張相片捕捉數十億年宇宙歷史",
+      "d": "羅曼太空望遠鏡的早期影像顯示數以千計星系，包括正在碰撞及變形的星系，展示其繪製宇宙地圖的能力。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
      },
      {
-      "t": "兩個私人太空站任務仍欠載具",
-      "d": "NASA未來三個私人太空人任務中，有兩個仍未確定可乘搭Crew Dragon。",
-      "u": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+      "t": "海王星外或藏有質量達地球兩倍的行星",
+      "d": "模擬顯示，一顆隱藏的「第二X行星」或可解釋遠方冰質天體的奇怪軌道，有望用望遠鏡驗證。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
      },
      {
-      "t": "研究：不運動服肌酸亦可增肌",
-      "d": "新研究發現，即使不做運動，服用肌酸補充劑亦能增加肌肉量及力量。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+      "t": "常用糖尿病藥兩星期內減少損害心臟的炎症",
+      "d": "人體研究發現，SGLT2抑制劑可迅速減少與心臟損傷有關的炎症，有助解釋這類藥物對心臟的好處。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+     },
+     {
+      "t": "常用骨關節炎藥物在最大型試驗中失效",
+      "d": "該藥物對膝痛、活動能力及關節發炎均無明顯改善，令人質疑其廣泛使用。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
      }
     ]
    },
@@ -262,19 +292,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國指俄聯邦安全局發動能源網絡攻擊",
-      "d": "政府指俄羅斯聯邦安全局第16中心「幾乎肯定」在6月攻擊英國能源業，影響有限。",
-      "u": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
+      "t": "政府將下調電動車銷售目標",
+      "d": "車廠指消費者轉用電動車步伐不夠快，政府遂放寬零排放汽車規定；批評者警告或拖慢減排。",
+      "u": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o"
      },
      {
-      "t": "BBC經費白皮書本周公布",
-      "d": "據報方案包括類似市政稅的收費或把牌照費擴至串流；賓咸已排除「Netflix稅」。",
-      "u": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
+      "t": "政府檢討指英格蘭社福照顧失誤「令人憤怒」",
+      "d": "政府委託的檢討報告嚴厲批評成人社福照顧現況，令拖延多年的改革及撥款壓力增加。",
+      "u": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
      },
      {
-      "t": "性侵兒童集團調查展開公開聆訊",
-      "d": "全國調查展開一星期公開聆訊，包括受害人作供。",
-      "u": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
+      "t": "汽車貸款賠償計劃被撤 數以百萬計車主或延遲獲賠",
+      "d": "因汽車貸款佣金不公而應獲賠償的數以百萬計駕駛者或要等更久，原定賠償計劃在法律挑戰下被撤。",
+      "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
      }
     ]
    }
@@ -282,80 +312,100 @@
  },
  "sources": [
   {
-   "title": "G20 opens at Trump's Doral club as Putin joins by video",
-   "url": "https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
+   "title": "G20 opens in Florida as Trump meets Xi for fourth time",
+   "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
   },
   {
-   "title": "Israel's new government launches October 7 state inquiry",
-   "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+   "title": "Trump: 'takes two to tango' on Ukraine after Putin speaks to G20",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
   },
   {
-   "title": "Wall Street slides again as chip and AI stocks fall",
-   "url": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
+   "title": "Russia and Ukraine begin biggest prisoner swap of the war",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
   },
   {
-   "title": "Former Canadian PM Paul Martin dies at 88",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+   "title": "US signs trade deals with Vietnam and India at G20",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
   },
   {
-   "title": "Boeing shares hit 20-month low over 777X engine fix",
-   "url": "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
+   "title": "Venezuela pardons over 1,000 political protest detainees",
+   "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
   },
   {
-   "title": "Bank of England expected to raise rates again on Thursday",
-   "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397"
+   "title": "Israel and EU promise to repair strained relations",
+   "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
   },
   {
-   "title": "UK economy flat in October",
-   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
+   "title": "South Africa's top court strikes down rape law on consent",
+   "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
   },
   {
-   "title": "OpenAI launches GPT-6.3 Astra reasoning model",
-   "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+   "title": "Oracle jumps about 10% on strong AI cloud results",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
   },
   {
-   "title": "OpenAI publishes AI-generated proofs of famous maths problems",
-   "url": "https://github.com/openai/math/blob/main/history.md"
+   "title": "Wall Street mixed as sticky inflation clouds rate-cut hopes",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
   },
   {
-   "title": "Claude users' top request: safer AI",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   "title": "Cloudflare signs $8.6bn computing deal with major AI lab",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
   },
   {
-   "title": "Report claims Baidu trained AI on banned Nvidia chips",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+   "title": "First major redesign of euro banknotes revealed",
+   "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
   },
   {
-   "title": "Microsoft urges Congress to speed up AI rules",
-   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+   "title": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+   "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
   },
   {
-   "title": "Tetris can slow down AI hacking agents",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   "title": "Hackers used Microsoft .NET flaw to hit 80+ US agencies",
+   "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
   },
   {
-   "title": "NASA and Northrop work on extra 'kick' for Artemis",
-   "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+   "title": "PM Burnham warns a dangerous AI incident could be weeks away",
+   "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
   },
   {
-   "title": "Two private ISS missions still lack a ride",
-   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+   "title": "OpenAI taps Chinese ad firms to boost revenue before IPO",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
   },
   {
-   "title": "Creatine may build muscle even without exercise",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+   "title": "HK school platform eClass offline after 'malicious attack'",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"
   },
   {
-   "title": "UK says Russia's FSB was behind energy cyber-attack",
-   "url": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
+   "title": "Anthropic backs $5.25bn junk bond for data centre",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
   },
   {
-   "title": "BBC funding white paper due this week",
-   "url": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
+   "title": "Nasa's Roman telescope captures billions of years in one image",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
   },
   {
-   "title": "Grooming gangs inquiry begins public hearings",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
+   "title": "A planet up to twice Earth's mass may lurk beyond Neptune",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+  },
+  {
+   "title": "Common diabetes drug cuts heart-damaging inflammation in two weeks",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+  },
+  {
+   "title": "Popular osteoarthritis drug fails its biggest trial",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
+  },
+  {
+   "title": "Government to cut electric vehicle sales target",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o"
+  },
+  {
+   "title": "Social care failings in England 'enough to make blood boil'",
+   "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
+  },
+  {
+   "title": "Car finance payouts face delay as compensation scheme axed",
+   "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
   }
  ]
 }
