@@ -1073,15 +1073,16 @@ body:not(.penergy) #energy * { animation-play-state: paused !important; }
 #night { position: fixed; inset: 0; z-index: 50; background: #000; display: none; color: #b98a5e; }
 body.night #night { display: block; }
 /* Side bar of page tabs (left edge): always shown; the pages sit to its right (--barW), so it never covers them.
-   Two columns: groups, then the pages of the group you are in. */
-#tabs { position: absolute; left: max(4px, env(safe-area-inset-left)); top: 50%; max-height: calc(100vh - 12px); z-index: 20; display: flex; flex-direction: row; align-items: center; gap: 2px; padding: 3px; box-sizing: border-box; background: rgba(22,26,34,.88); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.35); transform: translateY(-50%); }
+   One column: the groups, with the pages of the group you are in opened right under its button. */
+#tabs { position: absolute; left: max(4px, env(safe-area-inset-left)); top: 50%; max-height: calc(100vh - 12px); z-index: 20; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 3px; box-sizing: border-box; background: rgba(22,26,34,.88); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.35); transform: translateY(-50%); }
 #tabs::-webkit-scrollbar, #tabs .tgrp::-webkit-scrollbar, #tabs .tpg::-webkit-scrollbar { display: none; }
-#tabs .tgrp, #tabs .tpg { display: flex; flex-direction: column; gap: 1px; max-height: calc(100vh - 20px); overflow-y: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+#tabs .tgrp, #tabs .tpg { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+#tabs .tgrp { max-height: calc(100vh - 20px); overflow-y: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
 #tabs button { padding: 4px 4px !important; border-radius: 9px !important; line-height: 1 !important; }
-#tabs .tgrp button { font-size: 10px; }
-#tabs .tpg button { font-size: 8px; }
-#tabs .tgrp button.on { background: #f3c46b; color: #1a1406; }
-#tabs .tpg { padding-left: 2px; border-left: 1px solid rgba(255,255,255,.08); }
+#tabs .tgrp > button { font-size: 10px; }
+#tabs .tpg button { font-size: 10px; }
+#tabs .tgrp > button.on { background: #f3c46b; color: #1a1406; }
+#tabs .tpg { flex: none; margin: 1px 0 3px; padding: 2px 0; border-radius: 9px; background: rgba(243,196,107,.12); }   /* this group's pages, under its gold button */
 /* A new page's tiles come in one by one, quickly (title, then the rows, left to right). */
 .pcIn { animation: pieceIn .42s cubic-bezier(.2,.8,.2,1) backwards; }
 .pcFade { animation: pieceFade .42s ease backwards; }
@@ -1757,27 +1758,28 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = -1, BDAY_PAGE = -1, pageAt = Date.now()
   window.ROTATE_PAGES = CONFIG.rotate && CONFIG.rotate.pages ? CONFIG.rotate.pages.map(function (id) { return idx[id]; }).filter(function (k) { return k >= 0; })
     : [].concat.apply([], GROUPS.filter(function (g) { return g.rotate; }).map(function (g) { return g.pages; }));
   function iconOnly(btn, label) { btn.textContent = label.split(' ')[0]; btn.setAttribute('aria-label', label); btn.title = label; }   // the bar shows icons only
-  var tabs = $('tabs'), gRow = document.createElement('div'), pRow = document.createElement('div'), pBtn = [];
-  gRow.className = 'tgrp'; pRow.className = 'tpg'; tabs.appendChild(gRow); tabs.appendChild(pRow);
+  var tabs = $('tabs'), gRow = document.createElement('div'), pRow = document.createElement('div'), pBtn = [], gBtn = [];
+  gRow.className = 'tgrp'; pRow.className = 'tpg'; tabs.appendChild(gRow);
   GROUPS.forEach(function (g, gi) {
     var b = document.createElement('button'); b.type = 'button'; iconOnly(b, g.n);
     b.onclick = function () { if (GROUP_OF[PAGE] !== gi) goPage(g.pages[0]); showTabs(); };
-    gRow.appendChild(b);
+    gRow.appendChild(b); gBtn.push(b);
   });
   for (var t = 0; t < n; t++) {
     var tb = document.createElement('button'); tb.type = 'button'; iconOnly(tb, NAMES[pages[t].id] || '📄 Page ' + (t + 1));
     tb.onclick = (function (k) { return function () { goPage(k); showTabs(); }; })(t);
     pBtn.push(tb);
   }
-  function tabsDraw() {   // top row: groups; second row: the pages of this group, in order
+  function tabsDraw() {   // one column: groups, with this group's pages opened right under its button
     var g = GROUP_OF[PAGE], list = GROUPS[g] ? GROUPS[g].pages : [];
-    for (var i = 0; i < gRow.children.length; i++) gRow.children[i].className = i === g ? 'on' : '';
+    for (var i = 0; i < gBtn.length; i++) gBtn[i].className = i === g ? 'on' : '';
+    if (gBtn[g]) gRow.insertBefore(pRow, gBtn[g].nextSibling);
     while (pRow.firstChild) pRow.removeChild(pRow.firstChild);
     list.forEach(function (k) { pBtn[k].className = k === PAGE ? 'on' : ''; pRow.appendChild(pBtn[k]); });
     for (var j = 0; j < n; j++) dots.children[j].style.display = GROUP_OF[j] === g ? '' : 'none';   // dots: only this group's pages
   }
   function showTabs() {   // the bar is always up: keep this group's button in view
-    var on = gRow.children[GROUP_OF[PAGE]]; if (on) gRow.scrollTop = on.offsetTop - (gRow.clientHeight - on.offsetHeight) / 2;
+    var on = gBtn[GROUP_OF[PAGE]]; if (on) gRow.scrollTop = on.offsetTop + (on.offsetHeight + pRow.offsetHeight - gRow.clientHeight) / 2;
   }
   // Pick the page's tiles: go down through single wrappers, and split wide rows into their tiles.
   function pieces(pg) {
