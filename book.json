@@ -1,60 +1,65 @@
 {
-  "date": "2026-12-14",
-  "updated": "2026-12-14T05:12:38+00:00",
-  "id": "a-flood-of-memories-nadia-mikail",
-  "t": "A Flood of Memories",
-  "tz": "洪水裡的回憶",
+  "date": "2026-12-15",
+  "updated": "2026-12-15T05:12:48+00:00",
+  "id": "soundtrack-jason-reynolds",
+  "t": "Soundtrack",
+  "tz": "原聲帶",
   "tz_note": "暫譯",
-  "a": "Nadia Mikail",
-  "published": "Jun 2026",
-  "publisher": "Guppy Books",
-  "pages": 320,
-  "age": "14+",
+  "a": "Jason Reynolds",
+  "published": "14 Apr 2026",
+  "publisher": "Crown Books for Young Readers (US; UK import)",
+  "pages": 336,
+  "age": "12+",
   "isbn": [
-    "9781916558748"
+    "9798217231591",
+    "9798217231607"
   ],
-  "cover_url": "https://guppybooks.co.uk/wp-content/uploads/2026/06/A-Flood-of-Memories-final-2-pichi-660x1024.jpg",
+  "cover_url": "https://images4.penguinrandomhouse.com/smedia/9798217231591",
   "tag": "小說",
-  "en": "Eighteen-year-old Leila has built a life in Kuala Lumpur and has avoided going home to Sarawak since her father died. Now heavy rains are flooding the region and her mother needs her, so she goes back. In the family house, memories of her father return: he could be loving, but he also made home a place of fear. The story moves between past and present as the water rises. Arthur, a boy she has known since school, offers her support, but Leila must decide what that will cost her. A tender Malaysian novel about family, climate change and healing. For readers 14 and up.",
-  "zh": "十八歲嘅Leila喺吉隆坡生活，自從爸爸過身，就冇再返過砂拉越屋企。而家大雨令當地水浸，媽媽需要幫手，佢唯有返去。返到老屋，對爸爸嘅回憶湧上心頭：佢有時好疼人，但亦令個家充滿恐懼。故事喺過去同現在之間交錯，水位越升越高。讀書時已識嘅Arthur願意陪住佢，但Leila要諗清楚呢份關心嘅代價。一本關於家庭、氣候變化同療傷嘅馬來西亞小說，適合十四歲以上讀者。",
+  "en": "Stuy Grey is a high-school drummer who learned to play from his mum. When her controlling boyfriend moves in, Stuy leaves and stays with his Uncle Lucky on New York's Lower East Side. There he meets Dunks, a space-obsessed guitarist who is already a landlord at 18, and soon bassist Alexis and trumpeter Keith join them. The four form a band called Soundtrack and busk in parks and subway stations to save for an album. As their crowds grow, so do the pressures from family and unwanted attention. Told in lively first-person voice with script-style dialogue, it began life as an award-winning audiobook. For music-loving readers 12 and up.",
+  "zh": "Stuy Grey係個高中鼓手，打鼓係媽媽教嘅。媽媽個控制慾強嘅男朋友搬入嚟，Stuy就離家，去紐約下東城投靠Lucky舅父。佢喺度識咗迷太空、十八歲已做業主嘅結他手Dunks，之後Alexis同Keith加入。四人組成樂隊Soundtrack，喺公園同地鐵站賣藝，儲錢錄專輯。人氣越高，屋企壓力同外界關注都跟住嚟。第一身講述，原本係得獎有聲書。適合十二歲以上、鍾意音樂嘅讀者。",
   "reviews": [
     {
-      "src": "The Guardian",
-      "d": "One of its five best YA books of 2026: a novel about domestic abuse, climate change and the slow, hard work of healing.",
-      "dz": "選為2026年五本最佳青少年小說之一，寫家暴、氣候同療傷。",
-      "url": "https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026"
+      "src": "Kirkus Reviews",
+      "d": "A rich, atmospheric story of teens who become a family through music, with irresistible characters, energetic narration and surprising twists.",
+      "dz": "氣氛濃厚，一班少年因音樂成為一家人，角色討好，有驚喜轉折。",
+      "url": "https://www.kirkusreviews.com/book-reviews/jason-reynolds/soundtrack/"
     },
     {
-      "src": "Books for Keeps",
-      "d": "Handles the shifts in time skilfully, keeps Leila's emotional journey at the centre and ends with hope; as good as her debut.",
-      "dz": "時空交錯處理得好，緊扣主角心路，結局有希望，不輸處女作。",
-      "url": "https://booksforkeeps.co.uk/review/a-flood-of-memories/"
+      "src": "Publishers Weekly",
+      "d": "A vivid tribute to New York's creative scene and to community built through music, full of lyrical energy and nods to Black musicians.",
+      "dz": "生動致敬紐約創作圈同音樂凝聚嘅社群，文字充滿節奏感。",
+      "url": "https://publishersweekly.com/9798217231591"
     },
     {
-      "src": "School Reading List",
-      "d": "Both painful and uplifting: hard subjects treated with sympathy, full of strength, family and resilience. Comes with trigger warnings.",
-      "dz": "沉重又振奮，溫柔處理難題，充滿堅韌同親情；內容或會觸動部分讀者。",
-      "url": "https://schoolreadinglist.co.uk/childrens-book-reviews/a-flood-of-memories/"
+      "src": "Common Sense Media",
+      "d": "Joyful and hopeful: quirky characters, music superbly captured in words, and heavy themes balanced by found family.",
+      "dz": "歡樂又充滿希望，角色古怪可愛，音樂寫得出色，沉重題材有溫暖平衡。",
+      "url": "https://www.commonsensemedia.org/book-reviews/soundtrack"
     }
   ],
-  "ken": "A moving story of a girl facing a flood and her own past, with hope at the end.",
-  "kzh": "一個女仔同時面對洪水同自己嘅過去，感人又帶住希望。",
+  "ken": "Four teens, one subway band and a dream album: it reads like a great playlist.",
+  "kzh": "四個少年、一隊地鐵樂隊、一張夢想專輯，讀落好似聽緊一張好歌單。",
   "sources": [
     {
-      "title": "Guppy Books: A Flood of Memories",
-      "url": "https://guppybooks.co.uk/book/a-flood-of-memories/"
+      "title": "Kirkus Reviews: Soundtrack",
+      "url": "https://www.kirkusreviews.com/book-reviews/jason-reynolds/soundtrack/"
     },
     {
-      "title": "The Guardian: Five of the best young adult books of 2026 (reprint)",
-      "url": "https://world-today-journal.com/5-best-young-adult-books-of-2026-from-feminist-fantasy-to-metaphysical-mystery/"
+      "title": "Publishers Weekly: Soundtrack",
+      "url": "https://publishersweekly.com/9798217231591"
     },
     {
-      "title": "Books for Keeps review",
-      "url": "https://booksforkeeps.co.uk/review/a-flood-of-memories/"
+      "title": "Common Sense Media: Soundtrack",
+      "url": "https://www.commonsensemedia.org/book-reviews/soundtrack"
     },
     {
-      "title": "School Reading List review",
-      "url": "https://schoolreadinglist.co.uk/childrens-book-reviews/a-flood-of-memories/"
+      "title": "Penguin Random House: Soundtrack",
+      "url": "https://www.penguinrandomhouse.com/books/747031/soundtrack-a-novel-by-jason-reynolds/9798217231591/"
+    },
+    {
+      "title": "Afrori Books (UK): Soundtrack",
+      "url": "https://afroribooks.co.uk/products/soundtrack-a-novel-by-jason-reynolds"
     }
   ]
 }
