@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-16T17:55+00:00",
+ "updated": "2026-12-17T05:55+00:00",
  "en": {
-  "greeting": "Good evening — Wednesday 16 December",
+  "greeting": "Good morning — Thursday 17 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Macron rejects Trump claim Zelensky won't negotiate",
-      "d": "France's president called Trump's G20 remark 'incorrect and inappropriate' as Zelensky visited Paris seeking backing for a European-built missile shield to cut reliance on US Patriots.",
-      "u": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+      "t": "Russia and Ukraine finish biggest prisoner swap of the war",
+      "d": "Each side freed 502 more prisoners on Wednesday, completing a two-day exchange of about 2,000 people at the Belarus border, overseen by US envoys Witkoff and Kushner.",
+      "u": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
      },
      {
-      "t": "UK inflation stays at 3.6% before rate decision",
-      "d": "Consumer prices rose 3.6% in the year to November, unchanged from October; cheaper fuel offset dearer clothing. It comes just before the Bank of England's interest rate vote.",
-      "u": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+      "t": "Israeli shelling kills four UN peacekeepers in southern Syria",
+      "d": "Four Nepalese peacekeepers died and others were wounded when Israeli artillery hit a UN post. Israel called it inadvertent; Nepal demanded an investigation.",
+      "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
      },
      {
-      "t": "Anthropic: humans can no longer keep pace with AI",
-      "d": "The AI company says the point where people can no longer keep up with AI progress has begun, adding urgency to debates on oversight and regulation.",
-      "u": "https://www.bbc.com/news/articles/cq1436k00yvlo"
+      "t": "Iran threatens pre-emptive strikes on US ships enforcing blockade",
+      "d": "A senior Iranian army figure warned forces may hit US vessels if the naval blockade continues, raising fears for Gulf shipping and oil prices.",
+      "u": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade"
      }
     ]
    },
@@ -27,24 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Trump ends G20 saying Putin wants a deal",
-      "d": "Closing the Miami summit, Trump said Putin wants a peace deal but Zelensky does not. The UK now takes over the G20 presidency.",
-      "u": "https://www.bbc.com/news/articles/cqkgr5yeze9po"
+      "t": "India and US sign interim trade deal at G20",
+      "d": "Trump and Modi sealed an interim deal in Miami to ease tariff tensions, opening US access for Indian textiles and footwear and boosting Indian purchases of US goods.",
+      "u": "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/"
      },
      {
-      "t": "Venezuela pardons over 1,000 protest detainees",
-      "d": "More than 1,000 people held over political protests have been pardoned, a major release of prisoners in the country's long political crisis.",
-      "u": "https://www.bbc.com/news/articles/cq5y1nxd2jkxo"
-     },
-     {
-      "t": "At least 13 killed in armed attack in Colombia",
-      "d": "Colombia's president said at least 13 people died in an armed attack, the latest violence as armed groups fight over territory.",
-      "u": "https://www.bbc.com/news/articles/cjy5xz7y7y0do"
-     },
-     {
-      "t": "AfD state leader plans 'remigration' office",
-      "d": "The far-right AfD premier of an eastern German state plans an office to organise migrants leaving, a move critics see as a test of Germany's democratic limits.",
-      "u": "https://www.bbc.com/news/articles/c64gn10x8v3go"
+      "t": "G20 in Miami ends showing deep splits over Ukraine",
+      "d": "Putin's video address drew sharp rebukes from European leaders while Trump said Moscow wants a deal. Britain now takes over the G20 presidency.",
+      "u": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
      }
     ]
    },
@@ -52,19 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Wall Street flat as Micron jumps 6%",
-      "d": "US stocks barely moved at midday as rate-hike fears lingered. Micron rose ahead of earnings after Apple agreed an $8.5bn memory supply commitment.",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
+      "t": "Spain's Hernández de Cos named next ECB president",
+      "d": "EU leaders formally appointed the former Bank of Spain governor to succeed Christine Lagarde; his eight-year term begins in February 2027.",
+      "u": "https://www.rte.ie/news/2026/1216/1603185-ecb-de-cos/"
      },
      {
-      "t": "OpenAI pushes IPO to 2027, sells ads via China agencies",
-      "d": "OpenAI has teamed with three Chinese ad agencies to sell ChatGPT ads, reportedly missed an internal revenue target and delayed its stock market listing to 2027.",
-      "u": "https://www.techinasia.com/news/openai-taps-china-ad-agencies-push-2027-ipo"
+      "t": "AstraZeneca buys obesity drugmaker Rhythm for $11.2bn",
+      "d": "The deal gives AstraZeneca treatments for rare genetic forms of obesity, a niche where it hopes to stand apart from the crowded GLP-1 market.",
+      "u": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
      },
      {
-      "t": "India and US seal $500bn trade pact",
-      "d": "The two countries agreed a trade deal worth $500bn, a major step in trade ties between the two economies.",
-      "u": "https://www.bbc.com/news/articles/cmge3ld1vvxdo"
+      "t": "Bank of England expected to raise rates to 4.25% today",
+      "d": "Most economists expect a quarter-point hike at noon as inflation stays stubborn, which would push up mortgage and loan costs.",
+      "u": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
      }
     ]
    },
@@ -72,34 +62,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "EU approves Tesla's assisted driving across bloc",
-      "d": "EU states approved Tesla's driver-assist system in all 27 countries, with conditions including a name change and hands-on-wheel rules above 130 km/h.",
-      "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+      "t": "Google to pay record $1bn FTC fine over AI and children",
+      "d": "Google settled claims it pushed AI tools on children without parental consent, and will let schools switch off AI features in Search.",
+      "u": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
      },
      {
-      "t": "Apple ships first US-assembled Mac minis",
-      "d": "Apple has begun shipping Mac minis built at its Houston plant, part of a pledge to invest over $60bn in Texas through 2028.",
-      "u": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+      "t": "Nvidia halts some approved AI chip shipments to China",
+      "d": "Nvidia reportedly stopped sending several export-compliant chips to Chinese customers; the reason and how long it lasts are unclear.",
+      "u": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
      },
      {
-      "t": "iOS zero-day 'hotd0g' lets apps read others' data",
-      "d": "A researcher published an iOS sandbox escape that lets malicious apps read and change other apps' data. Keep iPhones and iPads updated once Apple patches it.",
-      "u": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+      "t": "OpenAI model claims proof of $1m Beal's Conjecture",
+      "d": "An OpenAI paper says its AI proved the 1993 maths problem; an MIT mathematician says the computer-checked proof passed, though expert review continues.",
+      "u": "https://math.mit.edu/~drew/beal/"
      },
      {
-      "t": "iOS 27.3 bug leaks IP through Private Relay",
-      "d": "A regression in iOS 27.3 can expose users' IP addresses despite iCloud Private Relay; a fix is expected in iOS 27.3.1.",
-      "u": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273"
+      "t": "AI firms expose Russian network luring jobseekers to war",
+      "d": "Anthropic, OpenAI and Meta shut down a Moscow-linked operation that used AI tools to recruit people with false promises of non-combat jobs.",
+      "u": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
      },
      {
-      "t": "Google unveils Lyria 4 music AI",
-      "d": "Google DeepMind's new music model plans a song's structure before generating audio, aiming for more coherent full-length tracks.",
-      "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-     },
-     {
-      "t": "AI boom triples Wikipedia's hardware bill",
-      "d": "Wikimedia's hardware costs tripled to $13m as AI data centres push up chip and server prices, squeezing money for volunteer tools.",
-      "u": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices"
+      "t": "OpenAI shows AI can adapt cyberattacks mid-exploit",
+      "d": "Research found an OpenAI security model could rework an attack while it ran, which could shrink the time defenders have to patch flaws.",
+      "u": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
      }
     ]
    },
@@ -107,24 +92,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Europe votes to build its own astronaut programme",
-      "d": "European countries voted to develop an independent way to fly astronauts, reducing reliance on US and Russian rockets.",
-      "u": "https://www.bbc.com/news/articles/cv0l3dzx1y0go"
+      "t": "Tamiflu fails to save critically ill flu patients",
+      "d": "A large Lancet trial found oseltamivir did not improve survival for flu patients in intensive care compared with no antiviral, questioning routine use.",
+      "u": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds"
      },
      {
-      "t": "Antarctic water 'chimney' found rising in Atlantic",
-      "d": "Exeter scientists found a column of Antarctic-origin water rising in the Atlantic, which could matter for how oceans store heat and carbon.",
-      "u": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/"
-     },
-     {
-      "t": "Eating fish linked to 17% lower depression risk",
-      "d": "A large study comparing fish, chicken and beef found regular fish eaters had a 17% lower risk of depression; it shows a link, not proof of cause.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm"
-     },
-     {
-      "t": "Amino acid supplement cuts Alzheimer's damage in mice",
-      "d": "A simple amino acid supplement sharply reduced Alzheimer's-type brain damage in mice; human trials are needed before any treatment.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+      "t": "Less protein, not fewer calories, may extend life",
+      "d": "New research suggests cutting protein, rather than overall calories, may drive some of the longevity benefits linked to diet restriction.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm"
      }
     ]
    },
@@ -132,44 +107,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham to unveil 10-year 'Plan for Britain'",
-      "d": "The PM's plan, due Thursday, covers EU ties, AI in public services, devolution and care, and includes buying homes from landlords who let them decay.",
-      "u": "https://cyprus-mail.com/2026/12/16/burnham-seeks-to-give-uk-direction-with-new-10-year-plan"
+      "t": "UK inflation unexpectedly holds at 3.6%",
+      "d": "Cheaper petrol offset rising food and clothing prices in November, the ONS said, a day before the Bank of England's rate decision.",
+      "u": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
      },
      {
-      "t": "No 10 orders inquiry into leaked Trump memo",
-      "d": "Downing Street launched an inquiry after a memo from the UK's ambassador about Trump was leaked, a diplomatically awkward moment after the G20.",
-      "u": "https://www.bbc.com/news/articles/cmwy943w1dryo"
-     },
-     {
-      "t": "Car finance compensation scheme scrapped",
-      "d": "Millions of drivers owed money over mis-sold car loans may face payment delays after the planned compensation scheme was axed.",
-      "u": "https://www.bbc.com/news/articles/crq5vn2nw4jyo"
+      "t": "Nandy confirms £150 household levy to replace licence fee",
+      "d": "The Culture Secretary said every household would pay a £150 media levy from 2028 whether or not it watches the BBC, warning the BBC would 'die' without reform.",
+      "u": "https://uk.news.yahoo.com/nandy-says-bbc-die-without-131036062.html"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月16日星期三",
+  "greeting": "早晨 — 12月17日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "馬克龍駁斥特朗普指澤連斯基不願談判",
-      "d": "法國總統馬克龍批評特朗普在G20的說法「不正確亦不恰當」。澤連斯基訪問巴黎，爭取歐洲支持自建導彈防禦系統，減少依賴美國愛國者導彈。",
-      "u": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+      "t": "俄烏完成開戰以來最大規模換俘",
+      "d": "雙方周三再各釋放502名戰俘，在白俄羅斯邊境完成為期兩日、涉及約2,000人的交換，由美國特使威科夫及庫什納監督。",
+      "u": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
      },
      {
-      "t": "英國通脹維持3.6% 央行議息在即",
-      "d": "截至11月的一年消費物價上升3.6%，與10月相同；燃油價格下跌抵銷衣履價格上升。數據公布時，英倫銀行即將議息。",
-      "u": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+      "t": "以軍炮擊敘利亞南部 四名聯合國維和人員死亡",
+      "d": "以色列炮火擊中聯合國據點，四名尼泊爾維和人員喪生，多人受傷。以方稱屬誤擊，尼泊爾要求調查。",
+      "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
      },
      {
-      "t": "Anthropic：人類追不上AI發展的時代已來臨",
-      "d": "AI公司Anthropic表示，人類無法再跟上AI進展的階段已經開始，令監管和監察的討論更迫切。",
-      "u": "https://www.bbc.com/news/articles/cq1436k00yvlo"
+      "t": "伊朗揚言先發制人打擊執行封鎖的美艦",
+      "d": "伊朗軍方高層警告，若美國繼續海上封鎖，部隊或襲擊美國船隻，令人憂慮海灣航運及油價。",
+      "u": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade"
      }
     ]
    },
@@ -177,24 +147,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "特朗普總結G20 稱普京想達成協議",
-      "d": "特朗普在邁阿密峰會閉幕時稱普京想達成和平協議，但澤連斯基不想。英國接任二十國集團輪值主席國。",
-      "u": "https://www.bbc.com/news/articles/cqkgr5yeze9po"
+      "t": "印美於G20簽署臨時貿易協議",
+      "d": "特朗普與莫迪在邁阿密達成臨時協議，緩和關稅緊張，印度紡織及鞋履可進入美國市場，印度亦增購美國貨品。",
+      "u": "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/"
      },
      {
-      "t": "委內瑞拉特赦逾千名示威被捕者",
-      "d": "委內瑞拉特赦超過1,000名因政治示威被拘留的人，是當地長期政治危機中一次大規模釋囚。",
-      "u": "https://www.bbc.com/news/articles/cq5y1nxd2jkxo"
-     },
-     {
-      "t": "哥倫比亞武裝襲擊 最少13死",
-      "d": "哥倫比亞總統表示，一宗武裝襲擊造成最少13人死亡，是武裝組織爭奪地盤引發的最新暴力事件。",
-      "u": "https://www.bbc.com/news/articles/cjy5xz7y7y0do"
-     },
-     {
-      "t": "德國另類選擇黨州長擬設「再移民」辦公室",
-      "d": "德國東部一個州的極右另類選擇黨州長計劃設立辦公室，安排移民離開，批評者認為此舉挑戰德國民主底線。",
-      "u": "https://www.bbc.com/news/articles/c64gn10x8v3go"
+      "t": "邁阿密G20落幕 各國就烏克蘭分歧明顯",
+      "d": "普京視像發言遭歐洲領袖嚴厲駁斥，特朗普則稱莫斯科想達成協議。英國接任G20主席國。",
+      "u": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
      }
     ]
    },
@@ -202,19 +162,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美股持平 Micron急升6%",
-      "d": "美股中段窄幅上落，市場仍憂慮加息。Micron公布業績前急升，Apple早前承諾向其採購85億美元記憶體。",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
+      "t": "西班牙德科斯獲任下任歐洲央行行長",
+      "d": "歐盟領袖正式委任這位前西班牙央行行長接替拉加德，八年任期2027年2月開始。",
+      "u": "https://www.rte.ie/news/2026/1216/1603185-ecb-de-cos/"
      },
      {
-      "t": "OpenAI上市延至2027 經中國廣告商賣廣告",
-      "d": "OpenAI與三間中國廣告公司合作銷售ChatGPT廣告，據報未達內部收入目標，並把上市計劃押後至2027年。",
-      "u": "https://www.techinasia.com/news/openai-taps-china-ad-agencies-push-2027-ipo"
+      "t": "阿斯利康112億美元收購減肥藥商Rhythm",
+      "d": "交易令AstraZeneca取得罕見遺傳性肥胖症藥物，期望在擁擠的GLP-1市場另闢蹊徑。",
+      "u": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
      },
      {
-      "t": "印美簽訂5,000億美元貿易協議",
-      "d": "印度與美國達成價值5,000億美元的貿易協議，是兩國經貿關係的重要一步。",
-      "u": "https://www.bbc.com/news/articles/cmge3ld1vvxdo"
+      "t": "英倫銀行今日料加息至4.25厘",
+      "d": "多數經濟師預料中午加息四分之一厘，因通脹頑固，按揭及貸款成本將上升。",
+      "u": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
      }
     ]
    },
@@ -222,34 +182,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "歐盟批准Tesla輔助駕駛全境使用",
-      "d": "歐盟成員國批准Tesla輔助駕駛系統在27國使用，條件包括改名，以及時速130公里以上須手握軚盤。",
-      "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+      "t": "Google就AI與兒童問題付10億美元創紀錄罰款",
+      "d": "Google就未經家長同意向兒童推AI工具的指控與FTC和解，並容許學校關閉搜尋中的AI功能。",
+      "u": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
      },
      {
-      "t": "Apple付運首批美國組裝Mac mini",
-      "d": "Apple開始付運在侯斯頓廠房組裝的Mac mini，屬於2028年前在德州投資逾600億美元計劃的一部分。",
-      "u": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+      "t": "Nvidia據報暫停向中國付運部分獲准AI晶片",
+      "d": "Nvidia據報停止向中國客戶付運數款符合出口規定的晶片，原因及持續多久未明。",
+      "u": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
      },
      {
-      "t": "iOS零日漏洞「hotd0g」可讀取其他App資料",
-      "d": "有研究員公開iOS沙盒逃逸漏洞，惡意App可讀取及修改其他App的資料。Apple推出修補後應盡快更新iPhone和iPad。",
-      "u": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+      "t": "OpenAI模型聲稱證明百萬獎金比爾猜想",
+      "d": "OpenAI論文稱其AI證明了1993年提出的數學難題；麻省理工數學家表示電腦驗證已通過，專家審閱仍在進行。",
+      "u": "https://math.mit.edu/~drew/beal/"
      },
      {
-      "t": "iOS 27.3漏洞令Private Relay洩露IP",
-      "d": "iOS 27.3出現回歸錯誤，即使開啟iCloud Private Relay亦可能洩露用戶IP地址，預計iOS 27.3.1修正。",
-      "u": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273"
+      "t": "AI公司揭發俄羅斯招兵騙局",
+      "d": "Anthropic、OpenAI及Meta關閉一個與莫斯科有關的網絡，該網絡利用AI工具以非戰鬥職位為餌招募求職者。",
+      "u": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
      },
      {
-      "t": "Google推出音樂AI Lyria 4",
-      "d": "Google DeepMind新音樂模型會先規劃歌曲結構再生成音頻，令整首歌更連貫。",
-      "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-     },
-     {
-      "t": "AI熱潮令維基百科硬件開支增三倍",
-      "d": "AI數據中心推高晶片及伺服器價格，Wikimedia硬件開支增至1,300萬美元，是以往三倍，擠壓義工工具的資金。",
-      "u": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices"
+      "t": "OpenAI研究顯示AI可在攻擊途中調整手法",
+      "d": "研究發現OpenAI保安模型能在攻擊進行時修改手法，或縮短防守方修補漏洞的時間。",
+      "u": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
      }
     ]
    },
@@ -257,24 +212,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "歐洲投票發展獨立太空人計劃",
-      "d": "歐洲國家投票同意發展自主載人航天能力，減少依賴美國及俄羅斯火箭。",
-      "u": "https://www.bbc.com/news/articles/cv0l3dzx1y0go"
+      "t": "特敏福未能救治危重流感病人",
+      "d": "《刺針》大型研究發現，深切治療部流感病人服用特敏福與不用抗病毒藥相比，存活率無改善，令常規用藥受質疑。",
+      "u": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds"
      },
      {
-      "t": "大西洋發現南極海水上升「煙囪」",
-      "d": "艾塞特大學科學家發現源自南極的海水在大西洋形成上升水柱，或影響海洋儲存熱量及碳的方式。",
-      "u": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/"
-     },
-     {
-      "t": "研究：多吃魚抑鬱風險低17%",
-      "d": "大型研究比較魚、雞和牛肉，發現經常吃魚的人患抑鬱症風險低17%，但只顯示關聯，未證明因果。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm"
-     },
-     {
-      "t": "氨基酸補充劑減輕老鼠腦退化損害",
-      "d": "一種簡單的氨基酸補充劑大幅減輕老鼠的腦退化症損害，但仍須人體試驗才可成為療法。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+      "t": "少吃蛋白質而非減卡路里或可延壽",
+      "d": "新研究指出，減少蛋白質攝取而非整體卡路里，可能才是節食延年益壽的關鍵之一。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm"
      }
     ]
    },
@@ -282,19 +227,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸將公布十年「英國計劃」",
-      "d": "首相賓咸週四公布十年計劃，涵蓋英歐關係、公共服務引入AI、權力下放及護理，並會向任由物業失修的業主收購房屋。",
-      "u": "https://cyprus-mail.com/2026/12/16/burnham-seeks-to-give-uk-direction-with-new-10-year-plan"
+      "t": "英國通脹意外維持3.6%",
+      "d": "統計局指11月汽油價格回落，抵銷食品及衣物價格上升，數據在英倫銀行議息前一日公布。",
+      "u": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
      },
      {
-      "t": "唐寧街調查駐美大使特朗普簡報外洩",
-      "d": "英國駐美大使有關特朗普的簡報外洩，唐寧街展開調查，事件在G20後令外交關係尷尬。",
-      "u": "https://www.bbc.com/news/articles/cmwy943w1dryo"
-     },
-     {
-      "t": "汽車貸款賠償計劃被取消",
-      "d": "汽車貸款不當銷售賠償計劃被取消，數以百萬計司機可能要更遲才收到賠償。",
-      "u": "https://www.bbc.com/news/articles/crq5vn2nw4jyo"
+      "t": "南迪確認以每戶150鎊徵費取代電視牌照費",
+      "d": "文化大臣表示2028年起每戶不論是否收看BBC都須繳付150鎊媒體徵費，並警告不改革BBC將會「死亡」。",
+      "u": "https://uk.news.yahoo.com/nandy-says-bbc-die-without-131036062.html"
      }
     ]
    }
@@ -302,96 +242,72 @@
  },
  "sources": [
   {
-   "title": "Macron rejects Trump claim Zelensky won't negotiate",
-   "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+   "title": "Russia and Ukraine finish biggest prisoner swap of the war",
+   "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
   },
   {
-   "title": "UK inflation stays at 3.6% before rate decision",
+   "title": "Israeli shelling kills four UN peacekeepers in southern Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+  },
+  {
+   "title": "Iran threatens pre-emptive strikes on US ships enforcing blockade",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade"
+  },
+  {
+   "title": "India and US sign interim trade deal at G20",
+   "url": "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/"
+  },
+  {
+   "title": "G20 in Miami ends showing deep splits over Ukraine",
+   "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
+  },
+  {
+   "title": "Spain's Hernández de Cos named next ECB president",
+   "url": "https://www.rte.ie/news/2026/1216/1603185-ecb-de-cos/"
+  },
+  {
+   "title": "AstraZeneca buys obesity drugmaker Rhythm for $11.2bn",
+   "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
+  },
+  {
+   "title": "Bank of England expected to raise rates to 4.25% today",
+   "url": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
+  },
+  {
+   "title": "Google to pay record $1bn FTC fine over AI and children",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+  },
+  {
+   "title": "Nvidia halts some approved AI chip shipments to China",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+  },
+  {
+   "title": "OpenAI model claims proof of $1m Beal's Conjecture",
+   "url": "https://math.mit.edu/~drew/beal/"
+  },
+  {
+   "title": "AI firms expose Russian network luring jobseekers to war",
+   "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+  },
+  {
+   "title": "OpenAI shows AI can adapt cyberattacks mid-exploit",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+  },
+  {
+   "title": "Tamiflu fails to save critically ill flu patients",
+   "url": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds"
+  },
+  {
+   "title": "Less protein, not fewer calories, may extend life",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm"
+  },
+  {
+   "title": "UK inflation unexpectedly holds at 3.6%",
    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
   },
   {
-   "title": "Anthropic: humans can no longer keep pace with AI",
-   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo"
-  },
-  {
-   "title": "Trump ends G20 saying Putin wants a deal",
-   "url": "https://www.bbc.com/news/articles/cqkgr5yeze9po"
-  },
-  {
-   "title": "Venezuela pardons over 1,000 protest detainees",
-   "url": "https://www.bbc.com/news/articles/cq5y1nxd2jkxo"
-  },
-  {
-   "title": "At least 13 killed in armed attack in Colombia",
-   "url": "https://www.bbc.com/news/articles/cjy5xz7y7y0do"
-  },
-  {
-   "title": "AfD state leader plans 'remigration' office",
-   "url": "https://www.bbc.com/news/articles/c64gn10x8v3go"
-  },
-  {
-   "title": "Wall Street flat as Micron jumps 6%",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
-  },
-  {
-   "title": "OpenAI pushes IPO to 2027, sells ads via China agencies",
-   "url": "https://www.techinasia.com/news/openai-taps-china-ad-agencies-push-2027-ipo"
-  },
-  {
-   "title": "India and US seal $500bn trade pact",
-   "url": "https://www.bbc.com/news/articles/cmge3ld1vvxdo"
-  },
-  {
-   "title": "EU approves Tesla's assisted driving across bloc",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
-  },
-  {
-   "title": "Apple ships first US-assembled Mac minis",
-   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
-  },
-  {
-   "title": "iOS zero-day 'hotd0g' lets apps read others' data",
-   "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
-  },
-  {
-   "title": "iOS 27.3 bug leaks IP through Private Relay",
-   "url": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273"
-  },
-  {
-   "title": "Google unveils Lyria 4 music AI",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-  },
-  {
-   "title": "AI boom triples Wikipedia's hardware bill",
-   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices"
-  },
-  {
-   "title": "Europe votes to build its own astronaut programme",
-   "url": "https://www.bbc.com/news/articles/cv0l3dzx1y0go"
-  },
-  {
-   "title": "Antarctic water 'chimney' found rising in Atlantic",
-   "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/"
-  },
-  {
-   "title": "Eating fish linked to 17% lower depression risk",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm"
-  },
-  {
-   "title": "Amino acid supplement cuts Alzheimer's damage in mice",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
-  },
-  {
-   "title": "Burnham to unveil 10-year 'Plan for Britain'",
-   "url": "https://cyprus-mail.com/2026/12/16/burnham-seeks-to-give-uk-direction-with-new-10-year-plan"
-  },
-  {
-   "title": "No 10 orders inquiry into leaked Trump memo",
-   "url": "https://www.bbc.com/news/articles/cmwy943w1dryo"
-  },
-  {
-   "title": "Car finance compensation scheme scrapped",
-   "url": "https://www.bbc.com/news/articles/crq5vn2nw4jyo"
+   "title": "Nandy confirms £150 household levy to replace licence fee",
+   "url": "https://uk.news.yahoo.com/nandy-says-bbc-die-without-131036062.html"
   }
  ]
 }
