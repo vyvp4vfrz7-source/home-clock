@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:07Z",
+ "updated": "2026-12-17T00:21Z",
  "mags": [
   {
    "key": "soho",
@@ -130,8 +130,8 @@
    "where": "UK",
    "color": "#e3120b",
    "site": "https://www.economist.com/weeklyedition",
-   "cover": "https://www.economist.com/content-assets/images/20261212_DE_UK.jpg",
-   "issue": "2026-12-12",
+   "cover": "https://www.economist.com/content-assets/images/20261219_DE_UK.jpg",
+   "issue": "2026-12-19",
    "drawn": false,
    "stories": [
     {
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "The theory that Neanderthals were cannibals may be all wrong",
+     "u": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
+     "d": "Cut marks on Neanderthal bones differ from those made on the bones of reindeer butchered by these ancient hominins",
+     "img": ""
+    },
+    {
      "t": "Scientists just set a new superconductivity record",
      "u": "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/",
      "d": "Three labs saw superconductivity at a temperature just below freezing",
@@ -235,12 +241,6 @@
      "t": "The correct way to add fractions incorrectly (according to math)",
      "u": "https://www.scientificamerican.com/article/the-correct-way-to-add-fractions-incorrectly-according-to-math/",
      "d": "Sure, you could find a common denominator like you’re supposed to, but adding straight across instead has some interesting mathematical applications",
-     "img": ""
-    },
-    {
-     "t": "The U.S. just approved Galleri, the first blood test of its kind to screen for multiple cancers",
-     "u": "https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/",
-     "d": "The test, Galleri, screens for dozens of forms of cancer, including many that have no other routine assay",
      "img": ""
     }
    ]
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "The Science Behind Why Walking is Good for Your Memory",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalEtUEFnVXRjdUFxRXNPbUZWZk5IeW5VQ1UzdkFCaXJGNmppTGhPMDUtRmI4b3JlSDN3ZjkyMVpKQThYRGc1TkNtVEJKeDhsWHFGWUFwczJRM1F1NXFoNXJaNUYwc3ZKYkJwSGQwZmRNM3dwTU1GckVYY0gwYjJPWVUwSVpLdWd2c1ptVWtiYw?oc=5",
+     "t": "Four New Longevity Hotspots Reveal the Secrets of Superagers",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRTVjTG9lMU5vVlRudWRrTmc3eGVXaFRiQzEyODNKOUNBcFBtSmRSaXdYX2ZjVGdIenB3WERkcll2RldUQkZ5MnhJYUZpdENSMXE4LWxSSXh5cnVwNWVRUExMQnJER0x0WFZmVkZJMzVDUlVkemNTT3RNR203cGx5Tm9LZEgwYVFaSGdSMGpRQ3dreC1HWjJHTUwwVFRGZDhTbWc?oc=5",
      "d": "",
      "img": ""
     }
@@ -313,10 +313,46 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61278/horses-wild-haflinger-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61289/viking-sword-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "Misspelling on a 1,000-Year-Old Sword Suggests That Even Vikings Had Designer Knockoffs",
+     "u": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+     "d": "Learn how a spelling error on a Viking Age sword found in Finland led researchers to discover it was likely a knockoff.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61289/viking-sword-t.jpg"
+    },
+    {
+     "t": "A Nearly 2,000-Year-Old Pompeii Villa Thought to Have Collapsed May Be Largely Intact Beneath Farmland",
+     "u": "https://www.discovermagazine.com/a-nearly-2-000-year-old-pompeii-villa-thought-to-have-collapsed-may-be-largely-intact-beneath-farmland-50137",
+     "d": "Learn how a villa that helped inspire Neoclassical art may be hiding in good shape just 20 inches below farmland, and why researchers think another one could be buried nearby.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61288/cicero-villa-t.jpg"
+    },
+    {
+     "t": "Humpback Whales' Giant Flippers May Help Them Stay Cool in Tropical Waters",
+     "u": "https://www.discovermagazine.com/humpback-whales-giant-flippers-may-help-them-stay-cool-in-tropical-waters-50138",
+     "d": "Learn how this enigmatic species’ oversized flippers and flukes are key to their survival across the globe.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61285/humpback-whale-t.jpg"
+    },
+    {
+     "t": "The Collared Iguana Likes to Poop in Sunny Spots, and They May Be Helping Plants Grow",
+     "u": "https://www.discovermagazine.com/the-collared-iguana-likes-to-poop-in-sunny-spots-and-they-may-be-helping-plants-grow-50136",
+     "d": "Discover how lizards' pooping habits help plants thrive in Madagascar's sun.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61283/collard-iguana-t.jpg"
+    },
+    {
+     "t": "Eskimo Curlew Is Now Declared Globally Extinct, a First for Canadian Birds in Over a Century",
+     "u": "https://www.discovermagazine.com/eskimo-curlew-is-now-declared-globally-extinct-a-first-for-canadian-birds-in-over-a-century-50135",
+     "d": "Learn how hunting and habitat loss wiped out a shorebird that once flew from the Arctic to Argentina, what its loss says about protecting the species in time.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61282/curlew-bird-species-t.jpg"
+    },
+    {
+     "t": "Expert Says 70-Million-Year-Old Skull Bones from Alberta May Belong to the \"Pit Bull of Raptors\"",
+     "u": "https://www.discovermagazine.com/expert-says-70-million-year-old-skull-bones-from-alberta-may-belong-to-the-pit-bull-of-raptors-50134",
+     "d": "Learn how a shiny piece of bone on an Alberta hillside helped researchers picture a big-skulled predator, Atrociraptor marshalli, that had only been known from its jaws.",
+     "img": "https://cdn.discovermagazine.com/undefined"
+    },
     {
      "t": "Horses’ Exceptional Energy May Come From Ancient Fuel Source That’s Toxic to Most Other Animals",
      "u": "https://www.discovermagazine.com/horses-exceptional-energy-may-come-from-ancient-fuel-source-that-s-toxic-to-most-other-animals-50132",
@@ -328,42 +364,6 @@
      "u": "https://www.discovermagazine.com/surprise-bat-raves-in-australian-cave-reveal-hidden-night-life-of-bats-that-gather-in-clusters-50131",
      "d": "Learn how a pile of bat droppings at Australia's Mammoth Cave led to the unexpected discovery of seasonal bat swarming.",
      "img": "https://cdn.discovermagazine.com/assets/image/61277/bats-coming-out-of-cave-t.jpg"
-    },
-    {
-     "t": "290 Million Years Ago, Diplocaulus May Have Used Its Boomerang-Shaped Head to Avoid Being Swallowed by Predators",
-     "u": "https://www.discovermagazine.com/290-million-years-ago-diplocaulus-may-have-used-its-boomerang-shaped-head-to-avoid-being-swallowed-by-predators-50125",
-     "d": "Learn how computer simulations challenge Diplocaulus’s reputation as a top predator, suggesting the boomerang-headed amphibian was better adapted to escaping hunters than chasing fish.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61274/diplocaulus-flickr-c-sam-wise-denver-museum-of-nature-and-science-t.jpg"
-    },
-    {
-     "t": "Peru’s Dengue Outbreak Nears 160,000 Cases as El Niño Intensifies — Could North America See a Similar Outbreak?",
-     "u": "https://www.discovermagazine.com/peru-s-dengue-outbreak-nears-160-000-cases-as-el-ni-o-intensifies-could-north-america-see-a-similar-outbreak-50126",
-     "d": "Learn how El Niño may be behind Peru’s recent dengue outbreak and state of emergency, and whether North America could see similar outbreak increases.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61273/dengue-viruses-t.jpg"
-    },
-    {
-     "t": "A Tiny Shrew Lighter Than a Nickel Is the First New U.S. Land Mammal Found in the Wild in More Than 80 Years",
-     "u": "https://www.discovermagazine.com/a-tiny-shrew-lighter-than-a-nickel-is-the-first-new-u-s-land-mammal-found-in-the-wild-in-more-than-80-years-50128",
-     "d": "Learn how a Colorado biologist's hunch about a skull under her microscope turned out to be a species no one had named.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61271/miip-v-chi-shrew-t.jpg"
-    },
-    {
-     "t": "This Ancient Icy Object Is Turning Into an Active Comet After Encountering Saturn",
-     "u": "https://www.discovermagazine.com/this-ancient-icy-object-is-turning-into-an-active-comet-after-encountering-saturn-50124",
-     "d": "Learn more about Centaur 450P/LONEOS and how an increase in activity shifted the object inward.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61267/comet-in-space-t.jpg"
-    },
-    {
-     "t": "A Dark Periodic Table of Elements May Exist in the Universe, and Could Help Explain a Cosmic Matter Mystery",
-     "u": "https://www.discovermagazine.com/a-dark-periodic-table-of-elements-may-exist-in-the-universe-and-could-help-explain-a-cosmic-matter-mystery-50123",
-     "d": "If this is correct it would help explain the \"matter coincidence problem,\" but we'd be left with a whole lot of other nonsense going on.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61264/hints-of-dark-matter-in-universe-t.jpg"
-    },
-    {
-     "t": "4-Million-Year-Old Teeth Show Early Human Relatives May Have Changed Their Diet With the Seasons",
-     "u": "https://www.discovermagazine.com/4-million-year-old-teeth-show-early-human-relatives-may-have-changed-their-diet-with-the-seasons-50117",
-     "d": "Learn how a research team used hominin teeth and lasers to reveal that seasonal eating is not a current trend and may have played a part in how human ancestors thrived.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61258/paranthropus-boisei-fossil-molar-t.jpg"
     }
    ]
   }
