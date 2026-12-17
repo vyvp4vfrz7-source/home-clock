@@ -9,6 +9,165 @@
  },
  "papers": [
   {
+   "k": "the_guardian",
+   "en": "The Guardian",
+   "zh": "衞報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261217/the_guardian.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWFYZHZSSE1vV21yMDB3emUyRWxSRHNLbVE5UmFoLXNic3NOajNkdENfTjNZc2FXRnlhaldpbzY3eUdwX21NX2NMcnRHVm9nVWJoSlltOXFXbHd1bVNzb29YMFp0Y1A1a2tNQUhaMFdIVzloamlEV0Rsb1VXMEJ2eHZ0TUtmRzhrTzYzWDJ3Z01TLUswZjlqSA?oc=5"
+    },
+    {
+     "t": "Tesco to test delivering groceries to shoppers’ homes by drone",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hWkpMNFhVT1prcG1Zd05fb2ZOMl9QV2lCd0ZjSUZ4MVpRZnR0MTNNRDBRQnJINUd1TlZvZjloZjFwTTBIbzhBWExpbWt3XzVHVkhTeXN6Mm80NElNOVVjYzlrUEZSczlqS25BbDZ2OGJSLXZlcFcxN1A1b2V0MjA?oc=5"
+    },
+    {
+     "t": "They were laid off in the AI boom. But they’re still betting on tech",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYlJXRzRXS3d2QV9mODlDblZHNTZyRWF3VldPUWc0YWN3TnVWVXh4MzFlT2hNR3RhZE5fVjhjcmRsakEwdG8wZDRuUGhuaDRrY1lkaFV4X3lMakZTZlpZRHI0c1RjUW5Qdm1qa1pUZWRtTkkyMERTdkZEejZXOEdvQzQ0TUEtNEE?oc=5"
+    },
+    {
+     "t": "‘We all turn to it in times of crisis’: Britons on the BBC and its funding",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTVkSnFzb2kwYXJTVkF5WWgzUHdrMmxiSXl1VFlGZU5XbG00Qmp1VDNCOHpKMXJLOTVMTVVzSWxzdDlJNWdtYWxwbDZKTGNjOVhBaks5RUFZQ2F3dGc0U2VJa3RzVTVuMTk5QTBvcnVwdHZVMU9vaS1jSF9zcUFDY3NHTU5ueG16WWc?oc=5"
+    },
+    {
+     "t": "Great Britain’s crisis-hit grid operator to scrap bonuses for bosses",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXVDLVhMaHRmN3Vyd3dMYjVFY1psRnFyVUFTd1V1cVBscjNDOVBJY2JsOHBIOFNZb2I4VG1aUFYzWDMzQVQwWVA5M3d6b2ZsTDhvaDJvdnVmNGdOVHUwbVVKRzJuV1Iwc3lBeklzQ2FRdlc5NmhTRkNDdVBZVk5SMlEwZHJqa3RTSjVWWExuWmpsdWtqbWZMckxGeUt1NGNnNG8zTkN2WW5OQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "daily_telegraph",
+   "en": "The Daily Telegraph",
+   "zh": "每日電訊報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261217/daily_telegraph.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "financial_times",
+   "en": "Financial Times",
+   "zh": "金融時報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261217/financial_times.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Bank of England holds rates steady at 4%",
+     "u": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Bank of England holds rates at 4%",
+     "u": "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21"
+    },
+    {
+     "t": "Burnham’s 10-year plan: the key points",
+     "u": "https://www.ft.com/content/40303be3-8633-4a75-a386-139af4f9093d?syn-25a6b1a6=1"
+    },
+    {
+     "t": "BBC funding row is a product of Starmer’s wasted years",
+     "u": "https://www.ft.com/content/6255b8df-ff80-474a-94d7-c616bc00bc0b?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Burnham vows to replace House of Lords",
+     "u": "https://www.ft.com/content/467c1566-d883-44da-8f99-6ee99033cba4"
+    }
+   ]
+  },
+  {
+   "k": "the_independent",
+   "en": "The Independent",
+   "zh": "獨立報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261217/the_independent.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "British man, 98, sets press-ups world record and shares secret to remarkable fitness",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0diXzRRdHV3M3dsdDZQcHM4ZzVoanQtVmQ2OWVOSmE0bVZEdmFqZGxKUVlqaUFJV1IxakQ2cjFxcjEwenhtaThRelNVSTE1b2puQTg5Q0pKblJwSUR4VEYxNHdkX2tGRlJzVTZ4U2FTQllxZFpXXzNuYUd1SWJHRkI2THp5c0tyLWlqeGJYb3FSS1RoRG1PQkR3?oc=5"
+    },
+    {
+     "t": "Bank of England defy market expectations on interest rates vote",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanhXeFUxOG5VWmZ2NW9KWDBUN2xMNEJUczhtX1VyQVVMcjRscDV3QkIyMjZueFQ1MENhbHptSnFFU3AzQ2d6dHNiOVdCR1lkYklFXzlMMVpjVGtjRDl1aXZnRTY0V09VZ1J3cDNmS3hjTUN3cUd2ZmVqMXhaTFFWdEI0SHBpQU05Rk85STh0SkcxZG9QOVNRNTg4UWFCY2pHYzNuTg?oc=5"
+    },
+    {
+     "t": "Trump vetoes bill requiring release of Epstein files minutes before deadline",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmQ3RkFrblMzclV0cnFGbDl3NnZUNWhlaXJXSzE2UFBjc1VLU19jVWVzcmRSWUY4Z0hPTWFGb05fb09iUG84U2oxSVBzcW9KRHhvT3BzcWVVWXkyY0VaX2I4bEhraS11cnlPckZLdVZjSnhnSEFKcFpWaGlYV3lacmZQcGstdFY5ak41RDRCMzhHZEtnMXd6TEhqU2x5VkZYOXY4Wl83dkd3LURQcDYtN1hvSE1IbDhHRGZMaHpoZ0NCcVhl?oc=5"
+    },
+    {
+     "t": "Ex-House speaker reveals Trump’s bizarre habit when dining with guests",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ3BtcXlFal9NM1kzb3NiUklDM3UzZ0RRSU9OMjZLdjZST1E4Yk56ODQ0SmtRbzZHVl9aVVdrZmc5c1VodDhEbjR5UC1qYjNub3RGM2JNSk03UkxnTDcya01aMzVuM1NOR0lWLW9EWldDc2lwaW9qcnRpM21FRnBod3h5NE11dnF3cVByc2dhdktVcUNhNS1GYkZSZFZ1bHNYa0JHRjR4WkQ3NkJMbmVuMlpRSQ?oc=5"
+    },
+    {
+     "t": "The Chase’s Anne Hegerty shares health update after Mark Labbett rushed to intensive care",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUU3SW9EaG11SWJ1Y01EbzZnWFNwQTRZLUFzMFBIOUxjOElSdDJDNzM5MFdUaVVFT25NMFE3RU9xSkhBQ0t4YzdRb1g0VU1XMEt0UXlCSFg2OWJWSm1iR2o4RlV0UDNSMS1DLTVmZDNUQlRGU1A4MjBJSkhSTGw3TWlLRmt0SnBhRFJWVFlnei1OR1dIU2tNT2hSbHFYSmVhZDFnUFdPOFZPanFFWnJxWXNCVldXUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "daily_mail",
+   "en": "Daily Mail",
+   "zh": "每日郵報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261217/daily_mail.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "'He can't even spell growth': Burnham is mocked for massive embarrassing typo in his 10-year plan to fix Britain by abolishing Lords, sending migrants to middle class areas and undoing Brexit",
+     "u": "https://www.dailymail.com/news/article-16376229/Burnham-vows-trim-rail-fares-teenagers-free-bus-passes-10-year-plan-long-distance-trains-funding-comes-cutting-waste.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Why Kate really invited Beatrice and Eugenie to carol service... and her 'hurt' at Harry and Meghan: Friends tell RICHARD EDEN truth behind olive branch",
+     "u": "https://www.dailymail.com/news/royals/article-16376709/Kate-invited-Beatrice-Eugenie-carol-service-Harry-Meghan-RICHARD-EDEN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Which of these women do you think has aged the best? One friend has had a tummy tuck, a facelift and is on fat jabs, while the other has let nature take its course. Now they reveal their beauty secrets",
+     "u": "https://www.dailymail.com/lifestyle/beauty/article-16375269/women-aged-best-tummy-facelift-nature-beauty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Burnham confirms he will further unravel Brexit as his 10-year plan reveals Labour could fight the next election vowing to rejoin the EU",
+     "u": "https://www.dailymail.com/news/article-16376621/Burnham-unravel-Brexit-10-year-plan-Labour-fight-election-rejoin-EU.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Is it worth paying more for your Christmas turkey? Experts reveal which supermarkets sell the best quality meat - from the surprisingly good budget buys to the premium ranges worth splashing out on",
+     "u": "https://www.dailymail.com/health/article-16371553/which-supermarket-best-meat-nutrition-chicken-beef.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    }
+   ]
+  },
+  {
+   "k": "daily_mirror",
+   "en": "Daily Mirror",
+   "zh": "每日鏡報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261217/daily_mirror.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Former Great British Bake Off contestant in court accused of making child abuse images",
+     "u": "https://www.mirror.co.uk/news/uk-news/bake-off-john-mincher-court-37988107"
+    },
+    {
+     "t": "UK inmate suffered 'slow and agonising' death in cell alone in 'not fit for purpose' prison",
+     "u": "https://www.mirror.co.uk/news/uk-news/calum-inglis-prison-covid-death-37988043"
+    },
+    {
+     "t": "Andy Burnham's emotional plea to 'take back control' of Britain - speech in full",
+     "u": "https://www.mirror.co.uk/news/politics/andy-burnham-plan-speech-full-37987747"
+    },
+    {
+     "t": "TikTok fined £1.6billion over features that ‘pose serious risks to all users’",
+     "u": "https://www.mirror.co.uk/news/uk-news/tiktok-fine-addictive-scrolling-sleep-37987969"
+    },
+    {
+     "t": "UK school closes for days over faulty fire alarm - parents now hosting lessons",
+     "u": "https://www.mirror.co.uk/news/uk-news/leighton-school-closure-fire-alarm-37987990"
+    }
+   ]
+  },
+  {
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
@@ -17,24 +176,24 @@
    "sum": "",
    "top": [
     {
-     "t": "Donald Trump blocks millions of Jeffrey Epstein files from being made public with 11th-hour decision",
-     "u": "https://www.dailystar.co.uk/news/us-news/trump-veto-epstein-files-bill-37986192"
+     "t": "Top tips to travel at Christmas - don't pre wrap presents and don't bring a frozen turkey",
+     "u": "https://www.dailystar.co.uk/travel/travel-news/top-tips-travel-christmas-dont-37987621"
     },
     {
-     "t": "New report sheds light on horror Learjet crash that killed nine people in fireball explosion",
-     "u": "https://www.dailystar.co.uk/news/us-news/learjet-plane-crash-cause-report-37986146"
+     "t": "Coal mine blast sees 33 dead as several workers feared trapped in major rescue operation",
+     "u": "https://www.dailystar.co.uk/news/world-news/coal-mine-blast-sees-33-37987170"
     },
     {
-     "t": "Girl, 5, among mass deaths after group eat anthrax-infected hippo meat",
-     "u": "https://www.dailystar.co.uk/news/world-news/girl-5-among-mass-deaths-37986054"
+     "t": "Christmas-mad woman, 19, swaps Britain to spend six months a year as Santa’s elf in -37C",
+     "u": "https://www.dailystar.co.uk/real-life/christmas-mad-woman-19-swaps-37987502"
     },
     {
-     "t": "Sick man jailed for six years after filming himself sexually abusing two dogs",
-     "u": "https://www.dailystar.co.uk/news/latest-news/sick-man-jailed-six-years-37985947"
+     "t": "Andy Burnham's 'Hope for Britain' mocked as plan begins will spelling blunder",
+     "u": "https://www.dailystar.co.uk/news/latest-news/andy-burnhams-hope-britain-mocked-37987911"
     },
     {
-     "t": "Jeremy Clarkson's 'very careful' warning to Kaleb Cooper as star offered 'lots of money'",
-     "u": "https://www.dailystar.co.uk/showbiz/jeremy-clarksons-very-careful-warning-37983922"
+     "t": "Woman 'loves' death row penpal of 28 years and wants to get matching tattoos on release",
+     "u": "https://www.dailystar.co.uk/news/latest-news/woman-loves-death-row-penpal-37975649"
     }
    ]
   },
@@ -47,24 +206,24 @@
    "sum": "",
    "top": [
     {
-     "t": "Concern vulnerable patients could be missed from Scotland's corridor care statistics",
-     "u": "https://www.heraldscotland.com/news/26823683.patients-missing-corridor-care-statistics/?ref=rss"
+     "t": "Burnham 's 10 year plan diverts carbon capture cash to build council homes in England",
+     "u": "https://www.heraldscotland.com/news/26827339.burnham-shelves-carbon-capture-funding-hitting-acorn/?ref=rss"
     },
     {
-     "t": "Rangers and Celtic have a £21m problem – and no easy way to solve it",
-     "u": "https://www.heraldscotland.com/news/26822518.rangers-celtic-face-21m-losses-financial-pressures-mount/?ref=rss"
+     "t": "Burnham's plan to scrap the Lords and build a Senate of the Nations and Regions",
+     "u": "https://www.heraldscotland.com/politics/westminster/26827176.house-lords-replaced-new-elected-senate/?ref=rss"
     },
     {
-     "t": "Senior Conservative MSP faces disciplinary acton after defying party",
-     "u": "https://www.heraldscotland.com/news/26824853.senior-msp-faces-disciplinary-action-defying-party/?ref=rss"
+     "t": "Woman taken to hospital after serious A92 crash in Fife",
+     "u": "https://www.heraldscotland.com/news/26826969.woman-taken-hospital-serious-a92-crash-fife/?ref=rss"
     },
     {
-     "t": "Scottish family-run care home with 23 residents placed into administration",
-     "u": "https://www.heraldscotland.com/news/26824509.scottish-family-run-care-home-placed-administration/?ref=rss"
+     "t": "'Positive conversations' with fire-hit building owners as Princes Street fully open",
+     "u": "https://www.heraldscotland.com/news/26826918.princes-street-fully-reopens-five-months-emergency-work/?ref=rss"
     },
     {
-     "t": "Scottish luxury kitchens designer opens new locations in Glasgow and Edinburgh",
-     "u": "https://www.heraldscotland.com/news/26824419.kitchens-international-glasgow-west-end-edinburgh-morningside-move/?ref=rss"
+     "t": "Screen Scotland backs UK Government power shift reforms for 'London-centric' BBC",
+     "u": "https://www.heraldscotland.com/news/26826754.screen-scotland-backs-uk-government-revamp-london-centric-bbc/?ref=rss"
     }
    ]
   },
@@ -77,24 +236,24 @@
    "sum": "",
    "top": [
     {
-     "t": "Mandatory TV tax forced on Scots households will lead to dissent",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/mandatory-tv-tax-forced-scots-37985970"
+     "t": "Jail and NHS board fined £460k after Scottish prisoner died alone in cell",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/jail-nhs-board-fined-460k-37987013"
     },
     {
-     "t": "E-bike and e-scooter Christmas warning: 'Please check the rules before you buy'",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/e-bike-e-scooter-christmas-37985619"
+     "t": "NC500 firm puts 'all jobs at risk' as company says 'it has never been profitable'",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/nc500-firm-puts-all-jobs-37987064"
     },
     {
-     "t": "\"Come forward\" Evil Tinder rapist's victim in plea to women over fears brute abused many more",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/come-forward-evil-tinder-rapists-37984089"
+     "t": "Murderer who claimed he wanted to bury pal's heart on Scottish island jailed for life",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/murderer-who-claimed-wanted-bury-37987536"
     },
     {
-     "t": "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/jaw-patient-who-cant-eat-37983878"
+     "t": "Scottish teacher found guilty of sex attacks on two schoolgirls",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/scots-teacher-found-guilty-sex-37987212"
     },
     {
-     "t": "\"His death made me a fighter\" Mum's relief as lifebelts installed where son drowned",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/his-death-made-fighter-mums-37983295"
+     "t": "Cosy Edinburgh pub crowned Scotland's 'best bar for festive celebrations'",
+     "u": "https://www.dailyrecord.co.uk/scotland-now/cosy-edinburgh-pub-crowned-scotlands-37986909"
     }
    ]
   }
