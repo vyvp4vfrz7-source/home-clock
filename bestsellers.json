@@ -125,17 +125,17 @@
    "en": "New York Times, fiction",
    "flag": "🇺🇸",
    "c": "#9cc7ff",
-   "asof": "December 13, 2026 · Hardcover fiction Top 10",
+   "asof": "December 20, 2026 · Hardcover fiction Top 10",
    "books": [
     {
-     "id": "nyt-a-court-of-splintered-harmony",
+     "id": "nyt-project-hail-mary",
      "rank": 1,
-     "t": "A Court of Splintered Harmony",
-     "a": "Sarah J. Maas",
+     "t": "Project Hail Mary",
+     "a": "Andy Weir",
      "tag": "小說",
-     "en": "The sixth book in the Court of Thorns and Roses series. Former alliances must be restored to fight the threat of Koschei the Deathless.",
-     "zh": "奇幻系列《荊棘與玫瑰之庭》第六集。舊盟友要重新聯手，對抗不死者 Koschei 嘅威脅。",
-     "isbn": "9781037200076"
+     "en": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
+     "zh": "",
+     "isbn": "9798217374274"
     },
     {
      "id": "nyt-the-calamity-club",
@@ -148,18 +148,38 @@
      "isbn": "9781954118812"
     },
     {
-     "id": "nyt-peculiar-stars",
+     "id": "nyt-a-court-of-splintered-harmony",
      "rank": 3,
-     "t": "Peculiar Stars",
-     "a": "Rebecca Yarros",
+     "t": "A Court of Splintered Harmony",
+     "a": "Sarah J. Maas",
      "tag": "小說",
-     "en": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin.",
+     "en": "The sixth book in the Court of Thorns and Roses series. Former alliances must be restored to fight the threat of Koschei the Deathless.",
+     "zh": "奇幻系列《荊棘與玫瑰之庭》第六集。舊盟友要重新聯手，對抗不死者 Koschei 嘅威脅。",
+     "isbn": "9781037200076"
+    },
+    {
+     "id": "nyt-vine-of-hearts",
+     "rank": 4,
+     "t": "Vine of Hearts",
+     "a": "Julie Soto",
+     "tag": "小說",
+     "en": "The second book in the Evermore trilogy. Briony forms a tricky alliance with a former enemy and uses cunning in faraway courts.",
      "zh": "",
-     "isbn": "9781662545634"
+     "isbn": "9781538786123"
+    },
+    {
+     "id": "nyt-whale-harbor",
+     "rank": 5,
+     "t": "Whale Harbor",
+     "a": "Mary Beth Keane",
+     "tag": "小說",
+     "en": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+     "zh": "",
+     "isbn": "9781668224632"
     },
     {
      "id": "nyt-the-french-illusion",
-     "rank": 4,
+     "rank": 6,
      "t": "The French Illusion",
      "a": "John Grisham",
      "tag": "小說",
@@ -169,7 +189,7 @@
     },
     {
      "id": "nyt-dungeon-crawler-carl",
-     "rank": 5,
+     "rank": 7,
      "t": "Dungeon Crawler Carl",
      "a": "Matt Dinniman",
      "tag": "小說",
@@ -178,54 +198,34 @@
      "isbn": "9798217192199"
     },
     {
-     "id": "nyt-whale-harbor",
-     "rank": 6,
-     "t": "Whale Harbor",
-     "a": "Mary Beth Keane",
+     "id": "nyt-mad-mabel",
+     "rank": 8,
+     "t": "Mad Mabel",
+     "a": "Sally Hepworth",
      "tag": "小說",
-     "en": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+     "en": "An elderly woman who was once Australia’s youngest convicted murderer tries to keep her previous life hidden.",
      "zh": "",
-     "isbn": "9781668224632"
+     "isbn": "9781250479150"
     },
     {
-     "id": "nyt-threshing-day",
-     "rank": 7,
-     "t": "Threshing Day",
+     "id": "nyt-peculiar-stars",
+     "rank": 9,
+     "t": "Peculiar Stars",
      "a": "Rebecca Yarros",
      "tag": "小說",
-     "en": "Thirteen short stories, set in the Empyrean world, in which cadets compete to earn the bond of a dragon.",
-     "zh": "《第四翼》世界嘅十三個短篇故事：軍校生互相競爭，爭取同巨龍結盟。",
-     "isbn": "9781682818084"
-    },
-    {
-     "id": "nyt-yesteryear",
-     "rank": 8,
-     "t": "Yesteryear",
-     "a": "Caro Claire Burke",
-     "tag": "小說",
-     "en": "Natalie Heller Mills, a privileged tradwife social media influencer, wakes up to find she is living in the comparatively difficult reality of 1855.",
+     "en": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin.",
      "zh": "",
-     "isbn": "9798217287857"
+     "isbn": "9781662545634"
     },
     {
-     "id": "nyt-the-witch",
-     "rank": 9,
-     "t": "The Witch",
-     "a": "Freida McFadden",
-     "tag": "小說",
-     "en": "Circumstances force Julia Barlow to retreat to her family’s estate, which contains the dark energy of a 1692 witchcraft execution.",
-     "zh": "Julia Barlow 退隱到家族大宅，呢度同 1692 年一宗處決女巫事件有關，而過去似乎仲未放過佢。《女傭》作者嘅懸疑驚慄小說。",
-     "isbn": "9781420540475"
-    },
-    {
-     "id": "nyt-a-married-little-christmas",
+     "id": "nyt-red-white-royal-blue-the-private-correspondence",
      "rank": 10,
-     "t": "A Married Little Christmas",
-     "a": "Abby Jimenez",
+     "t": "Red, White & Royal Blue: The Private Correspondence",
+     "a": "Casey McQuiston",
      "tag": "小說",
-     "en": "A collection of three holiday novellas: Sweater Weather , Stealing Christmas and Marry Little Christmas .",
+     "en": "Alex and Henry’s relationship is chronicled through handwritten letters, journals and other ephemera over two decades.",
      "zh": "",
-     "isbn": "9781538780046"
+     "isbn": "9781250481801"
     }
    ]
   },
@@ -235,7 +235,7 @@
    "en": "US indie bookshops (ABA)",
    "flag": "📚",
    "c": "#f3a6c0",
-   "asof": "December 9, 2026 · Hardcover fiction Top 10",
+   "asof": "December 16, 2026 · Hardcover fiction Top 10",
    "books": [
     {
      "id": "ib-9781954118812",
@@ -268,14 +268,14 @@
      "isbn": "9780063577541"
     },
     {
-     "id": "ib-9798217438655",
+     "id": "ib-9780063511637",
      "rank": 4,
-     "t": "The End of Everything",
-     "a": "M. John Harrison",
+     "t": "Whistler",
+     "a": "Ann Patchett",
      "tag": "小說",
-     "en": "Phillip has fished out of the water an object he can't keep. A creature that keeps changing. An artifact he must take inland, before it destroys everything he thinks he knows.",
+     "en": "The acclaimed, prize-winning #1 New York Times bestselling writer returns with a moving, luminous novel that reminds us of the sweetness and impermanence of life and the power of connection to defy time. The #1 Indie Next Pick for June 2026.",
      "zh": "",
-     "isbn": "9798217438655"
+     "isbn": "9780063511637"
     },
     {
      "id": "ib-9781538752036",
@@ -288,18 +288,8 @@
      "isbn": "9781538752036"
     },
     {
-     "id": "ib-9780063511637",
-     "rank": 6,
-     "t": "Whistler",
-     "a": "Ann Patchett",
-     "tag": "小說",
-     "en": "The acclaimed, prize-winning #1 New York Times bestselling writer returns with a moving, luminous novel that reminds us of the sweetness and impermanence of life and the power of connection to defy time. The #1 Indie Next Pick for June 2026.",
-     "zh": "",
-     "isbn": "9780063511637"
-    },
-    {
      "id": "ib-9781250284549",
-     "rank": 7,
+     "rank": 6,
      "t": "Mad Mabel",
      "a": "Sally Hepworth",
      "tag": "小說",
@@ -309,13 +299,23 @@
     },
     {
      "id": "ib-9780593804216",
-     "rank": 8,
+     "rank": 7,
      "t": "Yesteryear (Indies Introduce)",
      "a": "Caro Claire Burke",
      "tag": "小說",
      "en": "A traditional American woman, a \"tradwife influencer\", suddenly awakens in the brutal reality of 1855 — where she must unravel whether this living nightmare is an elaborate hoax, a twisted reality show, or something far more sinister in this sensational debut novel. The #1 Indie Next Pick for April 2026.",
      "zh": "",
      "isbn": "9780593804216"
+    },
+    {
+     "id": "ib-9798217438655",
+     "rank": 8,
+     "t": "The End of Everything",
+     "a": "M. John Harrison",
+     "tag": "小說",
+     "en": "Phillip has fished out of the water an object he can't keep. A creature that keeps changing. An artifact he must take inland, before it destroys everything he thinks he knows.",
+     "zh": "",
+     "isbn": "9798217438655"
     },
     {
      "id": "ib-9781668251065",
@@ -328,14 +328,14 @@
      "isbn": "9781668251065"
     },
     {
-     "id": "ib-9781250481801",
+     "id": "ib-9781639739134",
      "rank": 10,
-     "t": "Red, White & Royal Blue: The Private Correspondence",
-     "a": "Casey McQuiston",
+     "t": "A Court of Splintered Harmony",
+     "a": "Sarah J. Maas",
      "tag": "小說",
-     "en": "A brand-new novella told through notes and letters, continuing the unforgettable love story which captured hearts around the world!",
+     "en": "Romance, danger, and intrigue await you in the breathtaking sixth book in the #1 bestselling Court of Thorns and Roses (ACOTAR) series.",
      "zh": "",
-     "isbn": "9781250481801"
+     "isbn": "9781639739134"
     }
    ]
   }
