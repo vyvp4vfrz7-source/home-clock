@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-17T17:41+00:00",
+ "updated": "2026-12-18T05:55+00:00",
  "en": {
-  "greeting": "Good evening — Thursday 17 December",
+  "greeting": "Good morning — Friday 18 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Iran says tankers hit by mines near Strait of Hormuz",
-      "d": "Iran's Revolutionary Guards say two tankers exploded during ship-to-ship oil transfers, as attacks on Gulf shipping widen and push oil prices higher.",
-      "u": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+      "t": "Iran hits record eight tankers in a day near Hormuz",
+      "d": "Iran struck at least eight oil tankers across the Gulf in 24 hours, its biggest daily toll of the war, in retaliation for the US blockade, deepening fears for global oil supplies.",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
      },
      {
-      "t": "Russian strikes kill at least eight in Ukraine",
-      "d": "Attacks on Zaporizhzhia and Kharkiv wounded more than 70, even as over 1,000 prisoners were exchanged amid US-led peace talks.",
-      "u": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"
+      "t": "Wall Street soars as AI stocks rally; Nasdaq up 4%",
+      "d": "The S&P 500 jumped 3.2% and the Nasdaq 4.1% on Thursday, led by Nvidia and Micron, as investors piled back into AI-linked shares after recent sell-offs.",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
      },
      {
-      "t": "Four UN peacekeepers killed by Israeli shelling in Golan",
-      "d": "Four Nepalese peacekeepers died when Israeli artillery hit their post; Israel called it inadvertent, drawing UN condemnation.",
-      "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+      "t": "Lutnick grilled by senators over Nvidia chip scandal",
+      "d": "Commerce Secretary Howard Lutnick faced bipartisan anger over Nvidia chips reaching China, blaming other officials and predicting an indictment the Attorney General then disowned.",
+      "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Zelensky calls Trump's claim he won't end war 'nonsense'",
-      "d": "Ukraine's president rejected Trump's accusation, with France's Macron backing Kyiv and promising more air defence help.",
-      "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+      "t": "Cuba boosts defences as US military pressure grows",
+      "d": "Cuba has revised emergency plans for possible US air strikes and accused Washington of stepping up surveillance, while still calling for diplomacy.",
+      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
      },
      {
-      "t": "Philippine Senate convicts VP Sara Duterte",
-      "d": "Senators found the vice-president guilty over unexplained wealth, barring her from public office for life, a major blow to the Duterte dynasty.",
-      "u": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-2026-12-16/"
+      "t": "Romania says it foiled Russian-linked sabotage plots",
+      "d": "Romania's defence ministry says it stopped several plots since late November targeting a NATO airbase, arms makers and energy sites, using recruits hired via Telegram.",
+      "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
      },
      {
-      "t": "Italy bans social media for under-13s",
-      "d": "New rules also require users to be 15 to hold accounts without parental consent, joining a wave of European curbs on children online.",
-      "u": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
+      "t": "UN envoys demand Israel quit Syria after peacekeepers killed",
+      "d": "Security Council members called for Israeli forces to withdraw from southern Syria after four UN peacekeepers were killed by Israeli shelling in the Golan.",
+      "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
      },
      {
-      "t": "Trump vetoes new Epstein files bill",
-      "d": "The president vetoed a second Epstein transparency act; Congress plans a vote to override the veto.",
-      "u": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+      "t": "Maduro asks US court to drop charges, citing immunity",
+      "d": "Venezuela's Nicolás Maduro has asked a US court to dismiss the charges against him, arguing he is protected by sovereign immunity as a head of state.",
+      "u": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Oil jumps as tanker attacks spread in Gulf",
-      "d": "Brent neared $88 a barrel after drone and missile attacks on tankers near Hormuz and Basra revived supply fears.",
-      "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+      "t": "Senate panel wants Nvidia's board to testify",
+      "d": "A US Senate committee has asked Nvidia's board chair and several directors to testify publicly over how its chips reached banned buyers.",
+      "u": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
      },
      {
-      "t": "Chip stocks lift Wall Street; Apple signs $8.5bn Micron deal",
-      "d": "The Nasdaq rose 1.5% on hopes of more US chip exports to China, and Micron jumped 8% on an Apple memory deal ahead of results tonight.",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      "t": "SpaceX shares rise as Musk denies AI chip report",
+      "d": "Elon Musk called a report that SpaceX is building its own AI chip with Broadcom \"not true\"; SpaceX stock still rose amid the wider tech rally.",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-223043232.html"
      },
      {
-      "t": "Amazon and Microsoft to sign White House AI accord",
-      "d": "Trump says the two firms will join his voluntary AI pledge, which he calls 'morally binding' rather than law.",
-      "u": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
+      "t": "US migration rate hits 72-year low",
+      "d": "New Census figures show the lowest US migration rate in 72 years, as the deportation drive and tighter rules cut arrivals, with knock-on effects for labour supply.",
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
      }
     ]
    },
@@ -72,34 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Google settles with US FTC, reportedly paying $1bn",
-      "d": "The deal reportedly adds limits on AI products and child safety, ending a long-running federal investigation.",
-      "u": "https://www.politico.com/news/2026/12/16/google-artificial-intelligence-01215677"
+      "t": "Anthropic offers $100m to test Claude's biology ideas",
+      "d": "Anthropic published 270 research 'conjectures' on possible drug targets found by Claude agents in genomics data, plus up to $100m in grants for labs to test them. None are peer-reviewed yet.",
+      "u": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
      },
      {
-      "t": "Four US states sue top AI labs as 'ultrahazardous'",
-      "d": "Attorneys general are suing OpenAI, Anthropic, Google, Meta and xAI, arguing frontier AI is dangerous; ex-staff allege rushed safety checks.",
-      "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      "t": "Newsweek sues OpenAI over AI training",
+      "d": "Newsweek filed a proposed class action in Manhattan accusing OpenAI of scraping its articles without permission to train models, joining over 160 US copyright suits against AI firms.",
+      "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
      },
      {
-      "t": "Google unveils Gemini Titanium for cyber defence",
-      "d": "A security-focused model offered only to vetted partners reportedly found over 100 critical software flaws in 48 hours.",
-      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "t": "US to require location tracking on AI chips",
+      "d": "Lutnick said a rule forcing chipmakers to add location-verification software, to stop smuggling to China, is expected within weeks.",
+      "u": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
      },
      {
-      "t": "Samsung to invest up to $133bn in Texas chip plants",
-      "d": "Samsung plans three new 2nm fabs at its Taylor site, a big boost to US chipmaking.",
-      "u": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+      "t": "Canada's Carney warns of AI-powered cyberattacks",
+      "d": "Mark Carney urged Canadians and institutions to prepare for digital disruptions, warning cyberattacks could shut down cities for a time, after a large government data breach.",
+      "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
      },
      {
-      "t": "US warns of 'industrial-scale' Nvidia chip smuggling",
-      "d": "A State Department cable flags mass diversion of AI chips to China, as New York's attorney general probes Nvidia's board.",
-      "u": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
-     },
-     {
-      "t": "Meta launches Muse Video 2 with sound",
-      "d": "Meta's new AI model makes 30-second video clips with synced audio, alongside a new image model.",
-      "u": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      "t": "NASA's Roman telescope snaps 300 million stars",
+      "d": "A 10-billion-pixel panorama of the Milky Way from the Nancy Grace Roman Space Telescope captures about 300 million stars in one image.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
      }
     ]
    },
@@ -107,24 +102,24 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Most pristine galaxy ever found",
-      "d": "Astronomers spotted a galaxy made almost purely of Big Bang hydrogen and helium, a window on the first stars.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+      "t": "Swinging blood pressure linked to higher stroke risk",
+      "d": "Large swings in blood pressure were tied to more strokes and deaths even after accounting for average readings, suggesting variability matters too.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
      },
      {
-      "t": "Bacteria grow a metal-strong 'supermaterial'",
-      "d": "Engineered bacteria make a biodegradable, transparent, flexible material as strong as some metals, a possible plastic replacement.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+      "t": "Arctic microbe eats like an animal, fixes carbon like a plant",
+      "d": "Scientists found an Arctic bacterium that both feeds on other matter and captures carbon, a mix of traits that may affect how the region stores carbon.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
      },
      {
-      "t": "Cheap amino acid cuts Alzheimer's damage in mice",
-      "d": "Arginine reduced toxic amyloid build-up in two animal studies; human trials would be needed.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+      "t": "Offshore wind farms are reshaping the North Sea floor",
+      "d": "North Sea wind farms shift up to 1.5 million tonnes of mud and its carbon each year, a side effect researchers say planners should track.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
      },
      {
-      "t": "Cave walls hold ancient human DNA",
-      "d": "Researchers found traces of human DNA preserved on cave walls for thousands of years, opening a new way to study the past.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+      "t": "New climate fund approves first $84m",
+      "d": "A new fund for climate losses approved its first $84m for five vulnerable countries, a small but symbolic start after years of talks.",
+      "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
      }
     ]
    },
@@ -132,39 +127,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Bank of England holds rates at 4% in 5-4 vote",
-      "d": "Bailey cast the deciding vote against a widely expected rise, but warned a hike as soon as February is possible; the pound slipped.",
+      "t": "Burnham's 10-year plan: £2 bus fares, rail fare cap",
+      "d": "The PM's 'Hope for Britain' plan includes a £60bn council housing fund, a £2 bus fare cap from January, a 60p-a-mile long-distance rail cap and free buses for 16-17s.",
+      "u": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026"
+     },
+     {
+      "t": "Bank of England holds rates at 4% in tight vote",
+      "d": "The Bank kept interest rates at 4% in a 5-4 vote, with policymakers split on whether inflation is easing fast enough.",
       "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
      },
      {
-      "t": "Burnham unveils 10-year plan, pledges to scrap Lords",
-      "d": "The PM's 'Hope for Britain' plan promises an elected senate, £20bn for council homes, water company takeovers and free buses for 16-17s.",
-      "u": "https://www.yahoo.com/news/politics/articles/burnham-promises-scrap-lords-policy-150304640.html"
+      "t": "2026 set to be UK's warmest year on record",
+      "d": "The Met Office expects 2026 to beat 2025 as the UK's warmest year, averaging about 10.24C, after a hot summer and England's driest July on record.",
+      "u": "https://britishbulletin.com/uk-to-have-warmest-year-ever-in-2026-met-office-says-uk-news/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月17日星期四",
+  "greeting": "早晨 — 12月18日星期五",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "伊朗稱油輪在霍爾木茲海峽附近觸雷",
-      "d": "伊朗革命衛隊表示，兩艘油輪在海上過駁原油時爆炸，海灣航運遇襲範圍擴大，推高油價。",
-      "u": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+      "t": "伊朗單日襲擊八艘油輪創紀錄",
+      "d": "伊朗在24小時內襲擊海灣至少八艘油輪，為開戰以來單日最多，稱是報復美國封鎖，加深外界對全球石油供應的憂慮。",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
      },
      {
-      "t": "俄軍空襲烏克蘭至少八死",
-      "d": "扎波羅熱及哈爾科夫遇襲，逾70人受傷；同時雙方在美國斡旋和談下交換逾千名戰俘。",
-      "u": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"
+      "t": "美股急升 AI股帶動納指漲4%",
+      "d": "美股周四大漲，標普500指數升3.2%，納斯達克升4.1%，Nvidia及Micron領漲，投資者在早前拋售後重新買入AI相關股份。",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
      },
      {
-      "t": "以軍炮擊戈蘭高地 四名聯合國維和人員死亡",
-      "d": "四名尼泊爾籍維和人員的據點被以色列炮火擊中身亡，以方稱屬無意，聯合國予以譴責。",
-      "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+      "t": "美商務部長盧特尼克就Nvidia晶片醜聞受參議員質詢",
+      "d": "美國商務部長盧特尼克就Nvidia晶片流入中國遭兩黨議員猛烈批評，他把責任推給其他官員，又預告有人將被起訴，但司法部長隨即否認知情。",
+      "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
      }
     ]
    },
@@ -172,24 +172,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "澤連斯基斥特朗普指他不想停戰是「胡說」",
-      "d": "烏克蘭總統反駁特朗普指控，法國總統馬克龍表態支持基輔，並承諾加強防空援助。",
-      "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+      "t": "古巴加強防衛 應對美國軍事壓力",
+      "d": "古巴修訂應對美國可能空襲的緊急計劃，指控華府加強監視，但仍呼籲以外交途徑解決。",
+      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
      },
      {
-      "t": "菲律賓參議院裁定副總統莎拉杜特爾特罪成",
-      "d": "參議員裁定她財富來歷不明罪成，終身不得擔任公職，杜特爾特家族勢力受重挫。",
-      "u": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-2026-12-16/"
+      "t": "羅馬尼亞稱挫敗多宗俄羅斯策劃的破壞行動",
+      "d": "羅馬尼亞國防部表示，自11月底以來挫敗多宗針對北約空軍基地、軍火廠及能源設施的破壞圖謀，涉事者經Telegram招募。",
+      "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
      },
      {
-      "t": "意大利禁止13歲以下兒童使用社交媒體",
-      "d": "新規亦要求15歲以上方可在無家長同意下開設帳戶，歐洲多國正收緊兒童上網限制。",
-      "u": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
+      "t": "聯合國維和人員遇襲身亡 多國要求以軍撤出敘利亞",
+      "d": "四名聯合國維和人員在戈蘭高地被以色列炮擊身亡後，安理會成員要求以軍撤出敘利亞南部。",
+      "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
      },
      {
-      "t": "特朗普否決新一份愛潑斯坦檔案法案",
-      "d": "總統否決第二份愛潑斯坦檔案公開法案，國會計劃投票推翻否決。",
-      "u": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+      "t": "馬杜羅以主權豁免為由要求撤銷美國控罪",
+      "d": "委內瑞拉的馬杜羅要求美國法院撤銷對他的控罪，指他作為國家元首享有主權豁免。",
+      "u": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
      }
     ]
    },
@@ -197,19 +197,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "海灣油輪接連遇襲 油價急升",
-      "d": "霍爾木茲海峽及巴士拉附近油輪遭無人機及導彈襲擊，供應憂慮重燃，布蘭特期油逼近每桶88美元。",
-      "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+      "t": "參議院委員會要求Nvidia董事會作證",
+      "d": "美國參議院一個委員會要求Nvidia董事會主席及多名董事公開作證，交代其晶片如何流入被禁買家手中。",
+      "u": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
      },
      {
-      "t": "晶片股帶動美股回升 Apple與Micron簽85億美元協議",
-      "d": "市場憧憬美國放寬對華晶片出口，納指升1.5%；Micron獲Apple記憶體訂單，業績公布前股價升8%。",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      "t": "馬斯克否認自研AI晶片報道 SpaceX股價上升",
+      "d": "馬斯克否認SpaceX與Broadcom合作自研AI晶片的報道，稱「不屬實」；SpaceX股價仍隨科技股反彈上升。",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-223043232.html"
      },
      {
-      "t": "Amazon及Microsoft將簽署白宮AI協議",
-      "d": "特朗普稱兩家公司將加入其自願性AI承諾，他形容協議具「道德約束力」而非法律。",
-      "u": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
+      "t": "美國移民率跌至72年新低",
+      "d": "美國人口普查局最新數據顯示，移民率跌至72年來最低，反映遣返行動及收緊政策令入境人數下降，或影響勞動力供應。",
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
      }
     ]
    },
@@ -217,34 +217,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Google與美國聯邦貿易委員會和解 據報付10億美元",
-      "d": "據報和解協議加入對AI產品及兒童安全的限制，結束一項長期聯邦調查。",
-      "u": "https://www.politico.com/news/2026/12/16/google-artificial-intelligence-01215677"
+      "t": "Anthropic撥一億美元資助驗證Claude生物學假設",
+      "d": "Anthropic公布由Claude代理分析基因數據得出的270項潛在藥物標靶「猜想」，並撥最多一億美元資助實驗室驗證，惟暫未經同行評審。",
+      "u": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
      },
      {
-      "t": "美國四州入稟控告AI巨頭屬「極度危險活動」",
-      "d": "多州總檢察長控告OpenAI、Anthropic、Google、Meta及xAI，前員工指公司為搶先推出而放寬安全審查。",
-      "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      "t": "《新聞周刊》入稟控告OpenAI侵犯版權",
+      "d": "《新聞周刊》在曼哈頓提出集體訴訟，指控OpenAI未經許可抓取其文章訓練模型，是美國逾160宗針對AI公司的版權訴訟之一。",
+      "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
      },
      {
-      "t": "Google推出網絡防禦模型Gemini Titanium",
-      "d": "模型只供經審核夥伴使用，據報48小時內找出逾100個嚴重軟件漏洞。",
-      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "t": "美國將要求AI晶片加裝定位核實軟件",
+      "d": "盧特尼克表示，強制晶片商加裝定位核實軟件、以防晶片走私到中國的規則，預計數周內推出。",
+      "u": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
      },
      {
-      "t": "Samsung擬增至1330億美元投資德州晶片廠",
-      "d": "Samsung計劃在泰勒廠區興建三座2納米晶圓廠，大幅提升美國晶片產能。",
-      "u": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+      "t": "加拿大總理卡尼警告AI網絡攻擊風險",
+      "d": "加拿大總理卡尼呼籲市民及機構為數碼中斷做好準備，警告網絡攻擊可令城市一度停擺，此前政府曾發生大規模資料外洩。",
+      "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
      },
      {
-      "t": "美國警告Nvidia晶片遭「工業規模」走私",
-      "d": "國務院電文指大量AI晶片被轉運至中國，紐約州總檢察長亦正調查Nvidia董事會。",
-      "u": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
-     },
-     {
-      "t": "Meta推出有聲AI影片模型Muse Video 2",
-      "d": "新模型可生成30秒附同步聲音的短片，同時推出新圖像模型。",
-      "u": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      "t": "NASA羅曼望遠鏡一張相拍下三億粒星",
+      "d": "NASA羅曼太空望遠鏡拍攝一幅百億像素的銀河全景，單張影像便收錄約三億粒恒星。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
      }
     ]
    },
@@ -252,24 +247,24 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "天文學家發現史上最「純淨」星系",
-      "d": "該星系幾乎全由大爆炸遺下的氫和氦組成，有助了解宇宙最早期的恆星。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+      "t": "血壓波動大或增中風風險",
+      "d": "研究發現，即使計及平均血壓，血壓大幅波動仍與較高中風及死亡風險相關，顯示波動本身亦值得關注。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
      },
      {
-      "t": "細菌製出強度媲美金屬的「超級材料」",
-      "d": "經改造的細菌可生產可生物降解、透明又柔韌的材料，強度媲美部分金屬，或可取代塑膠。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+      "t": "北極新細菌兼具動物與植物特性",
+      "d": "科學家在北極發現一種細菌，既會進食其他物質，又能像植物般固碳，或影響該地區儲存碳的方式。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
      },
      {
-      "t": "廉價氨基酸減輕老鼠腦退化損害",
-      "d": "精氨酸在兩項動物研究中減少有毒澱粉樣蛋白積聚，仍需人體試驗證實。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+      "t": "離岸風場正大規模改變北海海床",
+      "d": "研究指北海風場每年搬動多達150萬噸海泥及其中的碳，規劃者應留意這副作用。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
      },
      {
-      "t": "洞穴牆壁保存古人類DNA",
-      "d": "研究發現人類DNA可在洞穴牆壁上保存數千年，為研究古代提供新途徑。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+      "t": "新氣候基金批出首筆8,400萬美元",
+      "d": "新成立的氣候損失基金批出首筆8,400萬美元予五個脆弱國家，經多年談判後算是小規模但具象徵意義的起步。",
+      "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
      }
     ]
    },
@@ -277,14 +272,19 @@
     "h": "英國",
     "items": [
      {
+      "t": "賓咸十年大計：巴士車費£2、長途火車票設上限",
+      "d": "首相賓咸公布「希望英國」十年計劃，包括600億英鎊市建房屋基金、明年1月起巴士車費上限£2、長途火車每英里60便士上限，以及16至17歲免費乘巴士。",
+      "u": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026"
+     },
+     {
       "t": "英倫銀行以5比4維持利率4厘",
-      "d": "行長貝利投下關鍵一票，否決市場普遍預期的加息，但警告最快明年2月或加息；英鎊回軟。",
+      "d": "英倫銀行以5票對4票維持利率於4厘，委員對通脹回落速度意見分歧。",
       "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
      },
      {
-      "t": "賓咸公布十年大計 承諾廢除上議院",
-      "d": "首相的「希望英國」計劃承諾設立民選參議院、撥200億英鎊建公屋、接管失職水務公司及16至17歲免費乘巴士。",
-      "u": "https://www.yahoo.com/news/politics/articles/burnham-promises-scrap-lords-policy-150304640.html"
+      "t": "氣象局：2026年將成英國有紀錄以來最暖一年",
+      "d": "英國氣象局預計2026年將超越2025年，成為最暖一年，平均氣溫約攝氏10.24度，今年夏天炎熱，英格蘭更錄得最乾燥的7月。",
+      "u": "https://britishbulletin.com/uk-to-have-warmest-year-ever-in-2026-met-office-says-uk-news/"
      }
     ]
    }
@@ -292,92 +292,92 @@
  },
  "sources": [
   {
-   "title": "Reuters: Iran says two tankers hit mines",
-   "url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+   "title": "Iran hits record eight tankers in a day near Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
   },
   {
-   "title": "Reuters: Russian strikes batter south-eastern Ukraine",
-   "url": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"
+   "title": "Wall Street soars as AI stocks rally; Nasdaq up 4%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
   },
   {
-   "title": "BBC: UN peacekeepers killed in Golan",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+   "title": "Lutnick grilled by senators over Nvidia chip scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
   },
   {
-   "title": "BBC: Zelensky rejects Trump claim",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+   "title": "Cuba boosts defences as US military pressure grows",
+   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
   },
   {
-   "title": "Reuters: Philippines VP Duterte impeachment ruling",
-   "url": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-2026-12-16/"
+   "title": "Romania says it foiled Russian-linked sabotage plots",
+   "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
   },
   {
-   "title": "NYT: Italy social media ban",
-   "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
+   "title": "UN envoys demand Israel quit Syria after peacekeepers killed",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
   },
   {
-   "title": "NYT: Trump vetoes Epstein bill",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+   "title": "Maduro asks US court to drop charges, citing immunity",
+   "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
   },
   {
-   "title": "CNBC: Oil surges on tanker attacks",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+   "title": "Senate panel wants Nvidia's board to testify",
+   "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
   },
   {
-   "title": "Motley Fool: Stock market today Dec 16",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+   "title": "SpaceX shares rise as Musk denies AI chip report",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-223043232.html"
   },
   {
-   "title": "Reuters: Amazon, Microsoft to sign AI accord",
-   "url": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
+   "title": "US migration rate hits 72-year low",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
   },
   {
-   "title": "Politico: Google FTC settlement",
-   "url": "https://www.politico.com/news/2026/12/16/google-artificial-intelligence-01215677"
+   "title": "Anthropic offers $100m to test Claude's biology ideas",
+   "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
   },
   {
-   "title": "CNBC: Four states sue AI labs",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+   "title": "Newsweek sues OpenAI over AI training",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
   },
   {
-   "title": "Google: Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   "title": "US to require location tracking on AI chips",
+   "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
   },
   {
-   "title": "CNBC: Samsung Texas expansion",
-   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+   "title": "Canada's Carney warns of AI-powered cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
   },
   {
-   "title": "CBS: Nvidia chip diversion warning",
-   "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+   "title": "NASA's Roman telescope snaps 300 million stars",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
   },
   {
-   "title": "Meta: Muse Video 2",
-   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   "title": "Swinging blood pressure linked to higher stroke risk",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
   },
   {
-   "title": "ScienceDaily: pristine galaxy",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+   "title": "Arctic microbe eats like an animal, fixes carbon like a plant",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
   },
   {
-   "title": "ScienceDaily: bacteria supermaterial",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+   "title": "Offshore wind farms are reshaping the North Sea floor",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
   },
   {
-   "title": "ScienceDaily: cave wall DNA",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+   "title": "New climate fund approves first $84m",
+   "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
   },
   {
-   "title": "ScienceDaily: arginine and Alzheimer's",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+   "title": "Burnham's 10-year plan: £2 bus fares, rail fare cap",
+   "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026"
   },
   {
-   "title": "Bank of England: December 2026 decision",
+   "title": "Bank of England holds rates at 4% in tight vote",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
   },
   {
-   "title": "Yahoo/PA: Burnham 10-year plan",
-   "url": "https://www.yahoo.com/news/politics/articles/burnham-promises-scrap-lords-policy-150304640.html"
+   "title": "2026 set to be UK's warmest year on record",
+   "url": "https://britishbulletin.com/uk-to-have-warmest-year-ever-in-2026-met-office-says-uk-news/"
   }
  ]
 }
