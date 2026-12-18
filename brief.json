@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18T05:55+00:00",
+ "updated": "2026-12-18T17:42+00:00",
  "en": {
-  "greeting": "Good morning — Friday 18 December",
+  "greeting": "Good evening — Friday 18 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Iran hits record eight tankers in a day near Hormuz",
-      "d": "Iran struck at least eight oil tankers across the Gulf in 24 hours, its biggest daily toll of the war, in retaliation for the US blockade, deepening fears for global oil supplies.",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+      "t": "Iran hits eight oil tankers in a single day",
+      "d": "Iran's Revolutionary Guards struck at least eight tankers around Hormuz and off Fujairah within 24 hours, the most since the war began. Brent crude is near $90 and heading for a 5% weekly gain.",
+      "u": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/"
      },
      {
-      "t": "Wall Street soars as AI stocks rally; Nasdaq up 4%",
-      "d": "The S&P 500 jumped 3.2% and the Nasdaq 4.1% on Thursday, led by Nvidia and Micron, as investors piled back into AI-linked shares after recent sell-offs.",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+      "t": "Congress overrides Trump's veto of Epstein files law",
+      "d": "The Senate joined the House in overturning Trump's veto, so the second Epstein Files Transparency Act becomes law, a rare rebuke from his own party.",
+      "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
      },
      {
-      "t": "Lutnick grilled by senators over Nvidia chip scandal",
-      "d": "Commerce Secretary Howard Lutnick faced bipartisan anger over Nvidia chips reaching China, blaming other officials and predicting an indictment the Attorney General then disowned.",
-      "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
+      "t": "Zelensky sees holiday truces as path to ceasefire",
+      "d": "Zelensky called Russia's proposed holiday truces a 'good chance' for a lasting ceasefire, but wants one unbroken pause from 24 December to 8 January instead of three short ones.",
+      "u": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Cuba boosts defences as US military pressure grows",
-      "d": "Cuba has revised emergency plans for possible US air strikes and accused Washington of stepping up surveillance, while still calling for diplomacy.",
-      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      "t": "Israel advances 3,000+ West Bank settler homes",
+      "d": "Israel moved forward plans for more than 3,000 settlement homes in the occupied West Bank, drawing strong international criticism.",
+      "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
      },
      {
-      "t": "Romania says it foiled Russian-linked sabotage plots",
-      "d": "Romania's defence ministry says it stopped several plots since late November targeting a NATO airbase, arms makers and energy sites, using recruits hired via Telegram.",
-      "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+      "t": "Egypt to train Gaza's new police force",
+      "d": "The Board of Peace and Egypt agreed that Egypt will train Gaza's new police, a key step in the territory's post-war security plan.",
+      "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
      },
      {
-      "t": "UN envoys demand Israel quit Syria after peacekeepers killed",
-      "d": "Security Council members called for Israeli forces to withdraw from southern Syria after four UN peacekeepers were killed by Israeli shelling in the Golan.",
-      "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+      "t": "US says China misquoted Trump on Taiwan",
+      "d": "The State Department said a remark Beijing attributed to Trump about Taiwan's leader was inaccurate, after his call with Xi Jinping.",
+      "u": "https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/"
      },
      {
-      "t": "Maduro asks US court to drop charges, citing immunity",
-      "d": "Venezuela's Nicolás Maduro has asked a US court to dismiss the charges against him, arguing he is protected by sovereign immunity as a head of state.",
-      "u": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+      "t": "More people left the US than arrived",
+      "d": "Census figures show negative net migration in the year to July 2026, the first time since the 1950s, reflecting the immigration crackdown.",
+      "u": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
      }
     ]
    },
@@ -52,19 +52,24 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Senate panel wants Nvidia's board to testify",
-      "d": "A US Senate committee has asked Nvidia's board chair and several directors to testify publicly over how its chips reached banned buyers.",
-      "u": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+      "t": "Bank of England holds rates at 4% in 5-4 vote",
+      "d": "Four members wanted a rise, and the Bank signalled a hike is possible in February. It cut next year's inflation forecast to 4% as energy prices fall.",
+      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
      },
      {
-      "t": "SpaceX shares rise as Musk denies AI chip report",
-      "d": "Elon Musk called a report that SpaceX is building its own AI chip with Broadcom \"not true\"; SpaceX stock still rose amid the wider tech rally.",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-223043232.html"
+      "t": "Micron and Nike slide; Wall Street drifts",
+      "d": "Micron fell about 8% despite record results on a weaker memory outlook, and Nike dropped after forecasting lower sales, cooling Thursday's AI rally.",
+      "u": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/"
      },
      {
-      "t": "US migration rate hits 72-year low",
-      "d": "New Census figures show the lowest US migration rate in 72 years, as the deportation drive and tighter rules cut arrivals, with knock-on effects for labour supply.",
-      "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
+      "t": "US may delay higher Canada car tariffs",
+      "d": "The US ambassador to Canada said the 1 January auto tariff rise could be postponed if trade talks make progress.",
+      "u": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
+     },
+     {
+      "t": "OpenAI hires for retail investors ahead of IPO",
+      "d": "A job ad for a retail investor relations lead suggests OpenAI expects ordinary investors to buy a big share of its planned 2027 listing.",
+      "u": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
      }
     ]
    },
@@ -72,29 +77,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic offers $100m to test Claude's biology ideas",
-      "d": "Anthropic published 270 research 'conjectures' on possible drug targets found by Claude agents in genomics data, plus up to $100m in grants for labs to test them. None are peer-reviewed yet.",
-      "u": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
+      "t": "EU fines TikTok €1.9bn over addictive design",
+      "d": "The largest Digital Services Act fine yet targets infinite scroll and autoplay. Regulators want changes such as curfews for minors; TikTok will appeal.",
+      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
      },
      {
-      "t": "Newsweek sues OpenAI over AI training",
-      "d": "Newsweek filed a proposed class action in Manhattan accusing OpenAI of scraping its articles without permission to train models, joining over 160 US copyright suits against AI firms.",
-      "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+      "t": "Microsoft and Amazon join White House AI safety pact",
+      "d": "They join Google, OpenAI, Anthropic and others in a voluntary framework calling for safety teams, audits and board oversight of AI.",
+      "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
      },
      {
-      "t": "US to require location tracking on AI chips",
-      "d": "Lutnick said a rule forcing chipmakers to add location-verification software, to stop smuggling to China, is expected within weeks.",
-      "u": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+      "t": "Claude adds voice dictation and voice tasks",
+      "d": "Anthropic's Quick Write beta lets users dictate text in most desktop apps, and voice mode can now carry out tasks.",
+      "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
      },
      {
-      "t": "Canada's Carney warns of AI-powered cyberattacks",
-      "d": "Mark Carney urged Canadians and institutions to prepare for digital disruptions, warning cyberattacks could shut down cities for a time, after a large government data breach.",
-      "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
+      "t": "Mistral launches open models Mistral 5 Flash and Nano",
+      "d": "The French firm pitches the open-weight models to European businesses as rivals to Chinese open AI; Nano runs on a single GPU.",
+      "u": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
      },
      {
-      "t": "NASA's Roman telescope snaps 300 million stars",
-      "d": "A 10-billion-pixel panorama of the Milky Way from the Nancy Grace Roman Space Telescope captures about 300 million stars in one image.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
+      "t": "Apple signs $8.5bn US memory deal with Micron",
+      "d": "Apple will buy memory made at Micron's Virginia plant for its own 5G modems from 2028, part of its US manufacturing push.",
+      "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory"
+     },
+     {
+      "t": "Hackers breach US Justice Dept alert system",
+      "d": "Attackers using an AI-driven hacking toolkit copied files from a legacy emergency alert system, which has been taken offline.",
+      "u": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
      }
     ]
    },
@@ -102,24 +112,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Swinging blood pressure linked to higher stroke risk",
-      "d": "Large swings in blood pressure were tied to more strokes and deaths even after accounting for average readings, suggesting variability matters too.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
+      "t": "Anthropic offers $100m to test AI biology ideas",
+      "d": "It published hundreds of AI-generated biology hypotheses and will fund scientists to test them, though some question AI setting research priorities.",
+      "u": "https://www.anthropic.com/conjectures"
      },
      {
-      "t": "Arctic microbe eats like an animal, fixes carbon like a plant",
-      "d": "Scientists found an Arctic bacterium that both feeds on other matter and captures carbon, a mix of traits that may affect how the region stores carbon.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+      "t": "Map reveals dozens of Milky Way 'superbubbles'",
+      "d": "A 3D dust map found 30 giant bubbles blown out of the galaxy's disc, which may explain the mysterious Radcliffe Wave of gas near the Sun.",
+      "u": "https://www.nature.com/articles/d41586-026-03997-x"
      },
      {
-      "t": "Offshore wind farms are reshaping the North Sea floor",
-      "d": "North Sea wind farms shift up to 1.5 million tonnes of mud and its carbon each year, a side effect researchers say planners should track.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
-     },
-     {
-      "t": "New climate fund approves first $84m",
-      "d": "A new fund for climate losses approved its first $84m for five vulnerable countries, a small but symbolic start after years of talks.",
-      "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+      "t": "AI data centres' water use is huge, studies show",
+      "d": "New research shows data centres consume most of the water they draw, with US sites using about 104 million gallons a day.",
+      "u": "https://www.nature.com/articles/d41586-026-04017-8"
      }
     ]
    },
@@ -127,44 +132,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham's 10-year plan: £2 bus fares, rail fare cap",
-      "d": "The PM's 'Hope for Britain' plan includes a £60bn council housing fund, a £2 bus fare cap from January, a 60p-a-mile long-distance rail cap and free buses for 16-17s.",
-      "u": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026"
+      "t": "King seeks assurances on Burnham's plan to scrap Lords",
+      "d": "Burnham wants a 400-member elected Senate to replace the House of Lords. The Palace asked that expert scrutiny be kept; Burnham promised to seek consensus.",
+      "u": "https://www.ibtimes.co.uk/king-charles-seeks-assurances-andy-burnham-unveils-plans-400-member-senate-replace-lords-1839546"
      },
      {
-      "t": "Bank of England holds rates at 4% in tight vote",
-      "d": "The Bank kept interest rates at 4% in a 5-4 vote, with policymakers split on whether inflation is easing fast enough.",
-      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      "t": "Two Iranians jailed for spying on London journalists",
+      "d": "A London court sentenced two Iranian nationals for spying on staff of a Persian-language broadcaster, highlighting Tehran's targeting of critics abroad.",
+      "u": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
      },
      {
-      "t": "2026 set to be UK's warmest year on record",
-      "d": "The Met Office expects 2026 to beat 2025 as the UK's warmest year, averaging about 10.24C, after a hot summer and England's driest July on record.",
-      "u": "https://britishbulletin.com/uk-to-have-warmest-year-ever-in-2026-met-office-says-uk-news/"
+      "t": "Flu keeps hospitals under heavy pressure",
+      "d": "About 5,700 flu patients a day were in English hospitals last week, 81% more than a year ago, as the NHS urges people to get jabbed before Christmas.",
+      "u": "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月18日星期五",
+  "greeting": "晚安 — 12月18日星期五",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "伊朗單日襲擊八艘油輪創紀錄",
-      "d": "伊朗在24小時內襲擊海灣至少八艘油輪，為開戰以來單日最多，稱是報復美國封鎖，加深外界對全球石油供應的憂慮。",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+      "t": "伊朗一日內襲擊八艘油輪",
+      "d": "伊朗革命衞隊24小時內在荷姆茲海峽及富查伊拉對開海域襲擊至少八艘油輪，是開戰以來單日最多。布蘭特期油逼近90美元，本周料升約5%。",
+      "u": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/"
      },
      {
-      "t": "美股急升 AI股帶動納指漲4%",
-      "d": "美股周四大漲，標普500指數升3.2%，納斯達克升4.1%，Nvidia及Micron領漲，投資者在早前拋售後重新買入AI相關股份。",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+      "t": "國會推翻特朗普否決 愛潑斯坦檔案法生效",
+      "d": "參議院繼眾議院後推翻特朗普的否決，第二部《愛潑斯坦檔案透明法》正式成為法律，屬共和黨罕見反對總統。",
+      "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
      },
      {
-      "t": "美商務部長盧特尼克就Nvidia晶片醜聞受參議員質詢",
-      "d": "美國商務部長盧特尼克就Nvidia晶片流入中國遭兩黨議員猛烈批評，他把責任推給其他官員，又預告有人將被起訴，但司法部長隨即否認知情。",
-      "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
+      "t": "澤連斯基：節日停火是持久停火良機",
+      "d": "澤連斯基形容俄方建議的節日停火是達成持久停火的「好機會」，但要求由12月24日至1月8日不間斷停火，而非三次短暫停火。",
+      "u": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
      }
     ]
    },
@@ -172,24 +177,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "古巴加強防衛 應對美國軍事壓力",
-      "d": "古巴修訂應對美國可能空襲的緊急計劃，指控華府加強監視，但仍呼籲以外交途徑解決。",
-      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      "t": "以色列推進西岸逾3000個屯墾單位",
+      "d": "以色列推進在佔領區約旦河西岸興建逾3000個屯墾住宅單位的計劃，惹國際強烈批評。",
+      "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
      },
      {
-      "t": "羅馬尼亞稱挫敗多宗俄羅斯策劃的破壞行動",
-      "d": "羅馬尼亞國防部表示，自11月底以來挫敗多宗針對北約空軍基地、軍火廠及能源設施的破壞圖謀，涉事者經Telegram招募。",
-      "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+      "t": "埃及將培訓加沙新警隊",
+      "d": "「和平委員會」與埃及達成協議，由埃及培訓加沙新警隊，是戰後安全安排的重要一步。",
+      "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
      },
      {
-      "t": "聯合國維和人員遇襲身亡 多國要求以軍撤出敘利亞",
-      "d": "四名聯合國維和人員在戈蘭高地被以色列炮擊身亡後，安理會成員要求以軍撤出敘利亞南部。",
-      "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+      "t": "美國指中方錯引特朗普涉台言論",
+      "d": "美國國務院表示，北京在特朗普與習近平通話後引述他有關台灣領導人的說法並不準確。",
+      "u": "https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/"
      },
      {
-      "t": "馬杜羅以主權豁免為由要求撤銷美國控罪",
-      "d": "委內瑞拉的馬杜羅要求美國法院撤銷對他的控罪，指他作為國家元首享有主權豁免。",
-      "u": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+      "t": "美國出現人口淨移出",
+      "d": "人口普查數據顯示，截至2026年7月的一年，離開美國的人多於移入，是1950年代以來首次，反映移民打壓政策。",
+      "u": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
      }
     ]
    },
@@ -197,19 +202,24 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "參議院委員會要求Nvidia董事會作證",
-      "d": "美國參議院一個委員會要求Nvidia董事會主席及多名董事公開作證，交代其晶片如何流入被禁買家手中。",
-      "u": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+      "t": "英倫銀行以5比4維持利率4厘",
+      "d": "四名委員主張加息，央行暗示最快2月加息；因能源價格回落，下調明年通脹預測至4%。",
+      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
      },
      {
-      "t": "馬斯克否認自研AI晶片報道 SpaceX股價上升",
-      "d": "馬斯克否認SpaceX與Broadcom合作自研AI晶片的報道，稱「不屬實」；SpaceX股價仍隨科技股反彈上升。",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-223043232.html"
+      "t": "Micron及Nike股價急跌 美股反覆",
+      "d": "Micron業績創新高但記憶體前景轉弱，股價跌約8%；Nike預測銷售下跌亦急挫，周四的AI升浪降溫。",
+      "u": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/"
      },
      {
-      "t": "美國移民率跌至72年新低",
-      "d": "美國人口普查局最新數據顯示，移民率跌至72年來最低，反映遣返行動及收緊政策令入境人數下降，或影響勞動力供應。",
-      "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
+      "t": "美或押後提高加拿大汽車關稅",
+      "d": "美國駐加拿大大使表示，若貿易談判有進展，原定1月1日上調的汽車關稅可能押後。",
+      "u": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
+     },
+     {
+      "t": "OpenAI招聘散戶投資者關係主管",
+      "d": "OpenAI招聘散戶投資者關係職位，顯示其預期散戶將認購2027年上市計劃的大部分股份。",
+      "u": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
      }
     ]
    },
@@ -217,29 +227,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic撥一億美元資助驗證Claude生物學假設",
-      "d": "Anthropic公布由Claude代理分析基因數據得出的270項潛在藥物標靶「猜想」，並撥最多一億美元資助實驗室驗證，惟暫未經同行評審。",
-      "u": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
+      "t": "歐盟以成癮設計罰TikTok 19億歐元",
+      "d": "這是《數碼服務法》至今最大罰款，針對無限捲動及自動播放；當局要求設宵禁等措施保護未成年人，TikTok將上訴。",
+      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
      },
      {
-      "t": "《新聞周刊》入稟控告OpenAI侵犯版權",
-      "d": "《新聞周刊》在曼哈頓提出集體訴訟，指控OpenAI未經許可抓取其文章訓練模型，是美國逾160宗針對AI公司的版權訴訟之一。",
-      "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+      "t": "Microsoft及Amazon加入白宮AI安全協議",
+      "d": "兩家公司加入Google、OpenAI、Anthropic等簽署的自願框架，承諾設立安全團隊、審計及董事會監督。",
+      "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
      },
      {
-      "t": "美國將要求AI晶片加裝定位核實軟件",
-      "d": "盧特尼克表示，強制晶片商加裝定位核實軟件、以防晶片走私到中國的規則，預計數周內推出。",
-      "u": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+      "t": "Claude新增語音輸入及語音執行任務",
+      "d": "Anthropic推出Quick Write測試版，可在大部分電腦應用程式中以語音輸入文字，語音模式亦可執行任務。",
+      "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
      },
      {
-      "t": "加拿大總理卡尼警告AI網絡攻擊風險",
-      "d": "加拿大總理卡尼呼籲市民及機構為數碼中斷做好準備，警告網絡攻擊可令城市一度停擺，此前政府曾發生大規模資料外洩。",
-      "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
+      "t": "Mistral推開源模型Mistral 5 Flash及Nano",
+      "d": "法國Mistral向歐洲企業推介這兩款開放權重模型，挑戰中國開源AI；Nano可在單一GPU運行。",
+      "u": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
      },
      {
-      "t": "NASA羅曼望遠鏡一張相拍下三億粒星",
-      "d": "NASA羅曼太空望遠鏡拍攝一幅百億像素的銀河全景，單張影像便收錄約三億粒恒星。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
+      "t": "Apple與Micron簽85億美元美國記憶體協議",
+      "d": "Apple將由2028年起採購Micron維珍尼亞州廠房生產的記憶體，用於自家5G數據機，配合在美生產計劃。",
+      "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory"
+     },
+     {
+      "t": "黑客入侵美國司法部緊急警報系統",
+      "d": "攻擊者利用AI黑客工具，從舊有緊急警報系統複製檔案，系統已離線。",
+      "u": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
      }
     ]
    },
@@ -247,24 +262,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "血壓波動大或增中風風險",
-      "d": "研究發現，即使計及平均血壓，血壓大幅波動仍與較高中風及死亡風險相關，顯示波動本身亦值得關注。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
+      "t": "Anthropic撥1億美元驗證AI生物學假說",
+      "d": "公司公布數百項由AI提出的生物學假說，資助科學家驗證；有學者擔心AI主導研究方向。",
+      "u": "https://www.anthropic.com/conjectures"
      },
      {
-      "t": "北極新細菌兼具動物與植物特性",
-      "d": "科學家在北極發現一種細菌，既會進食其他物質，又能像植物般固碳，或影響該地區儲存碳的方式。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+      "t": "新地圖揭銀河系數十個「超級氣泡」",
+      "d": "以三維星際塵埃地圖找到30個衝出銀河盤面的巨大氣泡，或可解釋太陽附近神秘的「拉德克利夫波」。",
+      "u": "https://www.nature.com/articles/d41586-026-03997-x"
      },
      {
-      "t": "離岸風場正大規模改變北海海床",
-      "d": "研究指北海風場每年搬動多達150萬噸海泥及其中的碳，規劃者應留意這副作用。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
-     },
-     {
-      "t": "新氣候基金批出首筆8,400萬美元",
-      "d": "新成立的氣候損失基金批出首筆8,400萬美元予五個脆弱國家，經多年談判後算是小規模但具象徵意義的起步。",
-      "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+      "t": "研究揭AI數據中心耗水驚人",
+      "d": "新研究顯示數據中心消耗大部分所抽取的水，美國數據中心每日用水約1.04億加侖。",
+      "u": "https://www.nature.com/articles/d41586-026-04017-8"
      }
     ]
    },
@@ -272,19 +282,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸十年大計：巴士車費£2、長途火車票設上限",
-      "d": "首相賓咸公布「希望英國」十年計劃，包括600億英鎊市建房屋基金、明年1月起巴士車費上限£2、長途火車每英里60便士上限，以及16至17歲免費乘巴士。",
-      "u": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026"
+      "t": "英王就賓咸廢除上議院計劃尋求保證",
+      "d": "賓咸擬以400人民選參議院取代上議院；王室要求保留專業審議功能，賓咸承諾尋求共識。",
+      "u": "https://www.ibtimes.co.uk/king-charles-seeks-assurances-andy-burnham-unveils-plans-400-member-senate-replace-lords-1839546"
      },
      {
-      "t": "英倫銀行以5比4維持利率4厘",
-      "d": "英倫銀行以5票對4票維持利率於4厘，委員對通脹回落速度意見分歧。",
-      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      "t": "兩伊朗人在倫敦監視記者被判刑",
+      "d": "倫敦法院判處兩名伊朗人監視一間波斯語廣播機構員工罪成，凸顯德黑蘭針對海外批評者。",
+      "u": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
      },
      {
-      "t": "氣象局：2026年將成英國有紀錄以來最暖一年",
-      "d": "英國氣象局預計2026年將超越2025年，成為最暖一年，平均氣溫約攝氏10.24度，今年夏天炎熱，英格蘭更錄得最乾燥的7月。",
-      "u": "https://britishbulletin.com/uk-to-have-warmest-year-ever-in-2026-met-office-says-uk-news/"
+      "t": "流感令醫院持續承受重壓",
+      "d": "上周英格蘭醫院平均每日有約5700名流感病人，較去年同期多81%；NHS呼籲市民聖誕前接種疫苗。",
+      "u": "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
      }
     ]
    }
@@ -292,92 +302,96 @@
  },
  "sources": [
   {
-   "title": "Iran hits record eight tankers in a day near Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+   "title": "Iran hits eight oil tankers in a single day",
+   "url": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/"
   },
   {
-   "title": "Wall Street soars as AI stocks rally; Nasdaq up 4%",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+   "title": "Congress overrides Trump's veto of Epstein files law",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
   },
   {
-   "title": "Lutnick grilled by senators over Nvidia chip scandal",
-   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
+   "title": "Zelensky sees holiday truces as path to ceasefire",
+   "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
   },
   {
-   "title": "Cuba boosts defences as US military pressure grows",
-   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+   "title": "Israel advances 3,000+ West Bank settler homes",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
   },
   {
-   "title": "Romania says it foiled Russian-linked sabotage plots",
-   "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+   "title": "Egypt to train Gaza's new police force",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
   },
   {
-   "title": "UN envoys demand Israel quit Syria after peacekeepers killed",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+   "title": "US says China misquoted Trump on Taiwan",
+   "url": "https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/"
   },
   {
-   "title": "Maduro asks US court to drop charges, citing immunity",
-   "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+   "title": "More people left the US than arrived",
+   "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
   },
   {
-   "title": "Senate panel wants Nvidia's board to testify",
-   "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
-  },
-  {
-   "title": "SpaceX shares rise as Musk denies AI chip report",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-223043232.html"
-  },
-  {
-   "title": "US migration rate hits 72-year low",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
-  },
-  {
-   "title": "Anthropic offers $100m to test Claude's biology ideas",
-   "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
-  },
-  {
-   "title": "Newsweek sues OpenAI over AI training",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
-  },
-  {
-   "title": "US to require location tracking on AI chips",
-   "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
-  },
-  {
-   "title": "Canada's Carney warns of AI-powered cyberattacks",
-   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
-  },
-  {
-   "title": "NASA's Roman telescope snaps 300 million stars",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
-  },
-  {
-   "title": "Swinging blood pressure linked to higher stroke risk",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
-  },
-  {
-   "title": "Arctic microbe eats like an animal, fixes carbon like a plant",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
-  },
-  {
-   "title": "Offshore wind farms are reshaping the North Sea floor",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
-  },
-  {
-   "title": "New climate fund approves first $84m",
-   "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
-  },
-  {
-   "title": "Burnham's 10-year plan: £2 bus fares, rail fare cap",
-   "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026"
-  },
-  {
-   "title": "Bank of England holds rates at 4% in tight vote",
+   "title": "Bank of England holds rates at 4% in 5-4 vote",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
   },
   {
-   "title": "2026 set to be UK's warmest year on record",
-   "url": "https://britishbulletin.com/uk-to-have-warmest-year-ever-in-2026-met-office-says-uk-news/"
+   "title": "Micron and Nike slide; Wall Street drifts",
+   "url": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/"
+  },
+  {
+   "title": "US may delay higher Canada car tariffs",
+   "url": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
+  },
+  {
+   "title": "OpenAI hires for retail investors ahead of IPO",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+  },
+  {
+   "title": "EU fines TikTok €1.9bn over addictive design",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+  },
+  {
+   "title": "Microsoft and Amazon join White House AI safety pact",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+  },
+  {
+   "title": "Claude adds voice dictation and voice tasks",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+  },
+  {
+   "title": "Mistral launches open models Mistral 5 Flash and Nano",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+   "title": "Apple signs $8.5bn US memory deal with Micron",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory"
+  },
+  {
+   "title": "Hackers breach US Justice Dept alert system",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  {
+   "title": "Anthropic offers $100m to test AI biology ideas",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "title": "Map reveals dozens of Milky Way 'superbubbles'",
+   "url": "https://www.nature.com/articles/d41586-026-03997-x"
+  },
+  {
+   "title": "AI data centres' water use is huge, studies show",
+   "url": "https://www.nature.com/articles/d41586-026-04017-8"
+  },
+  {
+   "title": "King seeks assurances on Burnham's plan to scrap Lords",
+   "url": "https://www.ibtimes.co.uk/king-charles-seeks-assurances-andy-burnham-unveils-plans-400-member-senate-replace-lords-1839546"
+  },
+  {
+   "title": "Two Iranians jailed for spying on London journalists",
+   "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
+  },
+  {
+   "title": "Flu keeps hospitals under heavy pressure",
+   "url": "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
   }
  ]
 }
