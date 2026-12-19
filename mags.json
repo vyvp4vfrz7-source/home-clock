@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:42Z",
+ "updated": "2026-12-19T06:31Z",
  "mags": [
   {
    "key": "soho",
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "Math Puzzle: Can you pick the lock?",
+     "u": "https://www.scientificamerican.com/article/math-puzzle-pick-lock/",
+     "d": "Crack a worn-out combination lock in this math puzzle",
+     "img": ""
+    },
+    {
      "t": "Desert exoplanets like Arrakis in Dune are more common than you might think",
      "u": "https://www.scientificamerican.com/article/desert-exoplanets-like-arrakis-in-dune-are-more-common-than-you-might-think/",
      "d": "On the fictional desert planet in Dune: Part Three, the ocean has evaporated. Astrobiologists say this likely isn’t rare in our universe",
@@ -235,12 +241,6 @@
      "t": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
      "u": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
      "d": "The company is spending up to $100 million to fund research that can verify or disprove the theories that its AI model has found",
-     "img": ""
-    },
-    {
-     "t": "How Christmas church bells ring in hidden mathematical patterns",
-     "u": "https://www.scientificamerican.com/article/how-christmas-church-bells-ring-in-hidden-mathematical-patterns/",
-     "d": "Church bell ringers turned numerical permutations into music long before mathematicians formalized the theory behind it",
      "img": ""
     }
    ]
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "What Researchers Can Learn from Magnus, a Minivan-Sized Shark",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2ItNF82bkM0YmMxRnlNaFNYdElCUFJ3aFZjY2oxY3hiVnhOblNtd2djWWlPa2dPU0xrejU2Q1ZPQnJxMlI2Zi15ci1Yc0lsd0UzcGJLZEVFb2gtbldUNjRqMmdGbWVvWUtRVEo4RXRDdmdUQkZ1dFZwVXlZemVwTUR2SmlfM1FCZW11VldSal9jeU1lRUE?oc=5",
+     "t": "7 Citizen Science Trips Where You Can Help the Planet",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWdFb1NRU3Q3aERFaDliSzMyYmVNVzFFV19RZ2p0YTF3eTg4UGxLN2tycmZuT2R0eXBjZ3dSQ0ZxUjlmbTVteUxnUDJQSTR6X1NKeURwblZhcHAwSk5QYmJPWFNaRTAtcWRPbm1ybmhRTXgwUDZJTldRMjk5OUhkc0ozSUpCWGRqVGR2X1ZNVzV4c044Tl9qb2xJODlIOTVJNmF5Q0xTMExaZw?oc=5",
      "d": "",
      "img": ""
     }

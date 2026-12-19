@@ -1,20 +1,20 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'End of the peer show' and 'The King Lords it over PM'",
-  "d": "Most of Friday's papers focus on the King's response to the government's proposal to replace the House of Lords.",
-  "u": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo",
-  "when": "2026-12-18T05:31:48+00:00"
+  "t": "'Museum state' and 'In the bleak Mid-Windsor'",
+  "d": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
+  "u": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo",
+  "when": "2026-12-19T05:20:25+00:00"
  },
  "papers": [
   {
    "k": "the_times",
    "en": "The Times",
    "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/c5ce/live/3b7ab8f0-fa67-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "'King warns Burnham over plan to scrap Lords.'",
-   "sum": "In a rare move, Buckingham Palace has warned the prime minister about scrapping the House of Lords, the Times reports. The paper understands the Palace was briefed on the proposal and is \"discussing with the government further details about the practicalities\", a Palace spokesman said. The paper describes the \"ten-year blueprint\" as triggering a \"constitutional row\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/dd20/live/d5d7b620-fb2d-11f1-b462-6bbda1ac84cb.jpg",
+   "head": "'No 10 and Palace rift over Lords plan grows.'",
+   "sum": "The Times says tensions are rising between No 10 and Buckingham Palace. According to the paper, King Charles has \"significant reservations\" and felt it was his constitutional duty to voice them to the public.",
    "top": [
     {
      "t": "‘I won’t stop banging on about women’s health research — I wouldn’t be here without it’",
@@ -25,12 +25,12 @@
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOME9janVBUmlpZXFPX3dDcEs4dlNFOHhvazd0NmZfdzhYLTlJLXdKWGtRM1k4UG1DTDM1TGVaM2VLaWU3T09WaXNwYWIyZDB0NklYN3hFTzFOa0dyczY3YXpsVTl6ZDZUSjh2Z3BMYzA4RURDMjAzbkw2SnJCZUwwQ3Q5MnVpX0FyZkVyaWowOWgwUGUyemxrVzE2RjNpenJkSGwwZ3Bzb3FCeGtjdGFRRE9IdHZFUXh3Z2c?oc=5"
     },
     {
-     "t": "My tenants have ignored my £100 rent increase — what can I do?",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVFmbnZZVlJUU1VlaEpPMUFGOFIzdWh2LVVJcHE4ckdsN1dwZHR4X0lQRWtrRlVtS2FxaVJYWVhyd1Nxb3RyRXZHYkdhSnlRQnhGUzVwamlzR2JncmVtY21ja1J0cmdGQ2cxVXo5NXRlRFZDQUNwZFctdWhSXy05S0lqMElidjVVQmJ4emxoSmNocE5HV3VLX0hnUjFXNkx3enYzT256c1JfSnM5akp6TGRVcHF4Rk9wZ3F4TTJIR04yX2Vo?oc=5"
+     "t": "Richard Glossip: death row inmate who had three ‘last meals’ is freed",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGFmb1pGeGw3cnFBeU9wM0dMbk1UajhxODZWQVV3QncxR0s2X3FPc1NEaDN0dm5Oc3pqMl95bEp3LXZVNEEtajl0NDlvOUFxUlJFZV9SSTFVRkxvR25XazBqNW44ajhXemk2bHZCbnBRSXZSWngySERDUGdGeXhoMm9rc2QxVkpPOUlheTNQRWJOVVlLY1pPeHh3M3luOUZT?oc=5"
     },
     {
-     "t": "Andy Burnham has two big challenges for House of Lords plan",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVdGcXJLU00wVjFQcDBJSWVxV19oTWo3T1BhdEpYam5taU84TFZBWV9wX01ETE9LQzljcG1iRWFjNDhEcVRjbFFtd2xfc1FNbllsT2JrY21WUnRiRlFITUZLc3h4WGxrZl9YODF4OVZsNk1aNU1zUFl0U3FBa0Q4aW0wV2Z4aXA2eWdSZ0NDb2w?oc=5"
+     "t": "‘Rave church’ priest Chris Brain jailed for 16 years for rape and assaults",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXB2dms3VkNIMERLN2xadjA5OTJtb2xGOWFrbXJDTl9KNUJCdkNHMWpXUkU1WlRvemlqSlRaVWdwLXNWTzFIT3NRVDdiV2NPaUQzeFBHQmpNaWpSdzJrOGc5eFh3YWRlZy00NmV5YlhZTVctQzBSdlBwOUJuNzlzX2l4enBRcHJjN1BRbk1zamJDNEdoOVVtYXNpbklndkV5cGxr?oc=5"
     },
     {
      "t": "Officer who lifted police dog by collar removed from frontline duties",
@@ -42,29 +42,29 @@
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/the_guardian.jpg",
-   "head": "'All change: Burnham's sweeping plan for \"a more hopeful Britain\".'",
-   "sum": "Meanwhile, the Guardian reports on a more positive line about the PM's move for \"a more hopeful Britain\". The 200-page policy blueprint is focused on \"Burnham's favourite themes of devolution, reindustralisation and public control\", the paper includes.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/794/cpsprodpb/6fbe/live/14ff3710-fb33-11f1-83aa-1be806eb3ef7.jpg",
+   "head": "'\"We can't be a museum state\", says Burnham.'",
+   "sum": "The Guardian also leads on Burnham's \"museum state\" comment to the BBC. Elsewhere, actors Timothée Chalamet and Zendaya are pictured as the paper reports on \"huge\" box office success for the final instalment in the Dune trilogy.",
    "top": [
+    {
+     "t": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5"
+    },
+    {
+     "t": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5"
+    },
     {
      "t": "As human rights lawyers, we had always regarded Australia as a safe place to be a Jew. After Bondi, we no longer do",
      "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPekdKaFU0MFl6bmR1YldYZTRNSE1vMFhfQTBuVEhxa2pYNWVubU9xVEt0LVBUU3lRdFBKbmJEMHRoLWo4em9wRGNNUW9iVTFrQVBZRDZpbDVESmRGeTZYTF9xd0N4Y1hFVlpDNzNyeUs3RFpsdmZtTUZuTzF0Z2ZfeVhTUEotdDBOSFhYSDJrR0gxTUw5T1BlNW4tRzVpX0FDaUViVFdaZnlUY1NfVEFYdVdzTTAzMGhqR2pnTGJQTUN5cDJqZHV5cHd0YlN5QUstNVhkNklTNFBtMVRvMnNiN2xFYTV1ZWFxOEhkTERPd2xNNklWZkxBeHdqcGFnNXRFVTBxa3NTY0ZGbERxM3c?oc=5"
     },
     {
+     "t": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5"
+    },
+    {
      "t": "New York City is demolishing this public housing development. The tenants are fighting back",
      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNjWWpZWmtzNjdpMHJOVWdSS2s0QW81b1dvR2dQZzd0aF9QTXVpcVdUMGpTUXZHanFyXzhENTdHMXNNU2gtVFd4aktlQVpnbUFpODhYZ3NiQWVITjRNejFPRV82bHZmTGdtYVZnZDdQekt6OXdnWnQyTkFBZzRfSFBjbmQ?oc=5"
-    },
-    {
-     "t": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEtINml1QWlnS3hzcWwzLUdFTjBIVjJqbVZjN2lpcjlxWk82S3QxamJtUE16VjhYaWZpSUs4RHFpbEFtclZjV04tV2VNcVdnajFOS1NBMnp1dVIzOFYzTnNhYVNlc3pTWjlVSF9iWmJmcUx3c1ZFOG5NVkVCOEVhZjZqQWFweTg2VUlQeGo5VGFSTzcySnlEM25nS0hPZlI1eFNyNnhJdWxSTl9PeF9PWWRuYWNoRUgzdGVsb3hCbGE1VDVKRmxmZGtxUXpsMTNqRmxualdUT3hVcVB1bVE?oc=5"
-    },
-    {
-     "t": "JD Vance is sampling the language of the left. Will he ever choose a lane? | Ted Widmer",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14bWxWb193UzdveTE3N0h1Wi1hanpsX0FlX3FvU0plaVdXb0RXRkUxaG1OV25iRmxNZUpRbDlVdFc3blUzem1BNkhxZVY5a2tNeldmaUdWTFQwS21yVXNrdVJkNXdxR2JoeHR1T1pZSmlocy1NNTB6bVhWRQ?oc=5"
-    },
-    {
-     "t": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5"
     }
    ]
   },
@@ -72,9 +72,9 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/daily_telegraph.jpg",
-   "head": "'Growth? He can't even spell it.'",
-   "sum": "The Daily Telegraph noticed the word \"growth\" was misspelt in Burnham's 200-page document on his decade-long plan for the UK. The DT includes criticism from the opposition leader Kemi Badenoch who said the error \"told you everything about this government\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1040/cpsprodpb/503e/live/73a26a40-fb2d-11f1-83aa-1be806eb3ef7.jpg",
+   "head": "'Cambridge chancellor \"smeared\" after Arday.'",
+   "sum": "Lord Chris Smith, the chancellor of the University of Cambridge, has accused the university of \"using kiss with student\" to distract from \"its handling of the Jason Arday crisis\". The university has confirmed it has investigated the Labour peer over claims of sexual misconduct - allegations he contests. He has temporarily stepped back from duties.",
    "top": [
     {
      "t": "Sonny Baker lives up to £2m price tag as England blow South Africa away",
@@ -91,10 +91,6 @@
     {
      "t": "Intelligence failings not to blame for Bondi terror, inquiry finds",
      "u": "https://www.telegraph.co.uk/world-news/2026/12/18/bondi-beach-terror-antisemitism-royal-commission-report/"
-    },
-    {
-     "t": "Fatal anthrax outbreak in Kenya linked to contaminated hippo meat",
-     "u": "https://www.telegraph.co.uk/global-health/science-and-disease/kenya-anthrax-outbreak-linked-to-contaminated-hippo-meat/"
     }
    ]
   },
@@ -102,29 +98,29 @@
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/financial_times.jpg",
-   "head": "'Burnham's vision for replacing Lords prompts Palace to ask for assurances.'",
-   "sum": "Meanwhile the Financial Times frames the story as the Palace is asking for \"assurances\" that the prime minister's move to replace the Lords does not backfire. Burnham's plan is to remove the unelected lawmakers and install representatives from across the UK, the paper reports.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/5368/live/351e94a0-fb2e-11f1-857b-116d6e26972c.jpg",
+   "head": "'EU takes aim at British filmmaking.'",
+   "sum": "The EU is reviewing rules on what counts as \"made in Europe\" content, the Financial Times reports, raising questions about the future of Britain's film industry. US-backed productions filmed in the UK would no longer count towards quotas for European-based content on streaming services under new rules, which the paper says would threaten Britain's position in the industry.",
    "top": [
     {
-     "t": "Burnham acknowledges King Charles’ ‘legitimate’ concerns over plan to scrap Lords",
-     "u": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1"
+     "t": "The BBC’s real problem is with the public",
+     "u": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021"
     },
     {
-     "t": "Burnham’s backward-looking plan for Britain",
-     "u": "https://www.ft.com/content/4d6cc14b-3eec-4c1e-98d9-62803029e600?syn-25a6b1a6=1"
+     "t": "Macquarie hands KCom to lenders after £500mn writedown",
+     "u": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
     },
     {
-     "t": "Santa pause",
-     "u": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3"
+     "t": "Speculation over further UK tax rises could deter investment, warn economists",
+     "u": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1"
     },
     {
-     "t": "Burnham has a plan — but can he pay for it?",
-     "u": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1"
+     "t": "What kids can learn from their first side hustle",
+     "u": "https://www.ft.com/content/8696804e-3dbb-4fcf-95be-7a858c98c3cc?syn-25a6b1a6=1"
     },
     {
-     "t": "What’s in Burnham’s 10-year plan?",
-     "u": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1"
+     "t": "Could Christmas toys of yesteryear beat the stock market?",
+     "u": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24?syn-25a6b1a6=1"
     }
    ]
   },
@@ -132,29 +128,29 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/the_independent.jpg",
-   "head": "'Palace warning over Burnham's plan to axe House of Lords.'",
-   "sum": "And a picture of King Charles at RAF Cranwell in Lincolnshire yesterday is featured next to the prime minister in the Commons unveiling his 10-year plan on the front page of the Independent.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/3a6d/live/256f1e70-fb2f-11f1-b462-6bbda1ac84cb.jpg",
+   "head": "'Burnham hits back at palace: UK can't be a 'museum state'",
+   "sum": "Several of Saturday's papers continue to cover Andy Burnham's 10-year plan for Britain and royal reaction to a pledge to abolish the House of Lords. The prime minister has acknowledged the Palace's concern and the Independent leads on his position that the upper chamber makes the UK a \"museum state\".",
    "top": [
     {
-     "t": "The Independent’s Project Nest Christmas campaign ‘matters personally to me’, says Rayner",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0lQNENSbjRQNFRDbHRyRG5zZmExempGY09UM0ktSmtFQTRyLVJQSnhiSjVxRHMwaHBZYzNldEZfdWJQZmtrdFBldk5WVVJEMk5lSk1zdTBoY2JFbTlvcks2a1kwTTNyZHlvZEFkRjQ2X2RQUGR6aV9QdEhjc3pJU09OOENra25FTGZXYTZobHhINmVJcVJtNFJXaHpEckhYYzR5SG9ab29vV2s?oc=5"
+     "t": "Putin humiliated again after Ukraine strikes key bridge to Crimea",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ01VZ19laFFKNFhmM0p3VmljYU5DVnBwYm9McHhybC1OWkhtWHZ5RVNxQjk2M0lhUGlXOUZadkl2X1NqZnQ3UkR0WGZzQjQydG1rREh3UmRZNkFtMWtjdlFLaWtuakpzOWRTZjNkT1B5TTZMM3V5cklIR3NiZTUyWXJ5TGNNZGNGcHFWdHFhREcwcnNYWjAyOWYtZmI?oc=5"
     },
     {
-     "t": "Hull City under investigation by regulator over possible rule ‘infringement’",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUpXSHFMbXJzS1BHT3puNTVuTVFSZ20tMkNmNHZpRFJrMHpQdEI5TEliYjNBdnpCZkwzR1dtREpuZEpPOXpUUHI2YjRaY2VoUTF1UGFFTUNNRGNOcFNhdElfcjBaZWdKaHpuSk5YVjlJUXZQRFB6dG1UbDROaXE4YjcxbzN0b05nRlJXYkZIXzR2N21HRWtKc0NHejNPdWVqWjk4MjNKbWtJTzBCZzUtcHJYdFJHbmljRnRCTGIyRkw?oc=5"
+     "t": "Leading Google researcher resigns after warning of ‘AI Chernobyl’",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa25YU1k3UlNjc3YzemIzWUwxVmpYWVZBeXpWZF9aVVlZVVp4NHR1bmVuVU9RYXEwNmh4VlJfaG4xUmotc0NacWZldnhOY3RpV2pKS3Jqby0tZnJqQjNqMzhKNFRnTDBXQ09FcXYtVFl2Y2J0MXBqTWp6R1dpWjJGR1FGUFNJZnlySGl0a20zaXg?oc=5"
     },
     {
-     "t": "Richard Allen’s Delphi murder convictions and 130-year sentence overturned",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0tYLXo3ZEZkN1F6SHNWcmFKYndRbE44T19sQWpsa0VxRmt0cWQyRGVWTnhLaklwX1JDWmZyUTRBVUNhTFRZdGNuMlpwVlJULWFFWElxRTZiN3NrWkVhaW9mdUtveUJ2eE80S19mdXQ0aWQ1cV9RTXFvekxmaFFpUjhnb3otT0hJSWRGMURLWWJTMHRGa3F4NXFVcFNrRTBiMWZNMnBCZVFPMTRtaXlEY3lES3ZZaEw2T1dUSjNn?oc=5"
+     "t": "Trump oddly claims Republicans called to apologize for overriding his Epstein files veto",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHJYVlhqbnpyRE10bTdabnU0TnFmUnFrZ0FCSjVRSXN3TFF0S3FxVU41Z1l2YlJaYmNlaU9vQWUwSF9jU01IWXQ2eE83T3JKOTBkWUI3NDhPUXpjNm41aDg4TjJ3WG0zODJBNnM2eC1uUEM2NWxvLWNSTHQ1RFN2d1NjOWlmWTRNNThNY0oyM2JURXh6eFAyQ09iaEY4ckxZSTN5X1JiZDAzVXhOdlVMSTF3?oc=5"
     },
     {
-     "t": "Boy who attempted to murder girl at school sentenced",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnZFM1J2M0M4WTZFV1J2SVNOZmN5YzZYOHNVSFRUcEtlOFBDT2ZYR2wyOEtLWTR0QlN0V2JlWTlTYmNsSzBkTm9TNDhJZmpaUG10RVFUWHZIQ1JWcGJSNVhxTXRvUGdNWldDMWtyMFExSEgyNmFoUW13TTU5QS1vZXBrbDFiRmJqSGtLOE5DVmIxVm40SWJvWlIwdlkxZ0g0SWh3?oc=5"
+     "t": "Multiple arrests made after disorder breaks out at Kent shopping centre",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3doM2pJX1FiT3RSNDBpNEZibW51R29CQjlHLXVoSVp5aWFWV2tYcmo5Z0xfMl9vT3ZicmN0QzNLVERTM0FzclhRcnRtc21EUGJpX1l2U0x2LXo3cl9EZDdfcDJ4SDZFSW1BRFFRVFQ2azFsUXlFVWRKZHdNX1F6TkZLUm1zZUpnTEVLWlEwS1h5b0RQcWhYSktIbVZhaDhGejE3Q2pXZkE?oc=5"
     },
     {
-     "t": "The hidden NHS waiting list crisis leaving millions without answers",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0Q0U0tqbkZDWmJDcF9QRHZSMzVPcmdtdFdycHJPcHdnY0ZCeTJtV2tqVTRvX0xCTTh2S3FvaTlJXzlTT0dFMWdvdzNpalNHTHVSdnB1bktwNndnamx4WjZ0WWc3c21kYkZobVlTWUc1RGE1RnkyeHhicWZyR1pkNEwxa1ZXVXFRaXlXMm5JSFdPMVd5Ny0tWXgxVWVYd2Z2LVROdQ?oc=5"
+     "t": "A missing plane and escape to Russia: US case of hacker seems like spy novel",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzNiYkstTWVPbGZDTnVmdHFaZnBxY0VZNnFLNnY4Tl92VlRIYUdTdDF0ZGRreWRlbWNyaUItb1JJUWgxcXNxeE50V1h1d3U5anVuZXNuNEtiTjE0SGxkb2J4QVphSWQ2NThSR2p6bEZsZkNmMVUyUGZqNHRLYXRDRmcwRzY3dzF2Ti1VYVBfN1YzU19RYUZoV0szcC1LVVhCNWNsUFZScFlVMHRKbnU4Qlc1RTNiclE?oc=5"
     }
    ]
   },
@@ -162,29 +158,29 @@
    "k": "i",
    "en": "The i Paper",
    "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/831/cpsprodpb/7bb1/live/80cd2e40-fa64-11f1-83aa-1be806eb3ef7.jpg",
-   "head": "'King publicly rebukes PM for his plan to scrap House of Lords.'",
-   "sum": "Criticism of Burham's proposal for the House of Lords is a focus on the i Paper's front page. A peer has reportedly said abolishing it is a \"massive kick in the teeth\", according to the paper, while others have reportedly criticised the King's \"interference\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/831/cpsprodpb/d8d9/live/af0b0b40-fb2e-11f1-857b-116d6e26972c.jpg",
+   "head": "'Ranulph Fiennes' wife stripped of power of attorney.'",
+   "sum": "British explorer Sir Ranulph Fiennes's wife has had her power of attorney over him suspended by a judge, the i Weekend reports, after relatives raised concerns about his welfare.",
    "top": [
     {
-     "t": "Palace privately warned No 10 of King’s anger over Lords plan",
-     "u": "https://inews.co.uk/news/palace-privately-warned-no10-of-kings-anger-over-lords-plan-4992421"
+     "t": "I left my wife for my mistress – five years on, I’m single and full of regret",
+     "u": "https://inews.co.uk/inews-lifestyle/left-wife-for-mistress-single-regret-4995004"
     },
     {
-     "t": "Football clubs are waging a ‘cynical, exploitative’ war on loyal fans",
-     "u": "https://inews.co.uk/sport/football/football-fans-protests-season-tickets-4991084"
+     "t": "Why Burnham’s plan to scrap Lords is set to unravel, according to insiders",
+     "u": "https://inews.co.uk/news/politics/burnham-scrap-lords-unravel-insiders-4992446"
     },
     {
-     "t": "Everton’s January: Four striker targets, three right-backs and a £30m headache",
-     "u": "https://inews.co.uk/sport/football/everton-january-targets-striker-right-back-4980986"
+     "t": "‘Nightmare before Christmas’: Burnham’s ‘big gamble’ backfires",
+     "u": "https://inews.co.uk/news/politics/nightmare-christmas-burnhams-big-gamble-backfires-4982271"
     },
     {
-     "t": "Burnham can no longer pretend Labour will cut the benefits bill",
-     "u": "https://inews.co.uk/opinion/burnham-no-longer-pretend-cut-benefits-4992198"
+     "t": "Ukraine has a new tactic to weaken Putin’s air attacks – and it’s working",
+     "u": "https://inews.co.uk/news/world/ukraine-new-tactic-weaken-putin-air-attacks-working-4981944"
     },
     {
-     "t": "Councils face ban on moving homeless families hundreds of miles away",
-     "u": "https://inews.co.uk/news/politics/councils-face-ban-moving-homeless-families-hundreds-miles-away-4993662"
+     "t": "Delta Goodrem is the best dancer on Strictly – but she won’t win",
+     "u": "https://inews.co.uk/culture/television/delta-goodrem-best-dancer-strictly-wont-win-4981796"
     }
    ]
   },
@@ -192,10 +188,14 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/daily_mail.jpg",
-   "head": "'Palace warns over PM's plot to scrap Lords.'",
-   "sum": "The Daily Mail takes the view that Burnham has plunged Britain into \"a constitutional crisis\", as the \"Palace warns over PM's plot to scrap Lords\". The Palace's response is an \"unprecedented intervention\", the paper says.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/810/cpsprodpb/709c/live/069c25c0-fb2e-11f1-857b-116d6e26972c.jpg",
+   "head": "'True scale of migrant sex crime wave.'",
+   "sum": "The Daily Mail reports on data released by the Ministry of Justice covering the recorded nationality of people convicted of crimes in England and Wales, following a legal challenge over the release of the information. It says the figures point to a \"crimewave\".",
    "top": [
+    {
+     "t": "Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16379277/Louise-Redknapp-enjoys-night-hunky-Apple-marketing-director-James-club-split-Drew-Michael.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
     {
      "t": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
      "u": "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
@@ -211,40 +211,6 @@
     {
      "t": "Nicky Hilton regrets telling lobster salad story that sparked fan fury as aunt Kyle Richards rushes to her defense",
      "u": "https://www.dailymail.com/tvshowbiz/article-16379017/nicky-hilton-regrets-lobster-salad-kyle-richards.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling 'heartbreak'",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16378881/Justin-Timberlake-sexually-abused-age-three.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    }
-   ]
-  },
-  {
-   "k": "daily_mirror",
-   "en": "Daily Mirror",
-   "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/daily_mirror.jpg",
-   "head": "'Now let's make it happen.'",
-   "sum": "The Daily Mirror leads on the PM's vision for Britain, which includes \"a £20billion council house boost and cheaper transport\". \"Britain has been drifting too long... it's time to power up,\" Burnham said, the paper reports.",
-   "top": [
-    {
-     "t": "'No woman in Britain should be left desperately searching for somewhere safe to deliver her child'",
-     "u": "https://www.mirror.co.uk/news/uk-news/maternity-nhs-north-devon-pregnancy-37993293"
-    },
-    {
-     "t": "Bluewater shopping centre 'carnage' as dozens of rampaging school kids fight in front of terrified families",
-     "u": "https://www.mirror.co.uk/news/uk-news/bluewater-shopping-centre-fight-kids-37993762"
-    },
-    {
-     "t": "Tennis star hit with huge 18-year ban after conclusion of match-fixing probe",
-     "u": "https://www.mirror.co.uk/sport/tennis-nicol-palecek-ban-latest-37993724"
-    },
-    {
-     "t": "Tsunami alert as 7.2-mag earthquake strikes Japan's Hokkaido and Russia's Kuril Islands",
-     "u": "https://www.mirror.co.uk/news/world-news/japan-earthquake-tsunami-hokkaido-russia-37992227"
-    },
-    {
-     "t": "Sir Ranulph Fiennes able to see his family again after court ends his wife's lasting power of attorney",
-     "u": "https://www.mirror.co.uk/news/uk-news/sir-ranulph-fiennes-family-wife-37993581"
     }
    ]
   },
@@ -252,29 +218,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/f199/live/f5892800-fa6a-11f1-857b-116d6e26972c.jpg",
-   "head": "'Hands orf our Lords.'",
-   "sum": "The Sun has called the Palace's response to scrapping the House of Lords an \"exceptionally rare warning\" from the King to the PM. The paper reports the story under the headline \"more woe for Burnham\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/4770/live/5bcd88e0-fb2e-11f1-b462-6bbda1ac84cb.jpg",
+   "head": "'In the bleak Mid-Windsor.'",
+   "sum": "The Sun reports that the Duke and Duchess of Sussex did not meet the King during a trip to Windsor Castle, despite the fact he was there. There has been limited reported contact between the royals since the prince returned to live in the UK with his family.",
    "top": [
     {
-     "t": "Christa Pike’s sister shares horrifying details on death row survivor’s recovery & how she’s now a ‘scared little girl’",
-     "u": "https://www.thesun.co.uk/news/41440264/christa-pike-sister-botched-execution-injuries/"
+     "t": "Staggering 22 million Brits set to enjoy boozy sesh today in ‘final fling’ before Christmas",
+     "u": "https://www.thesun.co.uk/news/41440563/22-million-brits-final-fling-before-christmas/"
     },
     {
-     "t": "OnlyFans superstar Sophie Rain sues company that stole her likeness for AI sex bots after they offered her millions",
-     "u": "https://www.thesun.co.uk/news/41439864/sophie-rain-sues-ai-company-stole-likeness/"
+     "t": "Paris erects barricades & cops ‘declare war’ as France braces for Christmas riots with protests planned in 70 cities",
+     "u": "https://www.thesun.co.uk/news/41441773/paris-barricades-france-christmas-riots/"
     },
     {
-     "t": "Four hospitalised after inhaling gas at high street shop as fire crews rush to scene & probe launched",
-     "u": "https://www.thesun.co.uk/news/41439811/four-hospitalised-gas-leak-high-street-shop/"
+     "t": "Man, 22, found in water near major UK ferry port is pictured as friends pay tribute to ‘caring and loving’ pal",
+     "u": "https://www.thesun.co.uk/news/41440328/man-found-water-friends-tribute/"
     },
     {
-     "t": "Horror moment twisted shoplifter blasts FLAMETHROWER at security guard trying to stop him",
-     "u": "https://www.thesun.co.uk/news/41439461/shoplifter-flamethrower-guard/"
+     "t": "Cops seize £200k haul of laughing gas destined for Christmas parties in ‘largest ever’ bust of its kind",
+     "u": "https://www.thesun.co.uk/news/41441357/police-seize-laughing-gas-christmas-bust/"
     },
     {
-     "t": "Paedo, 55, was jailed for assaulting girl, 4, before ‘kidnapping boy, 10, near Christmas market & abusing him for 16hrs’",
-     "u": "https://www.thesun.co.uk/news/41439589/paedophile-jailed-assaulting-kidnapping-children/"
+     "t": "How deeply unserious Burnham with his socialist wish list is risking the lights going out all over Britain",
+     "u": "https://www.thesun.co.uk/news/41441066/andy-burnham-socialist-energy-crisis-kemi-badenoch/"
     }
    ]
   },
@@ -282,59 +248,29 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/96b6/live/9638e260-fa64-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "'Workers will pay with a decade of tax rises.'",
-   "sum": "Tory leader Kemi Badenoch has \"ripped into\" Burnham's \"controversial vision\" and has claimed the plan will lead to a decade of tax rises, the Daily Express reports. \"This document is a fantasy,\" Badenoch said, according to the paper.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/5f84/live/6dd9be50-fb2e-11f1-857b-116d6e26972c.jpg",
+   "head": "'Burnham comes clean: he wants to reverse Brexit.'",
+   "sum": "Reform leader Nigel Farage has accused the prime minister of a Brexit \"betrayal\", after Burnham said he does want to rejoin the EU \"in his lifetime\", the Daily Express reports. Alongside the main story, Strictly Come Dancing stars are pictured ahead of the final.",
    "top": [
     {
-     "t": "Andy Burnham defies King Charles with blunt five-word message over House of Lords shake-up",
-     "u": "https://www.express.co.uk/news/uk/2275470/andy-burnham-defies-king-charles"
+     "t": "Cambridge University Chancellor facing serious misconduct probe 'steps back'",
+     "u": "https://www.express.co.uk/news/uk/2275506/cambridge-university-chancellor-facing-serious"
     },
     {
-     "t": "The 10 nationalities who commit the most sex crimes in the UK - full list",
-     "u": "https://www.express.co.uk/news/uk/2275461/top-10-nationalities-sex-crimes-uk"
+     "t": "Exactly why King Charles was left fuming by Andy Burnham’s mad Lords decision",
+     "u": "https://www.express.co.uk/news/uk/2275503/exactly-why-king-charles-was"
     },
     {
-     "t": "Irn-Bru Carnival at Glasgow SEC evacuated as people injured on ride",
-     "u": "https://www.express.co.uk/news/uk/2275450/irn-bru-carnival-glasgow-sec-evacuated"
+     "t": "I visited the UK town ‘overrun by drunks and beggars’ - locals say 'it's gone to s**t'",
+     "u": "https://www.express.co.uk/news/uk/2275143/i-visited-rochdale-overrun-drunks-beggars"
     },
     {
-     "t": "Teenage girl 'kidnapped for three or four years' by grooming gang - 'all I knew was abuse'",
-     "u": "https://www.express.co.uk/news/uk/2275446/teenage-girl-kidnapped-grooming-gang"
+     "t": "Hundreds of youths riot in one of UK’s biggest shopping centres in horrifying scenes",
+     "u": "https://www.express.co.uk/news/uk/2275501/hundreds-youths-riot-one-uks"
     },
     {
-     "t": "Major state pension age change to 65 update issued",
-     "u": "https://www.express.co.uk/news/uk/2275434/major-state-pension-age-change"
-    }
-   ]
-  },
-  {
-   "k": "metro",
-   "en": "Metro",
-   "zh": "都市報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/828/cpsprodpb/9b26/live/b2c00bc0-fa64-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "'End of the peer show.'",
-   "sum": "Andy Burnham's 10-year plan, including a move to abolish the House of Lords, dominates Friday's papers. The Metro headlines on the \"End of the peer show\" detailing the idea to replace the nearly 800 members, known as peers, with a senate of nations and regions.",
-   "top": [
-    {
-     "t": "Woman fighting for life and girl, 9, hurt on Irn-Bru Carnival ride",
-     "u": "https://metro.co.uk/2026/12/18/woman-fighting-life-girl-9-hurt-irn-bru-carnival-ride-29856656/"
-    },
-    {
-     "t": "Afghan migrants jailed for 33 years over ‘sickening’ train sex attack on vulnerable girl",
-     "u": "https://metro.co.uk/2026/12/18/afghan-migrants-jailed-33-years-sickening-train-sex-attack-vulnerable-girl-29856573/"
-    },
-    {
-     "t": "Boy with ‘hatred for women’ tried to kill 15-year-old girl at his school",
-     "u": "https://metro.co.uk/2026/12/18/boy-hatred-women-tried-kill-15-year-old-girl-school-29856465/"
-    },
-    {
-     "t": "Mum who killed the paedophile that abused her children has ‘no regrets’",
-     "u": "https://metro.co.uk/2026/12/18/mum-killed-paedophile-abused-children-no-regrets-29856226/"
-    },
-    {
-     "t": "Britain’s oldest Indian restaurant to close after losing eviction battle",
-     "u": "https://metro.co.uk/2026/12/18/britains-oldest-indian-restaurant-close-losing-eviction-battle-29855970/"
+     "t": "Horror as Afghan duo jailed for 33 years after 'heinous' train sex attack on 14-year-old",
+     "u": "https://www.express.co.uk/news/uk/2275492/horror-afghan-duo-jailed-33"
     }
    ]
   },
@@ -342,59 +278,29 @@
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/daily_star.jpg",
-   "head": "'The King Lords it over PM.'",
-   "sum": "Similarly, the Daily Star focuses on King Charles III's unusual intervention to Burnham's 10-year plan, including details of an evening call between the monarch and prime minister.",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261219/daily_star.jpg",
+   "head": "'One hundred & draughty.'",
+   "sum": "And the Daily Star splashes on darts drama after star Luke Humphries raised concerns about darts being \"blown off course\" because of draughts at venue Alexandra Palace.",
    "top": [
     {
-     "t": "Multiple hospitalised including girl, 9, after 'horrific' incident at funfair involving 'spinning wheel'",
-     "u": "https://www.dailystar.co.uk/news/latest-news/multiple-hospitalised-including-girl-9-37993777"
+     "t": "Cause of death released after Robert F Kennedy's granddaughter passes away at 42",
+     "u": "https://www.dailystar.co.uk/news/us-news/cause-death-released-after-robert-37994068"
     },
     {
-     "t": "King Charles 'made clear' Harry and Meghan not welcome at Royal Family Christmas",
-     "u": "https://www.dailystar.co.uk/news/latest-news/king-charles-made-clear-harry-37993641"
+     "t": "Hundreds of youths cause 'complete mayhem' at one of UK's busiest shopping centres",
+     "u": "https://www.dailystar.co.uk/news/latest-news/hundreds-youths-cause-complete-mayhem-37994026"
     },
     {
-     "t": "Afghan man raped girl, 14, in train toilet 'within minutes' before passing her to his friend",
-     "u": "https://www.dailystar.co.uk/news/latest-news/afghan-man-raped-girl-14-37993582"
+     "t": "UK weather maps show we could see 14cm of snow as parts of country face -5C freeze",
+     "u": "https://www.dailystar.co.uk/news/latest-news/new-years-day-2027-maps-37993987"
     },
     {
-     "t": "Brits set to go wild for cheeky 'probiotics with attitude' BIOTCH launch",
-     "u": "https://www.dailystar.co.uk/news/latest-news/brits-set-go-wild-cheeky-37993396"
+     "t": "CEO killer Luigi Mangione learns fate as judge says slaying was 'evil' but 'not terrorism'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/ceo-killer-luigi-mangione-learns-37993947"
     },
     {
-     "t": "Brits told not to 'wage war' on Christmas dinner by cutting out roasties and chocolate",
-     "u": "https://www.dailystar.co.uk/news/latest-news/brits-told-not-wage-war-37993383"
-    }
-   ]
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/herald.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Woman fighting for life and child among three injured on Irn-Bru Carnival ride",
-     "u": "https://www.heraldscotland.com/news/26831824.three-injured-one-seriously-ride-irn-bru-carnival/?ref=rss"
-    },
-    {
-     "t": "NHS Grampian's account of catastrophic surgery incident rejected by watchdog",
-     "u": "https://www.heraldscotland.com/news/26831795.nhs-grampian-damning-rebuke-catastrophic-surgery-case/?ref=rss"
-    },
-    {
-     "t": "Irn-Bru Carnival evacuated after people injured on ride",
-     "u": "https://www.heraldscotland.com/news/26831533.glasgow-irn-bru-carnival-evacuated-people-injured-ride/?ref=rss"
-    },
-    {
-     "t": "Logistics firm commits £18 million to bolster Edinburgh Airport fuel resilience",
-     "u": "https://www.heraldscotland.com/news/26831076.major-logistics-firm-invest-18-million-edinburgh-airport/?ref=rss"
-    },
-    {
-     "t": "Investigation underway after body of man found on Millport beach",
-     "u": "https://www.heraldscotland.com/news/26830779.mans-body-found-millport-beach-police-investigate/?ref=rss"
+     "t": "Politician's haircut branded 'worst in politics' as mop draws Tiger King comparison",
+     "u": "https://www.dailystar.co.uk/news/latest-news/politicians-haircut-branded-worst-politics-37993869"
     }
    ]
   },
@@ -402,29 +308,29 @@
    "k": "daily_record",
    "en": "Daily Record",
    "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261218/daily_record.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261219/daily_record.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Capital and Heart radio presenter dies aged 43 after illness",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/capital-heart-radio-presenter-dies-37993838"
+     "t": "Gangland assassin and drug dealer son slashed and stabbed in string of brutal attacks",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/gangland-assassin-drug-dealer-son-37992649"
     },
     {
-     "t": "NHS Grampian outrage as SNP Government sneaks out 1,300 documents on failing health board",
-     "u": "https://www.dailyrecord.co.uk/news/politics/nhs-grampian-outrage-snp-government-37993768"
+     "t": "Tartan Army gift £7,000 of Christmas toys to sick kids in hospital",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/tartan-army-gift-7000-christmas-37992103"
     },
     {
-     "t": "Irn-Bru Carnival ride horror leaves child injured and woman in life-threatening condition as three rushed to hospital",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/irn-bru-carnival-horror-child-37993368"
+     "t": "\"A Christmas Star\" Down's syndrome tot completes cancer treatment in time for Santa",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/a-christmas-star-downs-syndrome-37991292"
     },
     {
-     "t": "'Stitch up' row after councillors frozen out of Kilmarnock regeneration group",
-     "u": "https://www.dailyrecord.co.uk/ayrshire/stitch-up-row-after-councillors-37993054"
+     "t": "Prison 999 calls at record levels amid battle with organised crime behind bars",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/prison-999-calls-record-levels-37984882"
     },
     {
-     "t": "Mum killed paedophile neighbour who sexually abused her children and has 'no regrets'",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/mum-killed-paedophile-neighbour-who-37993157"
+     "t": "Spiking victim fears predator could now be part of ‘industrial scale’ drug-rape network",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/spiking-victim-fears-predator-could-37984144"
     }
    ]
   }
