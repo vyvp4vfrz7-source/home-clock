@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T05:40+00:00",
+ "updated": "2026-12-19T17:55+00:00",
  "en": {
-  "greeting": "Good morning — Saturday 19 December",
+  "greeting": "Good evening — Saturday 19 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Congress overrides Trump's veto of second Epstein files law",
-      "d": "The House (415-5) and Senate (98-1) overrode the veto, so survivors can now sue the Justice Department over withheld files. The DOJ says it will challenge parts in court.",
-      "u": "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html"
+      "t": "Drones hit three merchant ships off Romania's coast",
+      "d": "Drones struck three cargo ships near the Black Sea port of Sulina in two waves; one tanker caught fire and its captain is missing. Romania blames Russia, raising fears for NATO waters.",
+      "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
      },
      {
-      "t": "Iran hits at least eight oil tankers in a single day",
-      "d": "It is the most tanker strikes in 24 hours since the war began in February, adding to pressure on shipping and global energy prices.",
-      "u": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+      "t": "Iran steps up attacks on ships near Hormuz",
+      "d": "At least 12 commercial ships were hit this week as Iran escalates against the US blockade, nearly ten months into the war. Qatar says mediation continues, but oil markets remain on edge.",
+      "u": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
      },
      {
-      "t": "Russia says holiday truces with Ukraine will cover the Black Sea",
-      "d": "Moscow said planned holiday ceasefires will extend to the Black Sea; Zelensky called the truces a good chance for a lasting ceasefire, though drone attacks continued.",
-      "u": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+      "t": "Congress overrides Trump's veto of Epstein files law",
+      "d": "The House and Senate both voted by wide margins to override Trump's veto of a second Epstein files transparency bill, which now becomes law and forces further release of records.",
+      "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
      }
     ]
    },
@@ -27,24 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Philippine VP Sara Duterte convicted and removed from office",
-      "d": "The Senate impeachment trial found the vice-president guilty, a major blow to the Duterte political dynasty ahead of the 2028 election.",
-      "u": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/"
+      "t": "UN set to name caretaker chief as succession stalls",
+      "d": "The Security Council failed again to agree on who should replace António Guterres, so the UN is moving to install a senior official as interim secretary-general, a first in its history.",
+      "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
      },
      {
-      "t": "Egypt and Board of Peace agree to train new Gaza police",
-      "d": "The deal sets up training for a Palestinian police force for Gaza, a key step in the post-war security plan.",
-      "u": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+      "t": "Philippine Senate convicts and removes Sara Duterte",
+      "d": "Senators convicted Vice-President Sara Duterte over unexplained wealth and betrayal of public trust, removing her and barring her from office, ending her hopes for the 2028 presidential race.",
+      "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
      },
      {
-      "t": "Trump links Saudi nuclear deal to recognition of Israel",
-      "d": "Washington is reportedly tying civil nuclear cooperation to Saudi ties with Israel, but Riyadh is holding firm on its conditions.",
-      "u": "https://www.reuters.com/world/middle-east/trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds-firm-2026-12-17/"
-     },
-     {
-      "t": "Cuba steps up military preparations as US tensions rise",
-      "d": "Havana said it has updated defence plans amid increased US military surveillance near the island.",
-      "u": "https://www.reuters.com/world/americas/cuba-bolsters-defenses-us-military-surveillance-intensifies-2026-12-17/"
+      "t": "Ukraine and Russia complete biggest prisoner swap",
+      "d": "Over two days each side freed 1,002 prisoners of war, watched by US envoys, and the two sides agreed in principle on another swap of about 700 people before the year ends.",
+      "u": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
      }
     ]
    },
@@ -52,19 +47,24 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "ECB raises rates to 2.75%, third hike of the year",
-      "d": "The European Central Bank lifted rates by a quarter point as the Iran war's energy shock keeps eurozone inflation high, and flagged more hikes may come in 2027.",
-      "u": "https://www.local10.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/"
+      "t": "Bank of Japan lifts rates to 31-year high",
+      "d": "The BOJ raised its policy rate by a quarter point to 1.5% in a 7-2 vote to stop inflation overshooting its 2% target. Japanese shares rose after the widely expected move.",
+      "u": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
      },
      {
-      "t": "Bank of Japan lifts rates to 1.5%, a 31-year high",
-      "d": "The BOJ raised rates again and signalled more tightening, but the yen stayed weak against the dollar.",
-      "u": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+      "t": "Tech shares lift Wall Street; gold slides",
+      "d": "The S&P 500 rose about 1.5% and the Nasdaq nearly 2% on Friday, led by AI and chip stocks, while gold fell almost 2% as the dollar firmed. Nike fell after missing forecasts.",
+      "u": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
      },
      {
-      "t": "EU fines TikTok record €1.91bn over addictive design",
-      "d": "Regulators said TikTok's design features harm users, especially young people — the biggest fine yet under the EU's Digital Services Act.",
-      "u": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
+      "t": "EU fines TikTok record €1.9bn over addictive design",
+      "d": "Brussels says TikTok broke the Digital Services Act by ignoring the harm its endless-scroll design does to users, especially children, and must now change the app.",
+      "u": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+     },
+     {
+      "t": "Cash App owner Block to pay nearly $1bn penalty",
+      "d": "Block agreed to pay about $964m over money-laundering control failures at Cash App between 2019 and 2023; prosecution will be deferred if it meets compliance terms.",
+      "u": "https://www.wsoctv.com/news/business/cash-app-operator/SQIGDDVPRIZX3BYKN5NMWKM2GQ/?outputType=amp"
      }
     ]
    },
@@ -72,34 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic offers up to $100m to test Claude's biology ideas",
-      "d": "'Claude Conjectures' lists 270 AI-generated biology hypotheses; scientists review them first, then funding goes to lab tests of the best.",
-      "u": "https://www.anthropic.com/conjectures"
+      "t": "ChatGPT can now see through your camera in live chat",
+      "d": "OpenAI's new GPT-Live-1.2 voice model understands live video, so you can point your phone or share your screen and ask questions. It is the default for paid users; free users get a lighter version.",
+      "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
      },
      {
-      "t": "Anthropic reportedly seeks $17bn loan to buy Nvidia chips",
-      "d": "Wall Street lenders are said to be lining up debt financing so Anthropic can expand its AI computing power.",
-      "u": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+      "t": "Google launches cheaper Gemini Helium AI model",
+      "d": "Google's new Gemini Helium is priced well below its top models and is tuned to make fewer unwanted edits and actions, aimed at developers building AI agents at scale.",
+      "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
      },
      {
-      "t": "OpenAI's GPT-6.3 Astra guessed phone PINs from video",
-      "d": "In a small test the model inferred some iPhone PINs from footage of thumb movements, raising fresh privacy worries about AI vision.",
-      "u": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+      "t": "Microsoft brings forward quantum-safe encryption to 2027",
+      "d": "After an NSA warning, Microsoft moved its deadline for post-quantum cryptography from 2029 to the end of 2027, a sign big tech sees code-breaking quantum computers arriving sooner.",
+      "u": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
      },
      {
-      "t": "OpenAI says ChatGPT has 1.2 billion weekly users",
-      "d": "Its first public benefit impact report says usage now spans 180 countries and territories.",
-      "u": "https://openai.com/index/pbc-impact-report-2026/"
+      "t": "Judge cuts $110.7m Apple patent verdict to just $2",
+      "d": "A US judge slashed a jury's $110.7 million patent award against Apple to a nominal $2, a big win for Apple in a long-running infringement fight.",
+      "u": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
      },
      {
-      "t": "Mistral previews Mistral 5 Nano and Flash open models",
-      "d": "The French AI firm released downloadable-weight preview models built with Nvidia, aimed at fast, cheap use.",
-      "u": "https://mistral.ai/news/mistral-5/"
+      "t": "Top Google DeepMind safety researcher quits",
+      "d": "Neel Nanda, who led interpretability research at Google DeepMind, is leaving to join the AI evaluation group METR, amid calls in the field to slow AI development.",
+      "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
      },
      {
-      "t": "Lutnick grilled over Nvidia chip smuggling to China",
-      "d": "At a hearing on export controls, the US commerce secretary deflected blame for advanced Nvidia chips reaching China.",
-      "u": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html"
+      "t": "Govee fixes flaws affecting 37 million smart devices",
+      "d": "A researcher found bugs in the Govee smart-home app that exposed 14.7 million email addresses; Govee fixed most of them within nine days.",
+      "u": "https://macrumors.com/2026/12/18/govee-security-flaws"
      }
     ]
    },
@@ -107,19 +107,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "WHO chief in Congo seeks truce as Ebola tops 13,000 cases",
-      "d": "About half of those infected have died in Congo's worst Ebola outbreak; the Bundibugyo strain has no approved vaccine, and fighting is hampering the response.",
-      "u": "https://abcnews.com/Health/wireStory/chief-arrives-congo-push-truce-rebel-conflict-disrupting-139030560"
+      "t": "Lost manuscript reveals Galileo's four-lens telescope",
+      "d": "A University of Limerick researcher found a 1666 Spanish manuscript describing in detail a four-lens telescope made by Galileo, which may rewrite the history of the instrument.",
+      "u": "https://www.ul.ie/news/ul-researchers-discovery-may-alter-history-with-the-most-detailed-technical-analysis-yet-of-a-galileo-telescope"
      },
      {
-      "t": "SpaceX sets Starship Flight 16 for 20 December",
-      "d": "The test aims to catch both the booster and the ship, a big step towards a fully reusable rocket.",
-      "u": "https://space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+      "t": "Heatwaves and cold snaps deadliest for the poor and ill",
+      "d": "A UCL-led study found people with both health problems and social disadvantage face about ten times the risk of dying during extreme heat or cold, pointing to who most needs help.",
+      "u": "https://www.brightsurf.com/news/LDE2JXK8/extreme-temperatures-pose-greatest-danger-to-those-with-ill-health-and-social-disadvantage.html"
      },
      {
-      "t": "Google releases open AI model for medical search",
-      "d": "EmbeddingGemma for Biomedicine helps search medical images, records and cell data, with versions that run offline.",
-      "u": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      "t": "HKU finds reversible cause of memory loss in ageing flies",
+      "d": "HKUMed scientists tracked how a memory protein changes shape with age; altering its structure restored memory in older fruit flies, a clue for future treatments.",
+      "u": "https://www.brightsurf.com/news/LQ4YPMK8/hkumed-tracks-the-ageing-journey-of-a-memory-protein-for-the-first-time-uncovering-a-reversible-mechanism-of-memory-decline.html"
      }
     ]
    },
@@ -127,44 +127,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham plans to replace House of Lords with elected Senate",
-      "d": "The PM wants a chamber about half the Lords' size; the Palace made a rare comment, and the Conservatives called it constitutional vandalism.",
-      "u": "https://www.tbsnews.net/worldbiz/europe/uk-pm-burnham-wants-consensus-new-senate-after-rare-intervention-king-1636556"
+      "t": "Burnham plans elected senate to replace House of Lords",
+      "d": "As part of a ten-year plan for Britain, the prime minister wants to replace the 700-year-old Lords with an elected senate of about 400 members, and seeks a consensual route.",
+      "u": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/"
      },
      {
-      "t": "Bank of England holds rates at 4% in 5-4 vote",
-      "d": "Four policymakers wanted a rise to 4.25%; the Bank warned a hike could come as soon as February.",
-      "u": "https://www.professionalpensions.com/news/4540695/bank-england-holds-rate-knife-edge-vote-inflation-steadies"
+      "t": "Bank of England holds rates at 4% in tight vote",
+      "d": "The Bank kept rates at 4% by five votes to four, with four members wanting a rise, signalling inflation worries and possible higher borrowing costs in the new year.",
+      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
      },
      {
-      "t": "UK inflation steady at 3.6%, first pause in six months",
-      "d": "November's rate was below forecasts, as cheaper fuel offset dearer food and clothing.",
-      "u": "https://theedgemalaysia.com/node/829973"
+      "t": "Pre-Christmas Tube strikes called off",
+      "d": "The RMT suspended planned Underground driver walkouts for this week and early January after progress in talks with TfL, though the dispute is not yet settled.",
+      "u": "https://www.thetraveler.org/december-london-tube-strikes-suspended-after-rmt-tfl-progress/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月19日星期六",
+  "greeting": "晚安 — 12月19日星期六",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "國會推翻特朗普否決 第二條愛潑斯坦檔案法生效",
-      "d": "眾議院以415票對5票、參議院以98票對1票推翻否決，受害人可就司法部扣起檔案提出訴訟。司法部表示會在法庭挑戰部分條文。",
-      "u": "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html"
+      "t": "無人機襲擊羅馬尼亞外海三艘商船",
+      "d": "三艘商船在黑海蘇利納港附近分兩輪遭無人機擊中，其中一艘油輪起火，船長失蹤。羅馬尼亞指責俄羅斯，引發北約海域安全憂慮。",
+      "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
      },
      {
-      "t": "伊朗一日內襲擊最少八艘油輪",
-      "d": "這是自2月開戰以來單日最多油輪遇襲，令航運及全球能源價格進一步受壓。",
-      "u": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+      "t": "伊朗加強襲擊荷姆茲海峽附近船隻",
+      "d": "伊朗對抗美國封鎖，本周至少12艘商船遇襲，戰事已持續近十個月。卡塔爾表示仍在斡旋，油市持續緊張。",
+      "u": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
      },
      {
-      "t": "俄羅斯指與烏克蘭節日停火將涵蓋黑海",
-      "d": "莫斯科表示節日停火會伸延至黑海；澤連斯基形容停火是達成持久停火的好機會，但雙方無人機襲擊仍未停止。",
-      "u": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+      "t": "國會推翻特朗普對愛潑斯坦檔案法案的否決",
+      "d": "眾議院和參議院均以大比數推翻特朗普對第二份愛潑斯坦檔案透明法案的否決，法案生效，當局須進一步公開文件。",
+      "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
      }
     ]
    },
@@ -172,24 +172,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "菲律賓副總統莎拉杜特爾特被定罪罷免",
-      "d": "參議院彈劾審訊裁定副總統罪成，杜特爾特家族政治勢力在2028年大選前遭受重大打擊。",
-      "u": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/"
+      "t": "聯合國繼任人選陷僵局 將委任署理秘書長",
+      "d": "安理會再次未能就古特雷斯的繼任人達成共識，聯合國將委任一名高級官員署理秘書長，屬史上首次。",
+      "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
      },
      {
-      "t": "埃及與和平委員會協議培訓加沙新警隊",
-      "d": "協議為加沙培訓一支巴勒斯坦警隊，是戰後保安安排的重要一步。",
-      "u": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+      "t": "菲律賓參議院裁定莎拉杜特爾特罪成並將其罷免",
+      "d": "參議員裁定副總統莎拉杜特爾特財富來源不明及背棄公眾信任罪成，將她罷免並禁止她擔任公職，令她無緣2028年總統選舉。",
+      "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
      },
      {
-      "t": "特朗普將沙特核協議與承認以色列掛鈎",
-      "d": "報道指美國把民用核合作與沙特同以色列建交掛鈎，但利雅得堅持其條件。",
-      "u": "https://www.reuters.com/world/middle-east/trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds-firm-2026-12-17/"
-     },
-     {
-      "t": "美古關係緊張 古巴加強軍事準備",
-      "d": "夏灣拿表示已更新防衞計劃，美軍在古巴附近的偵察活動增加。",
-      "u": "https://www.reuters.com/world/americas/cuba-bolsters-defenses-us-military-surveillance-intensifies-2026-12-17/"
+      "t": "烏克蘭與俄羅斯完成最大規模換俘",
+      "d": "雙方在兩日內各自釋放1,002名戰俘，美國特使在場見證；雙方原則上同意年底前再交換約700人。",
+      "u": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
      }
     ]
    },
@@ -197,19 +192,24 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "歐洲央行加息至2.75厘 今年第三次加息",
-      "d": "歐洲央行加息四分一厘，因伊朗戰爭引發的能源衝擊令歐元區通脹高企，並暗示2027年或再加息。",
-      "u": "https://www.local10.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/"
+      "t": "日本央行加息至31年高位",
+      "d": "日本央行以7比2票加息0.25厘至1.5%，以防通脹超出2%目標。市場早有預期，日股其後上升。",
+      "u": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
      },
      {
-      "t": "日本央行加息至1.5厘 創31年新高",
-      "d": "日本央行再次加息並暗示會進一步收緊，但日圓兌美元仍然疲弱。",
-      "u": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+      "t": "科技股帶動美股上升 金價下跌",
+      "d": "周五標普500指數升約1.5%，納指升近2%，由AI及晶片股帶動；美元轉強，金價跌近2%。Nike業績遜預期，股價下跌。",
+      "u": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
      },
      {
-      "t": "歐盟以「令人上癮設計」罰TikTok創紀錄19.1億歐元",
-      "d": "監管機構指TikTok的設計損害用戶，尤其是年輕人，是《數碼服務法》下迄今最大罰款。",
-      "u": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
+      "t": "歐盟以成癮設計為由向TikTok罰款19億歐元",
+      "d": "歐盟指TikTok忽視無限滑動等設計對用戶，尤其兒童的傷害，違反《數碼服務法》，須修改應用程式設計。",
+      "u": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+     },
+     {
+      "t": "Cash App母公司Block同意支付近10億美元罰款",
+      "d": "Block就Cash App在2019至2023年間反洗錢監控不足，同意支付約9.64億美元；若遵守合規條款可獲暫緩起訴。",
+      "u": "https://www.wsoctv.com/news/business/cash-app-operator/SQIGDDVPRIZX3BYKN5NMWKM2GQ/?outputType=amp"
      }
     ]
    },
@@ -217,34 +217,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic撥最多1億美元驗證Claude生物學構想",
-      "d": "「Claude Conjectures」列出270個由AI提出的生物學假設，經科學家審視後，資助實驗室測試最有潛力的構想。",
-      "u": "https://www.anthropic.com/conjectures"
+      "t": "ChatGPT即時對話可透過鏡頭「看見」周圍",
+      "d": "OpenAI新語音模型GPT-Live-1.2能理解即時影像，用戶可用手機鏡頭或分享螢幕發問。付費用戶預設使用，免費用戶則用精簡版。",
+      "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
      },
      {
-      "t": "報道指Anthropic擬借170億美元購買Nvidia晶片",
-      "d": "據報華爾街貸款機構正安排債務融資，讓Anthropic擴大AI運算能力。",
-      "u": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+      "t": "Google推出較便宜的Gemini Helium模型",
+      "d": "Google新推出的Gemini Helium定價遠低於旗艦模型，並減少多餘的修改和操作，主要針對大規模開發AI代理的開發者。",
+      "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
      },
      {
-      "t": "OpenAI GPT-6.3 Astra能從影片推斷手機密碼",
-      "d": "小型測試中，模型憑拇指動作片段推斷出部分iPhone密碼，引發對AI視覺私隱的新憂慮。",
-      "u": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+      "t": "微軟將抗量子加密目標提前至2027年",
+      "d": "微軟在美國國家安全局警告後，把抗量子加密的期限由2029年提前至2027年底，反映科技巨頭認為可破解密碼的量子電腦會更早出現。",
+      "u": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
      },
      {
-      "t": "OpenAI指ChatGPT每周用戶達12億",
-      "d": "OpenAI首份公益影響報告指用戶遍及180個國家及地區。",
-      "u": "https://openai.com/index/pbc-impact-report-2026/"
+      "t": "法官把Apple一宗1.107億美元專利賠償減至2美元",
+      "d": "美國法官把陪審團裁定Apple須支付的1.107億美元專利賠償，大幅減至象徵式的2美元，Apple在這宗長期侵權官司中獲大勝。",
+      "u": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
      },
      {
-      "t": "Mistral推出Mistral 5 Nano及Flash開放模型預覽",
-      "d": "法國AI公司與Nvidia合作，推出可下載權重的預覽模型，主打快速及低成本。",
-      "u": "https://mistral.ai/news/mistral-5/"
+      "t": "Google DeepMind資深安全研究員辭職",
+      "d": "Google DeepMind可解釋性研究主管Neel Nanda離職，加入AI評估機構METR；業內有聲音呼籲放慢AI發展。",
+      "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
      },
      {
-      "t": "盧特尼克就Nvidia晶片走私到中國受質詢",
-      "d": "美國商務部長在出口管制聽證會上推卸責任，否認要為先進Nvidia晶片流入中國負責。",
-      "u": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html"
+      "t": "Govee修補影響3,700萬部智能裝置的漏洞",
+      "d": "研究員發現智能家居品牌Govee的應用程式有漏洞，令1,470萬個電郵地址外洩；Govee在九日內修補大部分問題。",
+      "u": "https://macrumors.com/2026/12/18/govee-security-flaws"
      }
     ]
    },
@@ -252,19 +252,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "世衞總幹事赴剛果 促停火抗伊波拉 病例逾1.3萬",
-      "d": "剛果史上最嚴重的伊波拉疫情約半數患者死亡；本迪布焦病毒株未有獲批疫苗，戰事令防疫工作受阻。",
-      "u": "https://abcnews.com/Health/wireStory/chief-arrives-congo-push-truce-rebel-conflict-disrupting-139030560"
+      "t": "失傳手稿揭伽利略四鏡片望遠鏡",
+      "d": "利默里克大學研究員發現一份1666年西班牙手稿，詳細描述伽利略製造的四鏡片望遠鏡，或改寫望遠鏡發展史。",
+      "u": "https://www.ul.ie/news/ul-researchers-discovery-may-alter-history-with-the-most-detailed-technical-analysis-yet-of-a-galileo-telescope"
      },
      {
-      "t": "SpaceX星艦第16次試飛定於12月20日",
-      "d": "今次試飛目標是同時回收助推器及飛船，是邁向完全可重用火箭的一大步。",
-      "u": "https://space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+      "t": "極端天氣對貧病人士最致命",
+      "d": "倫敦大學學院主導的研究發現，同時有健康問題及社會弱勢的人，在極端炎熱或寒冷時死亡風險高約十倍。",
+      "u": "https://www.brightsurf.com/news/LDE2JXK8/extreme-temperatures-pose-greatest-danger-to-those-with-ill-health-and-social-disadvantage.html"
      },
      {
-      "t": "Google推出醫學搜尋開放AI模型",
-      "d": "EmbeddingGemma for Biomedicine可搜尋醫學影像、病歷及細胞數據，部分版本可離線運行。",
-      "u": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      "t": "港大發現果蠅記憶衰退可逆轉的機制",
+      "d": "港大醫學院追蹤一種記憶蛋白隨年齡改變的結構，調整後年老果蠅的記憶得以恢復，為日後治療提供線索。",
+      "u": "https://www.brightsurf.com/news/LQ4YPMK8/hkumed-tracks-the-ageing-journey-of-a-memory-protein-for-the-first-time-uncovering-a-reversible-mechanism-of-memory-decline.html"
      }
     ]
    },
@@ -273,18 +273,18 @@
     "items": [
      {
       "t": "賓咸計劃以民選參議院取代上議院",
-      "d": "首相希望新議院規模約為上議院一半；白金漢宮罕有作出回應，保守黨批評是「破壞憲制」。",
-      "u": "https://www.tbsnews.net/worldbiz/europe/uk-pm-burnham-wants-consensus-new-senate-after-rare-intervention-king-1636556"
+      "d": "首相賓咸提出十年國家計劃，包括以約400名民選議員組成的參議院取代有700年歷史的上議院，並希望以共識方式推行。",
+      "u": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/"
      },
      {
-      "t": "英倫銀行以5比4票維持利率4厘",
-      "d": "四名委員主張加息至4.25厘；央行警告最快明年2月加息。",
-      "u": "https://www.professionalpensions.com/news/4540695/bank-england-holds-rate-knife-edge-vote-inflation-steadies"
+      "t": "英倫銀行以些微票數維持利率4厘",
+      "d": "英倫銀行以5比4票維持利率於4厘，四名委員主張加息，反映通脹憂慮，明年借貸成本或上升。",
+      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
      },
      {
-      "t": "英國通脹持平於3.6% 六個月來首次未有上升",
-      "d": "11月通脹低於預期，燃油價格下跌抵銷食品及衣物價格上升。",
-      "u": "https://theedgemalaysia.com/node/829973"
+      "t": "聖誕前地鐵罷工取消",
+      "d": "英國鐵路海事及運輸工會在與倫敦交通局談判取得進展後，暫停本周及一月初的地鐵車長罷工，但爭議尚未解決。",
+      "u": "https://www.thetraveler.org/december-london-tube-strikes-suspended-after-rmt-tfl-progress/"
      }
     ]
    }
@@ -292,100 +292,92 @@
  },
  "sources": [
   {
-   "title": "FDD Overnight Brief 18 Dec",
-   "url": "https://www.fdd.org/overnight-brief/december-18-2026/"
+   "title": "Drones hit three merchant ships off Romania's coast",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
   },
   {
-   "title": "The Neuron AI digest 18 Dec",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+   "title": "Iran steps up attacks on ships near Hormuz",
+   "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
   },
   {
-   "title": "Congress overrides Trump's veto of second Epstein files law",
-   "url": "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html"
+   "title": "Congress overrides Trump's veto of Epstein files law",
+   "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
   },
   {
-   "title": "Iran hits at least eight oil tankers in a single day",
-   "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+   "title": "UN set to name caretaker chief as succession stalls",
+   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
   },
   {
-   "title": "Russia says holiday truces with Ukraine will cover the Black Sea",
-   "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+   "title": "Philippine Senate convicts and removes Sara Duterte",
+   "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
   },
   {
-   "title": "Philippine VP Sara Duterte convicted and removed from office",
-   "url": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/"
+   "title": "Ukraine and Russia complete biggest prisoner swap",
+   "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
   },
   {
-   "title": "Egypt and Board of Peace agree to train new Gaza police",
-   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+   "title": "Bank of Japan lifts rates to 31-year high",
+   "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
   },
   {
-   "title": "Trump links Saudi nuclear deal to recognition of Israel",
-   "url": "https://www.reuters.com/world/middle-east/trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds-firm-2026-12-17/"
+   "title": "Tech shares lift Wall Street; gold slides",
+   "url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
   },
   {
-   "title": "Cuba steps up military preparations as US tensions rise",
-   "url": "https://www.reuters.com/world/americas/cuba-bolsters-defenses-us-military-surveillance-intensifies-2026-12-17/"
+   "title": "EU fines TikTok record €1.9bn over addictive design",
+   "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
   },
   {
-   "title": "ECB raises rates to 2.75%, third hike of the year",
-   "url": "https://www.local10.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/"
+   "title": "Cash App owner Block to pay nearly $1bn penalty",
+   "url": "https://www.wsoctv.com/news/business/cash-app-operator/SQIGDDVPRIZX3BYKN5NMWKM2GQ/?outputType=amp"
   },
   {
-   "title": "Bank of Japan lifts rates to 1.5%, a 31-year high",
-   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+   "title": "ChatGPT can now see through your camera in live chat",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
   },
   {
-   "title": "EU fines TikTok record €1.91bn over addictive design",
-   "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
+   "title": "Google launches cheaper Gemini Helium AI model",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
   },
   {
-   "title": "Anthropic offers up to $100m to test Claude's biology ideas",
-   "url": "https://www.anthropic.com/conjectures"
+   "title": "Microsoft brings forward quantum-safe encryption to 2027",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
   },
   {
-   "title": "Anthropic reportedly seeks $17bn loan to buy Nvidia chips",
-   "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+   "title": "Judge cuts $110.7m Apple patent verdict to just $2",
+   "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
   },
   {
-   "title": "OpenAI's GPT-6.3 Astra guessed phone PINs from video",
-   "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+   "title": "Top Google DeepMind safety researcher quits",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
   },
   {
-   "title": "OpenAI says ChatGPT has 1.2 billion weekly users",
-   "url": "https://openai.com/index/pbc-impact-report-2026/"
+   "title": "Govee fixes flaws affecting 37 million smart devices",
+   "url": "https://macrumors.com/2026/12/18/govee-security-flaws"
   },
   {
-   "title": "Mistral previews Mistral 5 Nano and Flash open models",
-   "url": "https://mistral.ai/news/mistral-5/"
+   "title": "Lost manuscript reveals Galileo's four-lens telescope",
+   "url": "https://www.ul.ie/news/ul-researchers-discovery-may-alter-history-with-the-most-detailed-technical-analysis-yet-of-a-galileo-telescope"
   },
   {
-   "title": "Lutnick grilled over Nvidia chip smuggling to China",
-   "url": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html"
+   "title": "Heatwaves and cold snaps deadliest for the poor and ill",
+   "url": "https://www.brightsurf.com/news/LDE2JXK8/extreme-temperatures-pose-greatest-danger-to-those-with-ill-health-and-social-disadvantage.html"
   },
   {
-   "title": "WHO chief in Congo seeks truce as Ebola tops 13,000 cases",
-   "url": "https://abcnews.com/Health/wireStory/chief-arrives-congo-push-truce-rebel-conflict-disrupting-139030560"
+   "title": "HKU finds reversible cause of memory loss in ageing flies",
+   "url": "https://www.brightsurf.com/news/LQ4YPMK8/hkumed-tracks-the-ageing-journey-of-a-memory-protein-for-the-first-time-uncovering-a-reversible-mechanism-of-memory-decline.html"
   },
   {
-   "title": "SpaceX sets Starship Flight 16 for 20 December",
-   "url": "https://space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+   "title": "Burnham plans elected senate to replace House of Lords",
+   "url": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/"
   },
   {
-   "title": "Google releases open AI model for medical search",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+   "title": "Bank of England holds rates at 4% in tight vote",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
   },
   {
-   "title": "Burnham plans to replace House of Lords with elected Senate",
-   "url": "https://www.tbsnews.net/worldbiz/europe/uk-pm-burnham-wants-consensus-new-senate-after-rare-intervention-king-1636556"
-  },
-  {
-   "title": "Bank of England holds rates at 4% in 5-4 vote",
-   "url": "https://www.professionalpensions.com/news/4540695/bank-england-holds-rate-knife-edge-vote-inflation-steadies"
-  },
-  {
-   "title": "UK inflation steady at 3.6%, first pause in six months",
-   "url": "https://theedgemalaysia.com/node/829973"
+   "title": "Pre-Christmas Tube strikes called off",
+   "url": "https://www.thetraveler.org/december-london-tube-strikes-suspended-after-rmt-tfl-progress/"
   }
  ]
 }
