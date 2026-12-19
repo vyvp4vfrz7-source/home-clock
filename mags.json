@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:31Z",
+ "updated": "2026-12-19T18:36Z",
  "mags": [
   {
    "key": "soho",
@@ -196,6 +196,18 @@
    "drawn": false,
    "stories": [
     {
+     "t": "A common reaction may be damaging sperm in ways fertility tests may miss",
+     "u": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
+     "d": "The chemistry of sugar could play an underappreciated role in sperm health",
+     "img": ""
+    },
+    {
+     "t": "Why shrinking like Ant-Man would not be nearly as fun as it looks",
+     "u": "https://www.scientificamerican.com/article/why-shrinking-like-ant-man-would-not-be-nearly-as-fun-as-it-looks/",
+     "d": "It would take a superheroic effort to not pass out or throw up from the effects on your senses",
+     "img": ""
+    },
+    {
      "t": "Math Puzzle: Can you pick the lock?",
      "u": "https://www.scientificamerican.com/article/math-puzzle-pick-lock/",
      "d": "Crack a worn-out combination lock in this math puzzle",
@@ -229,18 +241,6 @@
      "t": "The 11 most incredible nature images of 2026, according to Scientific American",
      "u": "https://www.scientificamerican.com/article/the-11-most-incredible-nature-images-of-2026-according-to-scientific-american/",
      "d": "Fungi, fruit flies, a very phallic life-form, and more make our list of the best pictures of the natural world",
-     "img": ""
-    },
-    {
-     "t": "Elf on the Shelf and the new normal of childhood under surveillance",
-     "u": "https://www.scientificamerican.com/podcast/episode/elf-on-the-shelf-and-the-new-normal-of-childhood-under-surveillance/",
-     "d": "How can Elf on the Shelf help us talk to our kids about digital privacy?",
-     "img": ""
-    },
-    {
-     "t": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
-     "u": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
-     "d": "The company is spending up to $100 million to fund research that can verify or disprove the theories that its AI model has found",
      "img": ""
     }
    ]
@@ -313,10 +313,16 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61317/horseshoe-crab-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/undefined",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "Lake Superior Could Play a Key Role in the Hunt for Some of the Universe's Most Elusive Particles",
+     "u": "https://www.discovermagazine.com/lake-superior-could-play-a-key-role-in-the-hunt-for-some-of-the-universe-s-most-elusive-particles-50121",
+     "d": "Learn more about neutrinos and how researchers used the great depths of Lake Superior to search for them.",
+     "img": "https://cdn.discovermagazine.com/undefined"
+    },
     {
      "t": "This Horseshoe Crab Was Both Male and Female, and It Likely Fertilized Its Own Eggs",
      "u": "https://www.discovermagazine.com/this-horseshoe-crab-was-both-male-and-female-and-it-likely-fertilized-its-own-eggs-50154",
@@ -358,12 +364,6 @@
      "u": "https://www.discovermagazine.com/gravity-of-the-sun-and-moon-may-have-a-strange-impact-on-our-biological-rhythms-especially-sleep-cycles-50150",
      "d": "Learn how the effect also occurred in captive titi monkeys, shielded from the moonlight. If the effect is real, its cause remains unknown, but the team proposes a few explanations.",
      "img": "https://cdn.discovermagazine.com/assets/image/61308/moon-and-earth-gravity-t.jpg"
-    },
-    {
-     "t": "Potential False Alarms of Alien Life, the First New U.S. Land Mammal in 80 Years, and Real-Life 'Dune' Sandworms",
-     "u": "https://www.discovermagazine.com/potential-false-alarms-of-alien-life-the-first-new-u-s-land-mammal-in-80-years-and-real-life-dune-sandworms-50149",
-     "d": "Discover the top stories from Dec. 12 to Dec. 18, 2026, including how lifeless planets could show signs of alien life and the first new U.S. land mammal discovered in more than 80 years.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61305/shutterstock-2110109687-t.jpg"
     }
    ]
   }
