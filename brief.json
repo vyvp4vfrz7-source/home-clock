@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T05:55+00:00",
+ "updated": "2026-12-20T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Sunday 20 December",
+  "greeting": "Good evening — Sunday 20 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Romania accuses Russia of attacking cargo ships",
-      "d": "Romania says Russia attacked three cargo ships in its Black Sea waters, raising alarm over Moscow targeting a Nato member that backs Ukraine.",
-      "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+      "t": "Iran steps up attacks on ships as US blockade holds",
+      "d": "Iran has hit 14 commercial ships around the Strait of Hormuz in a week as talks stall. The US says its blockade is holding; shipping insurance costs have soared.",
+      "u": "https://www.iranintl.com/en/202612199273"
      },
      {
-      "t": "Saudi strikes Houthi port; Houthis threaten Jeddah",
-      "d": "The Saudi-led coalition hit Yemen's Ras Isa port and three ships it accused of smuggling. The Houthis replied that Jeddah and all Saudi Red Sea ports are now targets.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882185-20261220.htm"
+      "t": "Epstein files law passes over Trump's veto",
+      "d": "The Senate (98-1) and House (415-5) overrode Trump's veto, forcing the Justice Department to release more Epstein files and letting survivors sue to enforce it.",
+      "u": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
      },
      {
-      "t": "Clashes in Tel Aviv as Netanyahu rallies against new government",
-      "d": "Thousands of right-wing protesters answered Netanyahu's call to oppose PM Eisenkot's new government; fires and stone-throwing left six police officers hurt.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm"
+      "t": "Burnham orders end to briefings against the King",
+      "d": "The PM said anonymous attacks on the Palace must stop after the King raised concerns over his plan to replace the Lords with a 400-seat elected senate.",
+      "u": "https://www.itv.com/news/2026-12-19/burnham-says-unauthorised-briefings-against-king-must-stop-immediately"
      }
     ]
    },
@@ -27,24 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Mangione jailed for over 35 years for CEO killing",
-      "d": "Luigi Mangione was sentenced for the 2024 killing of UnitedHealthcare chief Brian Thompson after tearful statements from the family and an apology from Mangione.",
-      "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+      "t": "Russia sets three holiday ceasefires in Ukraine",
+      "d": "After a Trump-Putin call, Moscow announced truces for 23-25 Dec, 30 Dec-1 Jan and 5-7 Jan, warning it will respond if Kyiv keeps fighting. Past truces rarely held.",
+      "u": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
      },
      {
-      "t": "Japan approves big defence spending boost",
-      "d": "Tokyo's new plan calls China its 'greatest strategic challenge', and Beijing accused Japan of threatening regional peace.",
-      "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
-     },
-     {
-      "t": "German states back study of possible AfD ban",
-      "d": "Twelve of Germany's 16 states want a commission to examine whether banning the far-right AfD would be constitutional.",
-      "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
-     },
-     {
-      "t": "Ukraine names suspect in Kyiv car bomb that killed general",
-      "d": "Kyiv says it has identified the man behind the car bomb that killed a senior general and plans terrorism charges in absentia.",
-      "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+      "t": "Christmas storm threatens US holiday travel",
+      "d": "Forecasters warn a storm could bring snow, heavy rain and strong winds to the central and eastern US from 23 to 25 December, at the peak of Christmas travel.",
+      "u": "https://wjla.com/news/nation-world/potential-christmas-storm-threatens-travel-chaos-across-the-us"
      }
     ]
    },
@@ -52,24 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Wall Street ends week up over 3% despite rising yields",
-      "d": "The S&P 500 rose 1.5% on Friday and 3.3% for the week, Nasdaq 5.5%, even as the 10-year Treasury yield climbed to about 4.98%.",
-      "u": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+      "t": "Brent oil tops $90 on Gulf shipping attacks",
+      "d": "Brent closed Friday at $90.02, up about 6% on the week as Iran and the Houthis widened attacks, though US petrol prices kept falling.",
+      "u": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/"
      },
      {
-      "t": "Anthropic shares hit record before joining Nasdaq-100",
-      "d": "Anthropic closed Friday at a record of about $155 a share and joins the Nasdaq-100 index when markets reopen on Monday.",
-      "u": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026"
+      "t": "China's factory output slows, investment keeps falling",
+      "d": "November industrial output grew 4.6% and retail sales just 0.5%, while fixed-asset investment fell 8.9% this year, pointing to weak demand.",
+      "u": "https://www.thestandard.com.hk/finance/article/351390/Chinas-factory-output-slows-in-November-retail-sales-pick-up-slightly"
      },
      {
-      "t": "Micron slides on weaker chip demand warning",
-      "d": "Micron shares fell about 7% after it pointed to softer phone and PC sales and tighter US data-centre and export rules.",
-      "u": "https://techinasia.com/news/micron-shares-drop-75-warns-softer-chip-demand"
-     },
-     {
-      "t": "Chile halts Anglo American copper mine after spill",
-      "d": "Chile's environmental watchdog ordered the mine east of Santiago to stop work for 10 days after a spill, a hit for a key copper producer.",
-      "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+      "t": "Nvidia board explains bringing Jensen Huang back",
+      "d": "In a letter to Congress, Nvidia's board said it consulted Trump officials after Huang resigned and reinstated him because there was no obvious successor.",
+      "u": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
      }
     ]
    },
@@ -77,29 +62,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Meta's open Muse Glimmer 1.5 runs on one graphics card",
-      "d": "Meta released a 30-billion-parameter open model that runs locally on a single 24GB graphics card, bringing strong AI to home PCs.",
-      "u": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+      "t": "Google launches Gemini Helium model",
+      "d": "Google says its new model matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, making it cheaper and faster to run.",
+      "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
      },
      {
-      "t": "Anthropic offers $100m to prove Claude's biology ideas",
-      "d": "Anthropic will fund scientists to test hundreds of biology 'conjectures' generated by Claude, a bet on AI speeding up discovery.",
-      "u": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
+      "t": "OpenAI's GPT-Live-1.2 can talk and see at once",
+      "d": "The new voice model listens, speaks and watches video simultaneously, allowing natural back-and-forth conversation in ChatGPT and the API.",
+      "u": "https://openai.com/index/introducing-gpt-live-1-2/"
      },
      {
-      "t": "Fake 'fixes' on GitHub push malware to AI coders",
-      "d": "Attackers post bogus fixes in OpenAI Codex and Claude Code GitHub issues, tricking developers into running a PowerShell command that installs malware.",
-      "u": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      "t": "DeepMind researcher quits, urges AI slowdown",
+      "d": "Interpretability lead Neel Nanda left Google DeepMind for safety group METR, saying AI is advancing too fast and calling for a slowdown.",
+      "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
      },
      {
-      "t": "Fake Meta Muse apps on App Store hijack Facebook accounts",
-      "d": "Five fake apps posing as Meta's Muse assistant slipped into Apple's App Store and can take over Facebook accounts even with two-factor login.",
-      "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+      "t": "Meta to use Muse AI chats for ad targeting",
+      "d": "A new 'Interests' feature shares what users discuss with Muse with Facebook and Instagram ads, on by default for new users, raising privacy concerns.",
+      "u": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
      },
      {
-      "t": "Grok's AI agent arrives on Apple CarPlay",
-      "d": "Drivers can now hand tasks such as rescheduling meetings to xAI's Grok agent by voice, without picking up their phone.",
-      "u": "https://www.digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone/"
+      "t": "Microsoft speeds up post-quantum security switch",
+      "d": "Microsoft moved its deadline for quantum-safe encryption in key products from 2029 to end-2027, citing faster AI-driven cyber threats.",
+      "u": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
      }
     ]
    },
@@ -107,19 +92,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Army ants give injured nestmates first aid on the spot",
-      "d": "Researchers found army ants treat wounded workers during raids, care that prevents an estimated 32% drop in colony growth.",
-      "u": "https://www.sflorg.com/2026/12/ent12182601.html"
+      "t": "Extreme heat breaks apart 'forever chemicals'",
+      "d": "Researchers showed how PFAS molecules fall apart at very high temperatures, which could help design better ways to destroy the pollutants.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
      },
      {
-      "t": "Vaccine protects mice from drug-resistant superbug",
-      "d": "A multivalent vaccine shielded mice from deadly Klebsiella sepsis and produced antibodies that kill many hospital strains.",
-      "u": "https://www.sflorg.com/2026/12/imgy12182601.html"
+      "t": "Natural peptides cut appetite in a new way",
+      "d": "Two natural peptides suppressed appetite and caused weight loss in animals via different pathways from Ozempic, hinting at new obesity drugs.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
      },
      {
-      "t": "Heavy metals make bacteria tougher against last-resort drug",
-      "d": "Low doses of mercury, silver or arsenic boosted resistance to colistin in dangerous bacteria, and the effect lasted after exposure ended.",
-      "u": "https://www.sflorg.com/2026/12/mcb12182601.html"
+      "t": "Sharpest map yet of the universe's matter",
+      "d": "The South Pole Telescope produced its most sensitive map of how matter is spread across the cosmos, testing ideas about dark matter.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
      }
     ]
    },
@@ -127,44 +112,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Glasgow carnival cancelled after ride accident",
-      "d": "The Irn-Bru Carnival was called off after a 44-year-old woman suffered life-threatening injuries on a ride.",
-      "u": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+      "t": "Bank of England holds rates at 4% in tight vote",
+      "d": "The MPC voted 5-4 to hold, with four wanting a rise; inflation is 3.6% and expected to peak near 4% by mid-2027.",
+      "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
      },
      {
-      "t": "Nandy's World Cup business-class flights cost £25,000",
-      "d": "A freedom of information request revealed the cost of Lisa Nandy's flights, following a similar row over Scotland's John Swinney.",
-      "u": "https://www.bbc.co.uk/news/articles/ck9872g0z686o"
-     },
-     {
-      "t": "King's Christmas message to come from Highgrove",
-      "d": "For the first time, King Charles will deliver his Christmas broadcast from his private Gloucestershire home.",
-      "u": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
+      "t": "Ice warning for Monday commute in the north",
+      "d": "The Met Office issued a yellow ice warning from 5am to noon Monday for most of Scotland and parts of northern England, with sleet and hill snow.",
+      "u": "https://www.nacionale.com/en/articles/met-office-ice-warning-monday-21-december-which-areas-scotland-northern-england"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月20日星期日",
+  "greeting": "晚安 — 12月20日星期日",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "羅馬尼亞指控俄羅斯襲擊其水域貨輪",
-      "d": "羅馬尼亞指俄羅斯在其黑海水域襲擊三艘貨輪，北約成員國遇襲令歐洲對俄方針對援烏國家的行動更加憂慮。",
-      "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+      "t": "伊朗加強襲擊船隻 美軍封鎖未破",
+      "d": "伊朗一星期內在霍爾木茲海峽一帶襲擊14艘商船，和談陷入僵局。美方稱海上封鎖維持有效，船隻保險費急升。",
+      "u": "https://www.iranintl.com/en/202612199273"
      },
      {
-      "t": "沙特空襲胡塞港口 胡塞揚言打擊吉達港",
-      "d": "沙特主導的聯軍空襲也門拉斯伊薩港，並截擊三艘涉走私船隻。胡塞武裝隨即揚言，吉達港及沙特紅海沿岸所有港口均會成為攻擊目標。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882185-20261220.htm"
+      "t": "國會推翻特朗普否決 愛潑斯坦檔案法生效",
+      "d": "參議院以98比1、眾議院以415比5推翻特朗普的否決，要求司法部公開更多愛潑斯坦檔案，受害人可興訟要求執行。",
+      "u": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
      },
      {
-      "t": "特拉維夫示威爆警民衝突 內塔尼亞胡號召推翻新政府",
-      "d": "數千名右翼支持者響應內塔尼亞胡號召，抗議總理艾森科特的新政府，示威者縱火及擲石，至少六名警員受傷。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm"
+      "t": "賓咸下令停止針對英皇的匿名放風",
+      "d": "英皇對以400席間選參議院取代上議院的計劃表達關注後，首相賓咸表示針對王室的匿名放風必須立即停止。",
+      "u": "https://www.itv.com/news/2026-12-19/burnham-says-unauthorised-briefings-against-king-must-stop-immediately"
      }
     ]
    },
@@ -172,24 +152,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "曼吉奧內槍殺醫保總裁 判囚逾35年",
-      "d": "曼吉奧內2024年槍殺UnitedHealthcare行政總裁湯普森，被判監禁超過35年；死者家屬在庭上含淚陳詞，曼吉奧內則公開道歉。",
-      "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+      "t": "俄羅斯宣布在烏克蘭三段節日停火",
+      "d": "特朗普與普京通話後，莫斯科宣布12月23至25日、12月30日至1月1日及1月5至7日停火，並警告若基輔繼續作戰會還擊。過往停火甚少維持。",
+      "u": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
      },
      {
-      "t": "日本通過大幅增加國防開支",
-      "d": "日本新防衞計劃形容中國是「最大戰略挑戰」，北京指摘日本威脅地區和平。",
-      "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
-     },
-     {
-      "t": "德國多個州支持研究取締另類選擇黨",
-      "d": "德國16個州中有12個支持成立委員會，研究取締極右另類選擇黨是否符合憲法。",
-      "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
-     },
-     {
-      "t": "烏克蘭鎖定基輔汽車炸彈案疑犯",
-      "d": "烏克蘭表示已鎖定炸死一名高級將領的汽車炸彈案疑犯，計劃以恐怖主義罪名缺席起訴。",
-      "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+      "t": "聖誕風暴恐打亂美國節日出行",
+      "d": "氣象部門警告，12月23至25日聖誕出行高峰期間，美國中部及東部或受風暴吹襲，帶來降雪、大雨及強風。",
+      "u": "https://wjla.com/news/nation-world/potential-christmas-storm-threatens-travel-chaos-across-the-us"
      }
     ]
    },
@@ -197,24 +167,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美股一周升逾3% 債息仍攀升",
-      "d": "標普500指數周五升1.5%，全周升3.3%，納指全周升5.5%；不過十年期美國國債息仍升至約4.98厘。",
-      "u": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+      "t": "布蘭特期油升穿90美元",
+      "d": "伊朗及胡塞武裝擴大襲擊，布蘭特期油周五收報90.02美元，全周升約6%，但美國汽油價格繼續下跌。",
+      "u": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/"
      },
      {
-      "t": "Anthropic股價創新高 下周一加入納指100",
-      "d": "Anthropic股價周五以約155美元創收市新高，下周一開市起成為納斯達克100指數成份股。",
-      "u": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026"
+      "t": "中國工業生產放緩 投資續跌",
+      "d": "中國11月工業增加值增長4.6%，零售銷售僅升0.5%，今年首11個月固定資產投資跌8.9%，反映需求疲弱。",
+      "u": "https://www.thestandard.com.hk/finance/article/351390/Chinas-factory-output-slows-in-November-retail-sales-pick-up-slightly"
      },
      {
-      "t": "美光警告晶片需求轉弱 股價急挫",
-      "d": "美光指手機及電腦銷售放緩，加上美國數據中心及出口規例收緊，晶片需求轉弱，股價跌約7%。",
-      "u": "https://techinasia.com/news/micron-shares-drop-75-warns-softer-chip-demand"
-     },
-     {
-      "t": "智利勒令Anglo American銅礦停工",
-      "d": "智利環境監管機構因洩漏事故，勒令聖地牙哥以東的Anglo American銅礦停工10日，影響主要銅產地供應。",
-      "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+      "t": "Nvidia董事會解釋為何讓黃仁勳回巢",
+      "d": "Nvidia董事會致函國會，表示黃仁勳辭職後曾與特朗普政府官員商討，因找不到明顯接班人而讓他復職。",
+      "u": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
      }
     ]
    },
@@ -222,29 +187,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Meta開源Muse Glimmer 1.5 單張顯示卡可運行",
-      "d": "Meta推出300億參數開源模型，只需一張24GB顯示卡便可在本地運行，令家用電腦也能跑強大AI。",
-      "u": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+      "t": "Google推出Gemini Helium模型",
+      "d": "Google表示新模型智能評分與Gemini Hydrogen看齊，但輸出token少四成以上，運行更快更便宜。",
+      "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
      },
      {
-      "t": "Anthropic撥一億美元資助驗證Claude生物學猜想",
-      "d": "Anthropic撥款一億美元，資助科學家驗證由Claude提出的數百項生物學「猜想」，押注AI可加快科學發現。",
-      "u": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
+      "t": "OpenAI推出可同時聽說看的GPT-Live-1.2",
+      "d": "新語音模型可同時聆聽、說話及觀看影像，在ChatGPT及API中實現自然的即時對話。",
+      "u": "https://openai.com/index/introducing-gpt-live-1-2/"
      },
      {
-      "t": "GitHub假「修正」誘AI編程用戶裝惡意軟件",
-      "d": "黑客在OpenAI Codex及Claude Code的GitHub問題區張貼假修正方法，誘騙開發者執行PowerShell指令安裝惡意軟件。",
-      "u": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      "t": "DeepMind研究員辭職 呼籲放慢AI發展",
+      "d": "可解釋性研究主管Neel Nanda離開Google DeepMind加入安全機構METR，指AI發展太快，呼籲放慢步伐。",
+      "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
      },
      {
-      "t": "App Store現假Meta Muse程式 盜用Facebook帳戶",
-      "d": "五款冒充Meta Muse助手的假程式混入Apple App Store，即使開啟雙重認證，仍可騎劫Facebook帳戶。",
-      "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+      "t": "Meta將以Muse AI對話內容投放廣告",
+      "d": "新「Interests」功能會把用戶與Muse的對話興趣分享給Facebook及Instagram廣告系統，新用戶預設開啟，引發私隱疑慮。",
+      "u": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
      },
      {
-      "t": "Grok AI助手登陸Apple CarPlay",
-      "d": "司機可用語音指示xAI的Grok助手處理改期開會等事務，毋須拿起手機。",
-      "u": "https://www.digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone/"
+      "t": "微軟提早轉用後量子加密",
+      "d": "微軟將主要產品轉用抗量子加密的期限由2029年提前至2027年底，指AI令網絡威脅加快。",
+      "u": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
      }
     ]
    },
@@ -252,19 +217,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "行軍蟻就地為受傷同伴「急救」",
-      "d": "研究發現行軍蟻在出擊途中即場照顧受傷同伴，估計可避免蟻群增長下跌約32%。",
-      "u": "https://www.sflorg.com/2026/12/ent12182601.html"
+      "t": "高溫可分解「永久化學物」",
+      "d": "研究人員揭示PFAS分子在極高溫下如何分解，有助設計更有效銷毀這類污染物的方法。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
      },
      {
-      "t": "新疫苗保護小鼠抵抗抗藥性肺炎克雷伯菌",
-      "d": "一款多價疫苗保護小鼠免受致命的克雷伯菌敗血症，並產生可殺滅多種醫院菌株的抗體。",
-      "u": "https://www.sflorg.com/2026/12/imgy12182601.html"
+      "t": "天然胜肽以新途徑抑制食慾",
+      "d": "兩種天然胜肽在動物實驗中抑制食慾並減重，作用途徑有別於Ozempic，或可發展新減肥藥。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
      },
      {
-      "t": "重金屬令細菌更能抵抗「最後防線」抗生素",
-      "d": "低劑量汞、銀或砷會令危險細菌對黏菌素的抗藥性增強，而且接觸停止後效果仍持續。",
-      "u": "https://www.sflorg.com/2026/12/mcb12182601.html"
+      "t": "迄今最精細宇宙物質分佈圖",
+      "d": "南極望遠鏡繪製出最靈敏的宇宙物質分佈圖，有助驗證暗物質理論。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
      }
     ]
    },
@@ -272,19 +237,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "格拉斯哥嘉年華機動遊戲意外後取消",
-      "d": "一名44歲女子在機動遊戲上嚴重受傷、情況危殆，Irn-Bru嘉年華宣布取消。",
-      "u": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+      "t": "英倫銀行以些微票數維持利率4厘",
+      "d": "貨幣政策委員會以5比4維持利率不變，四人主張加息；通脹為3.6%，預料2027年中見頂約4%。",
+      "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
      },
      {
-      "t": "大臣蘭迪世界盃商務艙機票花費2.5萬英鎊",
-      "d": "資訊自由申請揭露蘭迪的機票開支，此前蘇格蘭首席大臣亦因類似事件惹爭議。",
-      "u": "https://www.bbc.co.uk/news/articles/ck9872g0z686o"
-     },
-     {
-      "t": "英王聖誕文告首次在海格羅夫莊園錄製",
-      "d": "英王查理斯今年首次在格洛斯特郡私人居所海格羅夫莊園發表聖誕文告。",
-      "u": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
+      "t": "北部周一早上有結冰警告",
+      "d": "氣象局發出黃色結冰警告，周一早上5時至中午影響蘇格蘭大部分地區及英格蘭北部，伴有雨夾雪及山區降雪。",
+      "u": "https://www.nacionale.com/en/articles/met-office-ice-warning-monday-21-december-which-areas-scotland-northern-england"
      }
     ]
    }
@@ -292,92 +252,76 @@
  },
  "sources": [
   {
-   "title": "Romania accuses Russia of attacking cargo ships",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+   "title": "Iran steps up attacks on ships as US blockade holds",
+   "url": "https://www.iranintl.com/en/202612199273"
   },
   {
-   "title": "Saudi strikes Houthi port; Houthis threaten Jeddah",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882185-20261220.htm"
+   "title": "Epstein files law passes over Trump's veto",
+   "url": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
   },
   {
-   "title": "Clashes in Tel Aviv as Netanyahu rallies against new government",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm"
+   "title": "Burnham orders end to briefings against the King",
+   "url": "https://www.itv.com/news/2026-12-19/burnham-says-unauthorised-briefings-against-king-must-stop-immediately"
   },
   {
-   "title": "Mangione jailed for over 35 years for CEO killing",
-   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+   "title": "Russia sets three holiday ceasefires in Ukraine",
+   "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
   },
   {
-   "title": "Japan approves big defence spending boost",
-   "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+   "title": "Christmas storm threatens US holiday travel",
+   "url": "https://wjla.com/news/nation-world/potential-christmas-storm-threatens-travel-chaos-across-the-us"
   },
   {
-   "title": "German states back study of possible AfD ban",
-   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+   "title": "Brent oil tops $90 on Gulf shipping attacks",
+   "url": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/"
   },
   {
-   "title": "Ukraine names suspect in Kyiv car bomb that killed general",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+   "title": "China's factory output slows, investment keeps falling",
+   "url": "https://www.thestandard.com.hk/finance/article/351390/Chinas-factory-output-slows-in-November-retail-sales-pick-up-slightly"
   },
   {
-   "title": "Wall Street ends week up over 3% despite rising yields",
-   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   "title": "Nvidia board explains bringing Jensen Huang back",
+   "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
   },
   {
-   "title": "Anthropic shares hit record before joining Nasdaq-100",
-   "url": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026"
+   "title": "Google launches Gemini Helium model",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
   },
   {
-   "title": "Micron slides on weaker chip demand warning",
-   "url": "https://techinasia.com/news/micron-shares-drop-75-warns-softer-chip-demand"
+   "title": "OpenAI's GPT-Live-1.2 can talk and see at once",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
   },
   {
-   "title": "Chile halts Anglo American copper mine after spill",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+   "title": "DeepMind researcher quits, urges AI slowdown",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
   },
   {
-   "title": "Meta's open Muse Glimmer 1.5 runs on one graphics card",
-   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+   "title": "Meta to use Muse AI chats for ad targeting",
+   "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
   },
   {
-   "title": "Anthropic offers $100m to prove Claude's biology ideas",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
+   "title": "Microsoft speeds up post-quantum security switch",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
   },
   {
-   "title": "Fake 'fixes' on GitHub push malware to AI coders",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+   "title": "Extreme heat breaks apart 'forever chemicals'",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
   },
   {
-   "title": "Fake Meta Muse apps on App Store hijack Facebook accounts",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+   "title": "Natural peptides cut appetite in a new way",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
   },
   {
-   "title": "Grok's AI agent arrives on Apple CarPlay",
-   "url": "https://www.digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone/"
+   "title": "Sharpest map yet of the universe's matter",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
   },
   {
-   "title": "Army ants give injured nestmates first aid on the spot",
-   "url": "https://www.sflorg.com/2026/12/ent12182601.html"
+   "title": "Bank of England holds rates at 4% in tight vote",
+   "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
   },
   {
-   "title": "Vaccine protects mice from drug-resistant superbug",
-   "url": "https://www.sflorg.com/2026/12/imgy12182601.html"
-  },
-  {
-   "title": "Heavy metals make bacteria tougher against last-resort drug",
-   "url": "https://www.sflorg.com/2026/12/mcb12182601.html"
-  },
-  {
-   "title": "Glasgow carnival cancelled after ride accident",
-   "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-  },
-  {
-   "title": "Nandy's World Cup business-class flights cost £25,000",
-   "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o"
-  },
-  {
-   "title": "King's Christmas message to come from Highgrove",
-   "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
+   "title": "Ice warning for Monday commute in the north",
+   "url": "https://www.nacionale.com/en/articles/met-office-ice-warning-monday-21-december-which-areas-scotland-northern-england"
   }
  ]
 }
