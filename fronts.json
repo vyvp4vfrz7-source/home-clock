@@ -9,16 +9,20 @@
  },
  "papers": [
   {
-   "k": "the_observer",
-   "en": "The Observer",
-   "zh": "觀察家報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261220/the_observer.jpg",
+   "k": "the_guardian",
+   "en": "The Guardian",
+   "zh": "衞報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261220/the_guardian.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5"
+     "t": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
+    },
+    {
+     "t": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOEJfeWNPTzlaVGpnVDdkWW1IeGh2TzNCQWV2cGpxMktITUtXRkpGTmYyM2F5SQ?oc=5"
     },
     {
      "t": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
@@ -29,12 +33,68 @@
      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5"
     },
     {
-     "t": "Julie Walters criticises Samaritans’ decision to close 100 branches",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeThtRGZpS1pVMk1GM203YW1RaWg4N2ttQVRUanljVDJVUG1hUW9ETi1QZzJyVDFBMlBRREdfeXU4d1lQRm84VjA4R25CTVpvS0VieHRsUGVzNHQzc21jUHFKdG1jLWNFRjlMS1pIRjNyekRSUXpqYVA0YjlCYXhVdkZnbExlTWJZMkpQdV9aNG5jcHNKQ3ZvTF9BX1lkbnRDbW85MWRPWUxKQkRuWXBPWTZWU2g?oc=5"
+     "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ | Cybercrime",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "the_independent",
+   "en": "The Independent",
+   "zh": "獨立報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261220/the_independent.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Naga Munchetty fights back tears in final BBC Breakfast broadcast",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmZZMzFZaS1kQ041OE5acFNwckR6X2FmSzJMdFRWWjRrOXl6aTBNODk2RHZfbEdHeHdydzdlQnRfTGl3cG5ZbXpqdkdkN2lVZlE3RXJQbEZ5TmMwZ3VNTnZnNGxYazBRQUV0ZkNzeE0xd2NDZF9KY0kxSGpQUTR3RTJlUkJTWVpxSmpJNG8wN3RqSGQtZGhWcjNzOTl2akR6dW1vV0MyMTU?oc=5"
     },
     {
-     "t": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjQ2VjNYN3dMUC1Ma0VCQW0tM1dwYlhMYkIzTmpUNWM3YzZxWlA5Q2dORlR6M09xX3p5NnZVUEVPdG1RMGZ5UHJlSHlRZ1J5YVNWbXl3U193M3MtT1kybUpuRWNmYThMQVJsT3Flamc5d3VmcUhHSVU1QnFNUU5pRHAwRnhONnBYUW1DeFBJOW1BMjluZUxYVUlJdTZCNkNQWWJBREpuVVM?oc=5"
+     "t": "The scientists fighting potential AI-enabled pandemics and tackling biological warfare",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdS1FUHdhbjlITnVjd04wVFRtV1lwT2JqN05Wc3BMTUo4V0pxbTViS1d4dFJaOHlla1NyWEcyNC1jMzFkUTRHb3VlOXd6dDZaSzFhVG5UU01LaUYyVzByXzJMSXpCOHM2NWRXVlFiSUZnVlZvNjNZbnZ3c3Q3Ql9UbDVLWmVSY1pxS0taZzVONFkydEVyZURZZmVmSGNsV3A3VTRnWEdvTUxQZGRqcktxY2V6aw?oc=5"
+    },
+    {
+     "t": "Argentina’s threat to stop Christmas being delivered to the Falklands",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUTBQeGQyb0FiYWo4dXpHN3p6OHRCemlZVFhhT0FydmVITTZaOWlCd0RfNkFDMjVLd0t6ak5kVDJERG5UaTU0YlRyb1pmTmxkS3gzUVlVbVUwNFdLVFFmamhPNkVCcmp5bEJ2a1FZVzNEZGJRNERuSWhzdGFCOWZCVWV1RVZpeUdNOERsVFdhRmhDdVFLR3BGcjh4dnRiZTJvYmlWcEFTMXp1Q3M?oc=5"
+    },
+    {
+     "t": "Why I intentionally got myself sent back to prison",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVVfT1hFUEd3UkI3a1duYlJKUk1BN3JMaDg2TmR5M3pnWHRfV1RucENIV0xhNXc1RnlRdHVvblo2Mll6OHlPRVhpVEFBTVRmWU1zQ0piOEYyRVN2LWJNelpuMVhnby03Qm9FakVjbFFTb0hCV193S1NHTUJxQ3dxSDBUWjR6OGFsb0JELWhYS2tueGRpVUNtdm5YWTc?oc=5"
+    },
+    {
+     "t": "Trump posts AI image of yet another giant DC arch — this one with his name on it",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWFteDV0eHFZM0VqOHowUzJrUWl5SjktVVpXelBzaXpaU1drcnBjTEZ3dG0tYVdYUFo5a1gtRXo0ZEJZN1Y1N055RURSel8tY25aem4xRE9oX2ZQVUJJVUlvaHVOOWVrdURlWkg1dWoyZTdUTFZ1akZBM0VuUkR0YU1PdjItZnNJMlFrcVJnaUZEU0g5M0pfQ2ktVVFrbFVQZWZad2lsOTg?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "the_observer",
+   "en": "The Observer",
+   "zh": "觀察家報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261220/the_observer.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
+    },
+    {
+     "t": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOEJfeWNPTzlaVGpnVDdkWW1IeGh2TzNCQWV2cGpxMktITUtXRkpGTmYyM2F5SQ?oc=5"
+    },
+    {
+     "t": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GVjN5ODJJM01pZkYxSEhrU2Q0TEttbmhHeFROTTlnWDdsa2k4X1h5bmV0Yk9SeHhxekVUM1ZzaXBGcE5HTnZJNzdGY0NvdkhTWTVBazlOTWQxb091Y3pYRkhGYjlzNVoxc0xyTU1rbWxDbUxzanBV?oc=5"
+    },
+    {
+     "t": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5"
+    },
+    {
+     "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ | Cybercrime",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5"
     }
    ]
   },
@@ -46,6 +106,10 @@
    "head": "",
    "sum": "",
    "top": [
+    {
+     "t": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
+     "u": "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
     {
      "t": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
      "u": "https://www.dailymail.com/news/article-16379319/UK-oldest-Indian-restaurant-seeks-new-home-Veeraswamy-eviction.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
@@ -59,12 +123,8 @@
      "u": "https://www.dailymail.com/news/article-16377395/police-dog-neck-abuse-claims.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16379277/Louise-Redknapp-enjoys-night-hunky-Apple-marketing-director-James-club-split-Drew-Michael.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "SNL host Timothee Chalamet stuns viewers by dropping F-bomb in heartfelt plea for AI guardrails while closing show",
-     "u": "https://www.dailymail.com/news/article-16383277/SNL-host-Timothee-Chalamet-F-bomb-AI-guardrails.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Heartbreaking new details emerge after young girl, 2, was struck and killed by public bus - as family Christmas lights outing turns tragic",
+     "u": "https://www.dailymail.com/news/article-16382805/perth-baldivis-toddler-killed-bus-christmas-lights-family-bike-ride.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
