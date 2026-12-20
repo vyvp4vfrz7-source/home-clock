@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:38Z",
+ "updated": "2026-12-20T18:38Z",
  "mags": [
   {
    "key": "soho",
@@ -196,6 +196,24 @@
    "drawn": false,
    "stories": [
     {
+     "t": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+     "u": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+     "d": "Just two of the seven famous “Clay problems” now remain fully intact. Only one was solved by a human alone",
+     "img": ""
+    },
+    {
+     "t": "Why endometriosis extends beyond the reproductive system",
+     "u": "https://www.scientificamerican.com/article/why-endometriosis-extends-beyond-the-reproductive-system/",
+     "d": "Endometriosis effects millions of women in the U.S., but it is often undiagnosed",
+     "img": ""
+    },
+    {
+     "t": "Rudolph isn’t the only deer that glows",
+     "u": "https://www.scientificamerican.com/article/rudolph-isnt-the-only-deer-that-glows/",
+     "d": "White-tailed deer glow under ultraviolet light, with their famously bushy tails shining brightest of all",
+     "img": ""
+    },
+    {
      "t": "A common reaction may be damaging sperm in ways fertility tests may miss",
      "u": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
      "d": "The chemistry of sugar could play an underappreciated role in sperm health",
@@ -223,24 +241,6 @@
      "t": "January 2027: Science history from 50, 100 and 150 years ago",
      "u": "https://www.scientificamerican.com/article/january-2027-science-history-from-50-100-and-150-years-ago/",
      "d": "In 1877 we described a “mutual dissection and decapitation society” among physicians in France",
-     "img": ""
-    },
-    {
-     "t": "The best quotes Scientific American heard all year in 2026",
-     "u": "https://www.scientificamerican.com/article/the-best-quotes-scientific-american-heard-all-year-in-2026/",
-     "d": "The most interesting, weirdest and shocking things scientists and other experts told us in 2026",
-     "img": ""
-    },
-    {
-     "t": "Is the Milky Way–Andromeda collision canceled? Not so fast",
-     "u": "https://www.scientificamerican.com/article/is-the-milky-way-andromeda-collision-canceled-not-so-fast/",
-     "d": "New cosmic discoveries come at you fast. If you don’t stop and look around once in a while, you could miss them",
-     "img": ""
-    },
-    {
-     "t": "The 11 most incredible nature images of 2026, according to Scientific American",
-     "u": "https://www.scientificamerican.com/article/the-11-most-incredible-nature-images-of-2026-according-to-scientific-american/",
-     "d": "Fungi, fruit flies, a very phallic life-form, and more make our list of the best pictures of the natural world",
      "img": ""
     }
    ]
@@ -287,6 +287,12 @@
      "img": ""
     },
     {
+     "t": "The Biggest Supermoon of 2026 Is Coming Just Before Christmas",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRDlTQnI4RkRLZ0h0cmFyMkZDTHNOczBwY2FEMHVoM0Z3LU1tVXFrNmxMYkp6azhjOHYtUlI5WFVHZzZURWc1MUxUejdkUkFMX2tvQThuTlN2QlNTanN1Vy1mUGpWZmtiQjVSNS0zYlZtVU91bUc4YW03Z1hCOFk?oc=5",
+     "d": "",
+     "img": ""
+    },
+    {
      "t": "Is Climate Change Accelerating?",
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1pJdFFYYjNyRTZzdkhiSS0tcWhzTTdPckFDOHYyZUZFazRCSzJJSVZLcHFKYTZyT3psVFZ6b2xrS0JzWUFuSmRsMXJnUU5HZjk4czdHZm9PcmhsNlVBUG13dE0wNXRfVnZWQXR2VTFWZ3dJRVpTcDlHczBzdks2VUpMNlE2bnlkLUpkZkhB?oc=5",
      "d": "",
@@ -295,12 +301,6 @@
     {
      "t": "Think You’re Too Young for a Joint Replacement? The Science Is Changing.",
      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamd2MkhFZkxqUVQ5cDdNMFhfcEcwLVJURHhBZkYyWm1uam9uTE9wbFNRRGtoLUdIX3EtaHF1Smd3dWNFdmtSeHBQRkc3c1VMNEJFc3VlTzhvci1jRkVyN29GZzJZdVpGR1gxb1h2MnNOUlk2NGtnZERVY2M0Tmxtb1otb2tNZw?oc=5",
-     "d": "",
-     "img": ""
-    },
-    {
-     "t": "7 Citizen Science Trips Where You Can Help the Planet",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWdFb1NRU3Q3aERFaDliSzMyYmVNVzFFV19RZ2p0YTF3eTg4UGxLN2tycmZuT2R0eXBjZ3dSQ0ZxUjlmbTVteUxnUDJQSTR6X1NKeURwblZhcHAwSk5QYmJPWFNaRTAtcWRPbm1ybmhRTXgwUDZJTldRMjk5OUhkc0ozSUpCWGRqVGR2X1ZNVzV4c044Tl9qb2xJODlIOTVJNmF5Q0xTMExaZw?oc=5",
      "d": "",
      "img": ""
     }
