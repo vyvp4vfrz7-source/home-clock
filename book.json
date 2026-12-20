@@ -1,66 +1,64 @@
 {
-  "date": "2026-12-19",
-  "updated": "2026-12-19T05:12:27+00:00",
-  "id": "piper-at-the-gates-of-dusk-patrick-ness",
-  "t": "Piper at the Gates of Dusk",
-  "tz": "黃昏之門的風笛手",
+  "date": "2026-12-20",
+  "updated": "2026-12-20T05:12:57+00:00",
+  "id": "new-dark-ages-james-marriott",
+  "t": "The New Dark Ages: The End of Reading and the Dawn of a Post-Literate Society",
+  "tz": "新黑暗時代：閱讀之死與後讀寫社會",
   "tz_note": "暫譯",
-  "a": "Patrick Ness",
-  "az": "派崔克．奈斯",
-  "published": "7 Apr 2026",
-  "publisher": "Walker Books (UK); Candlewick (US)",
-  "pages": 384,
-  "age": "13+",
+  "a": "James Marriott",
+  "published": "3 Sep 2026",
+  "publisher": "Bodley Head (UK); Doubleday (US)",
+  "pages": 208,
   "isbn": [
-    "9781529528992",
-    "9781536248302"
+    "9781847929518",
+    "9780385552943"
   ],
-  "cover_url": "https://shop.walker.co.uk/cdn/shop/files/9781529528992.jpg?v=1767334509",
-  "tag": "小說",
-  "en": "Patrick Ness returns to the New World of his Chaos Walking trilogy, decades on. A cure has silenced the Noise, the way everyone once heard each other's thoughts. Brothers Ben and Max, sons of Todd and Viola, barely get along: Ben lost his voice after taking the cure, while Max, who was adopted, is sure of who he is. Then flaming figures that people call gods appear, something huge moves across the night sky, and young people start dreaming of the Noise. Told in turns by both brothers, it is a fast sci-fi adventure about family, trust and fake news. You don't need to have read the first books. Illustrated by Jim Kay.",
-  "zh": "Patrick Ness 重返佢《混沌行走》三部曲嘅「新世界」，故事發生喺幾十年之後。一種解藥令「噪音」消失，大家唔再聽到彼此嘅思想。Todd 同 Viola 嘅兩個仔 Ben 同 Max 成日唔啱傾：Ben 食咗解藥之後失去咗把聲；領養返嚟嘅 Max 就好清楚自己係邊個。突然，夜空出現啲著火嘅「神」，一件巨大嘅物體慢慢逼近，年輕人又開始夢見噪音。兩兄弟輪流講故，係一個關於家庭、信任同假資訊嘅科幻冒險。冇睇過前作都睇得明，仲有 Jim Kay 嘅插畫。",
+  "cover_url": "https://cdn.penguin.co.uk/dam-assets/books/9781847929518/9781847929518-jacket-large.jpg",
+  "tag": "歷史",
+  "en": "Times columnist James Marriott asks a question every phone owner should hear: what happens to a society that stops reading? He gathers evidence that fewer people read books, that literacy scores are slipping and that students now struggle with long novels, and he blames the endless pull of short videos and apps. Then he goes back in history to show how the spread of print helped build science, the Enlightenment and modern democracy. A short, punchy, argumentative book for teenagers and young adults who want to think about screens, attention and why deep reading still matters.",
+  "zh": "《泰晤士報》專欄作家 James Marriott 問咗一個每個用手機嘅人都應該諗下嘅問題：如果一個社會唔再讀書，會變成點？佢列出證據：讀書嘅人少咗、讀寫能力測試分數下跌，大學生都啃唔落長篇小說；佢認為元兇就係短片同各種應用程式不停搶走我哋嘅注意力。之後佢翻查歷史，講印刷術點樣推動科學、啟蒙運動同現代民主。全書短小精悍、立場鮮明，好適合想諗下螢幕、專注力同深度閱讀點解仲咁重要嘅年輕讀者。",
   "reviews": [
     {
-      "src": "Books for Keeps",
-      "d": "Gripping, thought-provoking sci-fi; a worthy return to one of YA's most groundbreaking series, strong on character, disability and identity.",
-      "dz": "緊張又發人深省，角色寫得好，無愧經典系列嘅回歸。",
-      "url": "https://booksforkeeps.co.uk/review/piper-at-the-gates-of-dawn/"
+      "src": "Literary Review",
+      "d": "Anthony Gottlieb finds parts persuasive, especially on reading and the Enlightenment, but thinks the alarm runs ahead of the evidence.",
+      "dz": "認為部分論點有說服力，但警告講得太盡，證據追唔上。",
+      "url": "https://literaryreview.co.uk/zombie-ipocalypse"
     },
     {
-      "src": "Kirkus Reviews",
-      "d": "An absorbing, deeply human story; the two brothers' voices contrast well, and newcomers can jump in without the original trilogy.",
-      "dz": "引人入勝、充滿人性；兩兄弟聲線對比鮮明，新讀者都啱睇。",
-      "url": "https://www.kirkusreviews.com/book-reviews/patrick-ness/piper-at-the-gates-of-dusk/"
+      "src": "The Week (critics' round-up)",
+      "d": "Critics split: the Wall Street Journal praised an eloquent, brief case for long reading; Reason accused it of cherry-picked data.",
+      "dz": "評論兩極：有人讚論述精煉有力，有人批評揀數據。",
+      "url": "https://theweek.com/uk/culture-life/books/book-reviews-the-new-dark-ages"
     },
     {
-      "src": "BookTrust",
-      "d": "A gripping, action-packed adventure that should strike a chord with today's teenagers.",
-      "dz": "動作場面多、追住睇，好易引起今日青少年共鳴。",
-      "url": "https://www.booktrust.org.uk/book-recommendations/bookfinder/piper-at-the-gates-of-dusk/"
+      "src": "Shelf Awareness",
+      "d": "A starred review calling it an exceptional work for asking whether smartphones harm us more than earlier mass media.",
+      "dz": "星級評論，讚佢問得好：手機係咪比以前嘅媒體更傷腦。",
+      "url": "https://www.shelf-awareness.com/theshelf/2026-07-24/starred_review:_the_new_dark_ages:_the_death_of_reading_and_the_dawn_of_the_post-literate_society.html"
     }
   ],
-  "ken": "Two brothers who can't stand each other, a sky full of burning gods, and a world where thoughts used to be loud.",
-  "kzh": "兩兄弟互相睇唔順眼，天上有著火嘅神，世界曾經聽得到人哋諗乜。",
+  "ken": "A short, bold book that makes you look at your own phone habits and argue back.",
+  "kzh": "一本短而大膽嘅書，睇完會即刻反思自己點用手機，仲想同作者辯論。",
   "sources": [
     {
-      "title": "Kirkus Reviews: Piper at the Gates of Dusk",
-      "url": "https://www.kirkusreviews.com/book-reviews/patrick-ness/piper-at-the-gates-of-dusk/"
+      "title": "Penguin UK: The New Dark Ages",
+      "url": "https://www.penguin.co.uk/books/482835/the-new-dark-ages-by-marriott-james/9781847929518"
     },
     {
-      "title": "Books for Keeps review (Joy Court)",
-      "url": "https://booksforkeeps.co.uk/review/piper-at-the-gates-of-dawn/"
+      "title": "Penguin Random House US: The New Dark Ages",
+      "url": "https://www.penguinrandomhouse.com/books/829140/the-new-dark-ages-by-james-marriott/9780385552943/"
     },
     {
-      "title": "BookTrust Bookfinder",
-      "url": "https://www.booktrust.org.uk/book-recommendations/bookfinder/piper-at-the-gates-of-dusk/"
+      "title": "Kirkus: Best Science & Tech Books of 2026",
+      "url": "https://www.kirkusreviews.com/book-lists/best-science-tech-books-2026/"
     },
     {
-      "title": "Walker Books shop",
-      "url": "https://shop.walker.co.uk/products/piper-at-the-gates-of-dusk"
+      "title": "Literary Review: Zombie iPocalypse",
+      "url": "https://literaryreview.co.uk/zombie-ipocalypse"
     },
     {
-      "title": "Toppings & Company",
-      "url": "https://www.toppingbooks.co.uk/books/patrick-ness/piper-at-the-gates-of-dusk/9781529528992/"
+      "title": "The Week: Book reviews",
+      "url": "https://theweek.com/uk/culture-life/books/book-reviews-the-new-dark-ages"
     }
   ]
 }
