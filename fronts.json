@@ -5,36 +5,105 @@
   "t": "'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
   "d": "Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.",
   "u": "https://www.bbc.co.uk/news/articles/c699904zmj8vo",
-  "when": "2026-12-21T01:55:08+00:00"
+  "when": "2026-12-21T04:01:59+00:00"
  },
  "papers": [
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/796/cpsprodpb/fff8/live/378ba9a0-fcc6-11f1-857b-116d6e26972c.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/the_guardian.jpg",
    "head": "",
    "sum": "The Guardian says a government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it. The papers say it raises fears the \"world first\" scheme could be axed altogether.",
    "top": [
     {
-     "t": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHhZSHhpX1dXZGFUejM4MTkwbWlSNFZRM2pZLVdlQlBVMXJZbzR3Yy04Tnl0QThzY3hELXRIN1pvdHVKQzNnbVlPMGtDckNoUl9xSy1hNDlEYjdtMjlLSm52a0UtUDVxc0htdE5zMktXU2V0ZHdTTWRHdWt4STd1eEJ0TGtRUGczY2JKQlc0dWhsRlBpTzd4NzFEb084ZXJNUGtNbUJBNnZ3WUdneEdmQzF3Z0l2Yy0xMFE?oc=5"
-    },
-    {
-     "t": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
+     "t": "US Senate passes export-control bill amid Nvidia concerns",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
     },
     {
      "t": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNktOTHVZSTFsd3hVa3BKS0E1RklDNDBsZmNWdUNRLW9Odk1NSVBySUUtSUR5aG5ncEZMcjRMWlZjLWdsTlJWYXhoT1hHQ2FWN05SRFBvRFJpVlJLc1FRY19JYTR0M2M3YlN3MHdNcEliVW02QnhiWFBveDN1cXA0OE50NGNQRlI2R052TVNPY19nU2s?oc=5"
     },
     {
-     "t": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOEJfeWNPTzlaVGpnVDdkWW1IeGh2TzNCQWV2cGpxMktITUtXRkpGTmYyM2F5SQ?oc=5"
+     "t": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
     },
     {
-     "t": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXhXX2drS2pVUDlyUEp1cWdWZENIci1ueGY4QUJEbGRJdGxhU2tkejdSbXJ3MTF3dVRlWUZsMWZQVEIwbXg1Q0gtMEFPenNldFQtNTFVOHVjdlA1Y25BMHBLSXZ2aHIxMHd0NmU1NEh1TkJzem5TNWRtbXdCaEFQRzRnTE9WS2dLSHYwNVgtX2kzQWJoVjB2UjV1NnF3OXFoM1VzbWV5cVJMRlZOLVVxNk9B?oc=5"
+     "t": "Four arrested in connection with fatal shooting of teen camping in Florida",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVc1Q1EyS01jWEFqeVhEb05HT0xzRjRCQUxSR0pLLWEySTd6LVp0X2liQmdFUUZYLWFWY2pTVXJoZHhvbGJGSFVCVEdtRjN2UVNPZmllNEVIUWFqZ3MzdGxWdy1TOTcyYjJIRFFMVzE0SUVPUlpOMl9OSGxSdUlfZWl0UQ?oc=5"
+    },
+    {
+     "t": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDVfYzZEUEd2bzJRMGZtdDF6LUswUkdlajBtRmh4OWU0WnRyZmpKeTZhWk9VYWFyY0tTcEFkaHdXUjZFSUdiZkd6SVU1VVpJRjB3M0dkbDU2ZlFoMVBJb1Q3dXY3amwtc2t4U0I4dWRQMDNZc2hGeE9aWVNJdkYwSVFlYWRtMnVmcW5WeWdab0tLbWlVQm5MTnFYT0JVZ1hRZjB3?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "daily_telegraph",
+   "en": "The Daily Telegraph",
+   "zh": "每日電訊報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_telegraph.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "financial_times",
+   "en": "Financial Times",
+   "zh": "金融時報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/financial_times.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Being good at being prime minister is not enough",
+     "u": "https://www.ft.com/content/ea62d074-a81f-4818-9b81-02062a988a57"
+    },
+    {
+     "t": "What’s going on at Number 10 North?",
+     "u": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6?syn-25a6b1a6=1"
+    },
+    {
+     "t": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
+     "u": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1"
+    },
+    {
+     "t": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
+     "u": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Obsessed with . . . chips: where to find London’s finest",
+     "u": "https://www.ft.com/content/62a43ab3-b16c-4129-8f17-be3b5dc11a2f?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "k": "the_independent",
+   "en": "The Independent",
+   "zh": "獨立報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/the_independent.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Trump is no ally on Ukraine – but we can defeat Putin without him",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNelphYWxlTW9MQkJpa21UdGlCczZZUmhsVG9GV2d0Y19YRGpIV3V2bU45VGpFbEx6dzlWc25aVm5WZmJScXB0eFhjNV9mQkhHcWtSNlpLVWxXZ1dlNnQ5WjMtejhpSmd6N0M4X1NPVm5wVEZkYnluNUdGa1VnaTdadDMyVGtwNUdKcmJIT2o3RXV5Qmhv?oc=5"
+    },
+    {
+     "t": "Putin’s history of breaking ceasefires means Ukrainians doubt Trump’s Christmas truce will hold",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXVwLWljVjQ4N2d3aWQ3NlpXMmZyOTZtckhtcW1vYWsydEFkQWFsTzd4MEFISU1iLWpKa0IwUUswRkNZR2tTdms2Wmo4cFp5OFBoREFSVnRYSXZvRTN3SHVrel9UTnBkaFdsUG1pOHdiUE9DWTVuU1l4U3UyX1pCV3ZNWHQyV1ZlaDBRTkl5ZWdEQ1hfSjAtb2EwTm1MdkhyR2xuempZdUpua0dQ?oc=5"
+    },
+    {
+     "t": "OpenAI shuts down experimental AI after it trains a ‘daughter’ and stages a ‘wedding’",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHVvTFBpN1ozSHp6ZXRDUDVzZXMyUXNFQXBEZWdjSzVLTkxyNnYwUkgwaFFMLWtJYlJ0akhBSWU4cU9pQ1NjeWR4cnUtSDJzZkt4b3UzUm1pQ0JQSmhHRy04MGxSOHQzX09OZ3pZM3dwVTF4dUFIS3h3NXhyMG9wRmxMMWN5ZVdKV3c5NnhkemdoeVcwc2dLSDhvVFY?oc=5"
+    },
+    {
+     "t": "World’s largest Wetherspoon pub to open on UK seafront",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNG1TU3Z6OFRhSmsySXR4cjhNSm5Sam5jUEtnWmdKV2UyYlRDeGtkODI3Smg5cHhUYm0yNnBtLVUzV2pzNXVBWkhQbFNmUnFkdkdPRlVvc0x6REtIWndoQU1xYWZSOFYzdVV4SjAwSWVSZEFDYjVENHlPclJwYU1SdzFnQjZfZlZZVHJEUW1FLWFJNWdpczNJc1F4X1BZX0VMUVFF?oc=5"
+    },
+    {
+     "t": "Two ‘Saudi diplomats’ fled UK after rape allegations by women in London",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaDVJMHRxRDg4Q01CWlJuQndtRlVHUWxsVllYYUlVU2EzeC1vanp3eEVKZE13dVdKc1dINlc2VUNUWVUxUTVKOUdORDZqbzN4bEVPbnFOV3Bad29pMXlRdldtcTdyNlNMVVVBTlgzaURETElTMHlxNzZaUkdlcTd0dHM3ejFwZ0oyLU5oMnhQaHNhQjlZUzBPYnpYekxfUQ?oc=5"
     }
    ]
   },
@@ -47,24 +116,24 @@
    "sum": "Andy Burnham has ordered an inquiry into who was behind unauthorised briefings critical of the King's intervention on the prime minister's plan to abolish the House of Lords, writes the iPaper.",
    "top": [
     {
-     "t": "Arsenal edge past Man Utd as full extent of Pochettino’s problems laid bare",
-     "u": "https://inews.co.uk/sport/football/arsenal-man-utd-pochettino-problems-4991196"
+     "t": "Putin’s shadow war is getting deadlier. This is what happens next",
+     "u": "https://inews.co.uk/news/world/putins-shadow-war-getting-deadlier-what-happens-next-4996450"
     },
     {
-     "t": "Burnham’s Palace row deepens as No 10 investigates who briefed against King",
-     "u": "https://inews.co.uk/news/politics/burnham-palace-row-deepens-no10-investigates-who-briefed-against-king-4996447"
+     "t": "PM ‘very upset’ over King row – but Rayner ‘doesn’t think’ they’ve fallen out",
+     "u": "https://inews.co.uk/news/politics/uk-politics-burnham-live-4997675"
     },
     {
-     "t": "England vs South Africa player ratings as ‘godlike’ Root outshines 1/10 Brook",
-     "u": "https://inews.co.uk/sport/cricket/england-south-africa-player-ratings-joe-root-harry-brook-4963724"
+     "t": "Boris Johnson was self-serving. But he is right about Putin",
+     "u": "https://inews.co.uk/opinion/boris-johnson-self-serving-but-right-about-putin-4996875"
     },
     {
-     "t": "King Charles isn’t finished with Andy Burnham",
-     "u": "https://inews.co.uk/opinion/king-charles-isnt-finished-with-andy-burnham-4891050"
+     "t": "Jamie Smith or Jordan Cox? My England XI to face South Africa in second Test",
+     "u": "https://inews.co.uk/sport/cricket/england-team-south-africa-jamie-smith-jordan-cox-4993875"
     },
     {
-     "t": "UK drone makers at risk of Russian attack are banned from defending themselves",
-     "u": "https://inews.co.uk/news/uk-drone-makers-russian-attack-banned-from-defending-themselves-4991749"
+     "t": "‘We save £1,000 a month for this’: The Christmas holidaymakers enjoying winter sun",
+     "u": "https://inews.co.uk/inews-lifestyle/money/we-save-1000-a-month-for-this-the-christmas-holidaymakers-enjoying-winter-sun-4951002"
     }
    ]
   },
@@ -72,29 +141,59 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/796/cpsprodpb/7c60/live/028e7250-fcc6-11f1-83aa-1be806eb3ef7.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_mail.jpg",
    "head": "Arrogant Burnham is acting like vandal",
    "sum": "The Daily Mail reports that Conservative Party deputy leader Alex Burghart has accused the prime minister of \"constitutional vandalism\" over his pledge to replace the Lords with a \"Senate of the nations and regions\".",
    "top": [
     {
-     "t": "Miliband's catastrophic embrace of Net Zero has left us with the grid on the brink of collapse and power cuts looming: ANDREW MONTFORD",
-     "u": "https://www.dailymail.com/opinion/uk/article-16378245/Milibands-catastrophic-embrace-Net-Zero-left-National-Grid-brink-collapse-power-cuts-looming-ANDREW-MONTFORD.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "World's biggest Wetherspoon pub is announced: Beachfront boozer to seat 1,100 diners and have 114 beers on tap",
+     "u": "https://www.dailymail.com/news/article-16383885/Worlds-biggest-Wetherspoon.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
-     "u": "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "'I am not a monster mother-in-law, I was just trying to be helpful': Celeb interior designer says war with daughter-in-law has left her with legal bills of £250,000 and in financial ruin",
+     "u": "https://www.dailymail.com/news/article-16380131/monster-mother-law-just-trying-helpful-Celeb-Interior-designer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
-     "u": "https://www.dailymail.com/news/article-16379319/UK-oldest-Indian-restaurant-seeks-new-home-Veeraswamy-eviction.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "British woman who has spent four years 'in hiding' in Sri Lanka after sharing civil uprising videos could finally get home within days if she raises enough cash",
+     "u": "https://www.dailymail.com/news/article-16384063/British-woman-trapped-Sri-Lanka-uprising.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling 'heartbreak'",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16378881/Justin-Timberlake-sexually-abused-age-three.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Reform UK pledges to ban all visa applications from five countries over crime committed in Britain",
+     "u": "https://www.dailymail.com/news/article-16384309/Reform-UK-ban-visa-applications-five-countries.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Cop picks up police dog by its neck as force issues statement over 'abuse' claims",
-     "u": "https://www.dailymail.com/news/article-16377395/police-dog-neck-abuse-claims.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Families of Nottingham rampage victims 'will spend Christmas fighting killer's release'",
+     "u": "https://www.dailymail.com/news/article-16383993/Families-Nottingham-rampage-victims-spend-Christmas-fighting-killers-release.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    }
+   ]
+  },
+  {
+   "k": "daily_mirror",
+   "en": "Daily Mirror",
+   "zh": "每日鏡報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_mirror.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "'My kind neighbour came onto me, but she knows I’m gay'",
+     "u": "https://www.mirror.co.uk/lifestyle/sex-relationships/relationships/coleen-nolan-gay-proposition-friend-37997856"
+    },
+    {
+     "t": "Police settle debate on whether you must always carry driving licence on you",
+     "u": "https://www.mirror.co.uk/lifestyle/motoring/police-settle-debate-whether-you-37998447"
+    },
+    {
+     "t": "Police release CCTV images after man punched and stamped on in vicious attack",
+     "u": "https://www.mirror.co.uk/news/uk-news/police-release-cctv-images-after-37998435"
+    },
+    {
+     "t": "Police settle the debate on whether you can sleep in your car after drinking on night out",
+     "u": "https://www.mirror.co.uk/news/uk-news/police-settle-debate-whether-you-37998281"
+    },
+    {
+     "t": "Trump sued over renaming Lake Ontario in 'petty and unlawful' move amid trade war",
+     "u": "https://www.mirror.co.uk/news/us-news/donald-trump-lake-ontario-america-37998301"
     }
    ]
   },
@@ -107,24 +206,24 @@
    "sum": "The Sun says Home Office data shows around 3,000 asylum seekers labelled as potentially high risk are living in taxpayer funded accommodation. The Home Office said it had acted to \"quickly monitor risks . . . and identify, prosecute and remove those who commit crimes\".",
    "top": [
     {
-     "t": "Huge blaze sets more than 250 electric cars on fire after enormous waves tear through sea wall at port in Spain",
-     "u": "https://www.thesun.co.uk/news/41465610/spain-port-blaze-torches-electric-cars/"
+     "t": "Who’s the Essex ‘Blacknarco’? Shady Dubai drug kingpin linked to county’s cocaine high-rollers including the ‘new Krays’",
+     "u": "https://www.thesun.co.uk/news/41423956/essex-dubai-drug-kingpin-cocaine-krays/"
     },
     {
-     "t": "Man, 23, charged with attempted murder and rape after woman found seriously injured at flat",
-     "u": "https://www.thesun.co.uk/news/41465620/man-charged-attempted-murder-leicester-flats-attack/"
+     "t": "Two major motorways shut as air ambulance called to scene of ‘serious incident’ & drivers hit with Xmas getaway chaos",
+     "u": "https://www.thesun.co.uk/news/41466146/m25-bridge-crash-traffic-chaos/"
     },
     {
-     "t": "Joanne Young reveals ‘terrifying’ normality of 20-year marriage as vile ex-husband and four others set to be sentenced",
-     "u": "https://www.thesun.co.uk/news/41465369/joanne-young-terrifying-normality-marriage/"
+     "t": "Eurostar struck by cyber attack as passengers warned over suspicious messages",
+     "u": "https://www.thesun.co.uk/news/41466055/eurostar-hit-by-cyber-attack-phishing-warning/"
     },
     {
-     "t": "Two girls, 2 & 4, mauled by family dog rushed to hospital as one child suffers ‘serious facial injury’",
-     "u": "https://www.thesun.co.uk/news/41465331/girls-mauled-family-dog-hospital/"
+     "t": "Man, 64, dies after early-hours street assault as cops arrest two for ‘murder’",
+     "u": "https://www.thesun.co.uk/news/41466025/man-dies-street-assault-murder-arrests/"
     },
     {
-     "t": "Shocking moment singer blasted by firework after she accidentally triggered pyrotechnics during show blunder",
-     "u": "https://www.thesun.co.uk/news/41464805/singer-hit-by-firework-stage-blunder/"
+     "t": "Man repeatedly punched and stamped on in ‘vicious’ morning assault as cops release CCTV in hunt for two people",
+     "u": "https://www.thesun.co.uk/news/41465976/cops-hunt-two-after-vicious-morning-assault/"
     }
    ]
   },
@@ -137,24 +236,114 @@
    "sum": "The Daily Express leads with outrage from campaigners after learning a 999 medal honour will not be awarded retrospectively to injured personnel.",
    "top": [
     {
-     "t": "Children's toys, beers and Asda food item urgently recalled as 'do not use' alerts issued",
-     "u": "https://www.express.co.uk/news/uk/2275059/latest-uk-food-product-recalls"
+     "t": "Andy Burnham is about to get blown sky high - Rachel Reeves has her revenge",
+     "u": "https://www.express.co.uk/news/politics/2275835/andy-burnham-get-blown-sky-rachel-reeves-has-her-revenge"
     },
     {
-     "t": "World's biggest Wetherspoons pub to open at UK seaside holiday park - 1,100 seats",
-     "u": "https://www.express.co.uk/news/uk/2275772/worlds-biggest-wetherspoons-uk-seaside"
+     "t": "Brits issued urgent warning as Eurostar hit by cyber attack",
+     "u": "https://www.express.co.uk/news/uk/2275828/brits-issued-urgent-warning-eurostar"
     },
     {
-     "t": "Horror on M6 as two dead after HGV smashes into broken down van",
-     "u": "https://www.express.co.uk/news/uk/2275758/horror-m6-two-dead-hgv"
+     "t": "Former Royal Marine says every UK household should have one device if WW3 erupts",
+     "u": "https://www.express.co.uk/news/uk/2275823/mp-former-royal-marine-ww3"
     },
     {
-     "t": "Royal Mail 'nightmare' as system crashes sparking Christmas chaos",
-     "u": "https://www.express.co.uk/news/uk/2275751/royal-mail-nightmare-system-crashes"
+     "t": "Secret list of 3,000 'high harm' migrants living in UK",
+     "u": "https://www.express.co.uk/news/uk/2275817/secret-list-uk-high-harm-migrants"
     },
     {
-     "t": "Horror in UK seaside town as woman, 60, dies after ‘attack’ - two women arrested",
-     "u": "https://www.express.co.uk/news/uk/2275744/horror-uk-seaside-town-woman-attack"
+     "t": "Illegal migrants offered 'club class' yacht passages to the UK",
+     "u": "https://www.express.co.uk/news/uk/2275812/illegal-migrants-club-class-english-channel"
+    }
+   ]
+  },
+  {
+   "k": "daily_star",
+   "en": "Daily Star",
+   "zh": "每日星報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_star.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Russell Brand's wife delivers ANOTHER message from rapist – but hides it in prayer",
+     "u": "https://www.dailystar.co.uk/news/latest-news/russell-brands-wife-delivers-another-37998243"
+    },
+    {
+     "t": "Britain's 7 most controversial rebrands and original names we've forgotten like Marathon",
+     "u": "https://www.dailystar.co.uk/real-life/britains-7-most-controversial-rebrands-37986703"
+    },
+    {
+     "t": "Mafia mobsters' Christmas 'gift' to prison pals was horror murder in front of baby",
+     "u": "https://www.dailystar.co.uk/news/latest-news/mafia-mobsters-christmas-gift-prison-37986375"
+    },
+    {
+     "t": "Major deadly virus warning as WHO tells world not to 'drink camel urine'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/major-deadly-virus-warning-who-37998224"
+    },
+    {
+     "t": "Psychologist spots 'absolute proof' Donald Trump has 'worst kind of dementia'",
+     "u": "https://www.dailystar.co.uk/news/world-news/psychologist-spots-absolute-proof-donald-37998266"
+    }
+   ]
+  },
+  {
+   "k": "herald",
+   "en": "The Herald",
+   "zh": "先驅報 (蘇格蘭)",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/herald.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "CalMac passenger claims top £2m after years of ferry disruption",
+     "u": "https://www.heraldscotland.com/news/26833418.calmac-pays-2m-passengers-ferry-disruption/?ref=rss"
+    },
+    {
+     "t": "'Frenzy of abuse': Council leader given police advice amid calls to quit",
+     "u": "https://www.heraldscotland.com/news/26834048.council-leader-says-received-police-advice-safety/?ref=rss"
+    },
+    {
+     "t": "Campaigners warn Rosebank could release toxic chemicals into North Sea",
+     "u": "https://www.heraldscotland.com/news/26833980.campaigners-warn-rosebank-add-north-sea-pollution/?ref=rss"
+    },
+    {
+     "t": "Two charged over threats to Scottish Green co-leader Ross Greer as 'abuse worsens'",
+     "u": "https://www.heraldscotland.com/news/26833950.two-charged-threatening-messages-ross-greer/?ref=rss"
+    },
+    {
+     "t": "'Strikingly modern' 114-year-old dress to return to artist's hometown",
+     "u": "https://www.heraldscotland.com/news/26833918.jessie-newbery-dress-go-display-paisley-museum/?ref=rss"
+    }
+   ]
+  },
+  {
+   "k": "daily_record",
+   "en": "Daily Record",
+   "zh": "每日記錄報 (蘇格蘭)",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_record.jpg",
+   "head": "",
+   "sum": "",
+   "top": [
+    {
+     "t": "Scottish Government has failed homeless Scots and only radical change will help",
+     "u": "https://www.dailyrecord.co.uk/opinion/scottish-government-failed-homeless-scots-37998344"
+    },
+    {
+     "t": "Four Seasons legend Frankie Valli dies age 92 as family pays tribute",
+     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/four-seasons-legend-frankie-valli-37998309"
+    },
+    {
+     "t": "Exact date sun will set after 5pm again after shortest day today",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/exact-date-sun-set-after-37992409"
+    },
+    {
+     "t": "Mum cleaning son's room found rotting head and hands in wardrobe and contacted police immediately",
+     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/mum-cleaning-sons-room-found-37986975"
+    },
+    {
+     "t": "Pilots crashed plane into motorway after harrowing last words",
+     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/pilots-crashed-plane-motorway-after-37917733"
     }
    ]
   }
