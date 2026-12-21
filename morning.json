@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-20T05:55+00:00",
+ "updated": "2026-12-21T05:54+00:00",
  "morning": {
-  "title_en": "Sunday 20 December",
-  "title_zh": "12月20日 星期日",
+  "title_en": "Monday 21 December",
+  "title_zh": "12月21日 星期一",
   "top": [
    {
-    "f": "🇰🇷",
-    "en": "Trump threatens to pull US troops from South Korea",
-    "es": "Donald Trump told South Korea's president that US troops could leave the Korean Peninsula unless Seoul agrees a deal on trade and military costs.",
-    "d": "Trump made the warning on Friday at his Mar-a-Lago resort in Florida while hosting South Korean President Lee Jae Myung. He pointed to a $90bn US trade deficit with South Korea and complained that America had ended up giving allies \"essentially free military\" protection. \"And if we can't, we'll have to leave,\" he said.\n\nAbout 28,500 American troops are based in South Korea, a presence that dates back to the 1950-53 Korean War. Under a cost-sharing deal, Seoul pays 1.52 trillion won (about $1.1bn) this year towards their upkeep. In August Trump ordered joint military exercises to be scaled back after Seoul declined to help with the war against Iran. Trump made similar threats in his first term.\n\nLee replied that South Korea is raising defence spending, aiming for 3.5% of GDP in the long run, and said: \"We will defend the Republic of Korea ourselves.\" His security adviser said no concrete measures were agreed. Any big troop cut may need approval from Congress, which has limited such moves in the annual defence bill. Trump also said he hopes to meet North Korea's Kim Jong Un next year.",
-    "zh": "特朗普揚言撤駐韓美軍",
-    "zs": "特朗普對南韓總統表示，若首爾不就貿易及軍費達成協議，美軍可能撤出朝鮮半島。",
-    "zd": "特朗普周五在佛州海湖莊園接待南韓總統李在明時發出警告。他指美國對南韓有900億美元貿易逆差，又話美國等於向盟友提供「基本上免費嘅軍事保護」，「如果談唔掂，我哋就要走」。\n\n美國約有2.85萬名軍人駐守南韓，源自1950至53年韓戰。根據分擔費用協議，南韓今年支付1.52萬億韓圜（約11億美元）。今年8月，南韓拒絕協助對伊朗戰爭後，特朗普下令縮減美韓聯合軍演。佢第一個任期亦曾作類似威脅。\n\n李在明回應指南韓正增加國防開支，長遠目標達國內生產總值3.5%，並說「我們會自己保衞大韓民國」。南韓國家安保室長表示雙方未有具體措施。國會已在年度國防法案限制撤軍，大規模削減或需國會批准。特朗普又稱希望明年與金正恩會面。",
-    "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
-    "src": "Al Jazeera"
-   },
-   {
-    "f": "🇨🇺",
-    "en": "Trump predicts 'very dramatic' change in Cuba",
-    "es": "Trump said Cuba will see 'something very dramatic and positive' within two years, as Havana prepares its defences against possible US strikes.",
-    "d": "Speaking to reporters in Florida on Friday, Trump would not say whether the US plans to topple Cuba's communist government, but said some regimes \"are going to topple\" and people would \"see the results as opposed to talk\". He has said several times that the US could \"take\" Cuba, ending more than six decades of communist rule.\n\nPressure on the island has grown all year. After the US captured Venezuela's President Nicolas Maduro in January, Cuba lost its key ally and its supply of Venezuelan fuel. Washington later sanctioned most dealings with the Cuban state, cutting off almost all its income, and Cuba suffers widespread power cuts and shortages. The Pentagon has declined to deny reports of a troop build-up at the US base at Guantanamo Bay.\n\nOn Thursday a senior Cuban general told parliament that emergency plans had been revised for possible US air strikes, reservists were training more, and plans to move civilians away from likely targets were being reviewed. Cuba's parliament warned that an invasion would cost many lives on both sides, but said it was still open to talks; officials say no negotiations are under way.",
-    "zh": "特朗普預言古巴將有劇變",
-    "zs": "特朗普稱古巴兩年內會出現「非常戲劇性而正面」嘅變化，哈瓦那則加強防備美國可能空襲。",
-    "zd": "特朗普周五在佛州對記者表示，不肯透露美國會否推翻古巴共產黨政府，但說有些政權「將會倒台」，大家會「見到結果而非空談」。佢多次話美國可以「拿下」古巴，終結逾60年共產統治。\n\n古巴今年承受的壓力不斷增加。美國1月捉拿委內瑞拉總統馬杜羅後，古巴失去主要盟友及委國燃油供應。華府其後制裁大部分與古巴政府的交易，幾乎切斷其收入，島上經常停電、物資短缺。五角大樓亦冇否認增兵關塔那摩基地的報道。\n\n古巴軍方高層周四向國會表示，已修訂應對美國空襲的緊急計劃，加強後備軍訓練，並檢討疏散目標附近居民。古巴國會警告入侵會令雙方大量傷亡，但仍願意對話；官員指目前並無談判。",
-    "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
-    "src": "Al Jazeera"
-   },
-   {
-    "f": "🇯🇵",
-    "en": "Japan issues megaquake advisory after Hokkaido tremor",
-    "es": "A strong earthquake off Hokkaido led Japan to warn that the risk of a magnitude-8 'megaquake' in the north-east is higher for about a week.",
-    "d": "The quake struck on Friday night off the eastern coast of Hokkaido, Japan's northern main island, at a depth of about 40km, at the northern end of the Kuril (Chishima) Trench. It was first measured at magnitude 7.2 and later revised to 7.4. No tsunami warning was issued, there were no immediate reports of damage or injuries, and nuclear plants in Hokkaido and Aomori reported nothing abnormal.\n\nThe Japan Meteorological Agency then issued a \"megaquake\" advisory covering Hokkaido and six other north-eastern prefectures, 182 municipalities in all, for about a week. Officials said the chance of a magnitude-8 quake in that week has risen from 0.1% to 1%. The advisory system was created after the 2011 earthquake and tsunami, which killed around 18,500 people. The last advisory, in April after a 7.7 quake off Iwate, was lifted a week later without incident.\n\nThe agency stressed this is not a prediction and not an order to evacuate. People can carry on as normal but should check emergency water and food supplies, make sure furniture is fixed to walls, and stay alert.",
-    "zh": "北海道強震 日本發巨震提示",
-    "zs": "北海道對開發生強烈地震，日本警告東北部未來約一星期發生8級「巨大地震」風險上升。",
-    "zd": "地震於周五晚在北海道東部對開海域發生，位於千島海溝北端，震源深約40公里。初步測得黎克特制7.2級，其後修訂為7.4級。當局冇發海嘯警告，暫時未有破壞或傷亡報告，北海道及青森的核設施亦無異常。\n\n日本氣象廳隨後發出「巨大地震注意情報」，覆蓋北海道及東北另外6個縣共182個市町村，為期約一星期。官員指一星期內發生8級地震的機會由0.1%升至1%。這個制度源於2011年造成約1.85萬人死亡的大地震及海嘯。上次發出提示是4月岩手對開7.7級地震後，一星期後解除，期間無事。\n\n氣象廳強調這並非預測，亦非撤離指示。市民可照常生活，但應檢查食水及糧食儲備、固定傢俬，並保持警覺。",
-    "u": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
-    "src": "ABC News (Australia)"
+    "f": "🇮🇷",
+    "en": "Drone attacks on tankers halt Iraq's Basra oil pumping",
+    "es": "A drone hit an oil tanker in Iraqi waters near Basra on Sunday, and crude pumping there was stopped as a precaution.",
+    "d": "The tanker SHT2, flying the Marshall Islands flag, was struck near the area off Basra where oil is moved from ship to ship. Debris fell on a second tanker, the Ophelia 1. No crew were hurt. It is the latest in a wave of attacks: the Financial Times counted at least 15 ships hit between 13 and 17 December, and Reuters said eight tankers were targeted in a single day last Thursday, the most since the war began.\n\nThe background is the war that the United States and Israel have fought with Iran since 28 February. Iran has answered a US naval blockade by attacking tankers that carry Gulf oil through the Strait of Hormuz. Iran's Revolutionary Guards claimed two 'violator' ships hit sea mines, but analysts say the damage looks more like drone or missile strikes. Iraq called the attacks a serious breach of its sovereignty.\n\nThe war is also hurting Iran at home: strikes on its gas facilities have left it so short of fuel that all government offices will close on Tuesday to save energy. Shipping firms are moving oil transfers to safer waters off Oman and India, which makes trips longer and oil more expensive.",
+    "zh": "無人機襲油輪 伊拉克巴士拉停泵油",
+    "zs": "一艘油輪周日在巴士拉附近伊拉克水域遭無人機擊中，當地原油泵送暫停。",
+    "zd": "中招嘅係懸掛馬紹爾群島旗嘅油輪SHT2，碎片仲跌落另一艘油輪，冇船員受傷。《金融時報》統計，12月13至17日最少15艘船遇襲；路透社話上周四一日內有8艘油輪成為目標，係開戰以嚟最多。\n\n美國同以色列自2月28日起同伊朗開戰，伊朗以襲擊經荷姆茲海峽運油嘅油輪回應美國海上封鎖。伊斯蘭革命衞隊聲稱有船觸雷，但專家認為損毀似無人機或導彈造成。伊拉克譴責襲擊嚴重侵犯主權。\n\n戰爭亦令伊朗本身燃料短缺，佢哋嘅氣田設施受襲，政府宣布周二全國政府部門停工一日慳能源。航運公司將過駁作業移去阿曼及印度對開，航程更長，油價成本上升。",
+    "u": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+    "src": "Euronews"
    },
    {
     "f": "🇱🇧",
-    "en": "UN votes to wind down Lebanon peacekeeping force",
-    "es": "The UN Security Council agreed that UNIFIL's mandate in southern Lebanon ends this month, with a phased withdrawal running through 2027.",
-    "d": "The resolution, drafted by France, was adopted on Friday; Russia abstained. UNIFIL, which has patrolled southern Lebanon since 1978, will see its mandate end on 31 December. During the pull-out through the end of 2027 it may only do limited jobs: escorting aid convoys, helping the Lebanese army with clearing mines and unexploded bombs, supporting Lebanon's navy against smuggling, and coordinating its movements with Lebanese and Israeli forces. The Council plans to decide by 31 March on future UN support for Lebanon.\n\nThe background is this year's war. In March Hezbollah joined the Israel-US war with Iran, leading to Israeli air strikes and a ground invasion of southern Lebanon. A June framework deal says Israel should withdraw step by step as the Lebanese army deploys and Hezbollah disarms, but fighting has continued and progress has stalled.\n\nIsrael's UN envoy said UNIFIL had failed for two decades and disarming Hezbollah is now Lebanon's job. Lebanon's prime minister said the deal helps avoid a security vacuum, France called it good news, while Hezbollah called it an \"extremely dangerous turning point\".",
-    "zh": "安理會通過黎巴嫩維和部隊撤離",
-    "zs": "聯合國安理會決定駐黎巴嫩南部維和部隊任務本月屆滿，並於2027年內分階段撤離。",
-    "zd": "這份由法國草擬的決議周五通過，俄羅斯棄權。自1978年起駐守黎巴嫩南部的聯黎部隊，任務將於12月31日結束。撤離期至2027年底，期間只做有限工作：護送人道物資車隊、協助黎巴嫩軍隊排雷及處理未爆彈、支援黎國海軍打擊走私，並與黎巴嫩及以色列軍方協調行動。安理會打算在3月31日前決定日後如何支援黎巴嫩。\n\n背景是今年的戰事。真主黨3月加入以美對伊朗戰爭，以色列隨即空襲並出兵黎巴嫩南部。6月達成的框架協議要求以軍隨黎軍部署及真主黨解除武裝逐步撤出，但衝突持續，進展停滯。\n\n以色列駐聯合國大使指維和部隊20年來失職；黎巴嫩總理說決議有助避免南部出現安全真空；法國稱是好消息；真主黨則形容是「極危險的轉捩點」。",
-    "u": "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/",
-    "src": "Times of Israel"
+    "en": "Huge Hezbollah rally in Beirut ends in deadly shooting",
+    "es": "Up to 200,000 Hezbollah supporters protested in Beirut against plans to disarm the group; a shooting afterwards killed at least two people.",
+    "d": "Estimates of Sunday's crowd in central Beirut ranged from 150,000 to 200,000. After the rally, gunfire broke out near protesters passing a Sunni-majority district, killing at least two and injuring five. It is not clear what started it or whether the victims were marchers. Demonstrators burned a US flag and carried a banner showing President Joseph Aoun and Prime Minister Nawaf Salam in prison clothes.\n\nTension has been building since 1 December, when the government sent a case over half a tonne of seized explosives to a top national-security court. Hezbollah, the armed Shia movement, says the explosives were for fighting Israel, which occupies part of southern Lebanon. The government promised last year to disarm the group and in March banned its military activities. More than 150 soldiers and security staff have been hurt in earlier protests.\n\nHezbollah leader Naim Qassem accuses the government of obeying the US and Israel and wants the US ambassador expelled. Mr Salam says he wants no confrontation but will not back down. The International Crisis Group warns that forcing disarmament too hard could split Lebanon's army along religious lines.",
+    "zh": "真主黨貝魯特大集會 散場後槍擊2死",
+    "zs": "多達20萬真主黨支持者在貝魯特抗議政府解除其武裝，集會後發生槍擊最少2死。",
+    "zd": "周日貝魯特市中心集會人數估計15萬至20萬。集會後有人喺遜尼派社區附近開槍，最少2死5傷，起因同死者身份未明。示威者燒美國國旗，橫額將總統奧恩同總理薩拉姆畫成囚犯。\n\n事件源於12月1日政府將一宗檢獲半噸炸藥案交國家安全法庭審理。真主黨話炸藥係用嚟對抗佔領黎南部分地區嘅以色列。政府去年承諾解除真主黨武裝，3月禁止其軍事活動；早前示威已有超過150名軍警受傷。\n\n真主黨領袖卡西姆指政府聽美國同以色列指揮，要求驅逐美國大使。薩拉姆表示唔想對抗但唔會讓步。國際危機組織警告，過度強硬解除武裝可能令軍隊按宗派分裂。",
+    "u": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+    "src": "Euronews"
    },
    {
-    "f": "🇷🇸",
-    "en": "US blames Russian spies for deadly Serbia factory blasts",
-    "es": "US intelligence believes Russia's military intelligence was behind explosions at a Serbian TNT factory that killed at least 14 people, the New York Times reports.",
-    "d": "The blasts hit the Prva Iskra factory, one of Europe's major TNT producers, in Baric, a town south-west of Belgrade, earlier in December. At least 14 people were killed and more than 1,700 injured. Fires broke out, homes were damaged, thousands of residents were evacuated, and there were fears of more explosions and polluted drinking water.\n\nAccording to the New York Times, citing American officials and an allied intelligence official, US agencies have concluded that Russia's military intelligence service was responsible. The reports did not give a motive. Serbia has stayed friendly with Moscow, but Serbian-made weapons have reportedly reached Ukraine through other countries; a Ukrainian audit showed Kyiv bought $13m of Serbian rocket artillery in 2024 through foreign middlemen.\n\nSerbian authorities have not yet said what caused the blasts, though they had earlier not ruled out sabotage. Neither Belgrade nor Moscow has commented on the US assessment. If confirmed, it would add to a string of suspected Russian sabotage attacks in Europe; Romania said this week it had foiled several such plots.",
-    "zh": "美指俄諜策劃塞爾維亞工廠爆炸",
-    "zs": "《紐約時報》報道，美國情報認為俄羅斯軍事情報部門策動塞爾維亞TNT炸藥廠爆炸，造成最少14人死亡。",
-    "zd": "爆炸本月較早時發生在貝爾格萊德西南面巴里奇鎮的Prva Iskra工廠，該廠是歐洲主要TNT生產商之一。事件造成最少14死、逾1,700人受傷，引發火警、民居受損，數以千計居民撤離，當局亦擔心再有爆炸及食水受污染。\n\n《紐約時報》引述美國官員及一名盟國情報官員指，美方情報機構判斷俄羅斯軍事情報部門是幕後黑手，但未交代動機。塞爾維亞一向與莫斯科友好，但有報道指塞國製武器經第三國流入烏克蘭；烏克蘭審計顯示，基輔2024年經外國中間人購入價值1,300萬美元的塞國火箭炮。\n\n塞爾維亞當局仍未公布爆炸原因，但早前並無排除蓄意破壞。貝爾格萊德和莫斯科都未回應美方判斷。若屬實，將是歐洲一連串懷疑俄羅斯破壞行動之一；羅馬尼亞本周亦稱挫敗多宗類似陰謀。",
-    "u": "https://www.anews.com.tr/world/2026/12/19/us-intelligence-blames-russian-spies-for-deadly-serbian-factory-blasts",
-    "src": "A News"
+    "f": "🇮🇱",
+    "en": "Israel's new PM vows no surrender after violent protests",
+    "es": "Prime Minister Gadi Eisenkot condemned violent right-wing protests in Tel Aviv against his government and promised not to give in.",
+    "d": "Thousands joined Saturday night's protests in Tel Aviv, which were encouraged by opposition leader and former prime minister Benjamin Netanyahu, who has called for the new government to be brought down. Clashes followed: police said 43 officers were hurt, 13 of them taken to hospital, and 45 people were detained. Paramedics treated 34 people, including a 25-year-old man with a head injury and two 17-year-olds.\n\nAt Sunday's cabinet meeting Mr Eisenkot said: 'We will not surrender to violence,' and urged opposition leaders to act responsibly because words have consequences. Security Minister Yair Golan went further, accusing Mr Netanyahu of stirring hatred against police officers and saying he holds him responsible.\n\nThe unrest shows how divided Israel is after the change of government. Mr Eisenkot is expected to meet President Trump in Florida next week, while Washington is pushing ahead with about US$6 billion in weapons sales to Israel.",
+    "zh": "以色列新總理：絕不向暴力低頭",
+    "zs": "以色列總理艾森科特譴責特拉維夫右翼示威爆衝突，誓言政府不會屈服。",
+    "zd": "周六晚數以千計人喺特拉維夫示威，由前總理、現任反對派領袖內塔尼亞胡鼓動，佢呼籲推翻新政府。示威演變成衝突，警方話43名警員受傷、13人送院，45人被捕；救護人員處理34名傷者，包括一名頭部受傷嘅25歲男子同兩名17歲少年。\n\n艾森科特周日喺內閣會議表示「我哋唔會向暴力投降」，促請反對派領袖負責任發言。保安部長戈蘭更指內塔尼亞胡煽動仇恨警察，要佢負責。\n\n事件反映政權更替後以色列社會嚴重分裂。艾森科特預計下周喺佛羅里達會見特朗普，而美國正推進約60億美元對以色列軍售。",
+    "u": "https://news.rthk.hk/rthk/en/component/k2/1882229-20261220.htm",
+    "src": "RTHK"
+   },
+   {
+    "f": "🇺🇦",
+    "en": "Ukraine hits Crimean Bridge again, halting traffic",
+    "es": "Russia says Ukraine attacked the bridge linking occupied Crimea to Russia with more than 200 drones and missiles, stopping traffic.",
+    "d": "Sergey Aksyonov, the Moscow-appointed head of Crimea, said on Sunday the Crimean Bridge across the Kerch Strait had come under renewed attack and traffic was suspended. Kyiv said its strikes had completely halted transport on the bridge. It was also hit on Friday, when trains stopped running, and Ukrainian strikes in November caused part of its road and rail sections to collapse. Satellite images on Saturday showed repair work.\n\nThe bridge matters because it is Russia's main land link to Crimea, which it seized from Ukraine in 2014, and it is used to supply Russian forces.\n\nMeanwhile Russia keeps pounding Ukraine. President Volodymyr Zelenskyy said four people were killed and 65 injured in Russian strikes over 24 hours, and more than 40,000 families in the Zaporizhzhia region lost power after a substation was hit. In the past week, he said, Russia launched about 2,200 attack drones, more than 1,000 glide bombs and 25 missiles. He urged allies to send air-defence interceptor missiles faster as winter deepens.",
+    "zh": "烏克蘭再襲克里米亞大橋 交通中斷",
+    "zs": "俄方指烏克蘭出動逾200架無人機及導彈襲擊克里米亞大橋，大橋交通暫停。",
+    "zd": "俄方委任嘅克里米亞領導人阿克肖諾夫周日表示，橫跨刻赤海峽嘅大橋再遇襲，交通暫停；基輔話襲擊令大橋運輸完全停頓。大橋周五亦曾遇襲令火車停駛，11月烏軍襲擊更令部分公路及鐵路段倒塌，周六衞星圖片見到正在搶修。\n\n大橋係俄羅斯連接2014年吞併嘅克里米亞嘅主要陸路，用嚟補給俄軍。\n\n另一邊俄羅斯繼續猛攻烏克蘭。澤連斯基話過去24小時有4死65傷，扎波羅熱州變電站被擊中，逾4萬戶停電；過去一周俄軍發射約2200架無人機、逾1000枚滑翔炸彈同25枚導彈。佢促請盟友加快提供防空攔截導彈。",
+    "u": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+    "src": "Euronews"
+   },
+   {
+    "f": "🇺🇸",
+    "en": "US Senate votes to tighten chip exports after Nvidia scandal",
+    "es": "Senators passed three bills to stop advanced chips reaching China; the House must still approve them, against President Trump's wishes.",
+    "d": "The vote on Sunday follows a scandal involving Nvidia president Jensen Huang that began as an adultery story and has turned into a suspected espionage case, raising fears that powerful AI chips were being diverted to China. The CHIP Security Act would require a system to check where exported chips end up and force exporters to report suspected diversion. The AI Overwatch Act would give Congress more say over Commerce Department export decisions. The MATCH Act would push allies to impose similar limits on shipments to China, or risk losing access to US chips.\n\nThe bills have support from both parties, from Democrat Elizabeth Warren to Republican Tom Cotton, but President Trump opposes them. He has defended Nvidia and Mr Huang and has long backed selling chips to China.\n\nAllies are worried too. Dutch Prime Minister Rob Jetten plans to ask Mr Trump to oppose the MATCH Act, which could hit the Dutch chip-machine maker ASML. Beijing is likely to be angered. The House was expected to vote on Monday before Christmas; if it doesn't pass the bills, the process restarts with the new Congress in January.",
+    "zh": "美參院通過收緊晶片出口法案",
+    "zs": "美國參議院通過三項法案，阻止先進晶片流入中國；仍需眾議院通過，特朗普反對。",
+    "zd": "今次表決源於Nvidia總裁黃仁勳嘅婚外情醜聞，事件演變成懷疑間諜案，令人擔心人工智能晶片被轉運到中國。《晶片保安法》要求追蹤出口晶片去向並申報懷疑轉運；《人工智能監察法》加強國會監督商務部審批；《MATCH法》要求盟友對華實施同樣限制，否則可能難以入口美國晶片。\n\n法案獲兩黨支持，由民主黨華倫到共和黨葛遜都撐，但特朗普反對，佢一直為Nvidia同黃仁勳辯護，並支持向中國賣晶片。\n\n盟友亦有顧慮，荷蘭首相耶頓會勸特朗普反對《MATCH法》，因為會打擊荷蘭光刻機商ASML，北京亦料會不滿。眾議院原定周一表決；如果聖誕前未通過，新一屆國會1月要重新開始。",
+    "u": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+    "src": "Euronews"
    }
   ],
   "regions": [
@@ -67,24 +67,34 @@
     "nz": "英國",
     "s": [
      {
-      "en": "Burnham unveils tough anti-social behaviour crackdown",
-      "es": "Prime Minister Andy Burnham promised police, mayors and councils their 'strongest ever powers' to tackle anti-social behaviour on Britain's high streets.",
-      "d": "The crackdown is part of Burnham's ten-year plan for Britain, set out last Thursday. When anti-social behaviour in an area reaches a set level, a \"surge response\" could send in extra police and specialist units to help local officers arrest offenders and break up gangs. After a sweep, offenders would be made to clean off graffiti and fill potholes. Facial recognition cameras would be rolled out on public transport, abusive passengers could be banned from travelling, and patrols would be stepped up.\n\nThe approach builds on \"clear, hold, build\", a scheme trialled in Rochdale, where the government says anti-social behaviour in the town centre fell by 30%. A similar scheme in Ipswich led to 111 arrests and about £500,000 of cocaine seized in six months. A separate £1.5m pilot will put more immigration enforcement on high streets in Edinburgh, Northampton and Newport, targeting illegal working.\n\nBurnham said those who wreck the streets \"will be the ones cleaning them up\". The report did not include reactions from opposition parties or police groups.",
-      "zh": "賓咸推嚴打反社會行為",
-      "zs": "首相賓咸承諾給予警方、市長及地方議會「史上最強權力」，打擊大街上的反社會行為。",
-      "zd": "這項措施屬於賓咸上周四公布的十年計劃。當某區反社會行為達到指定水平，可啟動「增援應對」，派出額外警力及專責隊伍協助拘捕滋事者、瓦解幫派。清場後，犯事者要負責清洗塗鴉、填補路面坑洞。政府亦會在公共交通推行人臉識別，禁止辱罵職員的乘客乘車，並加強巡邏。\n\n做法參考在羅奇代爾試行的「清理、守住、重建」計劃，政府稱當地市中心反社會行為減少30%；伊普斯維奇類似計劃半年內拘捕111人，檢獲約50萬英鎊可卡因。另一項150萬英鎊試驗計劃會在愛丁堡、北安普敦及新港加強大街上的移民執法，針對非法工作。\n\n賓咸說破壞街道的人「就要負責清理」。報道未有反對黨或警方的回應。",
-      "u": "https://www.lbc.co.uk/article/burnham-unveils-plans-for-anti-social-behaviour-crackdown-5HjdpgM_2/",
+      "en": "Burnham tries to calm Palace row over Lords plan",
+      "es": "Andy Burnham condemned anonymous briefings against the King after the Palace raised concerns about his plan to replace the House of Lords.",
+      "d": "On Thursday the Prime Minister unveiled a 10-year plan to replace the unelected House of Lords with an elected second chamber by 2030. Buckingham Palace appeared to raise concerns about keeping the experience and careful scrutiny of laws that the Lords provides. Anonymous government sources then criticised the King's intervention, with one calling it 'not the best look'.\n\nOn Saturday Mr Burnham said those unauthorised briefings must stop and called the King's concerns 'entirely legitimate'. He said he wants a compromise that works for everyone. A senior Palace aide said there had been 'close and cordial' contact with Downing Street.\n\nThe plan also faces a fight in Parliament. Labour peers are reportedly organising against it, unhappy about the speed and lack of detail on checks and balances, while Conservative peers promise 'guerrilla warfare', using long debates to delay it. The Lords cannot block laws passed by the Commons but can delay them for up to a year. Tory deputy leader Alex Burghart has demanded a leak inquiry, and critics say the government should focus on everyday worries like energy bills.",
+      "zh": "上議院改革風波 賓咸平息王室爭拗",
+      "zs": "白金漢宮對取代上議院計劃表達關注後，首相賓咸譴責有人匿名抨擊英王。",
+      "zd": "首相周四公布十年計劃，要喺2030年前以民選第二議院取代非民選嘅上議院。白金漢宮似乎關注會失去上議院嘅經驗同審議法例功能，其後有政府匿名消息人士批評英王介入「唔係太好睇」。\n\n賓咸周六表示呢類未經授權嘅放風必須停止，又話英王嘅關注「完全合理」，希望達成各方接受嘅妥協。王室高級助理話與唐寧街保持「密切友好」聯繫。\n\n計劃喺國會亦面對阻力：據報工黨議員不滿太急、欠缺制衡細節；保守黨議員揚言打「游擊戰」，用冗長辯論拖延。上議院無權否決下議院通過嘅法例，但可拖延最多一年。保守黨副黨魁要求調查洩密，批評者話政府應該專注能源賬單等民生問題。",
+      "u": "https://www.lbc.co.uk/article/andy-burnham-palace-row-house-of-lords-king-labour-peers-5HjdpjC_2/",
       "src": "LBC"
      },
      {
-      "en": "UK shoppers stay gloomy ahead of Christmas",
-      "es": "British consumer confidence stayed stuck at -22 in December, as households worry about the economy and a big energy bill rise in January.",
-      "d": "The GfK consumer confidence index, Britain's longest-running survey of its kind, was unchanged at -22, missing economists' forecast of a small improvement to -21. A negative score means more people are pessimistic than optimistic. The measure of willingness to make big purchases fell two points to -19, and people's view of the wider economy dropped three points, although expectations for their own finances rose by three.\n\nThe index usually rises in December, so a flat reading may point to underlying weakness. It is only just above a six-month low of -24 hit in October. \"Shoppers are weighing up every purchase, especially big-ticket items,\" said GfK's Neil Bellamy.\n\nFamilies face several pressures. Inflation held at 3.6% in November, unemployment rose for the first time this year, and regulated household energy tariffs are due to rise by 26% in January. The Bank of England unexpectedly kept interest rates on hold last Thursday, after raising them in November for the first time since 2023.",
-      "zh": "英國聖誕前消費信心低迷",
-      "zs": "英國12月消費者信心指數維持負22，市民擔心經濟及1月能源費大幅上升。",
-      "zd": "英國歷史最悠久的同類調查GfK消費者信心指數維持在負22，遜於經濟師預期的負21。負數代表悲觀者多於樂觀者。大額消費意欲指數跌2點至負19，市民對整體經濟的看法跌3點，但對自己財政前景的評估就升3點。\n\n指數通常在12月上升，今次原地踏步可能反映經濟底子弱，而且只略高於10月錄得的半年低位負24。GfK的Neil Bellamy說：「消費者每次買嘢都諗清楚，特別是大件貨。」\n\n家庭面對多重壓力：11月通脹維持3.6%，失業率今年首次上升，受規管的家庭能源收費1月將大升26%。英倫銀行上周四意外維持利率不變，此前11月曾加息，是2023年以來首次。",
-      "u": "https://www.investing.com/news/economy-news/uk-consumer-sentiment-stays-soft-in-runup-to-christmas-5093937",
-      "src": "Reuters"
+      "en": "Icy start to week, then possible record-warm Christmas",
+      "es": "Ice and snow warnings cover northern Britain on Monday, but the Met Office says Christmas Day could be one of the warmest ever.",
+      "d": "A yellow ice warning runs from 5am to midday on Monday across much of Scotland and northern England, after temperatures as low as minus 7C in northern areas overnight. Up to 5cm of snow could fall on higher ground in Scotland and northern England. On Sunday there were 29 flood alerts across England, and gusts of 50 to 60mph were possible in parts of the west.\n\nBy Christmas the picture changes sharply. Met Office meteorologist Tom Morgan said conditions will be 'exceptionally mild', and 25 December may be among the warmest on record. It could even beat the Christmas Day record of 15.6C, set in Devon in 1920.\n\nThat means a white Christmas is very unlikely for most people. Officially, it only takes a single snowflake seen falling at a Met Office site during Christmas Day, and forecasters say the Scottish Highlands are the most likely place for that. The last technically white Christmas was in 2023, when 11% of stations recorded falling snow but none had snow lying on the ground.",
+      "zh": "周初結冰 聖誕或破暖紀錄",
+      "zs": "英國北部周一有結冰及降雪警告，但氣象局指聖誕日可能係有紀錄以嚟最暖之一。",
+      "zd": "蘇格蘭大部分地區及英格蘭北部周一早上5時至中午有黃色結冰警告，北部地區隔夜低見零下7度，蘇格蘭及英格蘭北部高地或有最多5厘米積雪。周日英格蘭有29個水浸警示，西部陣風可達每小時50至60英里。\n\n到聖誕情況大逆轉。氣象局專家摩根話天氣會「異常溫和」，聖誕日可能係有紀錄以嚟最暖之一，甚至打破1920年德文郡創下嘅15.6度紀錄。\n\n即係話大部分人都難有白色聖誕。按官方定義，聖誕日只要氣象站見到一片雪花落下就算，最有機會係蘇格蘭高地。上一次技術上嘅白色聖誕係2023年，當時11%氣象站錄得落雪，但地面冇積雪。",
+      "u": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-news/temperatures-could-break-century-old-record-on-christmas-day/",
+      "src": "Mansfield Radio"
+     },
+     {
+      "en": "Man United bottom at Christmas after 3-2 Arsenal loss",
+      "es": "Arsenal beat Manchester United 3-2 to go six points clear, leaving United bottom of the Premier League over Christmas.",
+      "d": "Christos Tzolis, Piero Hincapie and Kai Havertz scored for the champions at the Emirates. Bruno Fernandes scored twice for United, who trailed 2-0 and 3-1 and pushed hard late on, but goalkeeper David Raya's saves and some wasteful finishing kept them from a point. Arsenal are now six points ahead of Manchester City at the top.\n\nIt was United's fifth defeat in six league games under Mauricio Pochettino, the first United manager to lose five of his first six league matches. The club is bottom at Christmas for the first time in 90 years and faces the threat of relegation for the first time since 1974. Only four teams in the Premier League era have survived after being bottom at Christmas.\n\nFernandes insisted United will not go down, and Pochettino pointed to positives in the performance. Arsenal manager Mikel Arteta, a close friend of Pochettino, said he expects him to turn things around. Elsewhere, Crystal Palace drew 2-2 with Sunderland to climb off the bottom, and Ipswich lost 4-0 at home to Brighton.",
+      "zh": "曼聯2:3負阿仙奴 聖誕包尾",
+      "zs": "阿仙奴主場3:2擊敗曼聯，領先榜首6分，曼聯以英超榜末身份過聖誕。",
+      "zd": "阿仙奴由圖斯利斯、軒卡比同夏維斯入球，曼聯靠布魯諾費南迪斯梅開二度。曼聯曾0:2同1:3落後，尾段猛攻，但門將拉耶屢救險球，加上射門浪費，未能追和。阿仙奴而家領先曼城6分。\n\n呢場係曼聯喺普捷天奴帶領下六場聯賽輸五場，佢係首位頭六場聯賽輸五場嘅曼聯領隊。曼聯90年來首次聖誕包尾，面臨1974年後首次降班威脅；英超年代只有四隊聖誕包尾仍能護級。\n\n布魯諾堅稱曼聯唔會降班，普捷天奴話表現有正面之處；阿仙奴領隊阿迪達係佢好朋友，相信佢可以扭轉局面。其他賽果：水晶宮2:2和新特蘭，脫離榜末；葉士域治主場0:4負白禮頓。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882268-20261221.htm",
+      "src": "RTHK"
      }
     ]
    },
@@ -94,24 +104,34 @@
     "nz": "美國",
     "s": [
      {
-      "en": "Judge rules Guantanamo can't hold immigrants",
-      "es": "A federal judge ruled the Trump administration has no legal power to hold immigrants awaiting deportation at the US base in Guantanamo Bay, Cuba.",
-      "d": "Judge Sparkle Sooknanan of the federal court in Washington, DC, ruled on Friday that US immigration law does not let the Department of Homeland Security run detention centres abroad. Congress's power over where detainees are held \"stops at the US border\", she wrote, setting the policy aside as unlawful. The government had argued the law gives it broad power to hold people with removal orders anywhere outside the US.\n\nThe case was brought by two Nicaraguans held at the base, and the judge made it a class action covering all immigration detainees first held in the US who are or will be sent there. She said 227 people were sent to Guantanamo between June 2025 and February 2026; about 500 had been held there earlier in 2025.\n\nTrump announced in January 2025 that the base, best known for holding terror suspects after 9/11, would take tens of thousands of the \"worst criminal aliens\". The ACLU called the ruling a major win, while a Homeland Security lawyer accused the judge of activism. It is not yet clear if the government will appeal.",
-      "zh": "法官裁定關塔那摩不可囚移民",
-      "zs": "美國聯邦法官裁定，特朗普政府無權把等候遣返的移民關押在古巴關塔那摩灣美軍基地。",
-      "zd": "華盛頓聯邦法官Sparkle Sooknanan周五裁定，美國移民法並無授權國土安全部在海外設羈留中心，國會對羈留地點的權力「止於美國邊境」，並撤銷該政策。政府辯稱法例容許其在美國境外任何地方關押已被下令遣返的人。\n\n案件由兩名曾被關押在基地的尼加拉瓜人提出，法官把案件定為集體訴訟，涵蓋所有先在美國被拘、其後被或將被送往該處的移民。她指2025年6月至2026年2月共有227人被送往關塔那摩；2025年較早時亦曾關押約500人。\n\n特朗普2025年1月宣布，這個以關押911後恐怖疑犯聞名的基地會收容數以萬計「最壞的犯罪外國人」。美國公民自由聯盟形容裁決是重大勝利，國土安全部律師則批評法官司法激進。政府會否上訴仍未明朗。",
-      "u": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation",
-      "src": "Al Jazeera"
+      "en": "Democrats set out plans before taking Congress",
+      "es": "Chuck Schumer said the new Democratic-led Congress will focus on costs, corruption, the Iran war and AI rules.",
+      "d": "Senate Democratic leader Chuck Schumer spoke on Friday, 16 days before his party takes control of both the House and the Senate after winning big majorities in November's midterm elections, a sharp rebuke to President Trump's Republicans. He said the new Congress would stop working for Donald Trump and start working for the American people, and that its first bills would be simple ones able to pass both chambers quickly.\n\nThe priorities he listed were lowering everyday costs, reining in corruption, restraining the war against Iran, working to 'demilitarise' the immigration agency ICE, and putting guardrails on artificial intelligence, which he called a top priority.\n\nThat sets up clashes with the White House. Mr Trump strongly defends the Iran war, which he says is needed to stop Tehran getting a nuclear bomb, and he opposes limits on AI. The war, launched with Israel in late February, is unpopular and has pushed up US prices, especially fuel. Mr Trump and Vice-President JD Vance have blamed it for the election losses. The new Congress begins in early January.",
+      "zh": "民主黨掌國會前公布施政重點",
+      "zs": "舒默表示民主黨主導嘅新國會會聚焦生活成本、反貪、伊朗戰爭同人工智能規管。",
+      "zd": "民主黨喺11月中期選舉大勝，16日後將同時控制參眾兩院，參院民主黨領袖舒默周五表示，新國會唔再為特朗普做事，而係為美國人民服務，首批法案會簡單、可迅速喺兩院通過。\n\n佢列出嘅重點包括降低生活成本、遏止貪腐、限制對伊朗戰爭、推動移民及海關執法局「去軍事化」，以及為人工智能設防護，佢形容後者係首要任務。\n\n預計同白宮正面衝突。特朗普堅持伊朗戰爭係阻止德黑蘭擁核所必需，亦反對限制人工智能。美以2月底發動嘅戰爭不受歡迎，推高美國物價尤其燃油，特朗普同副總統萬斯都歸咎戰爭令共和黨選舉失利。新國會1月初開始運作。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882126-20261219.htm",
+      "src": "RTHK"
      },
      {
-      "en": "US measles deaths rise to 22 this year",
-      "es": "The CDC raised America's 2026 measles death toll to 22, in the country's worst outbreak in about three and a half decades.",
-      "d": "The Centers for Disease Control and Prevention said the number of measles deaths this year had risen from 17 a week earlier to 22. As of 17 December there were 9,210 confirmed cases across 47 jurisdictions (states and territories), Reuters reported.\n\nMeasles is one of the most contagious diseases and can be prevented with a vaccine. CDC data show 97% of this year's cases were in people who were unvaccinated or whose vaccination status was unknown. Reuters links the rise in deaths to falling immunisation rates and growing vaccine hesitancy, which it says grew louder while Robert F. Kennedy Jr. has been health secretary. The Department of Health and Human Services, which oversees the CDC, did not give further details when asked.",
-      "zh": "美國麻疹今年已22人死",
-      "zs": "美國疾控中心把今年麻疹死亡人數上調至22人，是約35年來最嚴重疫情。",
-      "zd": "美國疾病控制及預防中心表示，今年麻疹死亡人數由一星期前的17人增至22人。路透社報道，截至12月17日，全美47個州及屬地共有9,210宗確診個案。\n\n麻疹傳染力極高，但可以靠疫苗預防。疾控中心數據顯示，今年97%個案患者未接種疫苗或接種狀況不明。路透社指，死亡上升與疫苗接種率下降及「疫苗猶豫」加劇有關，而這種情緒在小羅拔肯尼迪出任衞生部長期間更為明顯。衞生及公共服務部被問及時未有補充。",
-      "u": "https://www.yahoo.com/news/us/articles/us-cdc-reports-22-measles-151729105.html",
-      "src": "Reuters"
+      "en": "Trump pushes $6bn arms sale to Israel past Congress",
+      "es": "The administration is advancing about US$7 billion in weapons sales, mostly to Israel, before the new Congress can block them.",
+      "d": "According to State Department documents reported by The New York Times, Congress was notified of 13 arms sales worth US$7.775 billion to four countries. Senator Jeanne Shaheen, the top Democrat on the Senate Foreign Relations Committee, said about US$6 billion is for Israel, reportedly including tens of thousands of heavy bombs and air-strike equipment. Sales to the United Arab Emirates, El Salvador and Georgia also went ahead without congressional approval.\n\nMs Shaheen called the move 'premature' and said the administration got round her holds on the sales by waiting until the very end of this Congress, before Democrats take over in January. A State Department spokesman said Congress had been fully consulted and the sales help partners defend themselves and support US arms makers.\n\nThe timing matters because American support for Israel has fallen, especially among Democrats and some Republicans, over Israel's conduct of the Gaza war and the war against Iran. President Trump is expected to meet Israel's new prime minister, Gadi Eisenkot, in Florida next week.",
+      "zh": "特朗普趕在新國會前推對以軍售",
+      "zs": "美國政府趕喺新國會上任前推進約70億美元軍售，大部分係賣俾以色列。",
+      "zd": "據《紐約時報》報道嘅國務院文件，國會接獲13項軍售通知，總值77.75億美元，涉及四個國家。參院外交委員會民主黨首席議員沙欣話，當中約60億美元係賣俾以色列，據報包括數以萬計重型炸彈同空襲裝備；對阿聯酋、薩爾瓦多同格魯吉亞嘅軍售亦繞過國會批准。\n\n沙欣批評做法「言之過早」，指政府等到今屆國會尾聲先出手，繞過佢對軍售嘅擱置。國務院發言人就話已同國會充分諮詢，軍售有助盟友自衞同支持美國軍工業。\n\n由於以色列處理加沙戰爭同對伊朗戰爭嘅手法，美國人尤其民主黨支持者對以色列支持度下跌。特朗普預計下周喺佛羅里達會見以色列新總理艾森科特。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882150-20261220.htm",
+      "src": "RTHK"
+     },
+     {
+      "en": "US aviation agency wants AI to guide some flights",
+      "es": "The FAA is in the early stages of letting artificial intelligence take over some air traffic controller duties, The New York Times reports.",
+      "d": "The Federal Aviation Administration, which runs US air traffic control, is pushing to let AI 'direct aircraft at high altitudes', according to Chris Wilbanks, a deputy chief of its air traffic division. Human supervisors would step in during emergencies or unexpected situations. The effort is led by FAA chief Bryan Bedford, but there is no clear timetable.\n\nThe agency already uses AI-based tools. One called Smart, rolled out nationwide on 10 November, suggests new routes to controllers to avoid delays from bad weather and busy schedules.\n\nNot everyone is convinced. In October, Democrats on the House transport committee said the AI in Smart raises serious questions about reliability, warning it could interfere with experienced controllers' decisions or 'hallucinate', meaning invent false information, in safety-critical moments. The FAA is already under pressure: in November a nationwide ground stop stranded hundreds of thousands of passengers and disrupted travel worldwide, blamed on a botched replacement of old copper communication lines, raising worries about America's ageing air traffic infrastructure.",
+      "zh": "美航空局擬用人工智能指揮航機",
+      "zs": "《紐約時報》報道，美國聯邦航空局初步計劃讓人工智能接手部分空管工作。",
+      "zd": "負責美國空管嘅聯邦航空局空管部副主管威爾班克斯表示，打算讓人工智能「指揮高空航機」，遇緊急或突發情況由人類主管接手。計劃由局長貝德福德主導，但未有時間表。\n\n當局已用緊人工智能工具，例如11月10日全國啟用嘅Smart系統，為管制員建議改道，避開天氣同航班擠擁造成嘅延誤。\n\n但有人有保留。眾議院運輸委員會民主黨議員10月指Smart嘅可靠性成疑，擔心會干擾資深管制員判斷，或喺關鍵時刻「幻覺」出錯誤資訊。聯邦航空局本身亦受壓，11月一次全國停飛令數十萬乘客滯留，起因係更換舊銅線通訊出錯，令人關注美國空管設施老化。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882156-20261220.htm",
+      "src": "RTHK"
      }
     ]
    },
@@ -121,23 +141,23 @@
     "nz": "歐洲",
     "s": [
      {
-      "en": "19 migrants dead after boat hits rocks off Lampedusa",
-      "es": "The death toll from a migrant dinghy that struck rocks off the Italian island of Lampedusa rose to 19, with three people still missing.",
-      "d": "The rubber boat hit rocks near Cala Maluk, on Lampedusa's south-eastern coast, shortly after midnight on Friday. Four more bodies were recovered later, bringing the death toll to 19. Thirty-two people were rescued and searches continued at sea and along the coast for three who are missing. The boat reportedly left Zuwarah in north-western Libya with 49 people on board; the reported figures do not fully add up. The Italian coast guard said the migrants came from Ethiopia, Ghana, Nigeria, Sudan and Somalia.\n\nArrivals continued even during the search: between Friday and Saturday a coast guard patrol rescued four more rubber boats carrying 133 people from Libya.\n\nThe head of the Italian Red Cross said the victims had paid an \"intolerable toll\" in the pursuit of safety. Interior Minister Matteo Piantedosi praised rescuers for working on despite bad weather.",
-      "zh": "蘭佩杜薩島海難19死",
-      "zs": "一艘難民橡皮艇在意大利蘭佩杜薩島對開撞石，死亡人數升至19人，另有3人失蹤。",
-      "zd": "橡皮艇周五凌晨在蘭佩杜薩島東南岸Cala Maluk附近撞上礁石。其後再尋回4具遺體，死亡人數增至19人；32人獲救，搜救人員仍在海上及沿岸搜尋3名失蹤者。據報船隻由利比亞西北部祖瓦拉出發，載有49人，但各項數字未能完全吻合。意大利海岸防衞隊指，難民來自埃塞俄比亞、加納、尼日利亞、蘇丹及索馬里。\n\n搜救期間仍有船抵達，周五至周六海岸防衞隊再救起4艘由利比亞出發的橡皮艇，共133人。\n\n意大利紅十字會主席說，遇難者為追求安全付出「難以接受的代價」。內政部長皮安特多西則讚揚救援人員在惡劣天氣下堅持工作。",
-      "u": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island",
+      "en": "France cleans up after violent cost-of-living protests",
+      "es": "More than 660 people were arrested in Saturday's nationwide protests, and shopkeepers say Christmas trade in city centres has halved.",
+      "d": "Paris and other French cities were clearing up on Sunday after another day of cost-of-living protests that turned violent, with clashes with police and shops boarded up again. Interior Minister Laurent Nuñez said about 70,000 police and gendarmes were deployed. His ministry counted around 73,000 demonstrators, fewer than in earlier weeks. Courts had banned protests in city centres, but groups of young people marched anyway and police used tear gas and baton charges.\n\nThe protests began with school students in September and have grown over the cost of living. The worst day so far, 17 October, saw nearly 2,500 shops damaged and more than 1,300 arrests; outgoing President Emmanuel Macron admitted failings in preparing for it.\n\nTraders say visitors to city centres fell by about half on the last Saturday before Christmas, and one supermarket boss said stores are hiring their own security because state protection is not enough. Politics is also on the move: Mr Nuñez said the dates of next year's presidential election, expected in April and May, will be announced in the coming days. Mr Macron cannot run again.",
+      "zh": "法國生活成本示威後清理 聖誕生意跌半",
+      "zs": "法國周六全國示威超過660人被捕，商戶話市中心聖誕生意跌一半。",
+      "zd": "巴黎等法國城市周日清理示威後嘅混亂，示威再次演變成警民衝突，商舖又要封板。內政部長努涅斯話出動約7萬軍警，內政部點算約7.3萬人參與，比之前幾周少。法院禁止喺市中心示威，但仍有年輕人上街，警方施放催淚彈。\n\n示威由9月學生發起，因生活成本問題持續擴大。最嚴重嘅10月17日有近2500間商舖受損、逾1300人被捕，即將卸任嘅總統馬克龍承認當時準備不足。\n\n商會指聖誕前最後一個周六市中心人流跌約一半，有超市集團話要自己請保安。政局亦有變化：努涅斯話明年總統選舉日期將於日內公布，預計喺4月至5月舉行，馬克龍已不能再參選。",
+      "u": "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
       "src": "Euronews"
      },
      {
-      "en": "Storm Diane batters western Europe's Atlantic coast",
-      "es": "Storm Diane brought strong winds, heavy rain and huge seas to Spain, France, Ireland and Portugal, with waves of up to 12 metres forecast.",
-      "d": "Galicia in north-west Spain, France's Atlantic coast and Ireland were among the worst-hit areas this weekend, and big waves were also expected off Portugal. Spain's weather service AEMET issued a special warning on Saturday of \"very strong wind gusts, rough sea conditions, and widespread precipitation\", with red warnings for parts of the Iberian coast.\n\nAEMET said wave heights would rise from west to east from midday on Saturday and could reach 8 to 12 metres, with \"exceptionally rough sea conditions\" along the Atlantic and Cantabrian (northern Spanish) coasts. Diane is an area of low pressure sweeping in from the Atlantic. The report did not mention any deaths, injuries or flight disruption.\n\nFor families in Britain, the good news is that the UK and Germany are forecast to escape the worst of the storm. Anyone travelling to Spain, Portugal, western France or Ireland this weekend should check local warnings, especially near the coast.",
-      "zh": "風暴戴安娜吹襲西歐",
-      "zs": "風暴「戴安娜」為西班牙、法國、愛爾蘭及葡萄牙帶來強風大雨，預料浪高可達12米。",
-      "zd": "西班牙西北部加利西亞、法國大西洋沿岸及愛爾蘭是本周末受影響最嚴重的地區，葡萄牙對開海面亦預料有巨浪。西班牙氣象局周六發出特別警告，指會有「非常強烈陣風、海面惡劣及大範圍降雨」，伊比利亞半島部分沿岸地區發出紅色警告。\n\n氣象局說，周六中午起浪高由西向東上升，可達8至12米，大西洋及西班牙北部坎塔布里亞沿岸海面「異常惡劣」。「戴安娜」是由大西洋吹來的低壓區。報道未提及傷亡或航班受阻。\n\n對英國家庭來說，好消息是英國和德國預料可避過風暴最惡劣影響。周末前往西班牙、葡萄牙、法國西部或愛爾蘭的人，應留意當地警告，特別是沿岸地區。",
-      "u": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves",
+      "en": "Paris airport passengers to pay new tax for rail link",
+      "es": "From 1 April 2027, everyone flying in or out of Paris-Charles de Gaulle will pay €1.07 to help fund a new express train.",
+      "d": "France will charge the levy on every passenger departing from or arriving at Charles de Gaulle, the country's main airport. Passengers who are only changing planes there will not pay.\n\nThe money will help repay a state loan for the CDG Express, a €2.6 billion rail link still under construction between the airport at Roissy and Gare de l'Est station in central Paris. The non-stop trip will take 20 minutes, with a train every 15 minutes, and the line is due to open on 28 March. A return ticket will cost €42.50, or €28 for holders of the Navigo Paris travel pass.\n\nFor travellers from London, it means a slightly higher price on flights to Paris, but a faster and simpler journey from the airport into the city once the line opens.",
+      "zh": "巴黎戴高樂機場旅客將徵新稅",
+      "zs": "由2027年4月1日起，進出巴黎戴高樂機場嘅旅客每人須付1.07歐元，資助新快線。",
+      "zd": "法國會向所有喺法國主要機場戴高樂機場出發或抵達嘅旅客徵收呢筆費用，只係轉機嘅旅客豁免。\n\n收入用嚟償還CDG快線嘅國家貸款。呢條造價26億歐元嘅鐵路仍在興建，連接機場所在嘅魯瓦西同巴黎市中心東站，直達車程20分鐘，每15分鐘一班，預定3月28日通車。來回車票42.5歐元，持Navigo交通證28歐元。\n\n對由倫敦出發嘅旅客嚟講，飛巴黎機票會貴少少，但新線通車後由機場入城會更快更方便。",
+      "u": "https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link",
       "src": "Euronews"
      }
     ]
@@ -148,34 +168,24 @@
     "nz": "香港",
     "s": [
      {
-      "en": "John Lee heads to Beijing for last duty visit",
-      "es": "Chief Executive John Lee leaves for Beijing on Sunday for a three-day trip to report to state leaders, his last before the 2027 leadership election.",
-      "d": "Lee makes a \"duty visit\" to Beijing every year to brief China's central leaders on how Hong Kong is doing. This trip runs from Sunday to Tuesday, and a source told the South China Morning Post he is expected to meet state leaders on Monday. He is travelling with Carol Yip Man-kuen, director of the Chief Executive's Office.\n\nIt is his last duty visit before the next chief executive election in 2027, so it will be watched for any signs of Beijing's view of his performance. On his previous trip, in December 2025, he met President Xi Jinping.\n\nThe national five-year plan and the reforms that followed the deadly Tai Po fire are expected to be on the agenda. While Lee is away, Chief Secretary Eric Chan Kwok-ki, the city's number two official, will act as chief executive.",
-      "zh": "李家超赴京述職",
-      "zs": "特首李家超周日啟程赴北京述職三日，向國家領導人匯報，是2027年特首選舉前最後一次。",
-      "zd": "特首每年都會上京述職，向中央領導人匯報香港最新情況。今次行程由周日至周二，有消息人士向《南華早報》透露，他預計周一會見國家領導人。特首辦公室主任葉文娟隨行。\n\n這是2027年下屆特首選舉前他最後一次述職，外界會留意北京對其表現的評價。他上次在2025年12月述職時曾與國家主席習近平會面。\n\n國家五年規劃及大埔火災後的改革預計會是討論重點。李家超離港期間，由政務司司長陳國基署理行政長官。",
-      "u": "https://www.scmp.com/news/hong-kong/politics/article/3378691/john-lee-enroute-beijing-last-duty-visit-next-chief-executive-election",
-      "src": "SCMP"
-     },
-     {
-      "en": "HKPC warns of more cyberattacks over holidays",
-      "es": "The Productivity Council warned that cyberattacks and data leaks in Hong Kong are rising, urging firms to stay on guard over Christmas and New Year.",
-      "d": "Hong Kong Productivity Council executive director Edmond Lai said December has already passed November's total of 25 publicly reported cyberattack cases, and more than 7.5 million personal data records have been exposed. He expects the trend to keep rising and said the holiday period is especially risky, as fewer staff are at work. He urged companies to draw up holiday response rosters, with someone always watching communications devices and ready to act at once if something goes wrong.\n\nLai also said humans must stay in charge when businesses use artificial intelligence, especially for important decisions. HKPC trained all its own staff alongside AI specialists this year and plans to bring in AI \"agents\", which can carry out tasks on their own, next year, but he warned these carry more risk and need proper controls.\n\nHKPC's Cola Lam pointed to 18 cybersecurity measures the government launched last month, including free one-off AI-powered security scans for small businesses and NGOs. After the scan, organisations get a risk report and three to four months to fix problems before a follow-up check.",
-      "zh": "生產力局警告網絡攻擊增",
-      "zs": "生產力促進局警告本港網絡攻擊及資料外洩上升，促請企業聖誕新年期間提高警覺。",
-      "zd": "生產力局總裁黎少斌表示，12月公開報告的網絡攻擊個案已超過11月的25宗，逾750萬項個人資料外洩，預料情況會繼續惡化。他指假期人手少，風險特別高，促請企業安排假期應變值班表，確保時刻有人留意通訊設備，一出事即時處理。\n\n他又強調企業使用人工智能時必須有人把關，尤其是重要決定。生產力局今年安排全體員工與人工智能專家一同受訓，明年計劃引入可自行執行任務的「AI代理」，但他提醒這類工具風險較高，需要妥善監控。\n\n生產力局數碼信任及人工智能轉型部總經理提到政府上月推出18項網絡安全措施，包括為中小企及非政府機構提供一次性免費人工智能保安掃描。掃描後機構會收到風險報告，有三至四個月時間修補漏洞，再作跟進掃描。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1882211-20261220.htm",
+      "en": "HKEX monitors hacking and rogue trades at broker",
+      "es": "Hong Kong's stock exchange says a broker's system was hit by suspected unauthorised trades, and other brokers report similar problems.",
+      "d": "Hong Kong Exchanges and Clearing said on Monday it was aware of a suspected cybersecurity incident in which unauthorised trades affected the system of one of its exchange participants, which then stopped trading on its own accord. HKEX said other brokers had reported similar problems, that it is in touch with all participants, and it urged the industry to prepare for cyber threats.\n\nThe Securities and Futures Commission said it had contacted the brokers involved in the recent incident at Hung Sing Securities, ordering them to check and report suspicious trades and protect affected funds. On Thursday Hung Sing said a third party had broken into its trading system; it suspended online accounts, its trading platform and its mobile app for clients.\n\nThe case adds to a run of hacks in Hong Kong. Last week the school platform eClass was hit, and the Productivity Council has warned of more cyberattacks over the holidays.",
+      "zh": "港交所監察券商遭黑客及異常交易",
+      "zs": "港交所表示有券商系統出現懷疑未經授權交易，其他券商亦報告類似問題。",
+      "zd": "港交所周一表示，留意到一宗懷疑網絡保安事故，有交易所參與者系統出現未經授權交易，該券商已自行暫停交易。港交所話其他參與者亦報告類似問題，已同所有參與者聯絡，並促業界防範網絡威脅。\n\n證監會表示已就鴻昇證券早前事件聯絡相關券商，要求檢視及匯報可疑交易，並保障受影響資金。鴻昇周四表示交易系統被第三方入侵，暫停客戶網上戶口、交易平台同手機應用程式。\n\n事件係本港連串黑客案嘅最新一宗，上周學校平台eClass亦受襲，生產力局警告假期會有更多網絡攻擊。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882312-20261221.htm",
       "src": "RTHK"
      },
      {
-      "en": "Cold snap hits Hong Kong before winter solstice",
-      "es": "An intense winter monsoon is bringing Hong Kong's coldest weather so far this season, with the urban areas dropping to about 10°C by Monday.",
-      "d": "The Hong Kong Observatory said a strong winter monsoon with strengthening northerly winds would bring a sharp drop in temperatures from Saturday night. The urban areas are expected to fall to about 10 to 11°C on Sunday and Monday, and the New Territories will be even colder. There will be patches of rain on Saturday night and Sunday morning, and the cold will last until Monday, with Tuesday morning still rather cool. A cold weather warning was also in force on Saturday, RTHK reported.\n\nThe chill arrives just before the winter solstice, or Dong Zhi, one of the most important family festivals in the Chinese calendar. This year it falls on Tuesday, a working day, so many families are expected to hold their solstice dinners over the weekend instead.",
-      "zh": "冬至前強烈季候風轉冷",
-      "zs": "強烈冬季季候風帶來今季至今最冷天氣，市區氣溫周一跌至約10度。",
-      "zd": "天文台表示，強烈冬季季候風及漸強北風會令氣溫由周六晚起顯著下降，周日及周一市區最低約10至11度，新界更冷。周六晚至周日早上有幾陣雨，寒冷天氣持續至周一，周二早上仍然清涼。港台報道，周六已發出寒冷天氣警告。\n\n寒流剛好在冬至前到來。冬至是華人重要的家庭節日，今年適逢周二上班日，不少家庭預料會提早在周末「做冬」。",
-      "u": "https://scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning",
-      "src": "SCMP"
+      "en": "Hong Kong shivers through coldest morning of winter",
+      "es": "The Observatory recorded 9.5C, this winter's lowest, while Tai Mo Shan fell below freezing and its road was closed.",
+      "d": "An intense winter monsoon brought Hong Kong its coldest morning of the season, with the Observatory recording a low of 9.5C. The New Territories and high ground were at 7C or below: Tate's Cairn dropped to 2.3C and Tai Mo Shan to 3.1C, while Ta Kwu Ling and Tai Po were around 6C and urban areas 7 to 9C. The Cold Weather Warning remains in force.\n\nOn Sunday night temperatures on Tai Mo Shan, the city's highest peak, fell to minus 0.6C, and authorities closed Tai Mo Shan Road near Route Twisk to stop people driving up to see frost. The Home Affairs Department is running 18 temporary cold shelters, which logged about 740 visits by 7am.\n\nDoctors warn the cold is fuelling flu. Health authorities say flu activity has rebounded in the past two weeks, with 31 severe child cases this season. Family doctor Lam Wing-wo urged people to get vaccinated, said unvaccinated children and elderly people are four to five times more likely to suffer complications, and warned that older people living alone are at risk of hypothermia.",
+      "zh": "全港錄今冬最低溫 大帽山零下",
+      "zs": "天文台錄得今冬最低9.5度，大帽山跌穿冰點，大帽山道封閉。",
+      "zd": "強烈冬季季候風影響下，天文台今早錄得今季最低9.5度。新界及高地7度或以下，大老山2.3度、大帽山3.1度，打鼓嶺同大埔約6度，市區7至9度，寒冷天氣警告持續生效。\n\n周日晚大帽山氣溫跌至零下0.6度，當局封閉荃錦公路附近大帽山道，防止市民上山睇結霜。民政署開放18個臨時避寒中心，早上7時前約有740人次使用。\n\n醫生警告寒冷令流感加劇。衞生當局指流感活躍程度過去兩周回升，今季錄得31宗兒童嚴重個案。家庭醫生林永和呼籲打疫苗，指未接種嘅兒童同長者出現併發症風險高四至五倍，又提醒獨居長者小心體溫過低。",
+      "u": "https://www.thestandard.com.hk/news/article/351930/HK-records-winter-low-of-95-degrees-as-cold-weather-persists",
+      "src": "The Standard"
      }
     ]
    },
@@ -185,24 +195,24 @@
     "nz": "日本",
     "s": [
      {
-      "en": "Japan pledges extra $3.5bn to keep Ukraine afloat",
-      "es": "Japan will give Ukraine $3.5bn more in aid through a World Bank mechanism, and President Zelenskyy thanked Prime Minister Sanae Takaichi.",
-      "d": "Finance Minister Satsuki Katayama announced the decision on Thursday at an online meeting of finance ministers and central bank chiefs from the G7 group of rich democracies. The money will be channelled through a World Bank mechanism and is meant to help Ukraine cover its funding needs next year while Russia's invasion goes on.\n\nUkraine depends heavily on foreign help to pay for its government and public services during the war. On Saturday, Volodymyr Zelenskyy wrote on social media that Ukraine was \"deeply grateful to the government of Japan and to Prime Minister Sanae Takaichi\" for a strong step to strengthen its financial resilience. He said the aid was ultimately about protecting lives, and that it adds to a recent winter support package for Ukraine's energy sector, which has been battered by Russian strikes.\n\nThe pledge comes in the same week Japan approved a major overhaul of its security policy.",
-      "zh": "日本再援烏克蘭35億美元",
-      "zs": "日本將透過世界銀行機制向烏克蘭追加35億美元援助，澤連斯基向首相高市早苗致謝。",
-      "zd": "財務大臣片山皋月周四在七國集團財長及央行行長網上會議宣布這項決定。款項會經世界銀行機制發放，協助烏克蘭應付明年的資金需要，因為俄羅斯的入侵仍未停止。\n\n戰爭期間，烏克蘭政府運作及公共服務十分依賴外援。澤連斯基周六在社交媒體表示「衷心感謝日本政府及高市早苗首相」，指這是加強烏克蘭財政韌性的重要一步，歸根究柢是保護人命，並補足早前為烏克蘭能源設施提供的冬季援助。\n\n這項承諾與日本本周通過重大安全政策改革同期。",
-      "u": "https://www.nippon.com/en/articles/-/59255",
-      "src": "Jiji Press"
+      "en": "Japan's ¥66tn defence plan wins Western support",
+      "es": "Japan approved a 54% jump in its five-year defence budget; the US and Europe welcomed it, while China and Russia objected.",
+      "d": "Prime Minister Sanae Takaichi's cabinet approved changes to Japan's three key security documents on Friday, the first update since 2022. A new five-year programme for 2027 to 2031 totals 66.3 trillion yen, about US$410 billion, up 54% from the previous 43 trillion yen. With other security-related spending, the total is around 90 trillion yen.\n\nJapan now calls China's military activity its greatest strategic challenge, and it is also worried about North Korea's missiles and closer ties between China, Russia and North Korea. Learning from the war in Ukraine, the plan boosts ammunition and arms production, invests in drones and AI, and considers nuclear-powered submarines, with a decision due by the end of fiscal 2027. Tokyo says its defence-only policy is unchanged and it still rejects nuclear weapons.\n\nThe US, Britain, Germany and the Philippines welcomed the plan. China lodged a diplomatic protest, Russia said it would factor it into its own planning, and North Korea called Japan a 'war state'. South Korea urged Japan to respect its pacifist constitution and protested a renewed claim to the disputed Dokdo/Takeshima islands.",
+      "zh": "日本66萬億國防計劃獲西方支持",
+      "zs": "日本通過未來五年國防預算增加54%，美歐歡迎，中俄反對。",
+      "zd": "首相高市早苗內閣周五通過修訂三份安全政策文件，係2022年後首次更新。2027至2031年度五年國防計劃總額66.3萬億日圓，約4100億美元，比之前43萬億增加54%；連其他安全相關開支約90萬億日圓。\n\n日本將中國軍事活動列為最大戰略挑戰，亦擔心北韓導彈及中俄朝關係加深。計劃參考烏克蘭戰爭經驗，增加彈藥及軍工生產，投資無人機同人工智能，並研究核動力潛艇，2027財年底前決定。日本強調專守防衞不變，仍拒絕擁有核武。\n\n美、英、德及菲律賓表示歡迎；中國提出外交抗議，俄羅斯話會納入自身防務考慮，北韓稱日本係「戰爭國家」。南韓促日本遵守和平憲法，並抗議日本再次聲稱擁有獨島（竹島）。",
+      "u": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object",
+      "src": "Euronews"
      },
      {
-      "en": "Japan may make more elderly pay 30% of medical bills",
-      "es": "Japan's health ministry is considering lowering the income level at which people aged 70 and over must pay 30% of their medical costs.",
-      "d": "At present, people aged 70 or older with an annual income of 3.83 million yen or more pay 30% of their medical bills themselves, the same share as working-age people. According to sources quoted by Jiji Press, the health ministry is weighing four lower thresholds: 2.6 million, 2.8 million, 3 million or 3.2 million yen.\n\nAny of these options would mean more older people paying the higher 30% share. Most older people pay less: 20% for those aged 70 to 74, and 10% for most of those aged 75 and over, though better-off over-75s pay more.\n\nThe report gave no timeline for a decision and there has been no official statement from the ministry yet.",
-      "zh": "日擬增長者醫療自付比例",
-      "zs": "日本厚生勞動省考慮降低收入門檻，令更多70歲以上長者須自付三成醫療費。",
-      "zd": "現時70歲或以上、年收入383萬日圓或以上的人，需自付三成醫療費，與在職人士相同。時事通訊社引述消息指，厚勞省正考慮四個較低門檻：260萬、280萬、300萬或320萬日圓。\n\n無論選哪一個，都會令更多長者要付三成。大部分長者負擔較輕：70至74歲付兩成，75歲以上大多付一成，但收入較高者要付更多。\n\n報道未提及何時作決定，厚勞省亦未有正式聲明。",
-      "u": "https://www.nippon.com/en/articles/-/59229",
-      "src": "Jiji Press"
+      "en": "Japan extends energy bill help until March",
+      "es": "Prime Minister Takaichi said subsidies for electricity and gas bills will continue until March, with petrol support also kept.",
+      "d": "Ms Takaichi told reporters on Friday that the government will keep its electricity and gas subsidies running until March. She had already announced help for December to February; whether March is covered in full will depend on the weather and energy prices.\n\nShe also said the reference price used for petrol subsidies will stay at 175 yen a litre until early spring. The government had planned to raise it by 5 yen a month from December, which would have pushed up pump prices. Ms Takaichi pointed to the situation in the Middle East, where the war with Iran has disrupted oil supplies, and said the aim is to protect people's daily lives.\n\nA cut to the consumption tax, Japan's sales tax, is scheduled for April. She said the rate will be restored after two years to keep the confidence of financial markets.",
+      "zh": "日本能源補貼延至3月",
+      "zs": "首相高市早苗表示電費及煤氣補貼延續至3月，汽油補貼亦維持。",
+      "zd": "高市早苗周五向記者表示，政府會將電費同煤氣補貼延續到3月。佢早前已宣布12月至2月嘅補貼，3月具體安排會視乎天氣同能源價格。\n\n佢又表示汽油補貼嘅參考價會維持每公升175日圓至初春。政府原本計劃由12月起每月加5日圓，會推高油價。高市指出中東局勢，即伊朗戰爭影響石油供應，目的係保障市民日常生活。\n\n消費稅減稅計劃明年4月實施，佢話兩年後會恢復原有稅率，以維持市場信心。",
+      "u": "https://www.nippon.com/en/articles/-/59216",
+      "src": "Nippon.com (Jiji)"
      }
     ]
    },
@@ -212,33 +222,33 @@
     "nz": "台灣",
     "s": [
      {
-      "en": "US blacklists 10 Taiwan firms over AI chip diversion",
-      "es": "Washington added 10 Taiwanese companies and two individuals to its export blacklist, accusing them of diverting advanced chips to unauthorised users including in China.",
-      "d": "The US Commerce Department's Bureau of Industry and Security put 47 entities from 12 places, including Taiwan, China, Japan and South Korea, on its \"Entity List\", which bars them from receiving US technology without a special licence. The listings took effect on Friday.\n\nEight of the Taiwanese firms, including logistics and tech companies, are accused of diverting advanced semiconductors and servers to unauthorised users developing \"superintelligence\", meaning very advanced artificial intelligence. Two others were judged a risk of sending advanced computing items to China's AI research and gave \"evasive or misleading\" answers during US checks. The two individuals are linked to the companies Super Pendl and Long Wins.\n\nThe move is part of Washington's tightening of export controls to stop top-end chips, many of them made in Taiwan, from reaching China. Taiwan's Ministry of Economic Affairs said on Saturday it would work with the US against illegal trans-shipment, investigate the companies' export records and tighten rules. Taiwanese suppliers already face shipment delays and higher costs from stricter US scrutiny.",
-      "zh": "美將十間台企列入實體清單",
-      "zs": "美國把10間台灣公司及兩名個人列入出口黑名單，指他們把先進晶片轉運給未獲授權用戶。",
-      "zd": "美國商務部工業與安全局把來自台灣、中國、日本、南韓等12個地方共47個實體列入「實體清單」，這些實體日後未有特別許可不能取得美國技術，措施周五生效。\n\n其中8間台灣物流及科技公司被指把先進半導體及伺服器轉運給研發「超級智能」（即非常先進的人工智能）的未授權用戶。另外兩間被判定有把先進運算產品轉往中國人工智能研究的風險，並在美方查核時答覆「拖延、迴避或誤導」。兩名個人分別與Super Pendl及Long Wins有關。\n\n此舉是華府收緊出口管制的一部分，目的是防止大量在台灣生產的頂級晶片流入中國。經濟部周六表示會與美方合作打擊非法轉運，調查涉事公司的出口紀錄並加強規管。台灣供應商已因美方審查趨嚴面對出貨延誤及成本上升。",
-      "u": "https://focustaiwan.tw/business/202612190006",
+      "en": "Taiwan rejects Trump calling its chips 'made in China'",
+      "es": "Taiwan's foreign ministry said 'made in Taiwan means made in Taiwan' after President Trump repeatedly described Taiwanese chips as Chinese.",
+      "d": "While talking about US export controls on advanced chips on Friday, President Trump several times described semiconductors made in Taiwan as 'made in China', at one point correcting himself. On Saturday Taiwan's Ministry of Foreign Affairs said Taiwan and the People's Republic of China are not subordinate to each other, called Mr Trump's framing an 'erroneous narrative', and said the label reflects Taiwan's technology, quality and reliability. Taiwan makes more than 90% of the world's most advanced chips.\n\nThe remarks came on the same day Mr Trump, hosting South Korea's president at Mar-a-Lago, said Taiwan was barely discussed at his dinner with Chinese leader Xi Jinping in Florida after the G20 summit. 'We didn't really talk about Taiwan, almost at all,' he said, adding that the US likes seeing peace. China had claimed Mr Trump told Mr Xi US policy had not changed.\n\nA US official told Taiwan's Central News Agency that Washington's Taiwan policy and chip export rules are unchanged, and that the US opposes any one-sided change to the status quo across the Taiwan Strait.",
+      "zh": "特朗普稱台灣晶片中國製 台灣駁斥",
+      "zs": "特朗普多次將台灣晶片講成「中國製造」，外交部回應「台灣製造就是台灣製造」。",
+      "zd": "特朗普周五談及先進晶片出口管制時，多次將台灣製晶片講成「中國製造」，一度自行更正。外交部周六表示，台灣與中華人民共和國互不隸屬，指特朗普說法係「錯誤敘事」，強調「台灣製造」代表台灣科技實力同可靠。台灣生產全球逾九成最先進晶片。\n\n同日特朗普喺海湖莊園接待南韓總統時表示，G20後同習近平晚宴「幾乎冇講過台灣」，但希望兩岸和平。中方早前聲稱特朗普話美國對台政策不變。\n\n美國官員向中央社表示，美國對台政策同晶片出口政策冇改變，並反對單方面改變台海現狀。",
+      "u": "https://focustaiwan.tw/politics/202612190008",
       "src": "Focus Taiwan"
      },
      {
-      "en": "KMT and TPP explore joint 2028 election ticket",
-      "es": "Leaders of Taiwan's two main opposition parties said they want to cooperate in the 2028 presidential and legislative elections to avoid splitting the vote.",
-      "d": "KMT chairwoman Cheng Li-wun backed working with the Taiwan People's Party and promised good-faith talks on joint candidates. TPP founder Ko Wen-je said the parties should \"not seek confrontation when cooperation is possible\", and TPP chairman Huang Kuo-chang suggested using opinion polls to decide whose candidate tops a joint ticket. The KMT's legislative caucus wants a deal by mid-March 2027.\n\nThe talks follow strong gains by the ruling Democratic Progressive Party (DPP) in the 28 November local elections. In 2024, joint-ticket talks between Ko and the KMT's Hou Yu-ih collapsed over how to read polls, and the two ran separately against the DPP's Lai Ching-te, who won. The KMT says it does not want to repeat that split.\n\nKo himself could be barred from the 2028 race after being found guilty at first instance in a corruption case, unless he wins his appeal. The TPP is therefore setting up a committee of six prominent figures, led by former National Taiwan University president Kuan Chung-ming, to find possible candidates. Huang also proposed not fielding TPP candidates against KMT incumbents in some districts.",
-      "zh": "國民黨民眾黨商2028合作",
-      "zs": "台灣兩大在野黨領袖表示，希望在2028年總統及立委選舉合作，避免分薄選票。",
-      "zd": "國民黨主席鄭麗文支持與民眾黨合作，承諾以誠意商討共同提名。民眾黨創黨主席柯文哲說「能合作就不要對抗」，主席黃國昌建議以民調決定聯合陣營由誰出任總統候選人。國民黨立法院黨團希望2027年3月中前達成協議。\n\n民進黨在11月28日地方選舉大有斬獲，在野陣營隨即商討2028年策略。2024年柯文哲與國民黨侯友宜的合作談判因民調解讀分歧破裂，二人分別參選，最終由民進黨賴清德勝出。國民黨表示不想重蹈覆轍。\n\n柯文哲在京華城貪污案一審被判有罪，除非上訴得直，否則可能無法參加2028年大選。民眾黨因此成立由前台大校長管中閔領導的六人委員會物色人選。黃國昌亦提出，民眾黨在部分國民黨現任立委選區不派人參選。",
-      "u": "https://focustaiwan.tw/politics/202612190012",
+      "en": "Migrant carers and employers hold rival Taipei protests",
+      "es": "Migrant care workers marched for better pay and days off, while families who employ them rallied against unconditional wage rises.",
+      "d": "Both protests on Sunday drew 100 to 200 people and were kept apart by police. The Indonesian care workers' union SBIPT wants Taiwan's labour law extended to live-in carers and domestic helpers, with a guaranteed minimum wage, regulated hours, legal rest days and penalties for employers who refuse time off. Taiwan has about 216,000 live-in migrant carers, nearly 87% of them Indonesian. Their standard pay has been NT$20,000 a month since 2022, about two-thirds of the minimum wage, which rises to NT$30,900 on 1 January. Some workers say they were threatened with dismissal for asking for leave.\n\nEmployers, many of them disabled people or families caring for relatives, rallied under the slogan 'Employers are not ATMs'. Their association said a NT$3,000 to NT$5,000 monthly rise would cost families NT$36,000 to NT$60,000 a year and called for Labour Minister Hung Sun-han to resign. Both sides want substitute carers available when workers take time off.\n\nThe Labour Ministry promised a draft law within a month to scrap a 30-day wait for replacement carers in some cases, but made no new promises on pay or days off.",
+      "zh": "外籍看護與僱主台北分別示威",
+      "zs": "外籍看護上街爭取加薪放假，僱主團體則反對無條件加薪。",
+      "zd": "兩場周日嘅示威各有100至200人參加，警方將雙方分隔。印尼看護工會要求將《勞基法》擴展至家庭看護同幫傭，保障最低工資、工時、法定休假，並罰拒絕放假嘅僱主。全台約21.6萬名家庭看護，近87%係印尼人，月薪自2022年起維持2萬新台幣，約係基本工資三分二；基本工資1月1日升至30,900元。有工人話要求放假被威脅解僱。\n\n僱主團體多為身障者或照顧家人嘅家庭，以「僱主不是提款機」為口號，指每月加3000至5000元，家庭每年要多付3.6萬至6萬元，並要求勞動部長洪申翰下台。雙方都希望工人放假時有替代照顧。\n\n勞動部承諾一個月內提出修法，取消部分情況下申請替代看護嘅30日等待期，但未就加薪或休假作新承諾。",
+      "u": "https://focustaiwan.tw/society/202612200008",
       "src": "Focus Taiwan"
      },
      {
-      "en": "Lai orders probe after deadly navy frigate fire",
-      "es": "President Lai Ching-te ordered a full investigation after a fire during welding on a navy frigate in Yilan killed a petty officer.",
-      "d": "The fire broke out on Friday during welding work aboard the frigate Yi Yang at Suao naval port in Yilan County, according to the Naval Fleet Command. Rescuers pulled a trapped petty officer, surnamed Chang, out alive, but he died despite emergency treatment. Two other people were taken to hospital with mild smoke inhalation and are recovering.\n\nThe Yi Yang is a modified US Knox-class warship that Taiwan first leased from the United States in the 1990s and later bought.\n\nOn Saturday Lai wrote on social media that he was deeply saddened. He ordered the Ministry of National Defense and the navy to find the cause of the fire, review safety measures for military personnel, help the family with the funeral and make sure death benefits are paid quickly. He also promised to keep improving equipment and workplace safety for the armed forces.",
-      "zh": "軍艦焊接起火 賴清德下令徹查",
-      "zs": "海軍巡防艦在宜蘭焊接時起火，一名士官殉職，總統賴清德下令徹查。",
-      "zd": "海軍艦隊指揮部表示，宜陽艦周五在宜蘭蘇澳軍港進行焊接工程時起火。一名張姓士官被困，救出時仍有生命跡象，但搶救後不治；另有兩人輕微吸入濃煙送院，正在康復。\n\n宜陽艦是經改裝的美製諾克斯級軍艦，台灣在1990年代先向美國租借，其後購入。\n\n賴清德周六在社交媒體表示深感哀痛，下令國防部及海軍徹查起火原因、檢討官兵安全措施、協助家屬處理喪事並盡快發放撫卹金。他亦承諾會持續改善國軍裝備及工作安全。",
-      "u": "https://focustaiwan.tw/politics/202612190004",
+      "en": "Legislature clears way for NT$10,000 cash handout",
+      "es": "Taiwan's legislature allowed early use of 2027 budget funds so every eligible resident can get NT$10,000 before Lunar New Year.",
+      "d": "The motion, put forward by the main opposition Kuomintang (KMT), authorises the government to spend NT$235.7 billion from next year's budget early. It passed on Friday by 45 votes to 8, with 40 abstentions, ending a months-long dispute. NT$10,000 is about US$302.\n\nThe KMT had originally wanted NT$20,000 and passed a law in November to create a legal basis for it, but Premier Cho Jung-tai refused to countersign, arguing the legislature cannot draw up or increase budgets for the Cabinet. The Cabinet supports NT$10,000, paid for by extra tax income from Taiwan's booming tech industry. The smaller Taiwan People's Party voted against, opposing one-off handouts without a permanent legal framework, and the ruling DPP abstained in protest at the KMT's 'selective' budget review.\n\nEligible recipients include citizens with household registration, foreign permanent residents and spouses from China, Hong Kong and Macau with residence permits. President Lai Ching-te asked agencies to pay before Lunar New Year, but complained that the full 2027 budget has still not been reviewed with under two weeks of the year left.",
+      "zh": "立法院放行普發一萬元",
+      "zs": "立法院授權提前動用2027年預算，讓合資格人士農曆新年前獲發一萬元新台幣。",
+      "zd": "國民黨提出嘅動議授權政府提前動用明年預算2357億新台幣，周五以45票贊成、8票反對、40票棄權通過，結束幾個月爭拗。一萬新台幣約302美元。\n\n國民黨原本要求發兩萬，11月通過法例提供法律基礎，但行政院長卓榮泰拒絕副署，指立法院唔可以代行政院編列或增加預算。行政院支持發一萬，財源來自科技業帶來嘅超收稅款。民眾黨反對冇永久法律框架嘅一次性派錢，執政民進黨則棄權，抗議國民黨「選擇性」審預算。\n\n合資格人士包括有戶籍國民、外籍永久居民，以及持居留證嘅陸港澳配偶。總統賴清德要求各部門農曆新年前發放，但不滿2027年總預算仲未審完，而今年只剩兩星期。",
+      "u": "https://focustaiwan.tw/politics/202612180014",
       "src": "Focus Taiwan"
      }
     ]
@@ -247,80 +257,84 @@
  },
  "sources": [
   {
-   "title": "Trump threatens to pull US troops from South Korea",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+   "title": "Euronews: Drone attacks on tankers halt Iraq's Basra oil pumping",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
   },
   {
-   "title": "Trump predicts 'very dramatic' change in Cuba",
-   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+   "title": "Euronews: Huge Hezbollah rally in Beirut ends in deadly shooting",
+   "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
   },
   {
-   "title": "Japan issues megaquake advisory after Hokkaido tremor",
-   "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
+   "title": "RTHK: Israel's new PM vows no surrender after violent protests",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882229-20261220.htm"
   },
   {
-   "title": "UN votes to wind down Lebanon peacekeeping force",
-   "url": "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"
+   "title": "Euronews: Ukraine hits Crimean Bridge again, halting traffic",
+   "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says"
   },
   {
-   "title": "US blames Russian spies for deadly Serbia factory blasts",
-   "url": "https://www.anews.com.tr/world/2026/12/19/us-intelligence-blames-russian-spies-for-deadly-serbian-factory-blasts"
+   "title": "Euronews: US Senate votes to tighten chip exports after Nvidia scandal",
+   "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
   },
   {
-   "title": "Burnham unveils tough anti-social behaviour crackdown",
-   "url": "https://www.lbc.co.uk/article/burnham-unveils-plans-for-anti-social-behaviour-crackdown-5HjdpgM_2/"
+   "title": "LBC: Burnham tries to calm Palace row over Lords plan",
+   "url": "https://www.lbc.co.uk/article/andy-burnham-palace-row-house-of-lords-king-labour-peers-5HjdpjC_2/"
   },
   {
-   "title": "UK shoppers stay gloomy ahead of Christmas",
-   "url": "https://www.investing.com/news/economy-news/uk-consumer-sentiment-stays-soft-in-runup-to-christmas-5093937"
+   "title": "Mansfield Radio: Icy start to week, then possible record-warm Christmas",
+   "url": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-news/temperatures-could-break-century-old-record-on-christmas-day/"
   },
   {
-   "title": "Judge rules Guantanamo can't hold immigrants",
-   "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+   "title": "RTHK: Man United bottom at Christmas after 3-2 Arsenal loss",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882268-20261221.htm"
   },
   {
-   "title": "US measles deaths rise to 22 this year",
-   "url": "https://www.yahoo.com/news/us/articles/us-cdc-reports-22-measles-151729105.html"
+   "title": "RTHK: Democrats set out plans before taking Congress",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882126-20261219.htm"
   },
   {
-   "title": "19 migrants dead after boat hits rocks off Lampedusa",
-   "url": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island"
+   "title": "RTHK: Trump pushes $6bn arms sale to Israel past Congress",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882150-20261220.htm"
   },
   {
-   "title": "Storm Diane batters western Europe's Atlantic coast",
-   "url": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves"
+   "title": "RTHK: US aviation agency wants AI to guide some flights",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882156-20261220.htm"
   },
   {
-   "title": "John Lee heads to Beijing for last duty visit",
-   "url": "https://www.scmp.com/news/hong-kong/politics/article/3378691/john-lee-enroute-beijing-last-duty-visit-next-chief-executive-election"
+   "title": "Euronews: France cleans up after violent cost-of-living protests",
+   "url": "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue"
   },
   {
-   "title": "HKPC warns of more cyberattacks over holidays",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1882211-20261220.htm"
+   "title": "Euronews: Paris airport passengers to pay new tax for rail link",
+   "url": "https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link"
   },
   {
-   "title": "Cold snap hits Hong Kong before winter solstice",
-   "url": "https://scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning"
+   "title": "RTHK: HKEX monitors hacking and rogue trades at broker",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882312-20261221.htm"
   },
   {
-   "title": "Japan pledges extra $3.5bn to keep Ukraine afloat",
-   "url": "https://www.nippon.com/en/articles/-/59255"
+   "title": "The Standard: Hong Kong shivers through coldest morning of winter",
+   "url": "https://www.thestandard.com.hk/news/article/351930/HK-records-winter-low-of-95-degrees-as-cold-weather-persists"
   },
   {
-   "title": "Japan may make more elderly pay 30% of medical bills",
-   "url": "https://www.nippon.com/en/articles/-/59229"
+   "title": "Euronews: Japan's ¥66tn defence plan wins Western support",
+   "url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object"
   },
   {
-   "title": "US blacklists 10 Taiwan firms over AI chip diversion",
-   "url": "https://focustaiwan.tw/business/202612190006"
+   "title": "Nippon.com (Jiji): Japan extends energy bill help until March",
+   "url": "https://www.nippon.com/en/articles/-/59216"
   },
   {
-   "title": "KMT and TPP explore joint 2028 election ticket",
-   "url": "https://focustaiwan.tw/politics/202612190012"
+   "title": "Focus Taiwan: Taiwan rejects Trump calling its chips 'made in China'",
+   "url": "https://focustaiwan.tw/politics/202612190008"
   },
   {
-   "title": "Lai orders probe after deadly navy frigate fire",
-   "url": "https://focustaiwan.tw/politics/202612190004"
+   "title": "Focus Taiwan: Migrant carers and employers hold rival Taipei protests",
+   "url": "https://focustaiwan.tw/society/202612200008"
+  },
+  {
+   "title": "Focus Taiwan: Legislature clears way for NT$10,000 cash handout",
+   "url": "https://focustaiwan.tw/politics/202612180014"
   }
  ]
 }
