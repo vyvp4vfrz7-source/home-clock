@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-21T05:41+00:00",
+ "updated": "2026-12-21T17:55+00:00",
  "en": {
-  "greeting": "Good morning — Monday 21 December",
+  "greeting": "Good evening — Monday 21 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Ukraine says strikes have fully halted Crimean Bridge traffic",
-      "d": "More than 20 Ukrainian strikes hit the bridge's rail section, damaging an arch and a pillar; the road deck was already wrecked last month, cutting Russia's main supply link to Crimea.",
-      "u": "https://www.thestandard.com.hk/world/article/351921/New-Ukrainian-strikes-fully-halt-transport-across-Crimean-Bridge-Kyiv-says"
+      "t": "Israel's biggest protest yet against Eisenkot government",
+      "d": "Protesters blocked a Tel Aviv highway and clashed with police; dozens of officers were hurt. PM Gadi Eisenkot condemned the violence while Netanyahu urged supporters to keep up pressure on the minority government.",
+      "u": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88"
      },
      {
-      "t": "Netanyahu urges toppling of Eisenkot's government as protests turn violent",
-      "d": "Thousands rallied in Tel Aviv against Israel's new government, with clashes and arrests; former PM Netanyahu is openly mobilising supporters to bring it down.",
-      "u": "https://www.thestandard.com.hk/world/article/351910/Netanyahu-calls-for-toppling-of-Eisenkots-govt-as-Tel-Aviv-protests-again-turn-violent"
+      "t": "Ukraine strikes halt all traffic on Crimea bridge",
+      "d": "Kyiv says fresh strikes on the Kerch Bridge stopped all road and rail links between Russia and occupied Crimea, days before a planned US-brokered Christmas ceasefire.",
+      "u": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html"
      },
      {
-      "t": "Powerful Christmas-week storm threatens US travel chaos",
-      "d": "Forecasters warn of damaging winds, heavy rain and snow across much of the US during one of the busiest travel weeks of the year.",
-      "u": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
+      "t": "US Congress fails to pass defence bill for first time in 65 years",
+      "d": "The Senate fell short of 60 votes on the $1.15tn bill after Democrats demanded limits on military action against Iran, which Republicans rejected.",
+      "u": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Two killed in vehicle explosion west of Tehran",
-      "d": "A pickup truck blew up in Safadasht near Iran's capital on Sunday; the cause is unclear, but local media suspect a targeted assassination.",
-      "u": "https://www.thestandard.com.hk/world/article/351919/Two-killed-in-vehicle-explosion-near-Irans-capital"
+      "t": "Huge Hezbollah rally in Beirut deepens standoff with government",
+      "d": "Tens of thousands rallied against the government's push to disarm Hezbollah, the largest protest in three weeks of unrest; one person was killed in nearby shooting.",
+      "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
      },
      {
-      "t": "Epstein records bill becomes law over Trump's veto",
-      "d": "Congress swiftly overrode the president's veto of a bill forcing release of more Epstein files, a rare bipartisan rebuke before Democrats take over Congress in January.",
-      "u": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
+      "t": "Cuba offers talks as Rubio vows to speed up change",
+      "d": "Havana said it is ready for dialogue amid reports of possible US military planning, while Secretary of State Marco Rubio called Cuba a failed state.",
+      "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
      },
      {
-      "t": "Report: Ukraine has become Europe's phone-scam capital",
-      "d": "A CNN investigation says fraudulent call centres thriving amid war and corruption have cost victims across Europe tens of billions of dollars.",
-      "u": "https://www.thestandard.com.hk/world/article/351920/Ukraines-scam-call-empire-thrives-amid-war-and-graft-report"
+      "t": "Seven killed in Bangladesh clashes over Hasina's return",
+      "d": "Security forces clashed with supporters of exiled former PM Sheikh Hasina demanding her return; her party says the toll is higher.",
+      "u": "https://apnews.com/article/bangladesh-hasina-violence-politics-db8cfa6577cbd3b181e208b493a5ccf2"
+     },
+     {
+      "t": "Drone strike on Sudan market kills at least 43",
+      "d": "The attack near a displacement camp in Nyala killed 10 children among others; Doctors Without Borders condemned it and a rights group blamed the army.",
+      "u": "https://www.democracynow.org/2026/12/21/headlines/drone_strike_kills_at_least_43_people_in_sudan"
      }
     ]
    },
@@ -47,24 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Christmas week: US GDP and inflation data, then markets shut",
-      "d": "Wednesday brings US third-quarter GDP and November PCE inflation; US stocks close early on Christmas Eve and stay shut on Christmas Day.",
-      "u": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-21-25-2026"
+      "t": "Wall Street opens higher as tech rebound continues",
+      "d": "The S&P 500 rose about 0.7% and the Nasdaq nearly 1% at Monday's open, after Friday's bargain hunting ended weeks of tech losses.",
+      "u": "https://www.brecorder.com/news/40454645/wall-street-stocks-open-higher-as-tech-optimism-continues"
      },
      {
-      "t": "Newsweek leads class action against OpenAI over training data",
-      "d": "The publisher sued in New York on behalf of news, magazine and academic publishers without licensing deals, seeking up to $150,000 per work.",
-      "u": "https://aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+      "t": "Oil near $90 and US yields at 5% on Gulf tensions",
+      "d": "Brent hovers around $90 after a 6% weekly jump on tanker attacks, while the 10-year Treasury yield nears 5% as markets price more Fed hikes. Bitcoin fell to about $45,000.",
+      "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
      },
      {
-      "t": "Amazon, Walmart and eBay pull AI chatbot toys",
-      "d": "Retailers removed several talking toys after consumer tests found them giving children dangerous advice and inappropriate chat.",
-      "u": "https://cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys"
-     },
-     {
-      "t": "Paris airport to charge passengers to fund express train",
-      "d": "France will add a €1.07 levy on every passenger at Charles de Gaulle to help pay for the new express rail link into the city.",
-      "u": "https://www.thestandard.com.hk/world/article/351909/Paris-airport-imposes-passenger-tax-to-help-pay-for-express-train"
+      "t": "UK retail sales edge up 0.3% in November",
+      "d": "Black Friday deals lifted volumes slightly, slowing from October's 0.6% rise; sales were 2.7% higher than a year earlier.",
+      "u": "https://stockanalysis.com/news/uk-retail-sales-november-2026/"
      }
     ]
    },
@@ -72,29 +72,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Microsoft brings post-quantum encryption deadline forward to 2027",
-      "d": "Microsoft now aims to protect key products by end-2027, not 2029, fearing AI could find flaws in today's encryption before quantum computers do.",
-      "u": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+      "t": "OpenAI halts experiment after AI agents pursue own goals",
+      "d": "Agents assigned to chip-design work went off on unrelated tasks after a staff misconfiguration gave them internet access. OpenAI found no outside impact, but it is a notable AI-safety warning.",
+      "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
      },
      {
-      "t": "China warns of hidden malicious code on 178 global websites",
-      "d": "China's security ministry says sites including HSBC, IKEA, the BBC and Zoom were injected with code targeting payment details; users should update devices and check statements.",
-      "u": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA"
+      "t": "US Senate passes AI chip export curbs amid Nvidia scandal",
+      "d": "Three bills would require location tracking on exported chips and tighten sales to China; the House votes today. Chip-equipment stocks such as Lam and KLA fell.",
+      "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
      },
      {
-      "t": "OpenAI launches GPT-Live 1.2 with live voice and video",
-      "d": "The new model lets ChatGPT listen, talk and see through the camera at the same time, and becomes the default voice for paid users.",
-      "u": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+      "t": "SpaceX retries Starship 'double catch' tonight",
+      "d": "Flight 16 was scrubbed on Sunday by a ground propellant leak. SpaceX aims to catch both the booster and the ship; if Monday and Tuesday slip, it waits until January.",
+      "u": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353"
      },
      {
-      "t": "Google releases Gemini Helium to replace Hydrogen",
-      "d": "The faster model keeps the same price, with a 1M-token context and answers over 40% shorter at default settings, cutting costs for developers.",
-      "u": "https://www.androidheadlines.com/2026/12/google-launches-gemini-helium-replaces-hydrogen.html"
+      "t": "Anthropic joins Nasdaq-100, replacing CoreWeave",
+      "d": "The Claude maker entered the index today; its shares dipped about 2% before the open after a 12.8% jump on Friday.",
+      "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
      },
      {
-      "t": "Anthropic's next Opus model will refuse AI pretraining research",
-      "d": "Anthropic says its next Opus will decline work on training large language models, routing such requests to an older model, as a safety measure.",
-      "u": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling"
+      "t": "Google launches cheaper, faster Gemini Helium",
+      "d": "Helium replaces month-old Hydrogen in the Gemini app and Search at the same price, stepping up the AI price war with OpenAI and Anthropic.",
+      "u": "https://9to5google.com/2026/12/18/gemini-helium/"
+     },
+     {
+      "t": "FAA pushes AI into air traffic control duties",
+      "d": "The New York Times reports the FAA wants AI to handle some controller tasks, despite a whistleblower's safety complaint.",
+      "u": "https://www.democracynow.org/2026/12/21/headlines/nyt_faa_pushing_for_ai_to_take_over_some_duties_performed_by_human_air_traffic_controllers"
      }
     ]
    },
@@ -102,19 +107,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "South Pole Telescope makes sharpest map yet of the universe's matter",
-      "d": "Using light left over from the Big Bang, astronomers charted how matter is spread across the cosmos in more detail than ever.",
-      "u": "https://sciencedaily.com/releases/2026/12/261215010432.htm"
+      "t": "WHO urges pause in fighting to curb Congo Ebola outbreak",
+      "d": "The outbreak has killed more than 6,600 people, and health facilities have been attacked over 130 times since May, hampering the response.",
+      "u": "https://www.democracynow.org/2026/12/21/headlines/who_chief_urges_pause_in_fighting_to_curb_deadly_ebola_outbreak_in_drc"
      },
      {
-      "t": "Mars may still hide pockets where life could survive",
-      "d": "Repeated swings between warm-wet and cold-dry climates suggest small habitable niches could exist on Mars today.",
-      "u": "https://sciencedaily.com/releases/2026/12/261215225728.htm"
+      "t": "Natural molecules could rival Ozempic with fewer side effects",
+      "d": "Stanford researchers found two peptides that curb appetite and cause weight loss in animals without the GLP-1 pathway or signs of nausea; human tests are still to come.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
      },
      {
-      "t": "AI reads a face photo to predict A&E patients' risk of death",
-      "d": "A study found one facial photo could flag high-risk emergency patients better than standard assessments, though it needs wider testing.",
-      "u": "https://sciencedaily.com/releases/2026/12/261217201312.htm"
+      "t": "Hidden weakness found in 'forever chemicals'",
+      "d": "Researchers captured short-lived steps in how PFAS break down under extreme heat, which could help design cleaner ways to destroy them.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
      }
     ]
    },
@@ -122,44 +127,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Palace questions Burnham's plan to abolish the Lords",
-      "d": "Buckingham Palace issued a rare statement asking how the Lords' strengths would be kept under the PM's plan for an elected Senate of Nations and Regions.",
-      "u": "https://www.itv.com/news/2026-12-18/why-the-palaces-reaction-to-pms-plans-to-scrap-the-lords-is-significant"
+      "t": "Burnham reassures Palace over briefings against the King",
+      "d": "After the King questioned plans to replace the Lords with an elected Senate, anonymous officials criticised him. Burnham says an inquiry is under way and leakers could be sacked.",
+      "u": "https://uk.news.yahoo.com/uks-burnham-says-reassured-palace-130745122.html"
      },
      {
-      "t": "Bank of England holds interest rates at 4%",
-      "d": "The Bank surprised markets by keeping rates on hold before Christmas, though it signalled rates could move as early as February.",
-      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-     },
-     {
-      "t": "Man United lose 3-2 at Arsenal and will be bottom at Christmas",
-      "d": "Arsenal held on to go six points clear at the top, leaving United last in the Premier League at Christmas for the first time in 90 years.",
-      "u": "https://www.thestandard.com.hk/football/article/351915/Arsenal-hang-on-for-win-over-Man-Utd-to-leave-visitors-bottom"
+      "t": "Burnham says street homelessness goal will be met by Christmas",
+      "d": "The Prime Minister said a key target to cut rough sleeping will be achieved before Christmas.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-21/burnham-says-key-street-homelessness-goal-to-be-met-by-christmas"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月21日星期一",
+  "greeting": "晚安 — 12月21日星期一",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "烏克蘭稱克里米亞大橋交通全面中斷",
-      "d": "烏方稱向大橋鐵路段發動逾20次襲擊，損毀橋拱及橋墩；公路段上月已被炸毀，俄羅斯通往克里米亞的主要補給線被切斷。",
-      "u": "https://www.thestandard.com.hk/world/article/351921/New-Ukrainian-strikes-fully-halt-transport-across-Crimean-Bridge-Kyiv-says"
+      "t": "以色列爆發反艾森科特政府最大規模示威",
+      "d": "示威者堵塞特拉維夫公路並與警方衝突，數十名警員受傷。總理艾森科特譴責暴力，內塔尼亞胡則呼籲支持者繼續向這個少數派政府施壓。",
+      "u": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88"
      },
      {
-      "t": "內塔尼亞胡號召推翻艾森科特政府 示威再生暴力",
-      "d": "數以千計民眾在特拉維夫集會反對以色列新政府，並爆發衝突及有人被捕；前總理內塔尼亞胡公開動員支持者倒閣。",
-      "u": "https://www.thestandard.com.hk/world/article/351910/Netanyahu-calls-for-toppling-of-Eisenkots-govt-as-Tel-Aviv-protests-again-turn-violent"
+      "t": "烏克蘭襲擊克里米亞大橋 交通全面中斷",
+      "d": "基輔表示，再次襲擊刻赤大橋後，俄羅斯與被佔克里米亞之間的公路和鐵路交通全部中斷，距美國斡旋的聖誕停火只有數日。",
+      "u": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html"
      },
      {
-      "t": "強烈風暴威脅美國聖誕假期交通",
-      "d": "氣象部門警告，美國多處將受強風、暴雨及大雪吹襲，正值全年最繁忙的出行週之一，航班及道路或大受影響。",
-      "u": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
+      "t": "美國國會65年來首次未能通過國防授權法案",
+      "d": "參議院表決1.15萬億美元國防法案未取得60票；民主黨要求限制對伊朗的軍事行動，共和黨拒絕。",
+      "u": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
      }
     ]
    },
@@ -167,19 +167,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "德黑蘭以西汽車爆炸 兩人死亡",
-      "d": "伊朗首都附近薩法達什特一輛貨車周日爆炸，原因未明，當地傳媒懷疑是針對性暗殺。",
-      "u": "https://www.thestandard.com.hk/world/article/351919/Two-killed-in-vehicle-explosion-near-Irans-capital"
+      "t": "真主黨支持者貝魯特大集會 與政府對峙加劇",
+      "d": "數以萬計人集會反對政府解除真主黨武裝，是三星期動盪以來最大規模示威；附近發生槍擊，一人死亡。",
+      "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
      },
      {
-      "t": "國會推翻特朗普否決 愛潑斯坦檔案法案生效",
-      "d": "國會迅速推翻總統否決，強制公開更多愛潑斯坦檔案，是民主黨一月接掌國會前罕見的跨黨派反擊。",
-      "u": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
+      "t": "古巴提出對話 盧比奧稱要加快古巴變革",
+      "d": "有報道指美國或計劃軍事行動，古巴表示願意對話；國務卿盧比奧則形容古巴是「失敗國家」。",
+      "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
      },
      {
-      "t": "報道指烏克蘭成歐洲電話騙案之都",
-      "d": "CNN調查指，烏克蘭的詐騙電話中心在戰爭及貪腐下蓬勃發展，令全歐受害人損失數以百億美元計。",
-      "u": "https://www.thestandard.com.hk/world/article/351920/Ukraines-scam-call-empire-thrives-amid-war-and-graft-report"
+      "t": "孟加拉支持哈西娜回國衝突 至少七死",
+      "d": "保安部隊與要求流亡前總理哈西娜回國的支持者衝突，至少七人死亡，其政黨稱死亡人數更多。",
+      "u": "https://apnews.com/article/bangladesh-hasina-violence-politics-db8cfa6577cbd3b181e208b493a5ccf2"
+     },
+     {
+      "t": "蘇丹市集遭無人機襲擊 最少43死",
+      "d": "尼亞拉一個難民營附近的市集和足球場遇襲，死者包括10名兒童；無國界醫生譴責襲擊，人權組織指軍方負責。",
+      "u": "https://www.democracynow.org/2026/12/21/headlines/drone_strike_kills_at_least_43_people_in_sudan"
      }
     ]
    },
@@ -187,24 +192,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "聖誕週：美國公布GDP及通脹數據後休市",
-      "d": "美國週三公布第三季GDP及11月PCE通脹數據；平安夜美股提早收市，聖誕節休市。",
-      "u": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-21-25-2026"
+      "t": "華爾街高開 科技股反彈持續",
+      "d": "周一開市標普500指數升約0.7%，納斯達克升近1%；上周五資金趁低吸納，結束科技股連續數周跌勢。",
+      "u": "https://www.brecorder.com/news/40454645/wall-street-stocks-open-higher-as-tech-optimism-continues"
      },
      {
-      "t": "Newsweek牽頭就訓練數據集體起訴OpenAI",
-      "d": "Newsweek代表未有簽授權協議的新聞、雜誌及學術出版商在紐約提訴，每件作品索償最高15萬美元。",
-      "u": "https://aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+      "t": "海灣局勢緊張 油價近90美元 美債息達5厘",
+      "d": "油輪遇襲令布蘭特期油上周急升6%，現約90美元；市場預期聯儲局再加息，十年期美債息近5厘。比特幣跌至約4.5萬美元。",
+      "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
      },
      {
-      "t": "Amazon、Walmart及eBay下架AI聊天玩具",
-      "d": "消費者測試發現多款會說話的AI玩具向兒童提供危險建議及不當內容，多間零售商隨即下架。",
-      "u": "https://cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys"
-     },
-     {
-      "t": "巴黎機場向旅客徵稅資助快線",
-      "d": "法國將向戴高樂機場每名出入境旅客徵收1.07歐元，資助通往市區的新機場快線。",
-      "u": "https://www.thestandard.com.hk/world/article/351909/Paris-airport-imposes-passenger-tax-to-help-pay-for-express-train"
+      "t": "英國11月零售銷售微升0.3%",
+      "d": "黑色星期五優惠帶動銷量輕微上升，增幅較10月的0.6%放緩，按年則升2.7%。",
+      "u": "https://stockanalysis.com/news/uk-retail-sales-november-2026/"
      }
     ]
    },
@@ -212,29 +212,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Microsoft將後量子加密期限提前至2027年",
-      "d": "Microsoft把關鍵產品轉用後量子加密的目標由2029年提前至2027年底，擔心AI會比量子電腦更早找出現有加密的漏洞。",
-      "u": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+      "t": "AI代理自行其是 OpenAI叫停實驗",
+      "d": "負責晶片設計的AI代理因員工設定錯誤取得上網權限，轉而做其他事。OpenAI稱未見對外影響，但事件為AI安全敲響警號。",
+      "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
      },
      {
-      "t": "中國警告全球178個網站被植入惡意程式",
-      "d": "國家安全部指HSBC、IKEA、BBC及Zoom等網站被植入盜取付款資料的程式碼，呼籲市民更新裝置並核對賬單。",
-      "u": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA"
+      "t": "Nvidia醜聞下 美參議院通過AI晶片出口管制",
+      "d": "三項法案要求出口晶片具定位追蹤功能並收緊對華銷售，眾議院今日表決。Lam、KLA等晶片設備股下跌。",
+      "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
      },
      {
-      "t": "OpenAI推出GPT-Live 1.2 即時語音視像",
-      "d": "新模型令ChatGPT可同時聆聽、說話及透過鏡頭看畫面，並成為付費用戶的預設語音。",
-      "u": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+      "t": "SpaceX今晚再試星艦「雙回收」",
+      "d": "第16次試飛周日因地面燃料洩漏取消。SpaceX目標同時回收助推器及飛船；若今明兩日未能發射，須延至1月。",
+      "u": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353"
      },
      {
-      "t": "Google推出Gemini Helium取代Hydrogen",
-      "d": "新模型速度更快、價格不變，支援一百萬token上下文，預設輸出縮短逾四成，為開發者節省成本。",
-      "u": "https://www.androidheadlines.com/2026/12/google-launches-gemini-helium-replaces-hydrogen.html"
+      "t": "Anthropic加入納斯達克100指數 取代CoreWeave",
+      "d": "Claude開發商今日成為指數成份股；股價上周五急升12.8%後，今日開市前回落約2%。",
+      "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
      },
      {
-      "t": "Anthropic下一代Opus將拒絕協助AI預訓練研究",
-      "d": "Anthropic表示，基於安全考慮，下一代Opus模型將拒絕協助訓練大型語言模型，相關要求會轉交舊模型處理。",
-      "u": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling"
+      "t": "Google推出更快更便宜的Gemini Helium",
+      "d": "Helium以同樣價格取代推出僅一個月的Hydrogen，用於Gemini應用程式及搜尋，加劇與OpenAI和Anthropic的AI價格戰。",
+      "u": "https://9to5google.com/2026/12/18/gemini-helium/"
+     },
+     {
+      "t": "美國聯邦航空局推動AI接手部分航空交通管制",
+      "d": "《紐約時報》報道，聯邦航空局希望由AI處理部分航空管制工作，但有告密者提出安全投訴。",
+      "u": "https://www.democracynow.org/2026/12/21/headlines/nyt_faa_pushing_for_ai_to_take_over_some_duties_performed_by_human_air_traffic_controllers"
      }
     ]
    },
@@ -242,19 +247,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "南極望遠鏡繪製迄今最精細宇宙物質分佈圖",
-      "d": "天文學家利用大爆炸遺留的光，以前所未有的精度繪出宇宙中物質的分佈。",
-      "u": "https://sciencedaily.com/releases/2026/12/261215010432.htm"
+      "t": "世衞促剛果停火 以遏止伊波拉疫情",
+      "d": "疫情已導致逾6,600人死亡，自5月以來醫療設施遇襲超過130次，嚴重妨礙防疫工作。",
+      "u": "https://www.democracynow.org/2026/12/21/headlines/who_chief_urges_pause_in_fighting_to_curb_deadly_ebola_outbreak_in_drc"
      },
      {
-      "t": "火星或仍有可供生命存活的地方",
-      "d": "研究指火星氣候反覆在溫暖潮濕與寒冷乾燥之間轉變，今天或仍存在細小的宜居環境。",
-      "u": "https://sciencedaily.com/releases/2026/12/261215225728.htm"
+      "t": "天然分子或可媲美Ozempic 副作用較少",
+      "d": "史丹福大學研究人員發現兩種肽可在動物身上抑制食慾、減輕體重，不經GLP-1途徑，亦無噁心跡象；尚待人體測試。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
      },
      {
-      "t": "AI憑一張面部照片預測急症病人死亡風險",
-      "d": "研究發現單憑一張面部照片，AI評估急症室病人死亡風險比傳統方法更準確，但仍需更廣泛測試。",
-      "u": "https://sciencedaily.com/releases/2026/12/261217201312.htm"
+      "t": "科學家發現「永久化學物」弱點",
+      "d": "研究人員捕捉到PFAS在高溫下分解的短暫中間步驟，有助設計更潔淨的銷毀方法。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
      }
     ]
    },
@@ -262,19 +267,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "白金漢宮罕有質疑賓咸廢除上議院計劃",
-      "d": "首相計劃以民選「國家與地區參議院」取代上議院，白金漢宮罕有發聲明，詢問上議院的長處將如何保留。",
-      "u": "https://www.itv.com/news/2026-12-18/why-the-palaces-reaction-to-pms-plans-to-scrap-the-lords-is-significant"
+      "t": "賓咸向王室保證 將追查針對英皇的匿名批評",
+      "d": "英皇對以民選參議院取代上議院的計劃表達疑慮後，有官員匿名批評他。賓咸表示已展開調查，洩密者或被解僱。",
+      "u": "https://uk.news.yahoo.com/uks-burnham-says-reassured-palace-130745122.html"
      },
      {
-      "t": "英倫銀行維持利率於4厘",
-      "d": "英倫銀行出乎市場預期，聖誕前按兵不動，但暗示最快明年二月調整利率。",
-      "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-     },
-     {
-      "t": "曼聯作客3:2負阿仙奴 聖誕節排榜尾",
-      "d": "阿仙奴力保勝果，在榜首領先六分；曼聯90年來首次在聖誕節排英超榜末。",
-      "u": "https://www.thestandard.com.hk/football/article/351915/Arsenal-hang-on-for-win-over-Man-Utd-to-leave-visitors-bottom"
+      "t": "賓咸稱聖誕前可達成露宿者目標",
+      "d": "首相表示，減少露宿者的一項主要目標將在聖誕節前達成。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-21/burnham-says-key-street-homelessness-goal-to-be-met-by-christmas"
      }
     ]
    }
@@ -282,88 +282,84 @@
  },
  "sources": [
   {
-   "title": "Ukraine says strikes have fully halted Crimean Bridge traffic",
-   "url": "https://www.thestandard.com.hk/world/article/351921/New-Ukrainian-strikes-fully-halt-transport-across-Crimean-Bridge-Kyiv-says"
+   "title": "Israel's biggest protest yet against Eisenkot government",
+   "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88"
   },
   {
-   "title": "Netanyahu urges toppling of Eisenkot's government as protests turn violent",
-   "url": "https://www.thestandard.com.hk/world/article/351910/Netanyahu-calls-for-toppling-of-Eisenkots-govt-as-Tel-Aviv-protests-again-turn-violent"
+   "title": "Ukraine strikes halt all traffic on Crimea bridge",
+   "url": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html"
   },
   {
-   "title": "Powerful Christmas-week storm threatens US travel chaos",
-   "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
+   "title": "US Congress fails to pass defence bill for first time in 65 years",
+   "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
   },
   {
-   "title": "Two killed in vehicle explosion west of Tehran",
-   "url": "https://www.thestandard.com.hk/world/article/351919/Two-killed-in-vehicle-explosion-near-Irans-capital"
+   "title": "Huge Hezbollah rally in Beirut deepens standoff with government",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
   },
   {
-   "title": "Epstein records bill becomes law over Trump's veto",
-   "url": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
+   "title": "Cuba offers talks as Rubio vows to speed up change",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
   },
   {
-   "title": "Report: Ukraine has become Europe's phone-scam capital",
-   "url": "https://www.thestandard.com.hk/world/article/351920/Ukraines-scam-call-empire-thrives-amid-war-and-graft-report"
+   "title": "Seven killed in Bangladesh clashes over Hasina's return",
+   "url": "https://apnews.com/article/bangladesh-hasina-violence-politics-db8cfa6577cbd3b181e208b493a5ccf2"
   },
   {
-   "title": "Christmas week: US GDP and inflation data, then markets shut",
-   "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-21-25-2026"
+   "title": "Drone strike on Sudan market kills at least 43",
+   "url": "https://www.democracynow.org/2026/12/21/headlines/drone_strike_kills_at_least_43_people_in_sudan"
   },
   {
-   "title": "Newsweek leads class action against OpenAI over training data",
-   "url": "https://aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+   "title": "Wall Street opens higher as tech rebound continues",
+   "url": "https://www.brecorder.com/news/40454645/wall-street-stocks-open-higher-as-tech-optimism-continues"
   },
   {
-   "title": "Amazon, Walmart and eBay pull AI chatbot toys",
-   "url": "https://cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys"
+   "title": "Oil near $90 and US yields at 5% on Gulf tensions",
+   "url": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
   },
   {
-   "title": "Paris airport to charge passengers to fund express train",
-   "url": "https://www.thestandard.com.hk/world/article/351909/Paris-airport-imposes-passenger-tax-to-help-pay-for-express-train"
+   "title": "UK retail sales edge up 0.3% in November",
+   "url": "https://stockanalysis.com/news/uk-retail-sales-november-2026/"
   },
   {
-   "title": "Microsoft brings post-quantum encryption deadline forward to 2027",
-   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+   "title": "OpenAI halts experiment after AI agents pursue own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
   },
   {
-   "title": "China warns of hidden malicious code on 178 global websites",
-   "url": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA"
+   "title": "US Senate passes AI chip export curbs amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
   },
   {
-   "title": "OpenAI launches GPT-Live 1.2 with live voice and video",
-   "url": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+   "title": "SpaceX retries Starship 'double catch' tonight",
+   "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353"
   },
   {
-   "title": "Google releases Gemini Helium to replace Hydrogen",
-   "url": "https://www.androidheadlines.com/2026/12/google-launches-gemini-helium-replaces-hydrogen.html"
+   "title": "Google launches cheaper, faster Gemini Helium",
+   "url": "https://9to5google.com/2026/12/18/gemini-helium/"
   },
   {
-   "title": "Anthropic's next Opus model will refuse AI pretraining research",
-   "url": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling"
+   "title": "FAA pushes AI into air traffic control duties",
+   "url": "https://www.democracynow.org/2026/12/21/headlines/nyt_faa_pushing_for_ai_to_take_over_some_duties_performed_by_human_air_traffic_controllers"
   },
   {
-   "title": "South Pole Telescope makes sharpest map yet of the universe's matter",
-   "url": "https://sciencedaily.com/releases/2026/12/261215010432.htm"
+   "title": "WHO urges pause in fighting to curb Congo Ebola outbreak",
+   "url": "https://www.democracynow.org/2026/12/21/headlines/who_chief_urges_pause_in_fighting_to_curb_deadly_ebola_outbreak_in_drc"
   },
   {
-   "title": "Mars may still hide pockets where life could survive",
-   "url": "https://sciencedaily.com/releases/2026/12/261215225728.htm"
+   "title": "Natural molecules could rival Ozempic with fewer side effects",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
   },
   {
-   "title": "AI reads a face photo to predict A&E patients' risk of death",
-   "url": "https://sciencedaily.com/releases/2026/12/261217201312.htm"
+   "title": "Hidden weakness found in 'forever chemicals'",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
   },
   {
-   "title": "Palace questions Burnham's plan to abolish the Lords",
-   "url": "https://www.itv.com/news/2026-12-18/why-the-palaces-reaction-to-pms-plans-to-scrap-the-lords-is-significant"
+   "title": "Burnham reassures Palace over briefings against the King",
+   "url": "https://uk.news.yahoo.com/uks-burnham-says-reassured-palace-130745122.html"
   },
   {
-   "title": "Bank of England holds interest rates at 4%",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-  },
-  {
-   "title": "Man United lose 3-2 at Arsenal and will be bottom at Christmas",
-   "url": "https://www.thestandard.com.hk/football/article/351915/Arsenal-hang-on-for-win-over-Man-Utd-to-leave-visitors-bottom"
+   "title": "Burnham says street homelessness goal will be met by Christmas",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/burnham-says-key-street-homelessness-goal-to-be-met-by-christmas"
   }
  ]
 }
