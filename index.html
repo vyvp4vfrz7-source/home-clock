@@ -3892,7 +3892,7 @@ setInterval(function () {
   var on = PAGE === UK_PAGE && !document.body.classList.contains('night');
   if (on && !ukShown) { ukShown = true; ukCamsDraw(); ukLoadLapse(); ukWxDraw(); clearTimeout(ukTimer); ukStep(); }
   if (!on && ukShown) { ukShown = false; clearTimeout(ukTimer); }
-  if (on) ukClock();
+  if (on) { ukClock(); if (W && !$('ukWx').querySelector('.now')) ukWxDraw(); }   // weather may arrive after the page shows
 }, 1000);
 setInterval(function () { if (ukShown) { ukCamsDraw(); ukLoadLapse(); ukWxDraw(); } }, 10 * 60 * 1000);   // fresh photos every 10 min
 ukClock();
