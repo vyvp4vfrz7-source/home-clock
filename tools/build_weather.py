@@ -4,6 +4,8 @@ import json, sys, urllib.request
 from datetime import datetime, timezone
 
 LAT, LON, TZ = 51.6111, -0.4237, "Europe%2FLondon"  # Northwood, same as CONFIG in index.html
+if len(sys.argv) > 2 and sys.argv[2] == "hk":  # Hong Kong, for the parents' screen (index.html?parents)
+    LAT, LON, TZ = 22.3027, 114.1772, "Asia%2FHong_Kong"
 URL = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s"
        "&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day"
        "&hourly=temperature_2m,weather_code,precipitation_probability,is_day"
