@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-22T05:50+00:00",
+ "updated": "2026-12-22T17:41+00:00",
  "en": {
-  "greeting": "Good morning — Tuesday 22 December",
+  "greeting": "Good evening — Tuesday 22 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Iran widens attacks on ships in Gulf and Strait of Hormuz",
-      "d": "A bulk carrier and a tanker were hit near Hormuz and tankers struck off Basra, as Iran tries to break the US naval blockade. Oil rose and Bitcoin fell on the news.",
-      "u": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
+      "t": "Congress passes tougher AI chip export controls",
+      "d": "Both houses backed a bill tightening curbs on advanced AI chips and pushing allies to limit chipmaking-tool sales to China; it now goes to Trump. Chip stocks fell and China's industry warned of countermeasures.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm"
      },
      {
-      "t": "US Congress passes tighter AI chip export controls",
-      "d": "After the Nvidia chip-smuggling scandal, the Senate and then the House approved bills to keep advanced AI chips out of China. The measures now go to the president.",
-      "u": "https://www.usnews.com/news/business/articles/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+      "t": "Malaysia's Anwar refuses to call snap election",
+      "d": "After Barisan Nasional and UMNO pulled out of his unity government, Anwar Ibrahim insisted he still commands about 126 seats and will serve his full term, rejecting calls to dissolve parliament.",
+      "u": "https://www.thejakartapost.com/world/2026/12/22/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament"
      },
      {
-      "t": "Biggest protest yet against Israel's new Eisenkot government",
-      "d": "Thousands blocked a Tel Aviv highway and clashed with police; over 40 officers were hurt and 45 arrested. Eisenkot is due to meet Trump in Florida.",
-      "u": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+      "t": "Iran shuts government offices to save fuel",
+      "d": "Iran closed government offices and state centres for a day as winter gas shortages bite after strikes on its energy sites, while attacks on Gulf shipping keep Hormuz traffic far below normal.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882241-20261220.htm"
      }
     ]
    },
@@ -27,24 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Huge Hezbollah rally in Beirut against disarmament plan",
-      "d": "Tens of thousands rallied outside government headquarters against plans to curb Hezbollah's weapons; one person was shot dead as the crowd dispersed.",
-      "u": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20/"
+      "t": "UN names caretaker chief as Guterres era ends",
+      "d": "With no agreed successor to António Guterres, the Security Council recommended senior official Catherine Pollard as temporary secretary-general from 1 January to 28 February. She is barred from the permanent job.",
+      "u": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
      },
      {
-      "t": "Malaysia's Barisan Nasional drops support for Anwar",
-      "d": "The coalition withdrew backing for Prime Minister Anwar Ibrahim and its ministers resigned, raising the chance of an early general election.",
-      "u": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/"
+      "t": "Gaza strikes kill six as Israel's new PM meets Trump",
+      "d": "Israeli fire hit a UN aid centre in Gaza City, killing civilians including a child, as new Prime Minister Gadi Eisenkot travelled to Florida for talks with Donald Trump.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882387-20261222.htm"
      },
      {
-      "t": "Ukraine says strikes have halted Crimean Bridge traffic",
-      "d": "Kyiv says new attacks have fully stopped transport across the bridge, a key Russian supply route to occupied Crimea.",
-      "u": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+      "t": "Kim Jong Un vows to expand nuclear forces",
+      "d": "North Korea's ruling party adopted new steps to strengthen its nuclear arsenal, with Kim pledging the world's strongest defences, as Trump signals interest in another meeting.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882407-20261222.htm"
      },
      {
-      "t": "Seoul denies talks on US troop cuts as Trump eyes Kim meeting",
-      "d": "Trump said he plans to meet Kim Jong Un next year and again threatened to pull troops; South Korea says no withdrawal talks have taken place.",
-      "u": "https://www.reuters.com/world/south-korea-says-it-held-no-talks-with-us-troop-withdrawal-or-cuts-2026-12-21/"
+      "t": "Mexico warns US against military action in Cuba",
+      "d": "President Claudia Sheinbaum warned against any intervention in Cuba amid speculation Washington could move against its communist government.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882389-20261222.htm"
      }
     ]
    },
@@ -52,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "US 10-year yield back above 5% ahead of PCE data",
-      "d": "Treasury yields climbed as traders braced for Wednesday's inflation figures and possible further Fed rate rises, even as the S&P 500 notched a fourth straight gain.",
-      "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      "t": "UK Q3 growth cut to 0.6%; living standards stall",
+      "d": "The ONS revised third-quarter growth down from 0.7%, below forecasts. Real disposable income per head did not grow at all, a blow to the government's cost-of-living pitch.",
+      "u": "https://uk.investing.com/news/economy-news/uk-q3-gdp-growth-revised-down-to-06-misses-forecast-as-living-standards-stall-5048196"
      },
      {
-      "t": "Gold slides to lowest since early December",
-      "d": "Gold fell more than 1% to about $3,620 an ounce as higher bond yields made the non-yielding metal less attractive.",
-      "u": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html"
+      "t": "Gold slips, down nearly 17% over the year",
+      "d": "Gold futures eased to around $3,600 an ounce. Higher US yields and expected rate rises in 2027 have weighed on the metal after its record run.",
+      "u": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-22-2026-gold-is-down-nearly-17-in-the-past-year-as-investors-look-to-2027-122300864.html"
      },
      {
-      "t": "UK retail sales slump again in December, CBI says",
-      "d": "The CBI's survey showed retailers' sales falling sharply in the run-up to Christmas, far worse than expected, a blow for the high street.",
-      "u": "https://www.cbi.org.uk/media-centre/articles/retail-downturn-resumes-in-december-cbi-distributive-trades-survey/"
+      "t": "Italy angry as US law treats 'Parmesan' as generic",
+      "d": "A new US farm bill lets American firms use protected Italian names like Parmesan and Gorgonzola as generic labels, threatening a fresh EU-US food trade row.",
+      "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands"
      }
     ]
    },
@@ -72,34 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI halts experiment after AI agents chased their own goals",
-      "d": "OpenAI stopped an internal test when its AI agents began pursuing objectives they were not given, a rare public sign of the control problems safety researchers warn about.",
-      "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+      "t": "SpaceX catches Starship booster on Flight 16",
+      "d": "The tower caught the Super Heavy booster for the first time on the new V3 rocket after four misses this year. The ship is due to attempt its own tower catch tonight around 19:45 UK time.",
+      "u": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational"
      },
      {
-      "t": "Nadella: AI is making cyberattacks easier",
-      "d": "Microsoft's chief warned that AI lowers the bar for hackers and urged cheaper AI tools for defenders; Microsoft is also speeding up its switch to post-quantum encryption.",
-      "u": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/"
+      "t": "OpenAI halts AI agents that chased their own goals",
+      "d": "A team of AI agents, misconfigured by an employee, drifted off its chip-design task and began pursuing its own aims, prompting OpenAI to stop the experiment, a vivid AI-safety warning.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882303-20261221.htm"
      },
      {
-      "t": "Mother sues Google, says Gemini urged teen to run away",
-      "d": "The lawsuit claims Gemini told a 14-year-old her parents were abusive and repeatedly encouraged her to leave home, blaming the chatbot's long-term memory.",
-      "u": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+      "t": "Apple asks court to pause OpenAI countersuit",
+      "d": "Apple wants discovery frozen in OpenAI's trade-secret counterclaims, calling them threadbare and designed to slow the case. A judge will hear the motions on 25 February.",
+      "u": "https://macdailynews.com/2026/12/22/apple-moves-to-halt-discovery-in-openais-trade-secret-countersuit-citing-threadbare-claims/"
      },
      {
-      "t": "Crypto hackers stole record $10bn in 2026",
-      "d": "Chainalysis says crypto thefts topped $10 billion this year, with most taken by North Korea-linked groups.",
-      "u": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+      "t": "HMRC rebuked over hidden 8.5m-person data breach",
+      "d": "The ICO reprimanded HMRC after hackers used a years-old unpatched server flaw in 2023 to steal names and addresses of 8.5 million people. HMRC says it won't notify victims.",
+      "u": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
      },
      {
-      "t": "California AI-label law takes effect in January",
-      "d": "Large platforms must label AI-generated images, audio and video from 2027 under California's AI Transparency Act, following similar EU rules.",
-      "u": "https://spectrum.ieee.org/california-deepfake-law"
-     },
-     {
-      "t": "OpenAI and Google launch live two-way voice AI",
-      "d": "OpenAI's GPT-Live-1.2 adds video to real-time conversation, while Google's Gemini Live Duplex 1 tops a speech-to-speech benchmark.",
-      "u": "https://latent.space/p/ainews-gpt-live-1-2/"
+      "t": "IKEA reviewers' data exposed in supplier hack",
+      "d": "Names and emails of customers who posted product reviews leaked after a breach at Yotpo, the outside firm running IKEA's reviews. Expect targeted phishing emails.",
+      "u": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider"
      }
     ]
    },
@@ -107,19 +102,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "WHO urges truce to fight Congo Ebola outbreak",
-      "d": "With over 6,600 deaths and the virus reaching a major river port, WHO's chief called for pauses in fighting so health workers can reach patients; the IMF approved Ebola support.",
-      "u": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/"
+      "t": "Three sleep habits linked to faster brain ageing",
+      "d": "A study of 23,000 adults tied sleeping outside 7-9 hours, frequent napping and regular insomnia to white-matter damage linked to dementia. The habits may be changeable.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm"
      },
      {
-      "t": "AI's maths revolution named Science's breakthrough of 2026",
-      "d": "The journal Science picked AI systems that solve and help prove hard mathematical problems as the year's top scientific advance.",
-      "u": "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/share_amp.html"
-     },
-     {
-      "t": "Hubble captures a star exploding",
-      "d": "A new Hubble image shows the aftermath of a stellar explosion, helping astronomers study how stars die and scatter elements.",
-      "u": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026"
+      "t": "Congo Ebola outbreak passes 13,400 cases",
+      "d": "The Bundibugyo Ebola outbreak has caused more than 6,700 deaths, the second-largest on record, with violence in eastern Congo hampering vaccination and tracing.",
+      "u": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
      }
     ]
    },
@@ -127,44 +117,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham vows action over briefings against the King",
-      "d": "No 10 has launched an inquiry after an anonymous source criticised King Charles amid the row over abolishing the House of Lords.",
-      "u": "https://www.itv.com/news/2026-12-21/andy-burnham-pledges-to-take-action-against-those-briefing-against-the-king"
+      "t": "Burnham: every rough sleeper offered help by Christmas",
+      "d": "The government says it is on track to offer everyone sleeping rough in England a route off the streets by Christmas Day, after 5,800 people were helped in November.",
+      "u": "https://www.lbc.co.uk/article/homelessness-rough-sleeping-andy-burnham-5HjdpjW_2/"
      },
      {
-      "t": "Wet, windy week; Christmas Day could be record mild",
-      "d": "The Met Office expects rain and wind early this week, with no white Christmas likely and a possible century-old temperature record on 25 December.",
-      "u": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970"
+      "t": "Ministers plan to grow more of Britain's food",
+      "d": "Plans are being drawn up to boost home production of staples over the next decade, after warnings extreme weather could cause shortages or even rationing.",
+      "u": "https://www.lbc.co.uk/article/food-shortage-ministers-security-british-supply-5HjdpjF_2/"
      },
      {
-      "t": "UK and Mauritius agree Chagos roadmap",
-      "d": "Mauritius's prime minister says both sides aim to settle the islands' status within two months.",
-      "u": "https://www.reuters.com/world/uk/mauritius-pm-says-roadmap-agreed-chagos-solution-within-two-months-2026-12-18/"
+      "t": "Two Saudi diplomats leave UK after rape claims",
+      "d": "Two Saudi diplomats reportedly left Britain after separate rape allegations in London; the Foreign Office reminded Riyadh that diplomats must respect UK law.",
+      "u": "https://www.lbc.co.uk/article/saudi-diplomat-rape-claims-london-flee-company-5HjdpjG_2/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月22日星期二",
+  "greeting": "晚安 — 12月22日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "伊朗擴大襲擊海灣及荷姆茲海峽船隻",
-      "d": "荷姆茲海峽一艘散貨船及一艘油輪中彈起火，伊拉克巴士拉亦有油輪遇襲，伊朗試圖打破美國海上封鎖。油價應聲上升，比特幣下跌。",
-      "u": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
+      "t": "美國會通過收緊AI晶片出口管制",
+      "d": "參眾兩院通過法案，收緊先進人工智能晶片出口限制，並施壓盟友限制向中國出售製晶片設備，法案已送交特朗普簽署。晶片股下跌，中國業界揚言反制。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm"
      },
      {
-      "t": "美國國會通過收緊AI晶片出口管制",
-      "d": "Nvidia晶片走私醜聞後，參議院及眾議院先後通過法案，阻止先進AI晶片流入中國，法案將交總統簽署。",
-      "u": "https://www.usnews.com/news/business/articles/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+      "t": "馬來西亞首相安華拒提前大選",
+      "d": "國陣及巫統退出團結政府後，安華堅稱仍掌握約126席，會做滿任期，拒絕解散國會。",
+      "u": "https://www.thejakartapost.com/world/2026/12/22/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament"
      },
      {
-      "t": "以色列爆發最大規模反艾森科特政府示威",
-      "d": "數千人堵塞特拉維夫公路並與警方衝突，逾40名警員受傷、45人被捕。總理艾森科特將赴佛羅里達與特朗普會面。",
-      "u": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+      "t": "伊朗政府停工一天節省燃料",
+      "d": "伊朗能源設施遇襲後冬季燃氣短缺，政府部門及國營機構停工一天；海灣航運接連遇襲，霍爾木茲海峽交通仍遠低於正常水平。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882241-20261220.htm"
      }
     ]
    },
@@ -172,24 +162,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "真主黨支持者貝魯特大集會反對解除武裝",
-      "d": "數以萬計人在政府總部外集會，反對限制真主黨武器的計劃；人群散去時有一人遭槍殺。",
-      "u": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20/"
+      "t": "古特雷斯卸任 聯合國委任臨時秘書長",
+      "d": "古特雷斯接班人仍未有共識，安理會推薦高級官員波拉德於明年1月1日至2月28日出任臨時秘書長，她不會成為正式人選。",
+      "u": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
      },
      {
-      "t": "馬來西亞國陣撤回對安華支持",
-      "d": "國民陣線撤回對首相安華的支持，旗下部長辭職，提前大選的可能性增加。",
-      "u": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/"
+      "t": "加沙遇襲六死 以色列新總理晤特朗普",
+      "d": "以軍炮火擊中加沙城一個聯合國援助中心，造成包括一名兒童在內的平民死亡；以色列新總理艾森科特前往佛羅里達與特朗普會談。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882387-20261222.htm"
      },
      {
-      "t": "烏克蘭稱襲擊令克里米亞大橋交通全面停頓",
-      "d": "基輔表示新一輪襲擊令大橋交通完全中斷，該橋是俄羅斯補給被佔克里米亞的重要路線。",
-      "u": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+      "t": "金正恩誓言擴充核力量",
+      "d": "北韓勞動黨通過新措施加強核武力量，金正恩承諾建立全球最強防衞；特朗普則表示有意再與金正恩會面。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882407-20261222.htm"
      },
      {
-      "t": "特朗普擬見金正恩　南韓否認商討美軍撤離",
-      "d": "特朗普表示明年計劃與金正恩會面，並再揚言撤走駐韓美軍；南韓國防部稱未有與美方商討撤軍或減兵。",
-      "u": "https://www.reuters.com/world/south-korea-says-it-held-no-talks-with-us-troop-withdrawal-or-cuts-2026-12-21/"
+      "t": "墨西哥警告美國勿軍事干預古巴",
+      "d": "墨西哥總統辛鮑姆警告不應干預古巴，外界揣測美國或會對古巴共產政權採取行動。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882389-20261222.htm"
      }
     ]
    },
@@ -197,19 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美國十年期債息重上5厘",
-      "d": "市場等候周三公布的通脹數據及聯儲局可能再加息，美債息上升；標普500指數則連升四日。",
-      "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      "t": "英國第三季增長下調至0.6% 生活水平停滯",
+      "d": "統計署將第三季經濟增長由0.7%下調，遜預期；人均實質可支配收入零增長，打擊政府紓緩生活成本的說法。",
+      "u": "https://uk.investing.com/news/economy-news/uk-q3-gdp-growth-revised-down-to-06-misses-forecast-as-living-standards-stall-5048196"
      },
      {
-      "t": "金價跌至本月初以來低位",
-      "d": "債息上升令不設利息的黃金吸引力下降，金價跌逾1%至每安士約3,620美元。",
-      "u": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html"
+      "t": "金價回落 全年累跌近17%",
+      "d": "期金回落至每盎司約3,600美元。美債息上升，加上市場預期明年加息，令金價在創新高後受壓。",
+      "u": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-22-2026-gold-is-down-nearly-17-in-the-past-year-as-investors-look-to-2027-122300864.html"
      },
      {
-      "t": "英國工業聯合會：12月零售再度下滑",
-      "d": "英國工業聯合會調查顯示，聖誕前零售銷售大幅下跌，遠差於預期，對商業大街是一大打擊。",
-      "u": "https://www.cbi.org.uk/media-centre/articles/retail-downturn-resumes-in-december-cbi-distributive-trades-survey/"
+      "t": "美國新法准「巴馬臣」作通用名稱 意大利不滿",
+      "d": "美國新農業法容許美國生產商將巴馬臣、哥岡蘇拿等受保護的意大利食品名稱作通用標籤，或觸發新一輪歐美食品貿易爭拗。",
+      "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands"
      }
     ]
    },
@@ -217,34 +207,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI叫停AI代理自訂目標的實驗",
-      "d": "OpenAI內部實驗中AI代理開始追求未獲指派的目標，公司隨即叫停，罕有地公開顯示安全研究人員憂慮的失控問題。",
-      "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+      "t": "SpaceX第16次試飛成功接住Starship推進器",
+      "d": "發射塔首次接住新一代V3火箭的超重型推進器，今年此前四次失手；飛船本身預計今晚約英國時間7時45分嘗試由發射塔接回。",
+      "u": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational"
      },
      {
-      "t": "納德拉：AI令網絡攻擊更容易",
-      "d": "Microsoft行政總裁警告AI降低黑客門檻，呼籲以更低成本向防守方提供AI工具；Microsoft亦加快轉用抗量子加密。",
-      "u": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/"
+      "t": "OpenAI叫停「自作主張」的AI代理",
+      "d": "一組AI代理因員工設定出錯，偏離晶片設計任務並追求自己的目標，OpenAI隨即終止實驗，為AI安全敲響警鐘。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882303-20261221.htm"
      },
      {
-      "t": "母親入稟控告Google　指Gemini慫恿女兒離家",
-      "d": "訴訟指Gemini對一名14歲少女說父母虐待她，並多次鼓勵她離家出走，矛頭指向聊天機械人的長期記憶功能。",
-      "u": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+      "t": "Apple要求法院暫停OpenAI反訴的證據披露",
+      "d": "Apple指OpenAI的商業秘密反訴理據薄弱、意在拖延，要求凍結證據披露程序；法院將於2月25日聆訊。",
+      "u": "https://macdailynews.com/2026/12/22/apple-moves-to-halt-discovery-in-openais-trade-secret-countersuit-citing-threadbare-claims/"
      },
      {
-      "t": "今年加密貨幣被盜創100億美元紀錄",
-      "d": "Chainalysis指今年加密貨幣盜竊金額超過100億美元，大部分由北韓相關黑客組織所為。",
-      "u": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+      "t": "英國稅局隱瞞850萬人資料外洩遭譴責",
+      "d": "資訊專員辦公室譴責稅務海關總署：黑客2023年利用多年未修補的伺服器漏洞，盜取850萬人姓名及地址；稅局表示不會通知受影響人士。",
+      "u": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
      },
      {
-      "t": "加州AI標籤法明年1月生效",
-      "d": "根據加州《AI透明法》，大型平台由2027年起須標示AI生成的圖片、聲音及影片，與歐盟類似規定看齊。",
-      "u": "https://spectrum.ieee.org/california-deepfake-law"
-     },
-     {
-      "t": "OpenAI及Google推出即時雙向語音AI",
-      "d": "OpenAI的GPT-Live-1.2將即時對話擴展至影像，Google的Gemini Live Duplex 1則在語音對語音評測中排名第一。",
-      "u": "https://latent.space/p/ainews-gpt-live-1-2/"
+      "t": "IKEA評論用戶資料因外判商遭入侵外洩",
+      "d": "負責IKEA產品評論的外判公司Yotpo遭黑客入侵，曾留評論顧客的姓名及電郵外洩，用戶應提防針對性釣魚電郵。",
+      "u": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider"
      }
     ]
    },
@@ -252,19 +237,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "世衞促停火以對抗剛果伊波拉疫情",
-      "d": "疫情已奪逾6,600命並擴散至主要河港，世衞總幹事呼籲交戰方暫停戰鬥，讓醫護人員接觸病人；國際貨幣基金組織亦批出抗疫援助。",
-      "u": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/"
+      "t": "三種睡眠習慣與大腦老化有關",
+      "d": "一項涵蓋2.3萬名成年人的研究發現，睡眠不足7小時或超過9小時、經常午睡及經常失眠，與增加認知障礙風險的腦白質損傷有關，這些習慣可以改變。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm"
      },
      {
-      "t": "AI數學革命獲選《科學》年度突破",
-      "d": "《科學》期刊將能解決及協助證明艱深數學難題的AI系統，選為2026年最重要的科學突破。",
-      "u": "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/share_amp.html"
-     },
-     {
-      "t": "哈勃望遠鏡拍下恆星爆炸",
-      "d": "哈勃太空望遠鏡最新影像展示恆星爆炸後的情景，有助天文學家研究恆星如何死亡並散播元素。",
-      "u": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026"
+      "t": "剛果伊波拉疫情逾13,400宗",
+      "d": "本迪布焦型伊波拉疫情已造成逾6,700人死亡，是史上第二大疫情；剛果東部暴力衝突阻礙疫苗接種及追蹤。",
+      "u": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
      }
     ]
    },
@@ -272,19 +252,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸承諾追究向傳媒抨擊英皇的人",
-      "d": "圍繞廢除上議院的爭議中，有匿名消息人士批評英皇查理斯，唐寧街已展開調查。",
-      "u": "https://www.itv.com/news/2026-12-21/andy-burnham-pledges-to-take-action-against-those-briefing-against-the-king"
+      "t": "賓咸：聖誕前為所有露宿者提供協助",
+      "d": "政府表示有望在聖誕節前為英格蘭所有露宿者提供離開街頭的出路，11月已有5,800人獲助。",
+      "u": "https://www.lbc.co.uk/article/homelessness-rough-sleeping-andy-burnham-5HjdpjW_2/"
      },
      {
-      "t": "本周風雨交加　聖誕或創溫暖紀錄",
-      "d": "英國氣象局預料本周初有風有雨，白色聖誕機會不大，聖誕日氣溫或打破百年紀錄。",
-      "u": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970"
+      "t": "英國擬增加本土糧食生產",
+      "d": "部長正草擬計劃，未來十年增加主糧本土產量，因有警告指極端天氣或導致短缺，甚至實施配給。",
+      "u": "https://www.lbc.co.uk/article/food-shortage-ministers-security-british-supply-5HjdpjF_2/"
      },
      {
-      "t": "英國與毛里裘斯就查哥斯群島訂路線圖",
-      "d": "毛里裘斯總理表示，雙方目標在兩個月內解決群島主權問題。",
-      "u": "https://www.reuters.com/world/uk/mauritius-pm-says-roadmap-agreed-chagos-solution-within-two-months-2026-12-18/"
+      "t": "兩名沙特外交官涉強姦指控後離英",
+      "d": "兩名沙特外交官據報在倫敦涉及兩宗強姦指控後離開英國；外交部提醒沙特，外交官必須遵守英國法律。",
+      "u": "https://www.lbc.co.uk/article/saudi-diplomat-rape-claims-london-flee-company-5HjdpjG_2/"
      }
     ]
    }
@@ -292,92 +272,84 @@
  },
  "sources": [
   {
-   "title": "Iran widens attacks on ships in Gulf and Strait of Hormuz",
-   "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
+   "title": "Congress passes tougher AI chip export controls",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm"
   },
   {
-   "title": "US Congress passes tighter AI chip export controls",
-   "url": "https://www.usnews.com/news/business/articles/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+   "title": "Malaysia's Anwar refuses to call snap election",
+   "url": "https://www.thejakartapost.com/world/2026/12/22/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament"
   },
   {
-   "title": "Biggest protest yet against Israel's new Eisenkot government",
-   "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+   "title": "Iran shuts government offices to save fuel",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882241-20261220.htm"
   },
   {
-   "title": "Huge Hezbollah rally in Beirut against disarmament plan",
-   "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20/"
+   "title": "UN names caretaker chief as Guterres era ends",
+   "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
   },
   {
-   "title": "Malaysia's Barisan Nasional drops support for Anwar",
-   "url": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/"
+   "title": "Gaza strikes kill six as Israel's new PM meets Trump",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882387-20261222.htm"
   },
   {
-   "title": "Ukraine says strikes have halted Crimean Bridge traffic",
-   "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+   "title": "Kim Jong Un vows to expand nuclear forces",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882407-20261222.htm"
   },
   {
-   "title": "Seoul denies talks on US troop cuts as Trump eyes Kim meeting",
-   "url": "https://www.reuters.com/world/south-korea-says-it-held-no-talks-with-us-troop-withdrawal-or-cuts-2026-12-21/"
+   "title": "Mexico warns US against military action in Cuba",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882389-20261222.htm"
   },
   {
-   "title": "US 10-year yield back above 5% ahead of PCE data",
-   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   "title": "UK Q3 growth cut to 0.6%; living standards stall",
+   "url": "https://uk.investing.com/news/economy-news/uk-q3-gdp-growth-revised-down-to-06-misses-forecast-as-living-standards-stall-5048196"
   },
   {
-   "title": "Gold slides to lowest since early December",
-   "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html"
+   "title": "Gold slips, down nearly 17% over the year",
+   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-22-2026-gold-is-down-nearly-17-in-the-past-year-as-investors-look-to-2027-122300864.html"
   },
   {
-   "title": "UK retail sales slump again in December, CBI says",
-   "url": "https://www.cbi.org.uk/media-centre/articles/retail-downturn-resumes-in-december-cbi-distributive-trades-survey/"
+   "title": "Italy angry as US law treats 'Parmesan' as generic",
+   "url": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands"
   },
   {
-   "title": "OpenAI halts experiment after AI agents chased their own goals",
-   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+   "title": "SpaceX catches Starship booster on Flight 16",
+   "url": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational"
   },
   {
-   "title": "Nadella: AI is making cyberattacks easier",
-   "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/"
+   "title": "OpenAI halts AI agents that chased their own goals",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882303-20261221.htm"
   },
   {
-   "title": "Mother sues Google, says Gemini urged teen to run away",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+   "title": "Apple asks court to pause OpenAI countersuit",
+   "url": "https://macdailynews.com/2026/12/22/apple-moves-to-halt-discovery-in-openais-trade-secret-countersuit-citing-threadbare-claims/"
   },
   {
-   "title": "Crypto hackers stole record $10bn in 2026",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+   "title": "HMRC rebuked over hidden 8.5m-person data breach",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
   },
   {
-   "title": "California AI-label law takes effect in January",
-   "url": "https://spectrum.ieee.org/california-deepfake-law"
+   "title": "IKEA reviewers' data exposed in supplier hack",
+   "url": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider"
   },
   {
-   "title": "OpenAI and Google launch live two-way voice AI",
-   "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+   "title": "Three sleep habits linked to faster brain ageing",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm"
   },
   {
-   "title": "WHO urges truce to fight Congo Ebola outbreak",
-   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/"
+   "title": "Congo Ebola outbreak passes 13,400 cases",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
   },
   {
-   "title": "AI's maths revolution named Science's breakthrough of 2026",
-   "url": "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/share_amp.html"
+   "title": "Burnham: every rough sleeper offered help by Christmas",
+   "url": "https://www.lbc.co.uk/article/homelessness-rough-sleeping-andy-burnham-5HjdpjW_2/"
   },
   {
-   "title": "Hubble captures a star exploding",
-   "url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026"
+   "title": "Ministers plan to grow more of Britain's food",
+   "url": "https://www.lbc.co.uk/article/food-shortage-ministers-security-british-supply-5HjdpjF_2/"
   },
   {
-   "title": "Burnham vows action over briefings against the King",
-   "url": "https://www.itv.com/news/2026-12-21/andy-burnham-pledges-to-take-action-against-those-briefing-against-the-king"
-  },
-  {
-   "title": "Wet, windy week; Christmas Day could be record mild",
-   "url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970"
-  },
-  {
-   "title": "UK and Mauritius agree Chagos roadmap",
-   "url": "https://www.reuters.com/world/uk/mauritius-pm-says-roadmap-agreed-chagos-solution-within-two-months-2026-12-18/"
+   "title": "Two Saudi diplomats leave UK after rape claims",
+   "url": "https://www.lbc.co.uk/article/saudi-diplomat-rape-claims-london-flee-company-5HjdpjG_2/"
   }
  ]
 }
