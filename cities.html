@@ -98,6 +98,8 @@ body:not(.on) #cty *, body:not(.on) #cty *:before, body:not(.on) #cty *:after { 
 body.phone #cty { flex-direction: column; padding: calc(env(safe-area-inset-top) * 1.95 + 18px) 18px 90px; gap: 14px; }
 body.phone #cty .hd { height: 92px; }
 body.phone #cty .ft { bottom: 50px; }
+/* ?nobrum (the parents' screen): London only on the UK side */
+body.nobrum #ccB { display: none; }
 </style>
 </head>
 <body>
@@ -114,6 +116,7 @@ var ZH_DAYS = ['星期日','星期一','星期二','星期三','星期四','星�
 function $(id) { return document.getElementById(id); }
 function r(x) { return Math.round(x); }
 if (!/[?&]embed/.test(location.search)) document.body.classList.add('on');
+if (/[?&]nobrum/.test(location.search)) { document.body.classList.add('nobrum'); document.querySelector('#cty .side h1 span').textContent = 'UK · London'; }
 function fitStage() {
   var k = Math.min(innerWidth / 1366, innerHeight / 1024), st = $('cty');
   var phone = innerWidth < 600 && innerHeight > innerWidth;   /* iPhone upright: UK on top, Hong Kong below */

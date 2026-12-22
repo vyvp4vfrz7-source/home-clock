@@ -238,7 +238,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     <div id="nList"></div>
   </section>
 
-  <section class="page" id="cPage" aria-label="天氣"><iframe id="cityFrame" src="../cities.html?embed" onload="try { this.contentWindow.document.body.classList.toggle('on', / on/.test(document.getElementById('cPage').className)); } catch (e) {}" title="英國 · 香港 天氣" scrolling="no"></iframe></section>
+  <section class="page" id="cPage" aria-label="天氣"><iframe id="cityFrame" src="../cities.html?embed&amp;nobrum" onload="try { this.contentWindow.document.body.classList.toggle('on', / on/.test(document.getElementById('cPage').className)); } catch (e) {}" title="英國 · 香港 天氣" scrolling="no"></iframe></section>
 
   <!-- the same pages as the family dashboard, set for Hong Kong (../index.html?parents) -->
   <section class="page" id="hPage" aria-label="主頁"><iframe class="dash play" data-src="../index.html?parents" title="主頁" scrolling="no"></iframe></section>
@@ -656,7 +656,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   /* 0 photos, 1 今日, 2 news, 3 weather, 4 home (same as the family dashboard), 5 morning brief, 6 book, 7 photo match game, 8 HK corner, 9 UK corner.
      Turn order: home -> photos -> one of the others -> home -> photos -> the next one ... A tap goes along ORDER. */
   var PAGES = ['pPage', 'tPage', 'nPage', 'cPage', 'hPage', 'mPage', 'bPage', 'gPage', 'hkPage', 'ukPage'], page = 0, shown = 0, info = 0, timer, touchAt = 0;
-  var INFO = [1, 5, 8, 2, 6, 9, 3, 7], ORDER = [4, 0, 1, 5, 6, 8, 9, 2, 3, 7];   // 8 HK corner, 9 UK corner
+  var INFO = [1, 5, 8, 2, 6, 9, 7], ORDER = [4, 3, 0, 1, 5, 6, 8, 9, 2, 7];   // weather page (3) right after home   // 8 HK corner, 9 UK corner
   function frameOn(i) {   // a frame loads the first time its page shows
     var f = $(PAGES[i]).querySelector('iframe.dash'); if (f && !f.src) f.src = f.getAttribute('data-src');
     try { $('gameFrame').contentWindow.pageOn(i === 7); } catch (e) {}   // the game stops when its page goes
@@ -678,8 +678,9 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   }
   function step() {
     var els = $('photos').children; if (idx >= 0 && els[idx]) HomeSound.stop(els[idx]);
+    if (page === 3) { setPage(0); nextPhoto(); return; }
     if (page === 0) { shown++; if (shown % S.every === 0) { info++; setPage(INFO[(info - 1) % INFO.length]); } else nextPhoto(); }
-    else if (page === 4) { setPage(0); nextPhoto(); }
+    else if (page === 4) setPage(3);   // home -> UK | HK weather -> photos
     else setPage(4);
   }
   function busy() { return !$('sheet').hidden || !$('bpop').hidden || !$('sub').hidden || (page >= 4 && Date.now() - touchAt < 90000); }
