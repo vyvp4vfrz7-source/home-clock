@@ -1128,9 +1128,9 @@ body.night #night { display: block; }
 @keyframes growX { from { transform: scaleX(0); } }
 #tabs button { flex: none; border: 0; background: none; color: #aeb7c4; font: 500 13px/1 -apple-system, sans-serif; padding: 9px 8px; border-radius: 999px; white-space: nowrap; -webkit-tap-highlight-color: transparent; transition: background .25s, color .25s; }
 #tabs button.on { background: #eef1f5; color: #141820; }
-body.night #pages, body.night #dots, body.night #tabs { display: none; }
-/* ?parents: only the home page, for Billy's parents' screen in Hong Kong (parents/index.html shows it in a frame) */
-body.parents #tabs, body.parents #dots, body.parents #indoor, body.parents #bnote, body.parents #heat, body.parents #status { display: none !important; }   /* hidden pages stop their animations: easy on the old iPad */
+body.night #pages, body.night #dots, body.night #tabs { display: none; }   /* hidden pages stop their animations */
+/* ?parents: one page, for Billy's parents' screen in Hong Kong (parents/index.html shows it in a frame) */
+body.parents #tabs, body.parents #dots, body.parents #indoor, body.parents #heat, body.parents #status { display: none !important; }   /* hidden pages stop their animations: easy on the old iPad */
 #nclk { position: absolute; left: 50%; top: 50%; text-align: center; transform: translate(-50%, -50%); transition: margin 2s ease; opacity: .55; }
 #ntime { white-space: nowrap; font-weight: 300; line-height: .9; letter-spacing: -.04em; font-variant-numeric: tabular-nums; text-shadow: 0 0 40px rgba(185,138,94,.25); }
 #ntime i { font-style: normal; display: inline-block; animation: nColon 4s ease-in-out infinite; }
@@ -1690,7 +1690,7 @@ var PARENTS = new URLSearchParams(location.search).has('parents'), PARENT_PAGE =
 if (PARENTS) {
   document.body.classList.add('parents');
   Object.assign(CONFIG, { city: 'Hong Kong', cityZh: '香港 ', lat: 22.3027, lon: 114.1772, timezone: 'Asia/Hong_Kong',
-    secondCity: '倫敦', secondZone: 'Europe/London', heat: null, football: null, party: null,
+    secondCity: '倫敦', secondZone: 'Europe/London', heat: null, football: null, party: null, night: null,   // the parents' page has its own night clock
     groups: [{ n: '🏠 Home', rotate: true, pages: [PARENT_PAGE] }], rotate: { secs: 0, pages: [PARENT_PAGE] } });
   CONFIG.hide = [].map.call(document.getElementById('track').children, function (e) { return e.id; }).filter(function (id) { return id !== PARENT_PAGE; });
 }
@@ -1973,8 +1973,11 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = -1, BDAY_PAGE = -1, pageAt = Date.now()
 })();
 
 /* ---------- clock ---------- */
+function hkDate() {   // parents' screen: Hong Kong time, whatever the iPad's own time zone
+  var n = new Date(); try { return new Date(n.toLocaleString('en-US', { timeZone: 'Asia/Hong_Kong' })); } catch (e) { return n; }
+}
 function tick() {
-  var d = new Date(), h = d.getHours();
+  var d = PARENTS ? hkDate() : new Date(), h = d.getHours();
   $('time').innerHTML = pad(h) + ':' + pad(d.getMinutes()) + '<span class="s">' + pad(d.getSeconds()) + '</span>';
   $('date').innerHTML = DAYS[d.getDay()] + ' <span>' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</span>';
   try {
@@ -2159,9 +2162,8 @@ function loadWeather() {
   get(url)
     .then(function (d) { W = d; renderWeather(); bigFoot(); $('status').textContent = 'Weather updated ' + new Date().toTimeString().slice(0, 5); })
     .catch(function (e) {
-      // Open-Meteo unreachable from this device: use the copy GitHub saves every 15 minutes (weather.json).
-      if (PARENTS) { setTimeout(loadWeather, 60 * 1000); return; }   // weather.json is Northwood, not Hong Kong: try again in a minute
-      return get('weather.json?t=' + Date.now()).then(function (d) {
+      // Open-Meteo unreachable from this device: use the copy GitHub saves every 15 minutes (weather.json; weather-hk.json for the parents' screen).
+      return get((PARENTS ? 'weather-hk.json' : 'weather.json') + '?t=' + Date.now()).then(function (d) {
         W = d; renderWeather(); bigFoot(); $('status').textContent = 'Weather (saved copy) ' + (d.saved || '');
       }).catch(function () {
         $('status').textContent = 'Weather unavailable, retrying… (' + e.message + ')';
@@ -2363,12 +2365,13 @@ function nextPhoto() {
   var p = PHOTOS[els.length - 1 - pIdx] || {};
   showCaption(p);
   PhotoFrames.show(pFrame, p.src);   // frames.js: polaroid, wood, film…
-  if (p.video && !document.body.classList.contains('night')) playVideo(els[pIdx], p); else photoAfter(PHOTO_SECS);
+  if (p.video && !PARENTS && !document.body.classList.contains('night')) playVideo(els[pIdx], p); else photoAfter(PHOTO_SECS);   // parents' screen: videos play on its own photo page, not in this tile
 }
 /* Videos (photos.json "video": "photos/<id>.mp4", "src" is its poster frame) play with sound and volume
    steps, and 🎵 picks background music: see sound.js. When a video ends, the slideshow moves on. */
 var hsBox = HomeSound.mount($('photo'));
 hsBox.style.top = '14px'; hsBox.style.right = '66px';
+if (PARENTS) hsBox.style.display = 'none';
 var pFrame = PhotoFrames.mount($('photo'), $('capL'));
 function playVideo(el, p) {
   photoAfter(60);   // safety net until the video has loaded
@@ -4370,7 +4373,7 @@ checkUpdate(); setInterval(checkUpdate, 5 * 60 * 1000);
    calendar passcode when CALENDAR_KEY is set. A new message pops up over whatever page is showing
    (held until 7am at night), then stays as a sticky note on the clock for 2 days. Tap the note to see
    all messages, post one from the iPad, or remove one. */
-var BOARD = [], boardLocked = null, BOARD_WHO = ['爸爸', '媽媽', '仔仔', '女女'];
+var BOARD = [], boardLocked = null, BOARD_WHO = PARENTS ? ['爺爺', '嫲嫲'] : ['爸爸', '媽媽', '仔仔', '女女'];
 window.BOARD_BUSY = false; window.BOARD_WAITING = 0;
 function bAgo(at) {
   var m = Math.round((Date.now() - Date.parse(at)) / 60000);
@@ -4395,6 +4398,7 @@ function showBoard() {
     (recent.length > 1 ? '<div class="bm">+' + (recent.length - 1) + ' 個留言 · tap to see all</div>' : '');
 }
 function bPop() {   // pop up messages this iPad hasn't seen yet
+  if (PARENTS) return;   // the parents' screen pops its own messages (parents/index.html)
   var seen = store('boardSeen');
   var mineText = bMine().map(function (m) { return m.text; });
   if (seen === null) { store('boardSeen', BOARD.length ? BOARD[BOARD.length - 1].at : '0'); return; }   // first time: don't pop old ones
@@ -4427,8 +4431,27 @@ function useBoard(d) {
     function () { boardLocked = d; boardSaved = null; showBoard(); });
 }
 function loadBoard() {
+  if (PARENTS) { loadBothBoards(); return; }
   fetch('board.json?t=' + Date.now()).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(useBoard)
     .catch(function () { showBoard(); });
+}
+/* Parents' screen: one shared notepad = the family board (board.json) + the board sent to Hong Kong
+   (parents/board.json), newest last. What the parents write goes to the family board, so both screens show it. */
+function loadBothBoards() {
+  function get(u) { return fetch(u + '?t=' + Date.now()).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); }
+  Promise.all([get('board.json'), get('parents/board.json')]).then(function (ds) {
+    var k = getKey(), locked = null;
+    return Promise.all(ds.map(function (d) {
+      if (!d.enc) return d.msgs || [];
+      if (!k) { locked = d; return []; }
+      return unscramble(d.enc, k).then(function (m) { return m || []; }, function () { locked = d; return []; });
+    })).then(function (lists) {
+      boardLocked = locked;
+      BOARD = lists[0].concat(lists[1].map(function (m) { var c = {}; for (var x in m) c[x] = m[x]; delete c.id; return c; }))   // Hong Kong ones can't be removed from here
+        .sort(function (a, b) { return Date.parse(a.at) - Date.parse(b.at); });
+      showBoard();
+    });
+  });
 }
 loadBoard(); setInterval(loadBoard, 60 * 1000); setInterval(showBoard, 60 * 1000);
 setInterval(function () { if (!isNight() && window.BOARD_WAITING && $('bpop').hidden) bPop(); }, 30 * 1000);   // morning: show what came in overnight
@@ -4445,7 +4468,7 @@ function bWhoPick(w) { store('boardWho', w); var b = $('bWho').children; for (va
 $('bWho').addEventListener('click', function (e) { if (e.target.tagName === 'BUTTON') bWhoPick(e.target.textContent); });
 $('bnote').addEventListener('click', function (e) {
   e.stopPropagation();
-  if (boardLocked) { var k = prompt('留言板密碼（同日程密碼一樣）\nBoard passcode (same as the calendar)'); if (!k) return; setKey(k.trim()); useBoard(boardLocked); loadCal(); return; }
+  if (boardLocked) { var k = prompt('留言板密碼（同日程密碼一樣）\nBoard passcode (same as the calendar)'); if (!k) return; setKey(k.trim()); if (PARENTS) loadBoard(); else useBoard(boardLocked); loadCal(); return; }
   bList(); bWhoPick(store('boardWho') || ''); $('bText').value = ''; $('bMsg').textContent = '';
   $('board').hidden = false; window.BOARD_BUSY = true;
 });

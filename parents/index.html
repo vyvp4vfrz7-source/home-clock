@@ -14,7 +14,7 @@
    1. family photos (same shared album + notes as Billy's iPad)   2. 今日: clock, lunar date, HKO weather + warnings, London, birthdays
    3. RTHK news   4. UK (London, Birmingham) + Hong Kong weather side by side (../cities.html)
    5. home page, 6. morning brief, 7. book of the day: the family dashboard's own pages set for Hong Kong (../index.html?parents)
-   8. 相片配對 photo match (../games/).  FaceTime button hidden for now (Billy, 2026-12-22), Cantonese voice, 留言板 pop-ups from London, night mode. */
+   8. 相片配對 photo match (../games/), 9-10. HK corner + UK corner.  ‹ 上一頁 / 下一頁 › on every page.  FaceTime button hidden for now (Billy, 2026-12-22), Cantonese voice, 留言板 pop-ups from London, night mode. */
 :root {
   --ink: #fbf6ee; --soft: #d9cfc0; --dim: #a3978a; --ground: #1b1714; --panel: #27211d; --line: #3a322c;
   --jade: #8fd3b4; --amber: #f2b45a; --rain: #8cc2ff; --red: #ff6b5e; --note: #ffe58a;
@@ -62,12 +62,12 @@ body.warn #pCap, body.warn .head { margin-top: 9vmin; }
 .note { margin-top: 1.6vmin; background: var(--note); color: #3a2e12; border-radius: 1.6vmin 1.6vmin 4vmin 1.6vmin; padding: 1.8vmin 2.6vmin; font-size: max(20px, 4.4vmin); font-weight: 700; line-height: 1.35;
   box-shadow: 0 1vmin 3vmin rgba(0,0,0,.35); max-height: 4.2em; overflow: hidden; display: inline-block; transform: rotate(-1deg); }
 .note small { display: block; font-size: .55em; font-weight: 500; opacity: .75; margin-top: .4vmin; }
-#pBand { position: absolute; left: max(16px, calc(env(safe-area-inset-left, 0px) + 5vmin)); bottom: calc(env(safe-area-inset-bottom, 0px) + 4.5vmin); text-shadow: 0 1px 12px rgba(0,0,0,.5); }
-#pBand .t { font-family: var(--display); font-size: 12vmin; line-height: .95; font-weight: 500; }
+#pBand { position: absolute; right: max(16px, calc(env(safe-area-inset-right, 0px) + 4vmin)); bottom: calc(env(safe-area-inset-bottom, 0px) + 9vmin); text-align: right; text-shadow: 0 1px 12px rgba(0,0,0,.5); }
+#pBand .t { font-family: var(--display); font-size: 7vmin; line-height: .95; font-weight: 500; }
 .ap { font-family: var(--body); font-size: .28em; font-weight: 500; color: var(--soft); margin-right: .25em; }
-#pBand .d { font-size: 3.8vmin; margin-top: 1.2vmin; font-weight: 500; }
+#pBand .d { font-size: 2.6vmin; margin-top: 1.2vmin; font-weight: 500; }
 #pBand .d span { color: var(--soft); font-weight: 400; margin-left: 1.4vmin; }
-#pBand .w { font-size: 3.6vmin; margin-top: 1vmin; color: var(--soft); display: flex; align-items: center; gap: 1.4vmin; }
+#pBand .w { font-size: 2.6vmin; margin-top: 1vmin; color: var(--soft); display: flex; justify-content: flex-end; align-items: center; gap: 1.4vmin; }
 #pBand .w b { color: var(--ink); font-size: 1.3em; font-weight: 600; }
 
 /* ---------- 2. today + 3. news: a soft, cute, light look ---------- */
@@ -200,13 +200,15 @@ body.compact #say { margin-bottom: 0; width: 11vmin; height: 11vmin; } body.comp
   .cols { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .head { padding-right: 0; flex-direction: column; align-items: flex-start; gap: 1.6vmin; margin-top: 14vmin; }
   #nPage h2 { margin-top: 14vmin; padding-right: 0; }
-  #pBand .t { font-size: 12vmin; } #pCap { max-width: 64%; }
+  #pBand .t { font-size: 8vmin; } #pCap { max-width: 64%; }
 }
 @media (prefers-reduced-motion: reduce) { .orb, .orb .glow, .bob { animation: none; } }
 iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; pointer-events: none; background: #0b1016; }
-.page.on iframe.dash.play { pointer-events: auto; }   /* brief, book and game take taps and scrolling; their 下一頁 button moves on */
-.page .next { position: absolute; z-index: 3; right: max(16px, calc(env(safe-area-inset-right, 0px) + 3vmin)); bottom: calc(env(safe-area-inset-bottom, 0px) + 3vmin); border: 0; border-radius: 999px;
-  padding: 1.6vmin 4vmin; min-height: 52px; font: 800 max(18px, 3.4vmin) var(--body); background: rgba(255,255,255,.88); color: #1b1714; box-shadow: 0 .8vmin 2.4vmin rgba(0,0,0,.35); }
+.page.on iframe.dash.play { pointer-events: auto; }   /* the dashboard pages take taps and scrolling; ‹ 上一頁 / 下一頁 › move on */
+#nav { position: absolute; z-index: 8; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 1.2vmin); transform: translateX(-50%); display: flex; align-items: center; gap: 2.4vmin; }
+#nav #dots { position: static; transform: none; }
+#nav button { border: 0; border-radius: 999px; padding: 1vmin 3vmin; min-height: 44px; font: 800 max(16px, 2.6vmin) var(--body); background: rgba(255,255,255,.85); color: #1b1714;
+  box-shadow: 0 .6vmin 2vmin rgba(0,0,0,.3); -webkit-tap-highlight-color: transparent; white-space: nowrap; }
 #cityFrame { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }   /* page 4: ../cities.html (UK + Hong Kong weather) */
 </style>
 </head>
@@ -239,13 +241,15 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   <section class="page" id="cPage" aria-label="天氣"><iframe id="cityFrame" src="../cities.html?embed" onload="try { this.contentWindow.document.body.classList.toggle('on', / on/.test(document.getElementById('cPage').className)); } catch (e) {}" title="英國 · 香港 天氣" scrolling="no"></iframe></section>
 
   <!-- the same pages as the family dashboard, set for Hong Kong (../index.html?parents) -->
-  <section class="page" id="hPage" aria-label="主頁"><iframe class="dash" data-src="../index.html?parents" title="主頁" scrolling="no"></iframe></section>
-  <section class="page" id="mPage" aria-label="早晨簡報"><iframe class="dash play" data-src="../index.html?parents=pmorn" title="早晨簡報" scrolling="no"></iframe><button class="next" type="button">下一頁 ›</button></section>
-  <section class="page" id="bPage" aria-label="今日好書"><iframe class="dash play" data-src="../index.html?parents=pbook" title="今日好書" scrolling="no"></iframe><button class="next" type="button">下一頁 ›</button></section>
-  <section class="page" id="gPage" aria-label="相片配對"><iframe class="dash play" id="gameFrame" data-src="../games/?g=mem&amp;embed" title="相片配對" scrolling="no"></iframe><button class="next" type="button">下一頁 ›</button></section>
+  <section class="page" id="hPage" aria-label="主頁"><iframe class="dash play" data-src="../index.html?parents" title="主頁" scrolling="no"></iframe></section>
+  <section class="page" id="mPage" aria-label="早晨簡報"><iframe class="dash play" data-src="../index.html?parents=pmorn" title="早晨簡報" scrolling="no"></iframe></section>
+  <section class="page" id="bPage" aria-label="今日好書"><iframe class="dash play" data-src="../index.html?parents=pbook" title="今日好書" scrolling="no"></iframe></section>
+  <section class="page" id="gPage" aria-label="相片配對"><iframe class="dash play" id="gameFrame" data-src="../games/?g=mem&amp;embed" title="相片配對" scrolling="no"></iframe></section>
+  <section class="page" id="hkPage" aria-label="香港角落"><iframe class="dash play" data-src="../index.html?parents=phk" title="香港角落" scrolling="no"></iframe></section>
+  <section class="page" id="ukPage" aria-label="英國角落"><iframe class="dash play" data-src="../index.html?parents=puk" title="英國角落" scrolling="no"></iframe></section>
 
   <div id="warnbar" hidden></div>
-  <div id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div id="nav"><button id="prevB" type="button">‹ 上一頁</button><div id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button id="nextB" type="button">下一頁 ›</button></div>
 
   <div id="dock">
     <button id="say" type="button" aria-label="講俾我聽"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.3 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>講俾我聽</span></button>
@@ -649,10 +653,10 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   function drawAll() { drawPhotoBand(); drawToday(); drawWarn(); drawNight(); }
 
   /* ---------- pages ---------- */
-  /* 0 photos, 1 今日, 2 news, 3 weather, 4 home (same as the family dashboard), 5 morning brief, 6 book, 7 photo match game.
+  /* 0 photos, 1 今日, 2 news, 3 weather, 4 home (same as the family dashboard), 5 morning brief, 6 book, 7 photo match game, 8 HK corner, 9 UK corner.
      Turn order: home -> photos -> one of the others -> home -> photos -> the next one ... A tap goes along ORDER. */
-  var PAGES = ['pPage', 'tPage', 'nPage', 'cPage', 'hPage', 'mPage', 'bPage', 'gPage'], page = 0, shown = 0, info = 0, timer, touchAt = 0;
-  var INFO = [1, 5, 2, 6, 3, 7], ORDER = [4, 0, 1, 5, 6, 2, 3, 7];
+  var PAGES = ['pPage', 'tPage', 'nPage', 'cPage', 'hPage', 'mPage', 'bPage', 'gPage', 'hkPage', 'ukPage'], page = 0, shown = 0, info = 0, timer, touchAt = 0;
+  var INFO = [1, 5, 8, 2, 6, 9, 3, 7], ORDER = [4, 0, 1, 5, 6, 8, 9, 2, 3, 7];   // 8 HK corner, 9 UK corner
   function frameOn(i) {   // a frame loads the first time its page shows
     var f = $(PAGES[i]).querySelector('iframe.dash'); if (f && !f.src) f.src = f.getAttribute('data-src');
     try { $('gameFrame').contentWindow.pageOn(i === 7); } catch (e) {}   // the game stops when its page goes
@@ -670,7 +674,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     timer = setTimeout(function () {
       if (busy() || (page === 0 && HomeSound.playing())) { loop(); return; }   // a video plays to its end
       step(); loop();
-    }, (page === 0 ? S.photoSec : page === 4 ? S.infoSec * 2 : page >= 5 ? 120 : S.infoSec) * 1000);
+    }, (page === 0 ? S.photoSec : page === 4 ? S.infoSec * 2 : page >= 8 ? 60 : page >= 5 ? 120 : S.infoSec) * 1000);
   }
   function step() {
     var els = $('photos').children; if (idx >= 0 && els[idx]) HomeSound.stop(els[idx]);
@@ -678,10 +682,12 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     else if (page === 4) { setPage(0); nextPhoto(); }
     else setPage(4);
   }
-  function busy() { return !$('sheet').hidden || !$('bpop').hidden || !$('sub').hidden || (page >= 5 && Date.now() - touchAt < 90000); }
+  function busy() { return !$('sheet').hidden || !$('bpop').hidden || !$('sub').hidden || (page >= 4 && Date.now() - touchAt < 90000); }
   function nextByTap() { var k = ORDER[(ORDER.indexOf(page) + 1) % ORDER.length]; setPage(k); if (k === 0) nextPhoto(); loop(); }
   $('app').onclick = nextByTap;
-  [].forEach.call(document.querySelectorAll('.page .next'), function (b) { b.onclick = function (e) { e.stopPropagation(); touchAt = 0; nextByTap(); }; });
+  function prevByTap() { var k = ORDER[(ORDER.indexOf(page) + ORDER.length - 1) % ORDER.length]; setPage(k); if (k === 0) nextPhoto(); loop(); }
+  $('nextB').onclick = function (e) { e.stopPropagation(); touchAt = 0; nextByTap(); };
+  $('prevB').onclick = function (e) { e.stopPropagation(); touchAt = 0; prevByTap(); };
   // someone reading or playing: the page stays until 90 s after the last touch
   [].forEach.call(document.querySelectorAll('iframe.play'), function (f) { f.onload = function () { try {
     var d = f.contentWindow.document, t = function () { touchAt = Date.now(); };
@@ -809,7 +815,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   function getText(u, ok) { try { var x = new XMLHttpRequest(); x.open('GET', u); x.onload = function () { if (x.status === 200) ok(x.responseText); }; x.send(); } catch (e) {} }
 
   /* ---------- start ---------- */
-  setPage({ photos: 0, today: 1, news: 2, weather: 3, home: 4, brief: 5, book: 6, game: 7 }[S.fixed] || (S.fixed ? 0 : 4));
+  setPage({ photos: 0, today: 1, news: 2, weather: 3, home: 4, brief: 5, book: 6, game: 7, hk: 8, uk: 9 }[S.fixed] || (S.fixed ? 0 : 4));
   drawAll(); drawNews();
   setInterval(function () { drawPhotoBand(); if (page === 1) drawToday(); }, 10000);
   loadHK(); setInterval(loadHK, 10 * 60000);
