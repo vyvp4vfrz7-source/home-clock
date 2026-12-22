@@ -3834,9 +3834,10 @@ $('hkLiveBtn').onclick = function () {
    .github/workflows/ukcams.yml saves one every 5 minutes for 3 hours on the 'ukcams' branch
    (ukcams.json lists them). The big view plays those as a time-lapse like the HK corner;
    tap a small camera to switch. Weather is the dashboard's own Northwood forecast (W). */
-var UK_CAMS = [
-  ['00001.04502', '大笨鐘', 'Big Ben'], ['00001.06502', '特拉法加廣場', 'Trafalgar Square'], ['00001.07450', '皮卡迪利圓環', 'Piccadilly Circus'],
-  ['00001.06515', '海德公園角', 'Hyde Park Corner'], ['00001.08850', '雲石拱門', 'Marble Arch']
+var UK_CAMS = [   // [camera id, 中文, English, which part of the photo to show in the big view]
+  ['00001.04502', '大笨鐘', 'Big Ben', 'center'], ['00001.04254', '泰晤士河', 'River Thames', '0 10%'],
+  ['00001.04223', '南岸 滑鐵盧橋', 'South Bank', 'center'], ['00001.07450', '皮卡迪利圓環', 'Piccadilly Circus', 'center'],
+  ['00001.06502', '特拉法加廣場', 'Trafalgar Square', 'center']
 ];
 var UK_SAVED = 'https://raw.githubusercontent.com/vyvp4vfrz7-source/home-clock/ukcams/';
 var UK_PAGE = -1, ukCam = 0, ukFrames = [], ukAt = 0, ukTimer = null, ukShown = false, ukLoads = 0;
@@ -3876,7 +3877,7 @@ function ukLoadLapse() {
 function ukStep() {
   if (!ukFrames.length) { ukTimer = setTimeout(ukStep, 1000); return; }
   var last = ukAt >= ukFrames.length - 1, f = ukFrames[ukAt];
-  $('ukA').src = f.u;
+  $('ukA').src = f.u; $('ukA').style.objectPosition = UK_CAMS[ukCam][3] || 'center';
   $('ukChip').innerHTML = UK_CAMS[ukCam][1] + ' ' + UK_CAMS[ukCam][2] + '<b>' + f.t + (last ? ' 最新' : '') + '</b>';
   $('ukBar').style.width = ((ukAt + 1) / ukFrames.length * 100) + '%';
   ukAt = last ? 0 : ukAt + 1;

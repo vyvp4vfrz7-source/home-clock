@@ -7,7 +7,7 @@ import json, os, sys, urllib.request
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-CAMS = ["00001.04502", "00001.06502", "00001.07450", "00001.06515", "00001.08850"]   # Big Ben, Trafalgar Sq, Piccadilly, Hyde Park Corner, Marble Arch
+CAMS = ["00001.04502", "00001.04254", "00001.04223", "00001.07450", "00001.06502"]   # Big Ben, Thames at Albert Embankment, Waterloo Bridge/South Bank, Piccadilly, Trafalgar Sq
 URL = "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/%s.jpg"
 KEEP = timedelta(hours=3, minutes=5)
 
