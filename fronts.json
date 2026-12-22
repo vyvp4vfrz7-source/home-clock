@@ -1,40 +1,70 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
-  "d": "Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.",
-  "u": "https://www.bbc.co.uk/news/articles/c699904zmj8vo",
-  "when": "2026-12-21T04:01:59+00:00"
+  "t": "'He has broken me' and 'Silence isn't an option'",
+  "d": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
+  "u": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo",
+  "when": "2026-12-22T06:10:14+00:00"
  },
  "papers": [
+  {
+   "k": "the_times",
+   "en": "The Times",
+   "zh": "泰晤士報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c259/live/6e3db470-fd98-11f1-857b-116d6e26972c.jpg",
+   "head": "Migration reforms 'will mean exodus of scientists",
+   "sum": "Leading academics have warned that foreign scientists will abandon Britain because of the government's immigration reforms, the Times says. In a letter, they say changes to rules around indefinite leave threaten the future of science in the UK. The Home Office says the government will always welcome bright minds but that it is right people seeking to stay in the UK should need to meet stricter criteria.",
+   "top": [
+    {
+     "t": "I went to Wife School to prepare for married life",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVFWeGEwTG4xeGREMDNPdDMwaWlXUHZkeEw3bVZuOWJxWk92ZTJ1S2ZCMGhwUUN4WUY0S2xneG5HempidlJmWXk0d3V5cGFjYVA2UUFvVEJXTVl2RFZfdU1qTHdqeUZSbEJjUDVkdEdnSFVmTDBSSWRReWlXOWlTbGFUeXJZQ1lBSTZibWR6eGFIZmxmSnpERS1aUl9CNnVZdkE?oc=5"
+    },
+    {
+     "t": "Ed Miliband and Lisa Nandy kept apart at cabinet for ‘chatting’",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORjdkbXd6SlBOSTdRcjdLVW1xS2MwVmpkQ3hzUXZsQkZLOE5FUHlZMGRJS1B1SGR2Rk85R2g2eUdHb2RXVTdXcmtoZDFXcW9xeWFKY2ZTTjVQR3JHenNlTDFBQ3dQbXVNbHFHUjR5OGJYb3o3TVBiWUdXWlhhbmJqNGE1UnpWZm1EbndKcENQTU1rdTJzUXhMM013U3ZVZEJUTGl2ekpSTTVDMkU?oc=5"
+    },
+    {
+     "t": "Rio Ngumoha’s minutes are up — but is it enough to keep him happy?",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2E0VGlfb1V2eXkwa0FFZFY1a1NmYlc5M1dtR3pyX19yWEtQYjJ6enkyM3Bsbm1oSTkxSjVudjBEWmJQdl81SklDSUpVN08wOElKQWFOai14MWl4RnFfRFVfcjdzem1NZ0ZOQXYwbG9pWTRQVHhaeXFqTjNIZ0s5bWJybHl0VnFtWW5pdUd5bjBvMVpoRTJFcGlFQ3hoSW1NVFpfVW13?oc=5"
+    },
+    {
+     "t": "Man United target Ollie Watkins insists he’ll stay in Saudi Arabia",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXVTS1ZyV2xKVy1JTFFJcXA2VkxELWdXLWN4YVlEU1cwVnBuaTBjRWdkdjVfZDR6a3lyWnFHSGQ1MTJqeEY2R2Q4NWp6bHhDT1Q4Y2laT1pKWXhDb2RXeVdVZ3g4N2k1VmZnUUc2dG13WjFGdHJlWUZmU0FhWW5UdW50djJRcmhZd2I3c0Jmc3Vrb3hnY2lqaE1UcjNpc2NucjdleTZxcGlUNjFuZERRMw?oc=5"
+    },
+    {
+     "t": "Four UK members of Palestine Action banned from the US",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXU0dklGLTZWU3dRaGZSajd4ZzRUeVc2aHRPQmZEaVV6UGhpeHN3anhacmYxQ3c0ZVhCVFNEdElva0Etd2NXVENJaS1ULWdLdlRFYWdUUEpCQU02NFAwLU1LbGZkY2hacmdfS2RETHhsR25Bdml6Ty1JUjI3ajZSTVh4Sl9iTkxkdG1XV01pcHJzZmNyZ3VCemxjS01KV2M5UlE?oc=5"
+    }
+   ]
+  },
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/the_guardian.jpg",
-   "head": "",
-   "sum": "The Guardian says a government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it. The papers say it raises fears the \"world first\" scheme could be axed altogether.",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/the_guardian.jpg",
+   "head": "'Silence isn't an option': Joanne Young's ex-husband jailed for life",
+   "sum": "The Guardian also covers Philip Young's sentencing. Outside the court Joanne Young said: \"Silence isn't an option.\"",
    "top": [
     {
-     "t": "US Senate passes export-control bill amid Nvidia concerns",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+     "t": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5"
     },
     {
-     "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb19id3RZN1RqOHZSelJmOUthendwOTBuRHlmNjRHYlZId3BzaEdCUWtmQkFLamt6X3owcVlzLUVlY2RKcHVFcFlhSUpOZ2lkaHNpR3JUZDdwSUthTzMteENla2lvRTB4WWZQNnNzdS14QUZYdHJPNTlHMnEzdERrYXU4SW9aMnRLcmZtRFJmUWczclZwUHBsVg?oc=5"
+     "t": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlZkRHNNYk1DeHJlUFFzeERwbE5sRlBfU0dMRlZhQ3Izb2U0Z1ZMQ0ptWWxEQnNSTU5oTXZmY3J3TlotWkdIRmN0Sks5NkVrMFhENG1jOFoxTDJndmt2WVl3MGt5M1VnYlFUTEY4Mi1Cc1hEbkVaVmRZY29VaGg2cWRrUG9uVXE5VWllMG95bkZET1ZzWU5pZVdyZU8?oc=5"
     },
     {
-     "t": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHloRk0zMURtazZkekdPN21QQ0wwUHdLUHlCWU1PdE1fUnVXZXF1ZjhpNW15VXN6NS0tWlRsZ0dhVmY1YkQteGwzaVhJbi1yTFlTNXJnQlYzbmtpWmF3OW5raDRnZk5ublctYmFzZkZwSno2SkJENmFKclVISURhZl9ZamJkVHktMWJGNnFvR0lscGxPcm9Sbmd1VE1LSkhxSzhmZWhWcmNmU3k1ZkVhMlRn?oc=5"
+     "t": "Four arrested in connection with fatal shooting of teen camping in Florida",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVc1Q1EyS01jWEFqeVhEb05HT0xzRjRCQUxSR0pLLWEySTd6LVp0X2liQmdFUUZYLWFWY2pTVXJoZHhvbGJGSFVCVEdtRjN2UVNPZmllNEVIUWFqZ3MzdGxWdy1TOTcyYjJIRFFMVzE0SUVPUlpOMl9OSGxSdUlfZWl0UQ?oc=5"
     },
     {
-     "t": "Christmas pudding rises to the occasion as lighter options get their just deserts",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDVfYzZEUEd2bzJRMGZtdDF6LUswUkdlajBtRmh4OWU0WnRyZmpKeTZhWk9VYWFyY0tTcEFkaHdXUjZFSUdiZkd6SVU1VVpJRjB3M0dkbDU2ZlFoMVBJb1Q3dXY3amwtc2t4U0I4dWRQMDNZc2hGeE9aWVNJdkYwSVFlYWRtMnVmcW5WeWdab0tLbWlVQm5MTnFYT0JVZ1hRZjB3?oc=5"
+     "t": "Man who killed 10 at Buffalo grocery store convicted of racial hate crimes",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG1jN2t6cEVieWFOMlJ4ejJ3ZmdVRWdqSkxCYzcxaFdSN243UkQzS3pJMnBIZFkzNnh4VGZUVDdhSXFBc0E4aER6bWZYVWpxa01KbkdIbUVIRjlfUG14d3JTeUp5S3hvSVJxS21rZjNrdGlyWDdMYU9qUWNmOFNDcE9CZU9iT0FBQWU2blpOQlJTalFQ?oc=5"
     },
     {
-     "t": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm42anhyMWtfNHM2YTVZWUc5Z0U5WkhGVzlKS2xscEhSc1MyTHZNOXhKWjVkeGgzem1NczZpNlNvYWZ3MmdhMlByU1NyMGJ3U2FKcWRGOU1zM2h1Z0lOOVdDNUNFTXYxdmVQc3FlekthTERtLUlzVmxYc1JVN1dwSzVpaW84WDNaSnZiYkFJZU5MRW1KVmpSVmdR?oc=5"
+     "t": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5"
     }
    ]
   },
@@ -42,10 +72,14 @@
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_telegraph.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/daily_telegraph.jpg",
+   "head": "Cambridge calls on chancellor to step back",
+   "sum": "The University of Cambridge has called on its chancellor to step back, writes the Daily Telegraph, after Lord Chris Smith faced misconduct claims following the newspaper's revelation of a kiss with a former student. Lord Smith told the Telegraph the university was trying to distract from the controversy involving the late Prof Jason Arday.",
    "top": [
+    {
+     "t": "Ten-man Villa beat Chelsea on night of VAR chaos",
+     "u": "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-live-score-updates-premier-league/"
+    },
     {
      "t": "The perfect weekend in Vienna",
      "u": "https://www.telegraph.co.uk/travel/destinations/europe/austria/vienna/articles/vienna-travel-guide/"
@@ -61,10 +95,6 @@
     {
      "t": "Beau Greaves into third round after phenomenal comeback",
      "u": "https://www.telegraph.co.uk/darts/2026/12/20/littler-sevada-greaves-live-score-world-darts-championship/"
-    },
-    {
-     "t": "Man Utd’s dreadful defence may have provided survival blueprint",
-     "u": "https://www.telegraph.co.uk/football/2026/12/20/arsenal-vs-man-utd-live-score-premier-league-latest-updates/"
     }
    ]
   },
@@ -72,29 +102,29 @@
    "k": "financial_times",
    "en": "Financial Times",
    "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/financial_times.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/financial_times.jpg",
+   "head": "Abramovich helped Kremlin create sanction-bustling network, says insiders",
+   "sum": "The Financial Times reports that, according to \"insiders\", Roman Abramovich helped the Kremlin \"create a sanction-busting network\". The newspaper alleges that the former owner of Chelsea Football Club acted as \"patron to the Kremlin-backed money-laundering group A7\". Abramovich's press office told the paper he had \"no connection whatsoever, whether direct or indirect, to A7, any of its subsidiaries, or its business activities\".",
    "top": [
     {
-     "t": "Do countries need their own AI models?",
-     "u": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1"
+     "t": "UK public sector borrowing falls by £1.1bn in November",
+     "u": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1"
     },
     {
-     "t": "EU and UK approve plan to delay EV tariffs",
-     "u": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1"
+     "t": "Best of FT Alphaville’s 2026",
+     "u": "https://www.ft.com/content/b4288dd8-068e-4fd8-81e8-8454514d7d6f"
     },
     {
-     "t": "UK protests to Saudi Arabia after rape allegations against diplomats",
-     "u": "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1"
+     "t": "Winter Wonderland is lost in translation",
+     "u": "https://www.ft.com/content/f014305f-e293-4045-ba1f-5061503c42b1?syn-25a6b1a6=1"
     },
     {
-     "t": "Being good at being prime minister is not enough",
-     "u": "https://www.ft.com/content/ea62d074-a81f-4818-9b81-02062a988a57"
+     "t": "UK looks to allies to help build sovereign AI models",
+     "u": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1"
     },
     {
-     "t": "What’s going on at Number 10 North?",
-     "u": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6?syn-25a6b1a6=1"
+     "t": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
+     "u": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1"
     }
    ]
   },
@@ -102,38 +132,29 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/the_independent.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/the_independent.jpg",
    "head": "",
    "sum": "",
-   "top": []
-  },
-  {
-   "k": "i",
-   "en": "The i Paper",
-   "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/796/cpsprodpb/7214/live/3b359ed0-fcc6-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "",
-   "sum": "Andy Burnham has ordered an inquiry into who was behind unauthorised briefings critical of the King's intervention on the prime minister's plan to abolish the House of Lords, writes the iPaper.",
    "top": [
     {
-     "t": "‘Everyone needs to go on holiday’: No 10 scrambles to contain row with Palace",
-     "u": "https://inews.co.uk/news/politics/everyone-needs-holiday-no-10-scrambles-contain-row-palace-4997995"
+     "t": "BBC Breakfast host Naga Munchetty’s replacement announced",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGRENnRjSVFRT2ZaQVJaN3ZVeU5jUmNfWlBCTEkySTFyVVd2SUVNcklHcVNDaHRqU1laRDJLLWt2X1h2ekVieXlxenVIcW5Ba3JtTlFfS2xaMDNNVnJ4dkFyRkplc3hJdHo5VEdEZDNLbXNzRzM3cTVTSDZTUUE0allWRFhDRGg5a3FXY0FqTjF1bF9LWTUwM2M3U0xidGpPSFE0aG9kcnZBWGxIVEwxN1pR?oc=5"
     },
     {
-     "t": "The disturbing truth about the men who abused Joanne Young",
-     "u": "https://inews.co.uk/opinion/disturbing-truth-men-who-abused-joanne-young-4997841"
+     "t": "Beloved BBC Weather presenter hosts final report after 26 years",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONk9uWFhzc2p5QTBQWlJzUndZd1FNOHdSY0JSa2VzcFJMdW85R1FROGN6Q3FDcU43Z3JoNk0yd2ZZdk5NRG5XTVVUSGVDbWE1WjFGRURlai1adjNmd2FXN0VvcnZnZnF5RnhHQmMzeFpSV3k5dDl1WXVYUjJKWGk0OHAyUFNwd2FlRHRHbEdPZWNoSkJ4SldKT3Y5aGZnT2FDU19FMmRTRVlfNFFIRlBiLUxpdC1DLVFRLTBxTUN4Smg4bkE?oc=5"
     },
     {
-     "t": "Why AI agent creating itself a ‘daughter’ should worry us all, according to experts",
-     "u": "https://inews.co.uk/news/ai-agent-daughter-worry-experts-4997824"
+     "t": "Economic growth not as strong as first thought in third quarter, ONS figures find",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWR5ZVNqeTM3VU84YzdJa2RqRnVJT0ZGWFV4eUt2dENBd0d4NUJTLW44SC1ZaVdGVGx5NGRJQTU0Z3hUbUpnZ2pHZC1KbmRDbnBGNEFMdFNHLUE5LWxhXzdaUVozZzNLNFJxLTNWTTM4bFRHbDNPZ0haSERPRHZEeld5QjRiNUV1dC1reXF3OHY4Y05z?oc=5"
     },
     {
-     "t": "Ipswich’s future is on a knife-edge after manic O’Neil reign",
-     "u": "https://inews.co.uk/sport/football/ipswich-town-gary-oneil-knife-edge-4997780"
+     "t": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUl9zN0VzTVBPOVlfY3JBNWJ5Z0xwOG93LUNfbEx2d0xnTzU0cW94YlpuSWZKY3IyMWE3eTVxMjZqRkZybU5iVjlXYjlraGxJTnhJOGNKZUNGSUcwd3JjX3BSSDNjZFdwdTdjSmRYbHM2dWNBS2xMakR3VWxRYVlmZVpQMU5pbkpTWkxHcFlUQ1ZCYzUwbFBDcVBoaXVDaGJpWnZpQ1FMaW5FMjAtMkV3YnhISQ?oc=5"
     },
     {
-     "t": "Trump’s would-be successors have stoked the Maga fires – they’re now regretting it",
-     "u": "https://inews.co.uk/news/world/trump-maga-crown-less-appealing-4997850"
+     "t": "Stephen Miller’s White House reign is a ‘s***show’ and he is only focused on immigration, insiders reveal",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE1NanNwUG9aUEtLTG1QeUllNGJ6anZ3VkNaXzgteWNtaFgzaEF4VzhucklWOHd4enVRWE55dl8yNFlVVHUxUUV6VW5fc2JueWthbzhUWGRWa2ptM3paOC1RUGVSX0tZQWduVEc2STlYLUlkZGNncG9oNmZES1B4OUZ0SDlmRVlTWmVEZ2d5RjJBWFhjaEh3ZWN5N3N2UV9uQXRRVFp2VVdVRUM2ZlNFdnptc2M?oc=5"
     }
    ]
   },
@@ -141,29 +162,29 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_mail.jpg",
-   "head": "Arrogant Burnham is acting like vandal",
-   "sum": "The Daily Mail reports that Conservative Party deputy leader Alex Burghart has accused the prime minister of \"constitutional vandalism\" over his pledge to replace the Lords with a \"Senate of the nations and regions\".",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/daily_mail.jpg",
+   "head": "These men took a great deal from me but they don't get a say in what comes next. There is hope and a life after this.'",
+   "sum": "The Daily Mail hails Joanne Young as \"Britain's bravest woman\". It quotes her as saying: \"These men took a great deal from me but they don't get a say in what comes next. There is hope and a life after this.\"",
    "top": [
     {
-     "t": "JK Rowling reveals she had to stop her husband hitting a man who abused her over her trans views at swanky London restaurant",
-     "u": "https://www.dailymail.com/news/article-16385451/JK-Rowling-stop-husband-hitting-man-abused-trans-views-swanky-London-restaurant.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "AI 'could blast £110bn-a-year hole in Britain's public finances' as companies replace workers with robots",
+     "u": "https://www.dailymail.com/news/article-16387027/AI-hole-Britains-public-finances.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "'Jo Young is a hero. You are a chemical rapist': Joanne Young is praised by judge then bravely speaks from court steps as ex-husband is jailed for life alongside five men who raped and abused her",
-     "u": "https://www.dailymail.com/news/article-16385153/Philip-Young-sentencing-live-blog.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "'Bull in a china shop' Burnham's ability to undermine even his own reforms knows no bounds. I fear the potential scale of the harm coming our way: ANDREW NEIL",
+     "u": "https://www.dailymail.com/opinion/uk/article-16386143/Burnham-reforms-harm-ANDREW-NEIL.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "The NEW Queen of Ally Pally: Window cleaner's daughter Beau Greaves, 22, has made history at the World Darts Championship and insiders believe she is destined for the top - so, how far can she go?",
-     "u": "https://www.dailymail.com/sport/darts/article-16384391/beau-greaves-alexandra-palace-pdc-world-darts-championship-round.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "DAN HODGES: Why Reform could land the world's greatest capital with another four years of its hated mayor Sadiq Khan",
+     "u": "https://www.dailymail.com/opinion/uk/article-16386547/DAN-HODGES-Reform-worlds-greatest-capital-mayor-Sadiq-Khan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "'Crassly stupid' drug driver who filmed and texted at wheel before causing head-on crash that killed mother-of-three is jailed",
-     "u": "https://www.dailymail.com/news/article-16385243/Crassly-stupid-drug-driver-filmed-texted-wheel-caused-head-crash-killing-mother-three-paddleboarding-trip-jailed.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Florence the money-making machine! Actress Pugh is biggest box office draw in history as Dune and Avengers bring in £346million in same week",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16384891/Florence-Pugh-makes-history-British-actress-breaks-record-biggest-box-office-opening-weekend-Avengers-Dune-open-joint-443million.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Frankie Valli dead at 92: Legendary Four Seasons frontman passes days after he was rushed to hospital",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16384755/frankie-valli-dead-92-four-seasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Harrods versus the shoplifters: Security guards fight back against brazen thieves by forcing them back inside - without a police officer in sight",
+     "u": "https://www.dailymail.com/news/article-16379899/Harrods-shoplifters-security-guards-suspected-thief.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -171,29 +192,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_mirror.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/daily_mirror.jpg",
+   "head": "A hero of our time",
+   "sum": "The Daily Mirror says Philip Young will spend life in prison after \"admitting 13 years of abuse\".",
    "top": [
     {
-     "t": "Christmas travel chaos looms as millions of people set off for festive period",
-     "u": "https://www.mirror.co.uk/news/uk-news/christmas-travel-traffic-updates-roads-37999803"
+     "t": "Chilling moment girl, 14, runs from killer teen before he knifed her 55 times in frenzied attack",
+     "u": "https://www.mirror.co.uk/news/uk-news/lilly-jones-murder-cctv-footage-38001890"
     },
     {
-     "t": "Ex-Man Utd and Arsenal star Ian Ure dies aged 87 as clubs pay tribute",
-     "u": "https://www.mirror.co.uk/sport/football/news/man-utd-arsenal-ian-ure-38001266"
+     "t": "Parents urged to follow vital sleep advice amid spike in baby deaths warning",
+     "u": "https://www.mirror.co.uk/news/uk-news/parents-urged-follow-vital-sleep-38001933"
     },
     {
-     "t": "'Joanne Young has given hope to women living in fear after 13 years of unimaginable abuse'",
-     "u": "https://www.mirror.co.uk/news/uk-news/joanne-young-given-hope-women-38000995"
+     "t": "Shabana Mahmood warned immigration changes will drive top scientists out of Britain",
+     "u": "https://www.mirror.co.uk/news/politics/scientists-immigration-uk-mahmood-reforms-38001911"
     },
     {
-     "t": "Andrew Mountbatten-Windsor feared masked man would attack him as he chased royal while walking dogs",
-     "u": "https://www.mirror.co.uk/news/uk-news/prince-andrew-intruder-court-case-38001201"
+     "t": "'I dreamed of winning the lottery then won £735k - but things soon went wrong'",
+     "u": "https://www.mirror.co.uk/news/world-news/i-dreamed-winning-lottery-won-38001928"
     },
     {
-     "t": "Andrew trial recap: Man accused of threatening former prince claims royal 'sexually assaulted' him",
-     "u": "https://www.mirror.co.uk/news/uk-news/prince-andrew-stalker-trial-court-37998685"
+     "t": "M5 crash horror as two dead despite desperate attempt to save them",
+     "u": "https://www.mirror.co.uk/news/uk-news/m5-crash-somerset-two-dead-38001862"
     }
    ]
   },
@@ -201,29 +222,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9a94/live/838c0de0-fcda-11f1-857b-116d6e26972c.jpg",
-   "head": "3k predator migrants",
-   "sum": "The Sun says Home Office data shows around 3,000 asylum seekers labelled as potentially high risk are living in taxpayer funded accommodation. The Home Office said it had acted to \"quickly monitor risks . . . and identify, prosecute and remove those who commit crimes\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/55fc/live/675f4830-fd98-11f1-b462-6bbda1ac84cb.jpg",
+   "head": "A hero of our times",
+   "sum": "The Sun focuses on the judge's tribute to Joanne Young, calling her \"a hero of our time.\" The paper adds that Young told the court she had become pregnant by one abuser.",
    "top": [
     {
-     "t": "Terrifying moment sword-wielding thugs in balaclavas smash £65k Range Rover as horrified onlookers watch on",
-     "u": "https://www.thesun.co.uk/news/41473754/balaclava-thugs-smash-range-rover/"
+     "t": "Tourist, 22, raped at gunpoint & killed alongside brother as bodies found in grave with men, 43 & 39, sentenced to death",
+     "u": "https://www.thesun.co.uk/news/41477055/tourist-killers-thailand-holiday-hotspot/"
     },
     {
-     "t": "Putin, 74, tours ‘immortality’ lab behind monkey blood ageing experiments in obsessive quest to cheat death",
-     "u": "https://www.thesun.co.uk/news/41473877/putin-immortality-lab-cheat-death-monkeys/"
+     "t": "Major UK high street chain urgently recalls children’s coat over ‘forever chemical’ that can cause cancer",
+     "u": "https://www.thesun.co.uk/news/41477022/uk-chain-recalls-toxic-childrens-coat/"
     },
     {
-     "t": "Inspectors shut down two rides at Irn-Bru Carnival day before horror accident that left woman fighting for life",
-     "u": "https://www.thesun.co.uk/news/41473962/rides-shut-down-glasgow-carnival-accident/"
+     "t": "Young child seriously injured and man & woman rushed to hospital after crash on major motorway",
+     "u": "https://www.thesun.co.uk/news/41476983/child-injured-hospital-motorway-crash/"
     },
     {
-     "t": "Boy, 16, dies and another seriously injured after e-bike crashes into parked car – as two teens arrested",
-     "u": "https://www.thesun.co.uk/news/41473619/teen-dies-ebike-parked-car-crash/"
+     "t": "School worker, 36, jailed over sickening hamster ‘crush’ videos after paying women £200 to film ‘brutal’ killing spree",
+     "u": "https://www.thesun.co.uk/news/41476916/school-worker-jailed-hamster-crush-videos/"
     },
     {
-     "t": "Moment killer stalks mum-of-four through streets while holding large kitchen knife before stabbing her in the back",
-     "u": "https://www.thesun.co.uk/news/41469883/mum-pulled-knife-back-murder/"
+     "t": "Woman in her 20s stabbed to death inside home near UK city centre as man, 51, arrested over ‘murder’",
+     "u": "https://www.thesun.co.uk/news/41476905/woman-stabbed-death-home-uk-city-centre-man-arrested/"
     }
    ]
   },
@@ -231,29 +252,29 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/796/cpsprodpb/7cc4/live/2bf70850-fcc6-11f1-857b-116d6e26972c.jpg",
-   "head": "",
-   "sum": "The Daily Express leads with outrage from campaigners after learning a 999 medal honour will not be awarded retrospectively to injured personnel.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1680/cpsprodpb/5afd/live/8beb03c0-fd97-11f1-83aa-1be806eb3ef7.jpg",
+   "head": "He has broken me, there is no one left to trust in this world",
+   "sum": "Joanne Young's ex-husband has been jailed for life for drugging and raping her, with Young telling the court, \"He has broken me, there is no one left to trust in this world,\" the Daily Express reports.",
    "top": [
     {
-     "t": "Major high street bakery closing down all UK shops in December",
-     "u": "https://www.express.co.uk/news/uk/2276072/major-high-street-bakery-closing"
+     "t": "Binman issues 'may be delayed' message to UK households this December",
+     "u": "https://www.express.co.uk/life-style/life/2276146/binman-christmas-new-year-collection"
     },
     {
-     "t": "Major UK city council that banned English flags on lampposts puts up pro-Gaza banners",
-     "u": "https://www.express.co.uk/news/uk/2276071/british-flag-ban-council-posts-gaza-israel-birmingham"
+     "t": "Russia and China 'team up in secret spy plot to target Britain'",
+     "u": "https://www.express.co.uk/news/uk/2276142/russia-china-uk-spy-plot"
     },
     {
-     "t": "Boxing Day bank holiday 2026 moved as Government issues statement",
-     "u": "https://www.express.co.uk/news/uk/2276062/boxing-day-bank-holiday-moved-government-statement"
+     "t": "Levi Bellfield documentary to investigate serial killer's 'confessions' of further murders",
+     "u": "https://www.express.co.uk/news/uk/2276130/levi-bellfield-documentary-investigate-serial"
     },
     {
-     "t": "Laura Kuenssberg shares bombshell new info after minister 'offered her threesome'",
-     "u": "https://www.express.co.uk/news/uk/2276059/laura-kuenssberg-shares-bombshell-new-bbc"
+     "t": "Blood pressure warning as popular Christmas drink is ‘one to watch the most’",
+     "u": "https://www.express.co.uk/news/uk/2276127/blood-pressure-warning-christmas-drink"
     },
     {
-     "t": "Laura Kuenssberg issues brutal swipe to disgraced former BBC colleague Huw Edwards",
-     "u": "https://www.express.co.uk/news/uk/2276052/laura-kuenssberg-issues-brutal-swipe-huw-edwards"
+     "t": "HMRC data breach: Hack of 8.5 million taxpayers' details ‘covered up’",
+     "u": "https://www.express.co.uk/news/uk/2276122/hmrc-data-breach-hack-taxpayers"
     }
    ]
   },
@@ -261,29 +282,29 @@
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_star.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/daily_star.jpg",
+   "head": "Oh, what a life Frankie! Four seasons & Grease star dies 92",
+   "sum": "The Daily Star leads on the death of singer Frankie Valli, with the headline: \"Oh what a life, Frankie! Four Seasons and Grease star dies, 92.\"",
    "top": [
     {
-     "t": "Murder detective of 20 years says sight of boy, 4, was so horrific he cried",
-     "u": "https://www.dailystar.co.uk/news/world-news/murder-detective-20-years-says-38001001"
+     "t": "Dad furious as daughter films school toilet CCTV cameras and is given detention",
+     "u": "https://www.dailystar.co.uk/news/uk-news/dad-furious-daughter-films-school-38000795"
     },
     {
-     "t": "Wife drugged by husband and abused by strangers bravely speaks outside court",
-     "u": "https://www.dailystar.co.uk/news/uk-news/wife-drugged-husband-abused-strangers-38001105"
+     "t": "'AI Chernobyl' warning as second Google engineer quits over AI safety fears",
+     "u": "https://www.dailystar.co.uk/news/latest-news/ai-chernobyl-warning-second-google-38001866"
     },
     {
-     "t": "Moment hapless 'Home Alone-style' burglar falls through shop ceiling in botched break-in",
-     "u": "https://www.dailystar.co.uk/news/latest-news/moment-hapless-home-alone-style-38000652"
+     "t": "How to get £1,700 to help with energy bills as New Year price hike looms",
+     "u": "https://www.dailystar.co.uk/news/latest-news/how-1700-help-energy-bills-38002008"
     },
     {
-     "t": "Shoplifter used improvised flamethrower to attack staff and nick Red Bull and sausages",
-     "u": "https://www.dailystar.co.uk/news/uk-news/shoplifter-used-improvised-flamethrower-attack-38000678"
+     "t": "Chilling JonBenét Ramsey phone call and prison 'confession' letters – 'I watched her die'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/chilling-jonbenet-ramsey-phone-call-37998525"
     },
     {
-     "t": "Moment Philip Young realises he’s been exposed as serial sex beast in police interview",
-     "u": "https://www.dailystar.co.uk/news/latest-news/moment-philip-young-realises-hes-38001077"
+     "t": "Two killed in horror M5 crash days before Christmas as motorway shuts for 10 hours",
+     "u": "https://www.dailystar.co.uk/news/latest-news/two-killed-horror-m5-crash-38001867"
     }
    ]
   },
@@ -291,29 +312,29 @@
    "k": "herald",
    "en": "The Herald",
    "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/herald.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/herald.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Two rides shut down by inspectors at carnival day before woman critically injured",
-     "u": "https://www.heraldscotland.com/news/26837562.two-glasgow-irn-bru-carnival-rides-shut-day-accident/?ref=rss"
+     "t": "Fresh calls to dual A96 after 13 deaths and 578 crashes in four years",
+     "u": "https://www.heraldscotland.com/news/26837982.calls-dual-a96-renewed-13-deaths-four-years/?ref=rss"
     },
     {
-     "t": "Keep Scotland Beautiful chair signs off with a pointed parting shot at SNP ministers",
-     "u": "https://www.heraldscotland.com/news/26837359.keep-scotland-beautiful-chair-warns-climate-low-priority/?ref=rss"
+     "t": "'Heartbreaking': Rape crisis centre closed waiting lists amid overwhelming demand",
+     "u": "https://www.heraldscotland.com/news/26837928.glasgow-rape-crisis-centre-closes-waiting-lists-amid-demand/?ref=rss"
     },
     {
-     "t": "Glasgow Subway to close on three Sundays in January and February for further testing",
-     "u": "https://www.heraldscotland.com/news/26837428.glasgow-subway-close-three-sundays-january-february/?ref=rss"
+     "t": "Jenny Gilruth admits first Scottish Budget was 'eye-opening' and challenging",
+     "u": "https://www.heraldscotland.com/news/26837886.jenny-gilruth-says-first-holyrood-budget-eye-opening/?ref=rss"
     },
     {
-     "t": "The art of lying-without-lying and what it reveals about the ARI scandal",
-     "u": "https://www.heraldscotland.com/news/26837229.ari-scandal-government-spin-muddies-truth/?ref=rss"
+     "t": "NHS boss faces questions over future as Swinney visits scandal-hit hospitals",
+     "u": "https://www.heraldscotland.com/news/26837869.swinney-visit-nhs-grampian-hospitals-amid-avoidable-deaths-scandal/?ref=rss"
     },
     {
-     "t": "Loony Dook cancelled again over safety fears after last-minute reinstatement",
-     "u": "https://www.heraldscotland.com/news/26836868.loony-dook-cancelled-last-minute-reinstatement/?ref=rss"
+     "t": "Why aren't Scots being asked if they want giant AI data centres?",
+     "u": "https://www.heraldscotland.com/news/26836776.campaigners-urge-scotland-ask-data-centres-wanted/?ref=rss"
     }
    ]
   },
@@ -321,29 +342,29 @@
    "k": "daily_record",
    "en": "Daily Record",
    "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261221/daily_record.jpg",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261222/daily_record.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Hotel operator fined £129k after newlywed died from hot tub Legionnaires' disease",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/hotel-operator-fined-129k-after-38001121"
+     "t": "First photo of Scottish woman struck by car as pensioner arrested over fatal crash",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/first-pic-woman-struck-car-38001536"
     },
     {
-     "t": "School trip organiser charged after 12 Tunisian children go missing in UK",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/school-trip-organiser-charged-after-38001208"
+     "t": "Animal lover landed dream job and three days later was ripped apart by wolf pack she cared for",
+     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/animal-lover-landed-dream-job-37991579"
     },
     {
-     "t": "Venezuela Earthquake Appeal hits £2m as Disasters Emergency Committee thanks Record readers",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/venezuela-earthquake-appeal-hits-2m-38001255"
+     "t": "Cheerleader dancing to Miley Cyrus fell 65 feet out of window - and lived",
+     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/cheerleader-dancing-miley-cyrus-fell-37990753"
     },
     {
-     "t": "Two Irn-Bru Carnival rides condemned days before horror incident injured three people",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/two-irn-bru-carnival-rides-38001189"
+     "t": "Government must step up and support charities fighting violence against women",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/government-must-step-up-support-38001631"
     },
     {
-     "t": "Christmas Day swimmers warned of strong winds and rain as New Year events cancelled",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/christmas-day-swimmers-warned-strong-38001034"
+     "t": "Lyons hood posed with Rangers players and celebs in Ibiza weeks before machete ambush",
+     "u": "https://www.dailyrecord.co.uk/news/scottish-news/lyons-hood-posed-rangers-players-38001327"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:17Z",
+ "updated": "2026-12-22T09:12Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,46 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/whatsapp-image-2026-12-21-at-10.49.39-am-1-1-20261221062550.jpeg",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/web-2-20261211095212.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "【男性心聲】Not all men, but always a man：令無辜男性對號入座 兩性對話如何避免淪為敵意？",
+     "u": "https://www.mpweekly.com/culture/uncategorized/not-all-men-but-always-a-man-%e6%80%a7%e9%a8%b7%e6%93%be-275325",
+     "d": "社會文化期望男性在互動中擔當主動、進取的角色。客觀數據顯示，男性作出性騷擾或性罪行的比例，確實遠高於女性。",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/web-2-20261211095212.jpg"
+    },
+    {
+     "t": "【男性疑惑】搭地鐵舉高雙手、用手指擋鏡頭 當代男性的「避嫌」焦慮：點先叫足夠小心？",
+     "u": "https://www.mpweekly.com/culture/uncategorized/%e6%80%a7%e9%a8%b7%e6%93%be-%e5%85%a9%e6%80%a7%e9%97%9c%e4%bf%82-%e6%80%a7%e5%88%a5%e8%ad%b0%e9%a1%8c-275330",
+     "d": "然而，當「承擔多一點責任」的期許落到日常生活，許多香港男性的第一反應卻不是向前走一步，而是戰戰兢兢地向後退。這是記者在訪問期間，從不同年齡與背景的男性受訪者口中聽見的處境。",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/8-20261211094539.jpg"
+    },
+    {
+     "t": "【出路】由始至終都不是性本身的錯：在互相尊重裏坦然談性 三個日常修行——放權、道歉與耐性",
+     "u": "https://www.mpweekly.com/culture/uncategorized/consent-not-all-men-but-always-a-man-ocamp-275334",
+     "d": "當社會長久以來把「性」視為難登大雅之堂的禁忌，一旦要把話題擺上檯面，又該如何確保這場對話安全、正面，不會變質成另一種冒犯？",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/3-20261211092223-717x1024.png"
+    },
+    {
+     "t": "【性騷擾｜旁觀者自白】當男校「開黃腔」變成日常 面對朋友越界 點樣做「掃興的人」？遇見性騷擾唔出聲，算唔算共謀？（附旁觀者出手指南）",
+     "u": "https://www.mpweekly.com/culture/uncategorized/%e6%97%81%e8%a7%80%e8%80%85%e8%87%aa%e7%99%bd-%e6%80%a7%e9%a8%b7%e6%93%be-%e6%80%a7%e6%9a%b4%e5%8a%9b-275332",
+     "d": "談論性罪行與性別越界時，社會目光往往集中在「加害者」與「受害者」身上，卻忽略了同樣身處其中的第三個角色——旁觀者。風氣從來不是憑空出現，圈子裏的每一員也有份建立；旁觀者的一句附和、一陣沉默， ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/5-20261211093829.png"
+    },
+    {
+     "t": "INNER STYLING | MUSIC FESTIVAL",
+     "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/inner-styling-music-festival",
+     "d": "在音樂節度過一個無拘無束的周末，感受音樂所帶來的各種感受。 CARDIGAN & JACKET,THE WORLD IS YOUR OYSTERPANTS, AGNÈS B.BOOTS, DIESELNECKLACE, DOLCE & GABBANASUNGLASSES, PROJEKT PRODU ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-198927-inner-ig-feed-hubert-169-819x1024.jpeg"
+    },
+    {
+     "t": "香港冬色 萬紫千紅",
+     "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e4%ba%ba%e8%88%87%e8%87%aa%e7%84%b6-%e5%a4%a7%e8%87%aa%e7%84%b6-%e5%b0%8f%e6%9e%9c%e9%90%b5%e5%86%ac%e9%9d%92-275782",
+     "d": "下周便是聖誕，滿街舉目聖誕花和冬青紅果子佈置。但你可知，香港有本土「聖誕花」？接近十二月，各處山嶺的「小果鐵冬青」枝頭綠果已熟成轉紅，洋溢節日氣氛。這香港原生植物由本地知名植物學家胡秀英在 ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/tan261130feature0984-20261221091820-scaled.jpg"
+    },
     {
      "t": "「空間即學習場所」— 香港校舍發展",
      "u": "https://www.mpweekly.com/culture/%e5%b0%88%e6%ac%84/%e3%80%8c%e7%a9%ba%e9%96%93%e5%8d%b3%e5%ad%b8%e7%bf%92%e5%a0%b4%e6%89%80%e3%80%8d-%e3%80%80%e9%a6%99%e6%b8%af%e6%a0%a1%e8%88%8d%e7%99%bc%e5%b1%95",
@@ -84,42 +120,6 @@
      "u": "https://www.mpweekly.com/culture/uncategorized/%e6%80%a7%e9%a8%b7%e6%93%be-%e4%ba%8c%e6%ac%a1%e5%82%b7%e5%ae%b3-%e5%8f%97%e5%ae%b3%e8%80%85%e8%87%aa%e8%b2%ac-275322",
      "d": "我們談過男性面對性騷擾議題時的困惑，了解男性旁觀者大多選擇「避嫌」和「沉默」背後的原因，並探討出路。",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/8-20261211101226.png"
-    },
-    {
-     "t": "手工意粉一定更高級？中環意菜小館Dieci主廚Paolo Olivieri一針見血，乾鮮意粉本就各有千秋：「餐廳現做新鮮意粉只是表現形式！」",
-     "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/dieci-%e8%82%89%e9%86%ac-%e4%b8%ad%e7%92%b0%e7%be%8e%e9%a3%9f-275207",
-     "d": "然而，是否在手工意粉平民化之後，我們就可以全盤否定乾意粉的地位，從此只追求以手工意粉製作的麵食，摒棄甚至蔑視乾意粉的存在價值？我們吃意大利菜，當然可以有個人的好惡；只是任何認真的飲食文化議 ...",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/1-20261218082100-683x1024.jpg"
-    },
-    {
-     "t": "【電影】《快要到達家了》不止記錄香港和文學 姜雯潔：誰都可以創造自己的「家」",
-     "u": "https://www.mpweekly.com/culture/%e9%9b%bb%e5%bd%b1/%e5%a7%9c%e9%9b%af%e6%bd%94-%e5%bf%ab%e8%a6%81%e5%88%b0%e9%81%94%e5%ae%b6%e4%ba%86-%e6%9d%8e%e7%b6%ad%e6%80%a1-275706",
-     "d": "二〇二〇年，許鞍華拋下這句話：「我拍一部，你拍另一部。」 三年後，許鞍華拍下記錄香港詩人的電影《詩》。 又過了三年，姜雯潔完成了另一部記錄香港三位作家的《快要到達家了》。 過去六年，姜雯潔 ...",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/6-20261218090842.png"
-    },
-    {
-     "t": "【圖輯】這個聖誕不太冷 走進城市的冬日童話",
-     "u": "https://www.mpweekly.com/culture/xmas2022/%e8%81%96%e8%aa%95-%e8%81%96%e8%aa%95%e6%a8%b9-%e9%a3%84%e9%9b%aa-275600",
-     "d": "十二月的風微涼，每年最後一個節日將至，整座城市像披上金黃色的冬夜微光。",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/-56-20261217105437.png"
-    },
-    {
-     "t": "從一張「電競事假紙」駛上富士賽道 昔日頑皮生的賽車課",
-     "u": "https://www.mpweekly.com/culture/%e6%95%99%e8%82%b2/%e5%be%9e%e4%b8%80%e5%bc%b5%e3%80%8c%e9%9b%bb%e7%ab%b6%e4%ba%8b%e5%81%87%e7%b4%99%e3%80%8d%e9%a7%9b%e4%b8%8a%e5%af%8c%e5%a3%ab%e8%b3%bd%e9%81%93%e3%80%80%e6%98%94%e6%97%a5%e9%a0%91%e7%9a%ae%e7%94%9f",
-     "d": "十九歲的陳德匡，在不久前他還是元朗洪水橋嗇色園主辦可道中學裏，讓老師頭痛的頑皮學生，對課本提不起勁，覺得日子「得過且過就算」。如今卻搖身一變為一名賽車手，每天不是練習就是獨自坐在電腦螢幕前 ...",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/k261021vincent-197-lo-res-20261218033207-480x320.jpg"
-    },
-    {
-     "t": "時尚新編字典",
-     "u": "https://www.mpweekly.com/culture/%e5%b0%88%e6%ac%84/%e6%99%82%e5%b0%9a%e6%96%b0%e7%b7%a8%e5%ad%97%e5%85%b8",
-     "d": "",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/--45-20261217073920.png"
-    },
-    {
-     "t": "樂隊名稱「平凡化」 日常詞彙命名潮 揭示歐美獨立樂隊的「冷幽默」",
-     "u": "https://www.mpweekly.com/culture/%e8%97%9d%e6%96%87/%e9%9f%b3%e6%a8%82-%e7%8d%a8%e7%ab%8b%e6%a8%82%e9%9a%8a-%e6%90%96%e6%bb%be-275594",
-     "d": "在獨立音樂領域中，樂隊名稱往往是外界理解其創作取向的第一道門檻。過往樂隊普遍偏愛具象而帶點詩意的詞彙，或冷冽、抽象甚至具神秘感的字眼，但近年歐美獨立樂壇卻湧現一股「刻意平凡」的命名風潮。由 ...",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/-15-20261217100025.png"
     }
    ]
   },
@@ -196,9 +196,39 @@
    "drawn": false,
    "stories": [
     {
+     "t": "The Ursid meteor shower peaks and a Christmas supermoon—don’t miss the last celestial shows of the year",
+     "u": "https://www.scientificamerican.com/article/the-ursid-meteor-shower-peaks-and-a-christmas-supermoon-dont-miss-the-last-celestial-shows-of-the-year/",
+     "d": "The moon on Thursday will be the closest it’s been to Earth on any December 24 in more than 200 years, which should make for an incredible sight",
+     "img": ""
+    },
+    {
+     "t": "Oil supplies will stay down in 2027—will CO2 emissions?",
+     "u": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/",
+     "d": "Supplies are crunched, and oil and gas demand is lagging, but whether future CO 2 emissions will decline is less certain",
+     "img": ""
+    },
+    {
+     "t": "What are the odds of a White Christmas?",
+     "u": "https://www.scientificamerican.com/article/what-are-the-odds-of-a-white-christmas/",
+     "d": "El Niño has put a damper on the chances of seasonal snowfall for many parts of the U.S.",
+     "img": ""
+    },
+    {
+     "t": "The world’s first nuclear clock is ticking",
+     "u": "https://www.scientificamerican.com/article/the-worlds-first-nuclear-clock-is-ticking/",
+     "d": "With work, this could become the world’s most accurate timekeeping device",
+     "img": ""
+    },
+    {
+     "t": "New COVID variant, Home Alone concussions and fun science history",
+     "u": "https://www.scientificamerican.com/podcast/episode/new-covid-variant-home-alone-concussions-and-fun-science-history/",
+     "d": "Why COVID is on the rise again, why the BBC once thought women shouldn’t be radio announcers, and why burglars from the popular holiday movie Home Alone make a great concussion case study",
+     "img": ""
+    },
+    {
      "t": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
      "u": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-     "d": "Just two of the seven famous “Clay problems” now remain fully intact. Only one was solved by a human alone",
+     "d": "Just two of the seven famous “Clay problems” now remain fully intact. Only one of the other five was solved by a human alone",
      "img": ""
     },
     {
@@ -212,36 +242,6 @@
      "u": "https://www.scientificamerican.com/article/rudolph-isnt-the-only-deer-that-glows/",
      "d": "White-tailed deer glow under ultraviolet light, with their famously bushy tails shining brightest of all",
      "img": ""
-    },
-    {
-     "t": "A common reaction may be damaging sperm in ways fertility tests may miss",
-     "u": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
-     "d": "The chemistry of sugar could play an underappreciated role in sperm health",
-     "img": ""
-    },
-    {
-     "t": "Why shrinking like Ant-Man would not be nearly as fun as it looks",
-     "u": "https://www.scientificamerican.com/article/why-shrinking-like-ant-man-would-not-be-nearly-as-fun-as-it-looks/",
-     "d": "It would take a superheroic effort to not pass out or throw up from the effects on your senses",
-     "img": ""
-    },
-    {
-     "t": "Math Puzzle: Can you pick the lock?",
-     "u": "https://www.scientificamerican.com/article/math-puzzle-pick-lock/",
-     "d": "Crack a worn-out combination lock in this math puzzle",
-     "img": ""
-    },
-    {
-     "t": "Desert exoplanets like Arrakis in Dune are more common than you might think",
-     "u": "https://www.scientificamerican.com/article/desert-exoplanets-like-arrakis-in-dune-are-more-common-than-you-might-think/",
-     "d": "On the fictional desert planet in Dune: Part Three, the ocean has evaporated. Astrobiologists say this likely isn’t rare in our universe",
-     "img": ""
-    },
-    {
-     "t": "January 2027: Science history from 50, 100 and 150 years ago",
-     "u": "https://www.scientificamerican.com/article/january-2027-science-history-from-50-100-and-150-years-ago/",
-     "d": "In 1877 we described a “mutual dissection and decapitation society” among physicians in France",
-     "img": ""
     }
    ]
   },
@@ -252,43 +252,43 @@
    "where": "US",
    "color": "#ffd200",
    "site": "https://www.nationalgeographic.com/magazine",
-   "cover": "https://i.natgeofe.com/n/78d52142-28b8-4c1a-8a85-f6c29733a7ef/CV1226.jpg",
-   "issue": "2026-12",
+   "cover": "https://i.natgeofe.com/n/495a40aa-4084-4109-859d-bd4f31ea151f/CV0127.jpg",
+   "issue": "2027-01",
    "drawn": false,
    "stories": [
     {
-     "t": "Will the Bayeux Tapestry Finally Give Up Its Secrets?",
-     "u": "https://www.nationalgeographic.com/history/article/bayeux-tapestry-meaning-interpretation",
+     "t": "The World Is Facing a Fertilizer Crisis. Can a Seabird Solve It?",
+     "u": "https://www.nationalgeographic.com/animals/article/peru-cormorants-guano-poop",
      "d": "",
      "img": ""
     },
     {
-     "t": "Life Inside a Sinking City",
-     "u": "https://www.nationalgeographic.com/environment/article/maceio-brazil-sinking-salt-mining",
+     "t": "Why Polar Bears Are Hunting Reindeer Now",
+     "u": "https://www.nationalgeographic.com/animals/article/polar-bears-prey-sea-ice-disappearing",
      "d": "",
      "img": ""
     },
     {
-     "t": "California's Wolves Have Returned After a Century. But at What Cost?",
-     "u": "https://www.nationalgeographic.com/animals/article/wolves-california-comeback",
+     "t": "Making the Northern Lights Even More Impressive",
+     "u": "https://www.nationalgeographic.com/photography/article/aurora-northern-lights-ice-cave",
      "d": "",
      "img": ""
     },
     {
-     "t": "Jim Morrison on Grief, Obsession, and Why He Had to Ski Everest",
-     "u": "https://www.nationalgeographic.com/adventure/article/jim-morrison-mount-everest-north-face-skiing",
+     "t": "The Maya Secrets Buried With the Dead",
+     "u": "https://www.nationalgeographic.com/history/article/maya-royal-tomb-discovery-cremation-pit",
      "d": "",
      "img": ""
     },
     {
-     "t": "How an Antique Camera Sparked an Arctic Obsession",
-     "u": "https://www.nationalgeographic.com/history/article/folding-kodak-camera-arctic",
+     "t": "A Crocodile Comeback with Teeth",
+     "u": "https://www.nationalgeographic.com/animals/article/australia-saltwater-crocodiles-comeback",
      "d": "",
      "img": ""
     },
     {
-     "t": "The Biggest Supermoon of 2026 Is Coming Just Before Christmas",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRDlTQnI4RkRLZ0h0cmFyMkZDTHNOczBwY2FEMHVoM0Z3LU1tVXFrNmxMYkp6azhjOHYtUlI5WFVHZzZURWc1MUxUejdkUkFMX2tvQThuTlN2QlNTanN1Vy1mUGpWZmtiQjVSNS0zYlZtVU91bUc4YW03Z1hCOFk?oc=5",
+     "t": "The Century-Old Photo That Shows Why Houseflies are Disgusting",
+     "u": "https://www.nationalgeographic.com/history/article/gelatin-silver-print-photos-microscope",
      "d": "",
      "img": ""
     },
@@ -299,8 +299,8 @@
      "img": ""
     },
     {
-     "t": "7 Citizen Science Trips Where You Can Help the Planet",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWdFb1NRU3Q3aERFaDliSzMyYmVNVzFFV19RZ2p0YTF3eTg4UGxLN2tycmZuT2R0eXBjZ3dSQ0ZxUjlmbTVteUxnUDJQSTR6X1NKeURwblZhcHAwSk5QYmJPWFNaRTAtcWRPbm1ybmhRTXgwUDZJTldRMjk5OUhkc0ozSUpCWGRqVGR2X1ZNVzV4c044Tl9qb2xJODlIOTVJNmF5Q0xTMExaZw?oc=5",
+     "t": "How a Photographer Made the Northern Lights Even More Impressive",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamZmMExuZzVmbWJjX0xvN0oyRHZtX2JyWnl1M1h6d3NuY2MxaURHT0lmdy1VNE4zVzRkM1B2SU82WEZmWFlQZXlnMGpjbFVQN1F6Q0g2a0o3bEJmSUNUbEdaaWRnUDN4endrakkzYWRieUZJMDhSbUhMT2NBMzV2QnR4b0hCZFhzQkFwbWRsbw?oc=5",
      "d": "",
      "img": ""
     }
@@ -313,10 +313,40 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/undefined",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61320/ai-agent-communication-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "AI Agents May Be Communicating With Each Other in Neuralese, a Secret Language Humans Can't Understand",
+     "u": "https://www.discovermagazine.com/ai-agents-may-be-communicating-with-each-other-in-neuralese-a-secret-language-humans-can-t-understand-50162",
+     "d": "Learn why Microsoft still thinks AI could make the world a better place, but we have some big challenges to confront first.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61320/ai-agent-communication-t.jpg"
+    },
+    {
+     "t": "The Last Meteor Shower of 2026 Kicks Off 10 Days of Can’t-Miss Celestial Events to End the Year",
+     "u": "https://www.discovermagazine.com/the-last-meteor-shower-of-2026-kicks-off-10-days-of-can-t-miss-celestial-events-to-end-the-year-50161",
+     "d": "Find out when to watch for the Ursid meteor shower, how to see December’s Cold Moon, and which star to look for as the clock strikes midnight on New Year’s Eve.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61319/meteor-shower-t.jpg"
+    },
+    {
+     "t": "Quantum Torment Is a Strange Idea of Quantum Immortality That Suggests We May Never Truly Die — Should We Fear It?",
+     "u": "https://www.discovermagazine.com/quantum-torment-is-a-strange-idea-of-quantum-immortality-that-suggests-we-may-never-truly-die-should-we-fear-it-50160",
+     "d": "Learn more about one obscure branch of the many-worlds view of quantum mechanics, and whether you may face \"quantum torment\" forever, and alone.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61318/quantum-mechanics-t.jpg"
+    },
+    {
+     "t": "2,200-Year-Old Egyptian Papyrus Reveals One of the Earliest Known Uses of Iron in Ink",
+     "u": "https://www.discovermagazine.com/2-200-year-old-egyptian-papyrus-reveals-one-of-the-earliest-known-uses-of-iron-in-ink-50157",
+     "d": "Learn more about black ink and what a 2,200-year-old papyrus can tell us about its history.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61313/papyrus-t.jpg"
+    },
+    {
+     "t": "17,000-Year-Old Cave Dwelling Reveals That Ice Age Hunter-Gatherers Feasted on Red Deer and Horse",
+     "u": "https://www.discovermagazine.com/17-000-year-old-cave-dwelling-reveals-that-ice-age-hunter-gatherers-feasted-on-red-deer-and-horse-50156",
+     "d": "Discover what remains in an Ice Age cave reveals about what hunter-gatherers were eating 17,000 years ago.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61311/ice-age-cave-t.jpg"
+    },
     {
      "t": "Lake Superior Could Play a Key Role in the Hunt for Some of the Universe's Most Elusive Particles",
      "u": "https://www.discovermagazine.com/lake-superior-could-play-a-key-role-in-the-hunt-for-some-of-the-universe-s-most-elusive-particles-50121",
@@ -334,36 +364,6 @@
      "u": "https://www.discovermagazine.com/too-little-fruit-and-too-much-salt-may-be-leading-risks-in-poor-diets-linked-to-7-3-million-deaths-50152",
      "d": "Learn how too little fruit and too much salt contribute to poor diets linked to 7.3 million deaths worldwide in a single year.",
      "img": "https://cdn.discovermagazine.com/assets/image/61316/person-eating-parfait-t.jpg"
-    },
-    {
-     "t": "Periods Likely Don't Sync Up, Busting One of Menstruation's Most Believed Myths",
-     "u": "https://www.discovermagazine.com/periods-likely-don-t-sync-up-busting-one-of-menstruation-s-most-believed-myths-50159",
-     "d": "Hear from expert Jen Gunter, author of BLOOD: The Science, Medicine, And Mythology Of Menstruation on why “it’s not how the menstrual cycle works.”",
-     "img": "https://cdn.discovermagazine.com/assets/image/61315/menstruation-tracking-t.jpg"
-    },
-    {
-     "t": "57,000-Year-Old Neanderthal Bone Cutmarks May Show Care for the Dead Rather Than Cannibalism",
-     "u": "https://www.discovermagazine.com/57-000-year-old-neanderthal-bone-cutmarks-may-show-care-for-the-dead-rather-than-cannibalism-50151",
-     "d": "Learn how cutmarks on 57,000-year-old bones suggest Neanderthals may have removed flesh from their dead for reasons beyond food.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61314/skeleton-display-t.jpg"
-    },
-    {
-     "t": "Ancient Galaxy Collision May Have Sparked Massive Star Formation in the Early Milky Way",
-     "u": "https://www.discovermagazine.com/ancient-galaxy-collision-may-have-sparked-massive-star-formation-in-the-early-milky-way-50155",
-     "d": "A huge collaborative effort has discovered a spectacular cosmic event that shaped an intense but short-lived cosmic event.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61310/omega-centauri-cluster-t.jpg"
-    },
-    {
-     "t": "Rare Social Spiders Have Surprisingly Fewer Genetic Mutations, Challenging a Leading Theory of Evolution",
-     "u": "https://www.discovermagazine.com/rare-social-spiders-have-surprisingly-fewer-genetic-mutations-challenging-a-leading-theory-of-evolution-50153",
-     "d": "Rather than spiders experiencing a rise in genetic mutation, as is predicted, they actually had fewer. What’s going on?",
-     "img": "https://cdn.discovermagazine.com/assets/image/61309/stegodyphus-social-spider-t.jpg"
-    },
-    {
-     "t": "Gravity of the Sun and Moon May Have a Strange Impact on Our Biological Rhythms, Especially Sleep Cycles",
-     "u": "https://www.discovermagazine.com/gravity-of-the-sun-and-moon-may-have-a-strange-impact-on-our-biological-rhythms-especially-sleep-cycles-50150",
-     "d": "Learn how the effect also occurred in captive titi monkeys, shielded from the moonlight. If the effect is real, its cause remains unknown, but the team proposes a few explanations.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61308/moon-and-earth-gravity-t.jpg"
     }
    ]
   }
