@@ -796,6 +796,39 @@ body.phone #morn .md, body.phone #morn .mzd { font-size: 17px; }
 #hkCams .cam { position: relative; border-radius: 18px; overflow: hidden; background: #05080c; border: 2px solid transparent; }
 #hkCams .cam.on { border-color: var(--sun); }
 #hkCams .cam span { position: absolute; left: 8px; bottom: 8px; background: rgba(8,12,18,.62); border-radius: 9px; padding: 3px 9px; font-size: 16px; font-weight: 600; }
+#ukc { padding: 30px 40px 70px; display: grid; grid-template-columns: 960px 1fr; grid-template-rows: auto 540px 1fr; gap: 18px 22px; }
+#ukc .top { grid-column: 1 / 3; display: flex; align-items: baseline; justify-content: space-between; padding: 0 6px; }
+#ukc h1 { margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -.01em; }
+#ukc h1 span { color: var(--muted); font-weight: 400; font-size: 30px; margin-left: 12px; }
+#ukTime { font-size: 54px; font-weight: 600; letter-spacing: -.02em; }
+#ukTime small { font-size: 24px; color: var(--muted); font-weight: 500; margin-left: 14px; letter-spacing: 0; }
+#ukView { position: relative; border-radius: 26px; overflow: hidden; background: #05080c; }
+#ukView img, #ukCams .cam img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }   /* cover crops off TfL's caption strips */
+#ukView .chip { position: absolute; left: 18px; top: 16px; background: rgba(8,12,18,.62); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-radius: 12px; padding: 7px 14px; font-size: 20px; font-weight: 600; }
+#ukView .chip b { color: var(--sun); font-weight: 700; margin-left: 8px; font-size: 17px; }
+#ukView .bar { position: absolute; left: 18px; right: 18px; bottom: 14px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.18); overflow: hidden; }
+#ukView .bar i { display: block; height: 100%; width: 0; background: var(--sun); border-radius: 3px; }
+#ukWx { background: var(--tile); border: 1px solid var(--line); border-radius: 26px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
+#ukWx .now { display: flex; align-items: center; gap: 14px; }
+#ukWx .now .ic { color: var(--sun); flex: none; }
+#ukWx .t { font-size: 72px; font-weight: 300; line-height: 1; letter-spacing: -.03em; }
+#ukWx .m { color: var(--muted); font-size: 17px; line-height: 1.4; }
+#ukWx .warn { display: flex; flex-wrap: wrap; gap: 6px; }
+#ukWx .warn span { background: #5a3a10; color: #ffd27a; border-radius: 10px; padding: 4px 10px; font-size: 15px; font-weight: 700; }
+#ukWx .desc { font-size: 17px; line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+#ukWx .days { margin-top: auto; border-top: 1px solid var(--line); }
+#ukWx .day { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 18px; }
+#ukWx .day:last-child { border-bottom: 0; }
+#ukWx .day .d { width: 64px; color: var(--muted); font-weight: 600; }
+#ukWx .day .ic { color: var(--sun); }
+#ukWx .day .r { margin-left: auto; font-weight: 600; }
+#ukWx .day .r span { color: var(--muted); font-weight: 500; }
+#ukCams { grid-column: 1 / 3; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+#ukCams .cam { position: relative; border-radius: 18px; overflow: hidden; background: #05080c; border: 2px solid transparent; }
+#ukCams .cam.on { border-color: var(--sun); }
+#ukCams .cam span { position: absolute; left: 8px; bottom: 8px; background: rgba(8,12,18,.62); border-radius: 9px; padding: 3px 9px; font-size: 16px; font-weight: 600; }
+#ukCams .cam img { top: -10%; height: 120%; }   /* hide TfL's date and name strips on the small photos */
+#ukc .feel { color: var(--muted); font-size: 20px; margin-top: 4px; }
 #hkLive { position: fixed; inset: 0; background: rgba(4,6,10,.92); z-index: 40; display: flex; align-items: center; justify-content: center; }
 #hkLive[hidden] { display: none; }
 #hkLive iframe { width: 90vw; height: 50.6vw; max-height: 86vh; max-width: 153vh; border: 0; border-radius: 18px; background: #000; }
@@ -1314,15 +1347,15 @@ body.phone #bsCols { flex-direction: column; gap: 14px; overflow-y: auto; -webki
 body.phone .bscol { flex: none; }
 
 /* ---------- iPhone (upright): the rest of the pages ---------- */
-body.phone #ytp, body.phone #ytw, body.phone #hkc, body.phone #space, body.phone #tfw, body.phone #bday, body.phone #energy, body.phone #ereview, body.phone #etips { padding: calc(env(safe-area-inset-top) * 1.95 + 24px) 22px calc(env(safe-area-inset-bottom) * 1.95 + 56px); }
-body.phone #ytp .top, body.phone #ytw .top, body.phone #hkc .top, body.phone #space .top, body.phone #tfw .top, body.phone #bday .top, body.phone #energy .top, body.phone #ereview .top { flex-wrap: wrap; align-items: flex-end; gap: 10px; }
-body.phone .ytstage h1 span, body.phone #hkc h1 span, body.phone #space h1 span, body.phone #bday h1 span, body.phone #energy h1 span, body.phone #ereview h1 span, body.phone #etips h1 span { display: block; margin: 4px 0 0; font-size: 22px; }
+body.phone #ytp, body.phone #ytw, body.phone #hkc, body.phone #ukc, body.phone #space, body.phone #tfw, body.phone #bday, body.phone #energy, body.phone #ereview, body.phone #etips { padding: calc(env(safe-area-inset-top) * 1.95 + 24px) 22px calc(env(safe-area-inset-bottom) * 1.95 + 56px); }
+body.phone #ytp .top, body.phone #ytw .top, body.phone #hkc .top, body.phone #ukc .top, body.phone #space .top, body.phone #tfw .top, body.phone #bday .top, body.phone #energy .top, body.phone #ereview .top { flex-wrap: wrap; align-items: flex-end; gap: 10px; }
+body.phone .ytstage h1 span, body.phone #hkc h1 span, body.phone #ukc h1 span, body.phone #space h1 span, body.phone #bday h1 span, body.phone #energy h1 span, body.phone #ereview h1 span, body.phone #etips h1 span { display: block; margin: 4px 0 0; font-size: 22px; }
 body.phone .ytcols { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
 body.phone #ytw .ytcols { grid-template-columns: 1fr; grid-template-rows: repeat(3, 1fr); }
 body.phone #ytFrame { width: 716px; height: 403px; }
 body.phone #ytBar { width: 716px; flex-wrap: wrap; }
-body.phone #hkc { grid-template-columns: 1fr; grid-template-rows: auto 420px 1fr 150px; }
-body.phone #hkc .top, body.phone #hkCams { grid-column: 1; }
+body.phone #hkc, body.phone #ukc { grid-template-columns: 1fr; grid-template-rows: auto 420px 1fr 150px; }
+body.phone #hkc .top, body.phone #hkCams, body.phone #ukc .top, body.phone #ukCams { grid-column: 1; }
 body.phone #space { grid-template-columns: 1fr; grid-template-rows: auto 400px auto 1fr; }
 body.phone #space .top { grid-column: 1; }
 body.phone #spSide { grid-row: auto; grid-column: 1; }
@@ -1380,6 +1413,14 @@ body.phone #etips .wide { grid-column: 1; }
   <div id="hkView"><img id="hkA" alt=""><div class="chip" id="hkChip"></div><button type="button" id="hkLiveBtn" hidden>▶ 直播 Live</button><div class="bar"><i id="hkBar"></i></div></div>
   <div id="hkWx"><div class="m">載入香港天氣… Loading HK weather</div></div>
   <div id="hkCams"></div>
+</div>
+</div>
+<div class="page" id="puk">
+<div class="stage" id="ukc">
+  <div class="top"><h1>英國角落<span>UK corner</span></h1><div id="ukTime" class="num"></div></div>
+  <div id="ukView"><img id="ukA" alt=""><div class="chip" id="ukChip"></div><div class="bar"><i id="ukBar"></i></div></div>
+  <div id="ukWx"><div class="m">載入天氣… Loading weather</div></div>
+  <div id="ukCams"></div>
 </div>
 </div>
 <div class="page" id="pcity"><iframe id="cityFrame" src="cities.html?embed" onload="if (window.goPage) goPage(PAGE, true)" title="UK and Hong Kong weather" scrolling="no"></iframe></div>
@@ -1612,7 +1653,7 @@ var CONFIG = {
   // hide = pages taken off the screen (kept in the file, easy to bring back by removing the id here)
   hide: ['p2', 'penergy', 'preview', 'ptips'],
   groups: [
-    { n: '🔄 輪播 Rotating', rotate: true, pages: ['p1', 'ptile', 'pmorn', 'pcal', 'pnews', 'phk', 'pcity'] },
+    { n: '🔄 輪播 Rotating', rotate: true, pages: ['p1', 'ptile', 'pmorn', 'pcal', 'pnews', 'phk', 'puk', 'pcity'] },
     { n: '🚆 TfL', pages: ['ptfl', 'ptfw'] },
     { n: '📺 影片 Videos', pages: ['pyt', 'pytw'] },
     { n: '📚 書 Books', pages: ['pbook', 'pprize', 'pbest'] },
@@ -1624,7 +1665,7 @@ var CONFIG = {
     { n: '🇬🇧 英語 Phrases', pages: ['pphr'] }
   ],
   // pages = the turning pages in order (they can come from any group); first = the first page (Home) stays 5 min, the others 2 min each
-  rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'ptile', 'pmorn', 'pcal', 'pnews', 'pyt', 'phk', 'pcity', 'pbook', 'pprize', 'pbest'] },
+  rotate: { secs: 120, first: 300, stay: 300, pages: ['p1', 'ptile', 'pmorn', 'pcal', 'pnews', 'pyt', 'phk', 'puk', 'pcity', 'pbook', 'pprize', 'pbest'] },
   // Night mode: between these hours (iPad's own clock) a dim, soft clock replaces the pages.
   // A tap shows the dashboard (dimmed) for 'wake' seconds, then the night clock comes back. ?night=1 / ?night=0 to test.
   // Birthday page (page 14): joins the turning pages when the next birthday is this many days away or less.
@@ -1689,7 +1730,7 @@ function wx(code, isDay) {
 /* ---------- fit the 1366x1024 design to the screen ---------- */
 /* iPhone held upright: the dashboard (page 1) gets a tall one-column layout (body.phone CSS);
    the other pages keep the iPad design, shrunk to fit - turn the phone sideways to see them bigger. */
-var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp', 'morn'];   /* pages with an upright-phone layout */
+var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'ukc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp', 'morn'];   /* pages with an upright-phone layout */
 function barW() {   // width the side bar takes; the pages sit to its right
   var t = document.getElementById('tabs');
   return t && t.children.length && !document.body.classList.contains('night') ? Math.ceil(t.getBoundingClientRect().right) + 4 : 0;
@@ -1740,7 +1781,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = -1, BDAY_PAGE = -1, pageAt = Date.now()
     dots.appendChild(b);
   }
   // Top bar tabs, one per page.
-  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑', pgbird: '🦉 嚇嚇鳥' };
+  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', puk: '🇬🇧 UK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑', pgbird: '🦉 嚇嚇鳥' };
   Object.assign(NAMES, { pgmath: '📐 Maths', pgphy: '⚛️ Physics', pgbio: '🧬 Biology', pgchem: '🧪 Chemistry', pggeo: '🌍 Geography', pgeng: '📝 English' });   // GCSE group
   NAMES.pphr = '🇬🇧 英國日常用語';
   NAMES.ptile = '🖼️ 今日相框';
@@ -3770,6 +3811,91 @@ $('hkLiveBtn').onclick = function () {
   box.querySelector('button').onclick = function () { box.parentNode.removeChild(box); };
   document.body.appendChild(box);
 };
+
+/* ---------- UK corner (next to the HK corner) ----------
+   London traffic cameras (TfL JamCams). TfL only shows the newest photo, so
+   .github/workflows/ukcams.yml saves one every 5 minutes for 3 hours on the 'ukcams' branch
+   (ukcams.json lists them). The big view plays those as a time-lapse like the HK corner;
+   tap a small camera to switch. Weather is the dashboard's own Northwood forecast (W). */
+var UK_CAMS = [
+  ['00001.04502', '大笨鐘', 'Big Ben'], ['00001.06502', '特拉法加廣場', 'Trafalgar Square'], ['00001.07450', '皮卡迪利圓環', 'Piccadilly Circus'],
+  ['00001.06515', '海德公園角', 'Hyde Park Corner'], ['00001.08850', '雲石拱門', 'Marble Arch']
+];
+var UK_SAVED = 'https://raw.githubusercontent.com/vyvp4vfrz7-source/home-clock/ukcams/';
+var UK_PAGE = -1, ukCam = 0, ukFrames = [], ukAt = 0, ukTimer = null, ukShown = false, ukLoads = 0;
+(function () { var p = $('track').children; for (var i = 0; i < p.length; i++) if (p[i].id === 'puk') UK_PAGE = i; })();
+function ukLive(id) { return 'https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/' + id + '.jpg?t=' + Math.floor(Date.now() / 120000); }
+function ukHM(name) {   // '261222_1416' (UTC) -> UK clock time
+  var d = new Date(Date.UTC(2000 + +name.slice(0, 2), +name.slice(2, 4) - 1, +name.slice(4, 6), +name.slice(7, 9), +name.slice(9, 11)));
+  return pad(d.getHours()) + ':' + pad(d.getMinutes());
+}
+function ukCamsDraw() {
+  var h = '';
+  for (var i = 0; i < UK_CAMS.length; i++)
+    h += '<div class="cam' + (i === ukCam ? ' on' : '') + '" data-i="' + i + '"><img src="' + ukLive(UK_CAMS[i][0]) + '" alt=""><span>' + UK_CAMS[i][1] + '</span></div>';
+  $('ukCams').innerHTML = h;
+}
+$('ukCams').addEventListener('click', function (e) {
+  var c = e.target.closest ? e.target.closest('.cam') : null; if (!c) return;
+  ukCam = +c.getAttribute('data-i'); ukCamsDraw(); ukLoadLapse();
+});
+function ukLoadLapse() {
+  var id = UK_CAMS[ukCam][0], token = ++ukLoads;
+  ukFrames = []; ukAt = 0;
+  $('ukA').src = ukLive(id);
+  $('ukChip').innerHTML = UK_CAMS[ukCam][1] + ' ' + UK_CAMS[ukCam][2] + '<b>縮時 3 小時</b>';
+  fetch(UK_SAVED + 'ukcams.json?t=' + Date.now()).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+    if (token !== ukLoads) return;
+    var list = (d.cams && d.cams[id] || []).map(function (n) { return { u: UK_SAVED + id + '/' + n + '.jpg', t: ukHM(n) }; });
+    var left = list.length, ok = [];
+    if (!left) { ukFrames = [{ u: ukLive(id), t: '' }]; return; }
+    list.forEach(function (f, i) {   // preload so the time-lapse plays smoothly
+      var im = new Image();
+      im.onload = function () { ok[i] = f; done(); }; im.onerror = done; im.src = f.u;
+    });
+    function done() { if (--left || token !== ukLoads) return; ukFrames = ok.filter(Boolean); if (!ukFrames.length) ukFrames = [{ u: ukLive(id), t: '' }]; ukAt = 0; }
+  }).catch(function () { if (token === ukLoads) ukFrames = [{ u: ukLive(id), t: '' }]; });
+}
+function ukStep() {
+  if (!ukFrames.length) { ukTimer = setTimeout(ukStep, 1000); return; }
+  var last = ukAt >= ukFrames.length - 1, f = ukFrames[ukAt];
+  $('ukA').src = f.u;
+  $('ukChip').innerHTML = UK_CAMS[ukCam][1] + ' ' + UK_CAMS[ukCam][2] + '<b>' + f.t + (last ? ' 最新' : '') + '</b>';
+  $('ukBar').style.width = ((ukAt + 1) / ukFrames.length * 100) + '%';
+  ukAt = last ? 0 : ukAt + 1;
+  ukTimer = setTimeout(ukStep, last ? 4000 : 280);
+}
+function ukClock() {
+  var d = new Date(), zh = ['日','一','二','三','四','五','六'];
+  $('ukTime').innerHTML = pad(d.getHours()) + ':' + pad(d.getMinutes()) + '<small>' + (d.getMonth() + 1) + '月' + d.getDate() + '日 星期' + zh[d.getDay()] + '</small>';
+}
+function ukWxDraw() {
+  if (!W || !W.current) return;
+  var c = W.current, k = wx(c.weather_code, c.is_day), h = '', i, dd = W.daily || {}, zh = ['日','一','二','三','四','五','六'];
+  h += '<div class="now">' + icon(k[0], 64, 1.4) + '<div><div class="t num">' + Math.round(c.temperature_2m) + '°</div>' +
+       '<div class="feel">體感 Feels ' + Math.round(c.apparent_temperature) + '°</div></div></div>' +
+       '<div class="m">' + CONFIG.city + ' · 倫敦 London</div>' +
+       '<div class="desc">' + k[2] + ' ' + k[1] + (c.wind_speed_10m ? ' · 風速 ' + Math.round(c.wind_speed_10m) + ' km/h' : '') + '</div>';
+  if (dd.time && dd.time.length) {
+    h += '<div class="days">';
+    for (i = 0; i < Math.min(4, dd.time.length); i++) {
+      var p = dd.time[i].split('-'), day = new Date(+p[0], p[1] - 1, +p[2]);
+      h += '<div class="day"><span class="d">' + (i === 0 ? '今日' : '週' + zh[day.getDay()]) + '</span>' + icon(wx(dd.weather_code[i], 1)[0], 26, 1.6) +
+           '<span class="r num">' + Math.round(dd.temperature_2m_max[i]) + '° <span>' + Math.round(dd.temperature_2m_min[i]) + '°</span></span></div>';
+    }
+    h += '</div>';
+  }
+  $('ukWx').innerHTML = h;
+}
+// Only play while this page shows (keeps the old iPad cool).
+setInterval(function () {
+  var on = PAGE === UK_PAGE && !document.body.classList.contains('night');
+  if (on && !ukShown) { ukShown = true; ukCamsDraw(); ukLoadLapse(); ukWxDraw(); clearTimeout(ukTimer); ukStep(); }
+  if (!on && ukShown) { ukShown = false; clearTimeout(ukTimer); }
+  if (on) ukClock();
+}, 1000);
+setInterval(function () { if (ukShown) { ukCamsDraw(); ukLoadLapse(); ukWxDraw(); } }, 10 * 60 * 1000);   // fresh photos every 10 min
+ukClock();
 
 /* ---------- Book of the day (page 6) ----------
    book.json: a newly published, well-reviewed book with a longer brief and what reviewers said. A Claude

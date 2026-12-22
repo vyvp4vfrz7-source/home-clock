@@ -1,0 +1,35 @@
+name: Save UK camera photos
+# TfL JamCams only show the newest photo, so this keeps the last 3 hours for the UK corner page.
+# Photos live on their own 'ukcams' branch (one commit, replaced each time) so main stays small.
+# Each run takes a photo every 5 minutes for about half an hour; the next run takes over.
+on:
+  schedule:
+    - cron: "0,30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ukcams
+  cancel-in-progress: true
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take photos every 5 minutes
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          URL="https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 --branch ukcams "$URL" cams || mkdir -p cams
+          for i in 1 2 3 4 5 6; do
+            python3 tools/save_ukcams.py cams
+            if [ "${{ github.ref }}" = "refs/heads/main" ]; then
+              ( cd cams && rm -rf .git && git init -q -b ukcams \
+                && git -c user.name=cam-bot -c user.email=cam-bot@users.noreply.github.com add -A \
+                && git -c user.name=cam-bot -c user.email=cam-bot@users.noreply.github.com commit -qm "UK camera photos" \
+                && git push -qf "$URL" ukcams ) || echo "push failed, will retry"
+            fi
+            [ $i -lt 6 ] && sleep 290
+          done
