@@ -1981,9 +1981,10 @@ function tick() {
   $('time').innerHTML = pad(h) + ':' + pad(d.getMinutes()) + '<span class="s">' + pad(d.getSeconds()) + '</span>';
   $('date').innerHTML = DAYS[d.getDay()] + ' <span>' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</span>';
   try {
+    var real = new Date();   // the real moment (d is shifted to Hong Kong time on the parents' screen)
     $('hk').innerHTML = CONFIG.secondCity + ' <b class="num">' +
-      d.toLocaleTimeString('en-GB', { timeZone: CONFIG.secondZone, hour: '2-digit', minute: '2-digit' }) + '</b> · ' +
-      d.toLocaleDateString('zh-HK', { timeZone: CONFIG.secondZone, weekday: 'short' });
+      real.toLocaleTimeString('en-GB', { timeZone: CONFIG.secondZone, hour: '2-digit', minute: '2-digit' }) + '</b> · ' +
+      real.toLocaleDateString('zh-HK', { timeZone: CONFIG.secondZone, weekday: 'short' });
   } catch (e) { $('hk').innerHTML = ''; }
   bigTick(d);
   nightTick(d);
