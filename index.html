@@ -1095,7 +1095,9 @@ body.night #night { display: block; }
 @keyframes growX { from { transform: scaleX(0); } }
 #tabs button { flex: none; border: 0; background: none; color: #aeb7c4; font: 500 13px/1 -apple-system, sans-serif; padding: 9px 8px; border-radius: 999px; white-space: nowrap; -webkit-tap-highlight-color: transparent; transition: background .25s, color .25s; }
 #tabs button.on { background: #eef1f5; color: #141820; }
-body.night #pages, body.night #dots, body.night #tabs { display: none; }   /* hidden pages stop their animations: easy on the old iPad */
+body.night #pages, body.night #dots, body.night #tabs { display: none; }
+/* ?parents: only the home page, for Billy's parents' screen in Hong Kong (parents/index.html shows it in a frame) */
+body.parents #tabs, body.parents #dots, body.parents #indoor, body.parents #bnote, body.parents #heat, body.parents #status { display: none !important; }   /* hidden pages stop their animations: easy on the old iPad */
 #nclk { position: absolute; left: 50%; top: 50%; text-align: center; transform: translate(-50%, -50%); transition: margin 2s ease; opacity: .55; }
 #ntime { white-space: nowrap; font-weight: 300; line-height: .9; letter-spacing: -.04em; font-variant-numeric: tabular-nums; text-shadow: 0 0 40px rgba(185,138,94,.25); }
 #ntime i { font-style: normal; display: inline-block; animation: nColon 4s ease-in-out infinite; }
@@ -1641,6 +1643,16 @@ var CONFIG = {
 };
 /* =================================== */
 
+/* ?parents = one page only (the home page, or ?parents=pmorn for another), set for Hong Kong with London as the
+   second clock. parents/index.html shows these in frames on Billy's parents' iPad. */
+var PARENTS = new URLSearchParams(location.search).has('parents'), PARENT_PAGE = new URLSearchParams(location.search).get('parents') || 'p1';
+if (PARENTS) {
+  document.body.classList.add('parents');
+  Object.assign(CONFIG, { city: 'Hong Kong', cityZh: '香港 ', lat: 22.3027, lon: 114.1772, timezone: 'Asia/Hong_Kong',
+    secondCity: '倫敦', secondZone: 'Europe/London', heat: null, football: null, party: null,
+    groups: [{ n: '🏠 Home', rotate: true, pages: [PARENT_PAGE] }], rotate: { secs: 0, pages: [PARENT_PAGE] } });
+  CONFIG.hide = [].map.call(document.getElementById('track').children, function (e) { return e.id; }).filter(function (id) { return id !== PARENT_PAGE; });
+}
 (function () {
   var q = new URLSearchParams(location.search);
   if (q.get('lat')) { CONFIG.lat = +q.get('lat'); CONFIG.lon = +q.get('lon'); CONFIG.city = q.get('name') || ''; CONFIG.timezone = 'auto'; }
@@ -1692,6 +1704,7 @@ function wx(code, isDay) {
 var PHONE_STAGES = ['stage', 'week', 'newsp', 'league', 'tfl', 'prizep', 'bestp', 'bookp', 'ytp', 'ytw', 'hkc', 'space', 'tfw', 'bday', 'energy', 'ereview', 'etips', 'magp', 'frontp', 'sunp', 'morn'];   /* pages with an upright-phone layout */
 function barW() {   // width the side bar takes; the pages sit to its right
   var t = document.getElementById('tabs');
+  if (PARENTS) return 0;
   return t && t.children.length && !document.body.classList.contains('night') ? Math.ceil(t.getBoundingClientRect().right) + 4 : 0;
 }
 function barH() { return 0; }   // the bar no longer sits on top
@@ -1857,7 +1870,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = -1, BDAY_PAGE = -1, pageAt = Date.now()
     if (instant) { track.offsetWidth; track.classList.remove('drag'); }
     for (var j = 0; j < n; j++) dots.children[j].className = j === PAGE ? 'on' : '';
     tabsDraw();
-    try { localStorage.setItem('page', PAGE); } catch (e) {}
+    if (!PARENTS) try { localStorage.setItem('page', PAGE); } catch (e) {}
     pageAt = Date.now();
     document.body.classList.toggle('pcal', PAGE === CAL_PAGE);   // calendar animations only run while it shows
     document.body.classList.toggle('pbday', PAGE === BDAY_PAGE);
@@ -2106,6 +2119,7 @@ function loadWeather() {
     .then(function (d) { W = d; renderWeather(); bigFoot(); $('status').textContent = 'Weather updated ' + new Date().toTimeString().slice(0, 5); })
     .catch(function (e) {
       // Open-Meteo unreachable from this device: use the copy GitHub saves every 15 minutes (weather.json).
+      if (PARENTS) { setTimeout(loadWeather, 60 * 1000); return; }   // weather.json is Northwood, not Hong Kong: try again in a minute
       return get('weather.json?t=' + Date.now()).then(function (d) {
         W = d; renderWeather(); bigFoot(); $('status').textContent = 'Weather (saved copy) ' + (d.saved || '');
       }).catch(function () {
