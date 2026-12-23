@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-23T05:45+00:00",
+ "updated": "2026-12-23T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Wednesday 23 December",
+  "greeting": "Good evening — Wednesday 23 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Ukraine and Russia agree US-brokered Christmas truces",
-      "d": "Three 48-hour ceasefires are due to start from Wednesday night, though Russian strikes killed at least six in Zaporizhzhia on Tuesday and wider peace talks remain stuck.",
-      "u": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html"
+      "t": "Trump hosts Israel's new PM Eisenkot, says no immediate Iran plan",
+      "d": "At Mar-a-Lago, Trump told Gadi Eisenkot there is no immediate plan for action on Iran and said he would back Israel against Hamas if it refuses to disarm. It was their first meeting since Eisenkot took office on 10 December.",
+      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
      },
      {
-      "t": "Hormuz attacks continue as Iran war drags on",
-      "d": "Iran says a tanker hit a mine and claims an attack on Kuwait, while US forces disabled a vessel. Oil jumped over 3%, with US crude near $84.",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+      "t": "Congress sends sweeping AI chip export curbs to Trump",
+      "d": "The House passed the Export Controls Modernization Act 331-0 after a unanimous Senate vote, giving Congress oversight of advanced chip exports and adding chip location checks. China has vowed countermeasures.",
+      "u": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
      },
      {
-      "t": "US Congress unanimously passes AI chip ban on China",
-      "d": "The bill turns limits on top AI chip exports to China into an outright licence ban. It now awaits Trump's signature, which is not certain.",
-      "u": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+      "t": "Clint Eastwood dies aged 96",
+      "d": "The actor and Oscar-winning director of Unforgiven and Million Dollar Baby died at home in California, his family said, closing a seven-decade Hollywood career.",
+      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
      }
     ]
    },
@@ -27,19 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Lebanese judge charges ex-president Aoun over port blast",
-      "d": "The first indictments over the 2020 Beirut explosion target former president Michel Aoun, ex-PM Hassan Diab and others, a long-awaited step for victims' families.",
-      "u": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+      "t": "Israel open to talks with Syria after Trump meeting",
+      "d": "Eisenkot said Israel agreed to a dialogue with Syria following his Florida talks with Trump, which also covered Iran and the Gaza plan.",
+      "u": "https://www.usnews.com/news/world/articles/2026-12-23/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
      },
      {
-      "t": "EU joins probe of deadly Serbian munitions blast",
-      "d": "EU experts head to Serbia after reports US intelligence links Russia's military spy agency to the Prva Iskra blast that killed at least 16. Moscow denies it.",
-      "u": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16"
-     },
-     {
-      "t": "More Gaza babies die of cold as aid stays blocked",
-      "d": "Two more infants died from cold as winter storms hit tents, and Israeli strikes killed at least 11 in a day, aid groups say.",
-      "u": "https://gulfnews.com/world/mena/gaza-infant-deaths-from-cold-rise-to-four-this-winter-1.500790693"
+      "t": "Catherine Pollard picked as caretaker UN chief",
+      "d": "The Security Council recommended the Guyanese official as interim secretary-general from 1 January to 28 February, after big-power splits blocked a permanent successor to Guterres.",
+      "u": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
      }
     ]
    },
@@ -47,19 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Chip stocks slide after China export bill",
-      "d": "Nvidia fell about 4.6% and chip-design firms Cadence and Synopsys dropped over 10%, dragging the Nasdaq down 1.1%. Rare-earth miners jumped on fears of Chinese retaliation.",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      "t": "US growth confirmed at strong 4.3% for third quarter",
+      "d": "The final estimate left third-quarter GDP growth unrevised, with consumer spending and company profits holding up despite higher interest rates.",
+      "u": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
      },
      {
-      "t": "Imperial Brands rejects sweetened tobacco takeover",
-      "d": "The UK tobacco group turned down a £38.50-a-share proposal from Altria and Japan Tobacco, saying it undervalues the firm. The bidders face a 24 December deadline.",
-      "u": "https://global.morningstar.com/en-gb/news/alliance-news/1797866388112301200/update-imperial-brands-rejects-new-tilt-from-altria-japan-tobacco"
+      "t": "Wall Street slips as chip curbs hit AI stocks",
+      "d": "The S&P 500 and Nasdaq fell after the export-control bill passed and S&P cut Nvidia's credit rating, reviving worries about the AI trade.",
+      "u": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
      },
      {
-      "t": "US consumer confidence drops sharply",
-      "d": "The Conference Board index fell 10.2 points to 92.2 in December, as high fuel prices from the Iran war weigh on households.",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      "t": "US consumer confidence slumps in December",
+      "d": "The Conference Board index dropped to 92.2 from 102.4, far below forecasts, while the 10-year Treasury yield stayed above 5%.",
+      "u": "https://www.riotimesonline.com/global-economy-briefing-december-23-2026/"
      }
     ]
    },
@@ -67,29 +62,24 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-      "d": "The new models claim better coding and analysis at unchanged prices, and Sonnet 5.6 becomes the free default for Claude users.",
-      "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "t": "SpaceX recovers both Starship stages for the first time",
+      "d": "On Flight 16, tower arms caught the Super Heavy booster and, about 22 hours later, the Starship upper stage, the first full recovery of an orbital rocket. A big step towards cheap reusable launches.",
+      "u": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
      },
      {
-      "t": "Meta sued over Muse AI reading Signal alerts",
-      "d": "A lawsuit claims Meta's Muse agent read encrypted Signal messages through Android notifications, raising privacy questions about AI agents on phones.",
-      "u": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+      "t": "S&P cuts Nvidia's credit rating over governance and exports",
+      "d": "S&P lowered Nvidia one notch to AA- with a negative outlook, citing management oversight concerns and scrutiny of possible export-control breaches.",
+      "u": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
      },
      {
-      "t": "OpenAI opens 'Voyager' early-access programme",
-      "d": "Selected firms and research groups get early access to new capabilities, starting with GPT-Ada for hard engineering and software projects.",
-      "u": "https://openai.com/index/voyager/"
+      "t": "Japan to curb foreign access to its data centre compute",
+      "d": "Tokyo plans to amend its trade law next year so remote overseas use of advanced computing in Japanese data centres falls under export controls, closing a loophole for military use.",
+      "u": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
      },
      {
-      "t": "Amazon brings AI shopping tips to iMessage",
-      "d": "Amazon's Instinct now sends Alexa product recommendations by iMessage and RCS in the US, without needing an Amazon account.",
-      "u": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
-     },
-     {
-      "t": "25,000 California nurses strike over AI in hospitals",
-      "d": "Kaiser Permanente nurses began a two-day strike, arguing AI tools threaten patient care, their judgment, privacy and jobs.",
-      "u": "https://www.democracynow.org/2026/12/22/headlines"
+      "t": "Intel warns AI could break encryption before quantum does",
+      "d": "Intel's CTO argues firms should move to post-quantum cryptography on the pace of AI progress, not quantum timelines, as AI may find weaknesses sooner.",
+      "u": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
      }
     ]
    },
@@ -97,19 +87,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Enzyme may clear toxic Parkinson's protein clumps",
-      "d": "Indian researchers found an enzyme that helps dissolve α-synuclein clumps linked to Parkinson's, improving cell survival in lab tests.",
-      "u": "https://www.brightsurf.com/news/1WRD64ZL/enzyme-that-tags-proteins-may-help-clean-up-toxic-clumps-in-parkinsons-disease.html"
+      "t": "Apollo 17 moon rocks hold a sulphur surprise",
+      "d": "Sealed samples show unusually low sulphur-33, unlike Earth. Scientists say it may point to an ancient lunar atmosphere or leftovers from Theia, the body thought to have hit early Earth.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
      },
      {
-      "t": "Nepal flood a warning for Himalayan valleys, UN says",
-      "d": "A glacier and rock collapse became a debris flow travelling almost 200km; UN scientists urge real-time cross-border warnings.",
-      "u": "https://www.brightsurf.com/news/LN24DPE1/nepals-deadly-flood-is-a-warning-for-himalayan-valleys-below-unstable-slopes-un-scientists-say.html"
+      "t": "Huge mosaic found where Aristotle taught Alexander",
+      "d": "Archaeologists at Mieza in northern Greece uncovered a 150-square-metre pebble mosaic at the gymnasium linked to Aristotle's school for the young Alexander the Great.",
+      "u": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
      },
      {
-      "t": "AI persuades more when people think it is human",
-      "d": "In a PNAS Nexus study, 29% changed false beliefs after chatbot corrections, but only when they believed they were talking to a human expert.",
-      "u": "https://www.brightsurf.com/news/LRDYZE58/ai-can-be-persuasiveespecially-when-people-think-it-is-a-human-expert.html"
+      "t": "Flu and Covid surge in Europe before Christmas",
+      "d": "In Greece flu admissions jumped 156% in a week, with Covid cases also rising; experts expect a January peak and warn holiday gatherings will speed spread.",
+      "u": "https://www.tovima.com/society/covid-19-cases-rise-in-greece-alongside-sharp-flu-surge-before-christmas/"
      }
     ]
    },
@@ -117,44 +107,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Government borrowing lower than expected in November",
-      "d": "Public borrowing was £8.7bn, below the £10.9bn forecast, a small boost for the Treasury after growth figures were revised down.",
-      "u": "https://www.lse.co.uk/news/uk-economic-growth-revised-down-in-q3-as-slowdown-signs-mount-b7bpx5lb65yz9eq.html"
+      "t": "Dover queues after French IT failure hit getaway",
+      "d": "Drivers waited up to 90 minutes at Dover on Wednesday morning after a French border system fault, on one of the busiest travel days of the year.",
+      "u": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
      },
      {
-      "t": "Mild but wet and windy Christmas week ahead",
-      "d": "The Met Office expects rain and strong winds, especially in Scotland and Northern Ireland, with temperatures possibly reaching 15C, as the getaway peaks today.",
-      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/mixed-weather-for-christmas-week"
+      "t": "RAC: today and Christmas Eve busiest days on roads",
+      "d": "About 4.2 million car trips are expected on each of 23 and 24 December, making this the second-busiest Christmas getaway on record.",
+      "u": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
      },
      {
-      "t": "Traffic pollution in UK cities halved in a decade",
-      "d": "University of Reading research finds NO2 fell about 5% a year as older vehicles left the roads, though many cities still exceed WHO limits.",
-      "u": "https://www.brightsurf.com/news/LVDOQ0XL/traffic-no2-pollution-has-halved-in-uk-cities-in-a-decade.html"
+      "t": "Very mild, windy Christmas ahead, no white Christmas",
+      "d": "The Met Office says temperatures could reach 15C, with strong winds and rain for some, especially Scotland, before colder air may return around Boxing Day.",
+      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-week-ahead-very-mild-temperatures-strong-winds-and-rain-for-some"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月23日星期三",
+  "greeting": "晚安 — 12月23日星期三",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "烏俄同意美國斡旋的聖誕停火",
-      "d": "美方斡旋的三次各48小時停火料周三晚起生效，但俄軍周二空襲札波羅熱至少六死，整體和談仍陷僵局。",
-      "u": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html"
+      "t": "特朗普接見以色列新總理艾森科特 稱對伊朗無即時計劃",
+      "d": "特朗普在海湖莊園與艾森科特會面，表示暫無對伊朗採取行動的即時計劃，又稱若哈馬斯拒絕解除武裝，會支持以色列。這是艾森科特本月10日上任後兩人首次會面。",
+      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
      },
      {
-      "t": "伊朗戰事持續 荷姆茲海峽襲擊不斷",
-      "d": "伊朗稱一艘油輪觸雷，又聲稱襲擊科威特；美軍則癱瘓一艘船隻。油價急升逾3%，美國原油約84美元。",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+      "t": "美國國會通過全面AI晶片出口管制 送交特朗普",
+      "d": "眾議院以331票對0票通過《出口管制現代化法案》，參議院早前一致通過。法案讓國會監督先進晶片出口，並要求晶片位置核查，中方揚言反制。",
+      "u": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
      },
      {
-      "t": "美國國會一致通過對華AI晶片禁令",
-      "d": "法案把先進AI晶片對華出口限制收緊為全面禁發許可證，現待特朗普簽署，但他會否簽署仍未明朗。",
-      "u": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+      "t": "荷里活巨星奇連伊士活逝世 終年96歲",
+      "d": "憑《殺無赦》及《登峰造擊》奪奧斯卡的演員兼導演奇連伊士活在加州家中離世，家人證實消息，為橫跨七十年的影壇生涯畫上句號。",
+      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
      }
     ]
    },
@@ -162,19 +152,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "黎巴嫩法官就港口大爆炸起訴前總統奧恩",
-      "d": "2020年貝魯特大爆炸首批起訴對象包括前總統奧恩、前總理迪亞卜等人，是遇難者家屬等候多年的一步。",
-      "u": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+      "t": "以色列與特朗普會面後 願與敘利亞展開對話",
+      "d": "艾森科特表示，與特朗普在佛羅里達會談後，以色列同意與敘利亞對話。雙方亦討論了伊朗及加沙計劃。",
+      "u": "https://www.usnews.com/news/world/articles/2026-12-23/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
      },
      {
-      "t": "歐盟協助調查塞爾維亞軍火廠致命爆炸",
-      "d": "有報道指美國情報認為俄羅斯軍情機構與Prva Iskra廠爆炸有關，事件至少16死；歐盟派專家到塞國協助調查，莫斯科否認。",
-      "u": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16"
-     },
-     {
-      "t": "加沙再有嬰兒凍死 援助仍受阻",
-      "d": "冬季風暴吹襲帳篷營地，再有兩名嬰兒凍死；援助組織指以軍一日內空襲至少11人死亡。",
-      "u": "https://gulfnews.com/world/mena/gaza-infant-deaths-from-cold-rise-to-four-this-winter-1.500790693"
+      "t": "聯合國安理會推舉波拉德出任臨時秘書長",
+      "d": "安理會推薦圭亞那籍官員波拉德於明年1月1日至2月28日署理秘書長，因大國分歧未能選出古特雷斯的正式繼任人。",
+      "u": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
      }
     ]
    },
@@ -182,19 +167,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "晶片股因對華出口法案急跌",
-      "d": "Nvidia跌約4.6%，晶片設計公司Cadence及Synopsys跌逾一成，拖累納指跌1.1%；市場憂中國報復，稀土股急升。",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      "t": "美國第三季經濟增長確認為4.3%",
+      "d": "最終數據顯示第三季GDP增長未有修訂，儘管利率上升，消費開支及企業盈利仍然穩健。",
+      "u": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
      },
      {
-      "t": "英美煙草商Imperial Brands再拒收購",
-      "d": "英國煙草集團拒絕Altria與日本煙草每股38.50英鎊的提議，指價格低估公司價值；收購方須於12月24日前決定。",
-      "u": "https://global.morningstar.com/en-gb/news/alliance-news/1797866388112301200/update-imperial-brands-rejects-new-tilt-from-altria-japan-tobacco"
+      "t": "晶片管制打擊AI股 美股下跌",
+      "d": "出口管制法案通過，加上標普下調Nvidia信貸評級，標普500指數及納指下跌，市場再度憂慮AI股熱潮。",
+      "u": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
      },
      {
-      "t": "美國消費者信心大跌",
-      "d": "世界大型企業聯合會12月指數急跌10.2點至92.2，伊朗戰事推高燃油價格，加重家庭負擔。",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      "t": "美國12月消費者信心急挫",
+      "d": "世界大型企業研究會指數由102.4跌至92.2，遠遜預期；10年期美債孳息仍高於5厘。",
+      "u": "https://www.riotimesonline.com/global-economy-briefing-december-23-2026/"
      }
     ]
    },
@@ -202,29 +187,24 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic推出Claude Opus 5.6及Sonnet 5.6",
-      "d": "新模型聲稱編程及分析能力提升，價格不變；Sonnet 5.6成為Claude免費用戶預設模型。",
-      "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "t": "SpaceX首次成功回收Starship兩節火箭",
+      "d": "第16次試飛中，發射塔機械臂先接住Super Heavy助推器，約22小時後再接住Starship上節，是首次完整回收軌道火箭，向廉價重用發射邁進一大步。",
+      "u": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
      },
      {
-      "t": "Meta被指Muse AI讀取Signal通知遭起訴",
-      "d": "訴訟指Meta的Muse AI代理透過Android通知讀取加密Signal訊息，引起外界關注手機AI代理的私隱問題。",
-      "u": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+      "t": "標普以管治及出口問題下調Nvidia信貸評級",
+      "d": "標普將Nvidia評級下調一級至AA-，展望負面，理由是管理層監督問題及可能違反出口管制的調查。",
+      "u": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
      },
      {
-      "t": "OpenAI推出「Voyager」搶先試用計劃",
-      "d": "精選企業及研究機構可搶先使用新功能，首先開放用於複雜工程及軟件項目的GPT-Ada。",
-      "u": "https://openai.com/index/voyager/"
+      "t": "日本擬限制海外使用其數據中心算力",
+      "d": "日本計劃明年修訂外匯及外貿法，將海外遙距使用日本數據中心先進算力納入出口管制，堵塞可被用於軍事的漏洞。",
+      "u": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
      },
      {
-      "t": "Amazon經iMessage提供AI購物建議",
-      "d": "Amazon的Instinct現於美國透過iMessage及RCS發送Alexa購物推介，毋須Amazon帳戶。",
-      "u": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
-     },
-     {
-      "t": "加州二萬五千名護士罷工 反對醫院用AI",
-      "d": "Kaiser Permanente護士展開兩日罷工，指AI工具威脅病人護理、專業判斷、私隱及職位。",
-      "u": "https://www.democracynow.org/2026/12/22/headlines"
+      "t": "Intel警告AI或早於量子電腦破解加密",
+      "d": "Intel技術總監指企業應按AI進展而非量子電腦時間表轉用後量子加密，因AI可能更早找到加密弱點。",
+      "u": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
      }
     ]
    },
@@ -232,19 +212,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "酵素或可清除柏金遜症毒性蛋白團塊",
-      "d": "印度研究人員發現一種酵素，有助溶解與柏金遜症相關的α-突觸核蛋白團塊，實驗中提升細胞存活率。",
-      "u": "https://www.brightsurf.com/news/1WRD64ZL/enzyme-that-tags-proteins-may-help-clean-up-toxic-clumps-in-parkinsons-disease.html"
+      "t": "阿波羅17號月球岩石含異常硫成分",
+      "d": "密封樣本的硫-33含量異常低，與地球不同。科學家認為或反映月球曾有古老大氣層，或是撞擊早期地球的天體「忒伊亞」的殘留。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
      },
      {
-      "t": "聯合國：尼泊爾洪災為喜馬拉雅山谷敲警鐘",
-      "d": "冰川及岩石崩塌形成泥石流，奔流近200公里；聯合國科學家促建立跨境實時預警。",
-      "u": "https://www.brightsurf.com/news/LN24DPE1/nepals-deadly-flood-is-a-warning-for-himalayan-valleys-below-unstable-slopes-un-scientists-say.html"
+      "t": "亞里士多德授課之地發現巨型馬賽克",
+      "d": "考古學家在希臘北部米埃扎發現一幅150平方米的卵石馬賽克，位於據信亞里士多德教導少年亞歷山大大帝的學園。",
+      "u": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
      },
      {
-      "t": "人們以為對方是真人時 AI更具說服力",
-      "d": "PNAS Nexus研究發現，29%人經聊天機械人糾正後改變錯誤觀念，但只限於他們以為對方是人類專家時。",
-      "u": "https://www.brightsurf.com/news/LRDYZE58/ai-can-be-persuasiveespecially-when-people-think-it-is-a-human-expert.html"
+      "t": "聖誕前歐洲流感及新冠個案急升",
+      "d": "希臘流感入院人數一周內急升156%，新冠個案亦上升；專家預計明年1月見頂，警告節日聚會會加快傳播。",
+      "u": "https://www.tovima.com/society/covid-19-cases-rise-in-greece-alongside-sharp-flu-surge-before-christmas/"
      }
     ]
    },
@@ -252,19 +232,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國11月借貸低於預期",
-      "d": "公共借貸為87億英鎊，低於預期的109億；經濟增長數據遭下調之際，為財政部帶來些微喘息。",
-      "u": "https://www.lse.co.uk/news/uk-economic-growth-revised-down-in-q3-as-slowdown-signs-mount-b7bpx5lb65yz9eq.html"
+      "t": "法國電腦系統故障 多佛港大排長龍",
+      "d": "法國邊境系統週三早上故障，多佛港車輛輪候長達90分鐘，正值一年中最繁忙的出行日子之一。",
+      "u": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
      },
      {
-      "t": "聖誕週天氣溫和 但多風雨",
-      "d": "英國氣象局預料蘇格蘭及北愛爾蘭尤其多風雨，氣溫或達15度；今日是聖誕出行高峰。",
-      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/mixed-weather-for-christmas-week"
+      "t": "RAC：今日及平安夜為路面最繁忙日子",
+      "d": "預計12月23日及24日每日約有420萬架次汽車出行，成為有紀錄以來第二繁忙的聖誕出行潮。",
+      "u": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
      },
      {
-      "t": "英國城市交通污染十年減半",
-      "d": "雷丁大學研究指，隨舊車淘汰，二氧化氮每年下降約5%，但不少城市仍超出世衞標準。",
-      "u": "https://www.brightsurf.com/news/LVDOQ0XL/traffic-no2-pollution-has-halved-in-uk-cities-in-a-decade.html"
+      "t": "聖誕將非常和暖兼大風 白色聖誕無望",
+      "d": "英國氣象局表示氣溫或達15度，部分地區尤其蘇格蘭有強風及雨，節禮日前後或轉冷。",
+      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-week-ahead-very-mild-temperatures-strong-winds-and-rain-for-some"
      }
     ]
    }
@@ -272,80 +252,76 @@
  },
  "sources": [
   {
-   "title": "The Independent",
-   "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html"
+   "title": "Trump hosts Israel's new PM Eisenkot, says no immediate Iran plan",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+   "title": "Congress sends sweeping AI chip export curbs to Trump",
+   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
   },
   {
-   "title": "SCMP",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+   "title": "Clint Eastwood dies aged 96",
+   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+   "title": "Israel open to talks with Syria after Trump meeting",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-23/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
   },
   {
-   "title": "Euronews",
-   "url": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16"
+   "title": "Catherine Pollard picked as caretaker UN chief",
+   "url": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
   },
   {
-   "title": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/gaza-infant-deaths-from-cold-rise-to-four-this-winter-1.500790693"
+   "title": "US growth confirmed at strong 4.3% for third quarter",
+   "url": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
   },
   {
-   "title": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+   "title": "Wall Street slips as chip curbs hit AI stocks",
+   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
   },
   {
-   "title": "Morningstar / Alliance News",
-   "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797866388112301200/update-imperial-brands-rejects-new-tilt-from-altria-japan-tobacco"
+   "title": "US consumer confidence slumps in December",
+   "url": "https://www.riotimesonline.com/global-economy-briefing-december-23-2026/"
   },
   {
-   "title": "Anthropic",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   "title": "SpaceX recovers both Starship stages for the first time",
+   "url": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
   },
   {
-   "title": "Bloomberg Law",
-   "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+   "title": "S&P cuts Nvidia's credit rating over governance and exports",
+   "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
   },
   {
-   "title": "OpenAI",
-   "url": "https://openai.com/index/voyager/"
+   "title": "Japan to curb foreign access to its data centre compute",
+   "url": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
   },
   {
-   "title": "Amazon",
-   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+   "title": "Intel warns AI could break encryption before quantum does",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
   },
   {
-   "title": "Democracy Now!",
-   "url": "https://www.democracynow.org/2026/12/22/headlines"
+   "title": "Apollo 17 moon rocks hold a sulphur surprise",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
   },
   {
-   "title": "Brightsurf / EurekAlert",
-   "url": "https://www.brightsurf.com/news/1WRD64ZL/enzyme-that-tags-proteins-may-help-clean-up-toxic-clumps-in-parkinsons-disease.html"
+   "title": "Huge mosaic found where Aristotle taught Alexander",
+   "url": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
   },
   {
-   "title": "Brightsurf / EurekAlert",
-   "url": "https://www.brightsurf.com/news/LN24DPE1/nepals-deadly-flood-is-a-warning-for-himalayan-valleys-below-unstable-slopes-un-scientists-say.html"
+   "title": "Flu and Covid surge in Europe before Christmas",
+   "url": "https://www.tovima.com/society/covid-19-cases-rise-in-greece-alongside-sharp-flu-surge-before-christmas/"
   },
   {
-   "title": "Brightsurf / EurekAlert",
-   "url": "https://www.brightsurf.com/news/LRDYZE58/ai-can-be-persuasiveespecially-when-people-think-it-is-a-human-expert.html"
+   "title": "Dover queues after French IT failure hit getaway",
+   "url": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
   },
   {
-   "title": "LSE.co.uk",
-   "url": "https://www.lse.co.uk/news/uk-economic-growth-revised-down-in-q3-as-slowdown-signs-mount-b7bpx5lb65yz9eq.html"
+   "title": "RAC: today and Christmas Eve busiest days on roads",
+   "url": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
   },
   {
-   "title": "Met Office",
-   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/mixed-weather-for-christmas-week"
-  },
-  {
-   "title": "Brightsurf / EurekAlert",
-   "url": "https://www.brightsurf.com/news/LVDOQ0XL/traffic-no2-pollution-has-halved-in-uk-cities-in-a-decade.html"
+   "title": "Very mild, windy Christmas ahead, no white Christmas",
+   "url": "https://www.metoffice.gov.uk/blog/2026/christmas-week-ahead-very-mild-temperatures-strong-winds-and-rain-for-some"
   }
  ]
 }
