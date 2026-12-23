@@ -28,13 +28,6 @@
   "place": "英國"
  },
  {
-  "src": "photos/A4A38F6F-0747-43EE-BD8F-BC591191864E.jpg",
-  "text": "",
-  "when": "7月30日",
-  "taken": "2026-07-30T18:54:23Z",
-  "place": "約瑟夫城，布拉格"
- },
- {
   "src": "photos/22ED3AF6-6006-4688-B098-5F3C42AA01EE.jpg",
   "text": "",
   "when": "7月30日",
@@ -156,20 +149,6 @@
   "place": "久留米市，福岡縣"
  },
  {
-  "src": "photos/526112E4-8498-434B-9339-4F9650244666.jpg",
-  "text": "",
-  "when": "8月3日",
-  "taken": "2025-08-03T09:26:30Z",
-  "place": "福津市，福岡縣"
- },
- {
-  "src": "photos/7988CDC0-CC72-4350-859B-D9E2D4E9A846.jpg",
-  "text": "",
-  "when": "8月3日",
-  "taken": "2025-08-03T08:57:14Z",
-  "place": "宮司元町，福津市"
- },
- {
   "src": "photos/125D1DC7-4BAA-493E-BF82-F95C3FAFD455.jpg",
   "text": "",
   "when": "8月3日",
@@ -240,13 +219,6 @@
   "video": "photos/36DC8D0C-BB56-4348-969B-CF642D87253F.mp4"
  },
  {
-  "src": "photos/F61F0B22-85D4-4C27-93B1-8ECC5B2553D9.jpg",
-  "text": "",
-  "when": "5月28日",
-  "taken": "2024-05-28T11:54:09Z",
-  "place": "贊代克，北荷蘭"
- },
- {
   "src": "photos/907EFF5F-2E8F-45E0-9C1D-4280721DEF9A.jpg",
   "text": "",
   "when": "5月28日",
@@ -273,20 +245,6 @@
   "when": "5月27日",
   "taken": "2024-05-27T14:40:48Z",
   "video": "photos/C80D48B1-52D3-4589-8AA7-AD50717A9820.mp4"
- },
- {
-  "src": "photos/24ED1D02-5F4D-46E9-8A9B-5B293F23ACFF.jpg",
-  "text": "",
-  "when": "4月11日",
-  "taken": "2024-04-11T09:48:43Z",
-  "place": "赤鱲角，香港"
- },
- {
-  "src": "photos/13E11837-A8F4-4109-AEA8-1BE9756585C6.jpg",
-  "text": "",
-  "when": "4月9日",
-  "taken": "2024-04-09T05:40:11Z",
-  "place": "旺角，香港"
  },
  {
   "src": "photos/BAF50F84-85A0-46DD-96AA-D6BBEF6C8F7C.jpg",
@@ -420,5 +378,45 @@
   "when": "4月6日",
   "taken": "2018-04-06T13:46:43Z",
   "place": "真田山町，大阪市"
+ },
+ {
+  "src": "photos/F68EF3E7-6D04-4136-A065-64CCFE1B62EA.jpg",
+  "text": "",
+  "when": "4月1日",
+  "taken": "2018-04-01T10:39:22Z",
+  "place": "リパーパレス白川，京都市"
+ },
+ {
+  "src": "photos/3358AACE-31D4-4239-92F3-F0BA01D7A1F8.jpg",
+  "text": "",
+  "when": "4月1日",
+  "taken": "2018-04-01T04:35:08Z",
+  "place": "下京區，京都市"
+ },
+ {
+  "src": "photos/AE395A8D-F95A-440E-AE3B-05CCF7712E76.jpg",
+  "text": "",
+  "when": "4月1日",
+  "taken": "2018-04-01T00:14:20Z"
+ },
+ {
+  "src": "photos/B56C4311-89C3-4230-8A5D-AC0D62425062.jpg",
+  "text": "",
+  "when": "3月31日",
+  "taken": "2018-03-31T08:37:43Z",
+  "place": "泉佐野市，大阪府"
+ },
+ {
+  "src": "photos/CA32A016-B622-456F-92AD-931B01935007.jpg",
+  "text": "",
+  "when": "2月19日",
+  "taken": "2018-02-19T08:13:46Z",
+  "place": "新龍里，臺北市"
+ },
+ {
+  "src": "photos/50C54BAE-07F7-4546-8046-7F61D0D3EBD3.jpg",
+  "text": "",
+  "when": "8月19日",
+  "taken": "2017-08-19T06:21:17Z"
  }
 ]
