@@ -1691,6 +1691,7 @@ if (PARENTS) {
   document.body.classList.add('parents');
   Object.assign(CONFIG, { city: 'Hong Kong', cityZh: '香港 ', lat: 22.3027, lon: 114.1772, timezone: 'Asia/Hong_Kong',
     secondCity: '倫敦', secondZone: 'Europe/London', heat: null, football: null, party: null, night: null,   // the parents' page has its own night clock
+    cute: { every: [6, 12], cold: 4, dog: [0, 0] },   // no 波波 on the parents' screen (Billy, 2026-12-23)
     groups: [{ n: '🏠 Home', rotate: true, pages: [PARENT_PAGE] }], rotate: { secs: 0, pages: [PARENT_PAGE] } });
   CONFIG.hide = [].map.call(document.getElementById('track').children, function (e) { return e.id; }).filter(function (id) { return id !== PARENT_PAGE; });
 }
