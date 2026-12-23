@@ -661,8 +661,9 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     var f = $(PAGES[i]).querySelector('iframe.dash'); if (f && !f.src) f.src = f.getAttribute('data-src');
     try { $('gameFrame').contentWindow.pageOn(i === 7); } catch (e) {}   // the game stops when its page goes
   }
+  var photosFrom = Date.now();
   function setPage(i) {
-    frameOn(i);
+    frameOn(i); if (i === 0 && page !== 0) photosFrom = Date.now();
     page = i; if (i && idx >= 0 && $('photos').children[idx]) HomeSound.stop($('photos').children[idx]);
     for (var k = 0; k < PAGES.length; k++) { $(PAGES[k]).className = $(PAGES[k]).className.replace(/\s*on/g, '') + (k === i ? ' on' : ''); $('dots').children[k].className = k === i ? 'on' : ''; }
     document.body.className = document.body.className.replace(/\s*(compact|cwx)/g, '') + (i ? ' compact' : '') + (i === 3 ? ' cwx' : '');
@@ -674,12 +675,12 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     timer = setTimeout(function () {
       if (busy() || (page === 0 && HomeSound.playing())) { loop(); return; }   // a video plays to its end
       step(); loop();
-    }, (page === 0 ? S.photoSec : page === 4 ? S.infoSec * 2 : page >= 8 ? 60 : page >= 5 ? 120 : S.infoSec) * 1000);
+    }, (page === 0 ? S.photoSec : page === 4 ? 300 : 60) * 1000);   // Billy, 2026-12-23: home 5 min, photos 5 min, others 1 min
   }
   function step() {
     var els = $('photos').children; if (idx >= 0 && els[idx]) HomeSound.stop(els[idx]);
     if (page === 3) { setPage(0); nextPhoto(); return; }
-    if (page === 0) { shown++; if (shown % S.every === 0) { info++; setPage(INFO[(info - 1) % INFO.length]); } else nextPhoto(); }
+    if (page === 0) { if (Date.now() - photosFrom >= 300000) { info++; setPage(INFO[(info - 1) % INFO.length]); } else nextPhoto(); }   // photos for 5 minutes
     else if (page === 4) setPage(3);   // home -> UK | HK weather -> photos
     else setPage(4);
   }
