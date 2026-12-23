@@ -753,7 +753,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     $('bOk').disabled = true;
     fetch('https://api.github.com/repos/' + REPO + '/dispatches', { method: 'POST',
       headers: { 'Authorization': 'Bearer ' + key, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' },
-      body: JSON.stringify({ event_type: 'board-post', client_payload: { who: '爺爺嫲嫲', text: '收到 ❤️' } }) })
+      body: JSON.stringify({ event_type: 'board-post', client_payload: { who: '公公婆婆', text: '收到 ❤️' } }) })
       .then(function (r) { $('bOk').disabled = false; $('bpop').hidden = true; toast(r.ok ? '✅ 已經話咗俾 Billy 知' : '傳送唔到，遲啲再試'); })
       .catch(function () { $('bOk').disabled = false; toast('冇網絡，遲啲再試'); });
   };
@@ -832,7 +832,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
 
   // previews
   if (S.demo === 'warn') { HK = HK || {}; setTimeout(function () { HK.warn = { WTCSGNL: { name: '八號東北烈風或暴風信號', code: 'TC8NE', actionCode: 'ISSUE' }, WRAIN: { name: '紅色暴雨警告信號', code: 'WRAINR', actionCode: 'ISSUE' } }; store('warnSeen', ''); drawAll(); }, 2500); }
-  if (S.demo === 'board') setTimeout(function () { BOARD = [{ id: 'demo' + Date.now(), who: '仔仔', text: '爺爺嫲嫲，我今日考試攞咗一百分！💯', at: new Date(Date.now() - 4 * 60000).toISOString() }]; drawToday(); boardPop(true); $('bOk').hidden = false; }, 2500);
+  if (S.demo === 'board') setTimeout(function () { BOARD = [{ id: 'demo' + Date.now(), who: '仔仔', text: '公公婆婆，我今日考試攞咗一百分！💯', at: new Date(Date.now() - 4 * 60000).toISOString() }]; drawToday(); boardPop(true); $('bOk').hidden = false; }, 2500);
   if (S.demo === 'call') setTimeout(function () { openSheet(true); }, 1500);
 })();
 </script>

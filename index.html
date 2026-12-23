@@ -4375,7 +4375,7 @@ checkUpdate(); setInterval(checkUpdate, 5 * 60 * 1000);
    calendar passcode when CALENDAR_KEY is set. A new message pops up over whatever page is showing
    (held until 7am at night), then stays as a sticky note on the clock for 2 days. Tap the note to see
    all messages, post one from the iPad, or remove one. */
-var BOARD = [], boardLocked = null, BOARD_WHO = PARENTS ? ['爺爺', '嫲嫲'] : ['爸爸', '媽媽', '仔仔', '女女'];
+var BOARD = [], boardLocked = null, BOARD_WHO = PARENTS ? ['公公', '婆婆'] : ['爸爸', '媽媽', '仔仔', '女女'];
 window.BOARD_BUSY = false; window.BOARD_WAITING = 0;
 function bAgo(at) {
   var m = Math.round((Date.now() - Date.parse(at)) / 60000);
