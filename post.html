@@ -34,7 +34,7 @@
 <body>
 <h1>📌 留言板</h1>
 <div class="sub">貼到屋企 iPad 上面 · Post a note to the home iPad</div>
-<div class="to" id="to"><button type="button" data-to="">🏠 屋企 iPad</button><button type="button" data-to="parents">👴👵 香港爺爺嫲嫲</button></div>
+<div class="to" id="to"><button type="button" data-to="">🏠 屋企 iPad</button><button type="button" data-to="parents">👴👵 香港公公婆婆</button></div>
 <div class="who" id="who"></div>
 <textarea id="text" maxlength="200" placeholder="寫留言… e.g. 今晚食火鍋 🍲"></textarea>
 <div class="quick" id="quick"></div>
@@ -70,7 +70,7 @@ $('send').onclick = function () {
     $('send').disabled = false;
     if (r.status === 401 || r.status === 403 || r.status === 404) { store('ghKey', null); $('msg').textContent = 'GitHub key 唔啱，再試一次 · The key didn\'t work'; return; }
     if (!r.ok) { $('msg').textContent = '傳送唔到 (' + r.status + ') · Couldn\'t send'; return; }
-    $('text').value = ''; $('msg').textContent = store('boardTo') === 'parents' ? '✅ 貼咗！一兩分鐘後爺爺嫲嫲部 iPad 會彈出嚟同讀出嚟 · Posted to Hong Kong' : '✅ 貼咗！一兩分鐘後 iPad 會彈出嚟 · Posted';
+    $('text').value = ''; $('msg').textContent = store('boardTo') === 'parents' ? '✅ 貼咗！一兩分鐘後公公婆婆部 iPad 會彈出嚟同讀出嚟 · Posted to Hong Kong' : '✅ 貼咗！一兩分鐘後 iPad 會彈出嚟 · Posted';
   }).catch(function () { $('send').disabled = false; $('msg').textContent = '冇網絡 · No connection'; });
 };
 </script>
