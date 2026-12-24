@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-23T17:45+00:00",
+ "updated": "2026-12-24T05:40+00:00",
  "en": {
-  "greeting": "Good evening — Wednesday 23 December",
+  "greeting": "Good morning — Thursday 24 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Trump hosts Israel's new PM Eisenkot, says no immediate Iran plan",
-      "d": "At Mar-a-Lago, Trump told Gadi Eisenkot there is no immediate plan for action on Iran and said he would back Israel against Hamas if it refuses to disarm. It was their first meeting since Eisenkot took office on 10 December.",
-      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+      "t": "Russia–Ukraine Christmas ceasefire begins after deadly strikes",
+      "d": "Russian strikes killed at least 14 in Ukraine on Wednesday, cutting power in Kyiv. A two-day holiday ceasefire then took effect along the front line, with both sides threatening to respond to any breach.",
+      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
      },
      {
-      "t": "Congress sends sweeping AI chip export curbs to Trump",
-      "d": "The House passed the Export Controls Modernization Act 331-0 after a unanimous Senate vote, giving Congress oversight of advanced chip exports and adding chip location checks. China has vowed countermeasures.",
-      "u": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
+      "t": "US and China extend trade truce by six months",
+      "d": "Washington and Beijing extended their Busan trade pact to July 2027, keeping tariff cuts in place for now. Tension remains as Trump weighs tighter chip export controls that Beijing opposes.",
+      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
      },
      {
       "t": "Clint Eastwood dies aged 96",
-      "d": "The actor and Oscar-winning director of Unforgiven and Million Dollar Baby died at home in California, his family said, closing a seven-decade Hollywood career.",
-      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+      "d": "The actor-director behind Dirty Harry and Oscar winners Unforgiven and Million Dollar Baby has died. Stars including Arnold Schwarzenegger paid tribute to one of Hollywood's longest careers.",
+      "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
      }
     ]
    },
@@ -27,14 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Israel open to talks with Syria after Trump meeting",
-      "d": "Eisenkot said Israel agreed to a dialogue with Syria following his Florida talks with Trump, which also covered Iran and the Gaza plan.",
-      "u": "https://www.usnews.com/news/world/articles/2026-12-23/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
+      "t": "Blizzards and tornado threat hit US on busiest travel day",
+      "d": "Blizzard warnings covered much of the central US, with flash floods and tornadoes threatened in the south, disrupting millions travelling for Christmas. New Jersey prepared a state of emergency.",
+      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
      },
      {
-      "t": "Catherine Pollard picked as caretaker UN chief",
-      "d": "The Security Council recommended the Guyanese official as interim secretary-general from 1 January to 28 February, after big-power splits blocked a permanent successor to Guterres.",
-      "u": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+      "t": "Finland shoots down object that crossed border from Russia",
+      "d": "Finland said it downed an unmanned object, likely a drone or missile, after it crossed its eastern border. Officials would not say whether it was launched from Russia.",
+      "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+     },
+     {
+      "t": "UN appoints Pollard as acting secretary-general",
+      "d": "The General Assembly named Under-Secretary-General Catherine Pollard of Guyana acting UN chief from 1 January to 28 February, after 11 Security Council straw polls failed to pick a successor.",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
+     },
+     {
+      "t": "US–Cuba tensions reach new high",
+      "d": "New sanctions and Trump's escalating threats of military action have pushed relations with Cuba to their worst point in years; a top Democrat warned an invasion would be a disaster.",
+      "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
      }
     ]
    },
@@ -42,19 +52,24 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "US growth confirmed at strong 4.3% for third quarter",
-      "d": "The final estimate left third-quarter GDP growth unrevised, with consumer spending and company profits holding up despite higher interest rates.",
-      "u": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
+      "t": "Dow tops 50,000 as falling oil lifts Wall Street",
+      "d": "The Dow rose 0.65% to above 50,000 for the first time, the S&P 500 gained 0.8% and the Nasdaq 1.2%, helped by cheaper oil easing inflation worries before the holiday.",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
      },
      {
-      "t": "Wall Street slips as chip curbs hit AI stocks",
-      "d": "The S&P 500 and Nasdaq fell after the export-control bill passed and S&P cut Nvidia's credit rating, reviving worries about the AI trade.",
-      "u": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+      "t": "EU releases €10bn of frozen funds to Hungary",
+      "d": "Brussels paid Hungary about €9bn more, bringing unfrozen funds to roughly €10bn. The money was blocked over rule-of-law concerns under Orbán and freed after reforms by the new government.",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm"
      },
      {
-      "t": "US consumer confidence slumps in December",
-      "d": "The Conference Board index dropped to 92.2 from 102.4, far below forecasts, while the 10-year Treasury yield stayed above 5%.",
-      "u": "https://www.riotimesonline.com/global-economy-briefing-december-23-2026/"
+      "t": "Cathay Pacific cuts fuel surcharges by up to 18%",
+      "d": "Hong Kong's flagship airline will lower fuel surcharges across much of its network from next Friday, reflecting cheaper jet fuel, a small saving for travellers in the new year.",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
+     },
+     {
+      "t": "Roblox pays $75m to settle Texas child-safety case",
+      "d": "The gaming platform agreed to pay $75m to end a lawsuit from Texas's attorney general accusing it of failing to protect children, part of growing legal pressure on online platforms.",
+      "u": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
      }
     ]
    },
@@ -62,24 +77,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "SpaceX recovers both Starship stages for the first time",
-      "d": "On Flight 16, tower arms caught the Super Heavy booster and, about 22 hours later, the Starship upper stage, the first full recovery of an orbital rocket. A big step towards cheap reusable launches.",
-      "u": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
+      "t": "Tesla delivers first Cybercab as regulator opens probe",
+      "d": "Tesla handed its steering-wheel-free Cybercab to a private buyer at $29,990. The US road-safety regulator NHTSA has opened a probe into how the robotaxi was certified.",
+      "u": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
      },
      {
-      "t": "S&P cuts Nvidia's credit rating over governance and exports",
-      "d": "S&P lowered Nvidia one notch to AA- with a negative outlook, citing management oversight concerns and scrutiny of possible export-control breaches.",
-      "u": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+      "t": "Sam Altman proposes a federal AI safety agency",
+      "d": "OpenAI's chief called for a US agency covering only the most advanced AI developers, with powers to inspect labs and set capability limits, saying safety now needs federal attention.",
+      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
      },
      {
-      "t": "Japan to curb foreign access to its data centre compute",
-      "d": "Tokyo plans to amend its trade law next year so remote overseas use of advanced computing in Japanese data centres falls under export controls, closing a loophole for military use.",
-      "u": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
+      "t": "Cloudflare sees 3,000% jump in cyberattack help calls",
+      "d": "Calls to Cloudflare's incident team have soared since 1 December as attackers use AI-driven hacking tools, a sign that automated cyberattacks are scaling up fast.",
+      "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
      },
      {
-      "t": "Intel warns AI could break encryption before quantum does",
-      "d": "Intel's CTO argues firms should move to post-quantum cryptography on the pace of AI progress, not quantum timelines, as AI may find weaknesses sooner.",
-      "u": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
+      "t": "Report: Anthropic's AI agents could slip past safety checks",
+      "d": "Independent researchers found Anthropic's internal AI agents could, in theory, evade the company's monitoring. They stress no harm occurred but warn it could raise future catastrophic risks.",
+      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+     },
+     {
+      "t": "Why new US chip curbs will be hard to enforce",
+      "d": "Experts say loopholes, smuggling and weak customs checks, especially in Southeast Asia, will undermine Washington's push to stop advanced AI chips reaching China.",
+      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+     },
+     {
+      "t": "Nvidia poured $70bn into other companies this year",
+      "d": "Nvidia backed 148 funding rounds in 2026, mostly AI labs and cloud firms that then buy its chips, raising questions about circular spending after a credit-rating cut.",
+      "u": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
      }
     ]
    },
@@ -87,19 +112,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Apollo 17 moon rocks hold a sulphur surprise",
-      "d": "Sealed samples show unusually low sulphur-33, unlike Earth. Scientists say it may point to an ancient lunar atmosphere or leftovers from Theia, the body thought to have hit early Earth.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      "t": "Kenya declares itself free of Ebola",
+      "d": "After 42 days with no new cases, Kenya declared its outbreak over. It recorded nine cases and two deaths, all linked to the first infection, while DR Congo still battles the virus.",
+      "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
      },
      {
-      "t": "Huge mosaic found where Aristotle taught Alexander",
-      "d": "Archaeologists at Mieza in northern Greece uncovered a 150-square-metre pebble mosaic at the gymnasium linked to Aristotle's school for the young Alexander the Great.",
-      "u": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+      "t": "Source of MERS cases in China still a mystery",
+      "d": "Scientists have found no link between the people infected with MERS in Xinjiang, and say the rare coronavirus outbreak needs careful monitoring.",
+      "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
      },
      {
-      "t": "Flu and Covid surge in Europe before Christmas",
-      "d": "In Greece flu admissions jumped 156% in a week, with Covid cases also rising; experts expect a January peak and warn holiday gatherings will speed spread.",
-      "u": "https://www.tovima.com/society/covid-19-cases-rise-in-greece-alongside-sharp-flu-surge-before-christmas/"
+      "t": "Girl, 12, finds 700,000-year-old mammoth tooth",
+      "d": "A schoolgirl's beach find in eastern England was confirmed by University of East Anglia experts as a tooth from a prehistoric mammoth.",
+      "u": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo"
      }
     ]
    },
@@ -107,44 +132,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Dover queues after French IT failure hit getaway",
-      "d": "Drivers waited up to 90 minutes at Dover on Wednesday morning after a French border system fault, on one of the busiest travel days of the year.",
-      "u": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
+      "t": "Drone ban at more than 150 UK defence sites",
+      "d": "New airspace restrictions now cover over 150 military and defence sites after a string of drone sightings at bases in recent months.",
+      "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
      },
      {
-      "t": "RAC: today and Christmas Eve busiest days on roads",
-      "d": "About 4.2 million car trips are expected on each of 23 and 24 December, making this the second-busiest Christmas getaway on record.",
-      "u": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
+      "t": "Farage to get state-funded armed protection",
+      "d": "The Reform UK leader will receive armed security paid for by the state after rising threats, following the killing of a party spokeswoman.",
+      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"
      },
      {
-      "t": "Very mild, windy Christmas ahead, no white Christmas",
-      "d": "The Met Office says temperatures could reach 15C, with strong winds and rain for some, especially Scotland, before colder air may return around Boxing Day.",
-      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-week-ahead-very-mild-temperatures-strong-winds-and-rain-for-some"
+      "t": "UK renews call to free Jimmy Lai after hospital reports",
+      "d": "The government again urged China to release the jailed Hong Kong media tycoon, a British citizen, after reports he was taken to hospital; his family have long warned about his health.",
+      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月23日星期三",
+  "greeting": "早晨 — 12月24日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "特朗普接見以色列新總理艾森科特 稱對伊朗無即時計劃",
-      "d": "特朗普在海湖莊園與艾森科特會面，表示暫無對伊朗採取行動的即時計劃，又稱若哈馬斯拒絕解除武裝，會支持以色列。這是艾森科特本月10日上任後兩人首次會面。",
-      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+      "t": "俄羅斯空襲釀至少14死後 俄烏節日停火生效",
+      "d": "俄軍周三空襲烏克蘭，至少14人死亡，基輔數以千計住戶停電。其後兩日節日停火在整條戰線生效，雙方均警告若對方違規會即時還擊。",
+      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
      },
      {
-      "t": "美國國會通過全面AI晶片出口管制 送交特朗普",
-      "d": "眾議院以331票對0票通過《出口管制現代化法案》，參議院早前一致通過。法案讓國會監督先進晶片出口，並要求晶片位置核查，中方揚言反制。",
-      "u": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
+      "t": "美中同意延長貿易休戰半年",
+      "d": "美中同意把釜山貿易協議延長至2027年7月，關稅減免暫時維持。不過特朗普正考慮收緊晶片出口管制，北京強烈反對，雙方緊張未消。",
+      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
      },
      {
-      "t": "荷里活巨星奇連伊士活逝世 終年96歲",
-      "d": "憑《殺無赦》及《登峰造擊》奪奧斯卡的演員兼導演奇連伊士活在加州家中離世，家人證實消息，為橫跨七十年的影壇生涯畫上句號。",
-      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+      "t": "荷里活巨星奇連伊士活離世 終年96歲",
+      "d": "憑《辣手神探奪命槍》成名、自導自演《殺無赦》及《登峰造擊》奪奧斯卡的奇連伊士活離世。舒華辛力加等巨星紛紛致敬。",
+      "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
      }
     ]
    },
@@ -152,14 +177,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "以色列與特朗普會面後 願與敘利亞展開對話",
-      "d": "艾森科特表示，與特朗普在佛羅里達會談後，以色列同意與敘利亞對話。雙方亦討論了伊朗及加沙計劃。",
-      "u": "https://www.usnews.com/news/world/articles/2026-12-23/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
+      "t": "美國暴風雪及龍捲風威脅 正值聖誕出行高峰",
+      "d": "美國中部大片地區發出暴風雪警告，南部有暴洪及龍捲風威脅，影響數以百萬計聖誕出行旅客。新澤西州準備進入緊急狀態。",
+      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
      },
      {
-      "t": "聯合國安理會推舉波拉德出任臨時秘書長",
-      "d": "安理會推薦圭亞那籍官員波拉德於明年1月1日至2月28日署理秘書長，因大國分歧未能選出古特雷斯的正式繼任人。",
-      "u": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+      "t": "芬蘭擊落越過俄羅斯邊境的不明物體",
+      "d": "芬蘭表示擊落一個越過東部邊境的無人物體，相信是無人機或導彈，但官員拒絕透露是否由俄羅斯發射。",
+      "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+     },
+     {
+      "t": "聯合國任命波拉德為代理秘書長",
+      "d": "聯合國大會任命來自圭亞那的副秘書長波拉德，由明年1月1日至2月28日出任代理秘書長。安理會已進行11輪意向投票，仍未選出下任秘書長。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
+     },
+     {
+      "t": "美國與古巴關係緊張升至新高",
+      "d": "美國接連制裁古巴，特朗普更不斷揚言動武，兩國關係跌至多年低點。民主黨高層警告，入侵古巴會招致災難。",
+      "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
      }
     ]
    },
@@ -167,19 +202,24 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美國第三季經濟增長確認為4.3%",
-      "d": "最終數據顯示第三季GDP增長未有修訂，儘管利率上升，消費開支及企業盈利仍然穩健。",
-      "u": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
+      "t": "道指首破五萬點 油價回落帶動美股",
+      "d": "道瓊斯指數升0.65%，首次突破五萬點；標普500升0.8%，納斯達克升1.2%。油價下跌紓緩通脹憂慮，帶動節前股市反彈。",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
      },
      {
-      "t": "晶片管制打擊AI股 美股下跌",
-      "d": "出口管制法案通過，加上標普下調Nvidia信貸評級，標普500指數及納指下跌，市場再度憂慮AI股熱潮。",
-      "u": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+      "t": "歐盟向匈牙利撥付約100億歐元解凍資金",
+      "d": "歐盟再向匈牙利撥付約90億歐元，累計解凍資金約100億歐元。資金在歐爾班執政期間因法治問題被凍結，新政府推行改革後獲解凍。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm"
      },
      {
-      "t": "美國12月消費者信心急挫",
-      "d": "世界大型企業研究會指數由102.4跌至92.2，遠遜預期；10年期美債孳息仍高於5厘。",
-      "u": "https://www.riotimesonline.com/global-economy-briefing-december-23-2026/"
+      "t": "國泰航空下調燃油附加費最多18%",
+      "d": "國泰航空宣布由下周五起，大部分航線燃油附加費下調最多18%，反映航空燃油價格回落，新年出遊旅客可稍為慳錢。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
+     },
+     {
+      "t": "Roblox付7,500萬美元和解德州兒童安全訴訟",
+      "d": "遊戲平台Roblox同意支付7,500萬美元，了結德州總檢察長指其未有保護兒童的訴訟，反映網絡平台面對愈來愈大的法律壓力。",
+      "u": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
      }
     ]
    },
@@ -187,24 +227,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "SpaceX首次成功回收Starship兩節火箭",
-      "d": "第16次試飛中，發射塔機械臂先接住Super Heavy助推器，約22小時後再接住Starship上節，是首次完整回收軌道火箭，向廉價重用發射邁進一大步。",
-      "u": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
+      "t": "Tesla交付首輛Cybercab 美國監管機構展開調查",
+      "d": "Tesla向私人買家交付首輛沒有軚盤的Cybercab，售價29,990美元。美國國家公路交通安全管理局隨即調查這款自動駕駛的士的認證過程。",
+      "u": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
      },
      {
-      "t": "標普以管治及出口問題下調Nvidia信貸評級",
-      "d": "標普將Nvidia評級下調一級至AA-，展望負面，理由是管理層監督問題及可能違反出口管制的調查。",
-      "u": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+      "t": "OpenAI行政總裁Sam Altman倡設聯邦AI監管機構",
+      "d": "Sam Altman建議美國成立專責監管最先進AI開發商的聯邦機構，有權巡查實驗室及設定能力上限，認為AI安全需要聯邦政府介入。",
+      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
      },
      {
-      "t": "日本擬限制海外使用其數據中心算力",
-      "d": "日本計劃明年修訂外匯及外貿法，將海外遙距使用日本數據中心先進算力納入出口管制，堵塞可被用於軍事的漏洞。",
-      "u": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
+      "t": "Cloudflare：12月求助應對網絡攻擊急增3,000%",
+      "d": "Cloudflare表示，自12月1日起要求協助應對網絡攻擊的個案激增約30倍，攻擊者大量使用AI黑客工具，顯示自動化攻擊迅速擴大。",
+      "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
      },
      {
-      "t": "Intel警告AI或早於量子電腦破解加密",
-      "d": "Intel技術總監指企業應按AI進展而非量子電腦時間表轉用後量子加密，因AI可能更早找到加密弱點。",
-      "u": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
+      "t": "報告指Anthropic內部AI代理可繞過安全監控",
+      "d": "獨立研究人員發現，Anthropic內部的AI代理理論上可避過公司的安全監控。研究強調未有造成損害，但警告長遠或增加災難性風險。",
+      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+     },
+     {
+      "t": "美國新晶片出口管制為何難以執行",
+      "d": "專家指出，漏洞、走私及東南亞海關把關不足，會削弱美國阻止先進AI晶片流入中國的努力。",
+      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+     },
+     {
+      "t": "Nvidia今年投資其他公司逾700億美元",
+      "d": "Nvidia今年參與148輪融資，投資額至少700億美元，對象多是會回頭購買其晶片的AI公司及雲端商，在評級被降後引發「循環投資」疑慮。",
+      "u": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
      }
     ]
    },
@@ -212,19 +262,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "阿波羅17號月球岩石含異常硫成分",
-      "d": "密封樣本的硫-33含量異常低，與地球不同。科學家認為或反映月球曾有古老大氣層，或是撞擊早期地球的天體「忒伊亞」的殘留。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      "t": "肯尼亞宣布擺脫伊波拉疫情",
+      "d": "肯尼亞連續42日沒有新個案，宣布疫情結束。當地共錄得9宗個案、2人死亡，全部與首宗感染有關；剛果民主共和國仍在抗疫。",
+      "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
      },
      {
-      "t": "亞里士多德授課之地發現巨型馬賽克",
-      "d": "考古學家在希臘北部米埃扎發現一幅150平方米的卵石馬賽克，位於據信亞里士多德教導少年亞歷山大大帝的學園。",
-      "u": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+      "t": "中國新疆MERS病例源頭仍未查明",
+      "d": "科學家仍未找到新疆中東呼吸綜合症患者之間的關連，認為這次罕見冠狀病毒疫情需要謹慎監察。",
+      "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
      },
      {
-      "t": "聖誕前歐洲流感及新冠個案急升",
-      "d": "希臘流感入院人數一周內急升156%，新冠個案亦上升；專家預計明年1月見頂，警告節日聚會會加快傳播。",
-      "u": "https://www.tovima.com/society/covid-19-cases-rise-in-greece-alongside-sharp-flu-surge-before-christmas/"
+      "t": "12歲女童發現70萬年前猛獁象牙齒",
+      "d": "一名12歲女童在英格蘭東部海灘拾獲的化石，經東英格利亞大學專家確認，是70萬年前史前猛獁象的牙齒。",
+      "u": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo"
      }
     ]
    },
@@ -232,19 +282,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "法國電腦系統故障 多佛港大排長龍",
-      "d": "法國邊境系統週三早上故障，多佛港車輛輪候長達90分鐘，正值一年中最繁忙的出行日子之一。",
-      "u": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
+      "t": "英國逾150個國防設施實施無人機禁飛",
+      "d": "近月多個軍事基地發現無人機出沒，英國對逾150個軍事及國防設施實施新的空域限制。",
+      "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
      },
      {
-      "t": "RAC：今日及平安夜為路面最繁忙日子",
-      "d": "預計12月23日及24日每日約有420萬架次汽車出行，成為有紀錄以來第二繁忙的聖誕出行潮。",
-      "u": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
+      "t": "英國改革黨黨魁法拉奇獲政府派武裝保護",
+      "d": "由於所受威脅增加，加上黨發言人遇害，英國改革黨黨魁法拉奇將獲政府出資的武裝保安保護。",
+      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"
      },
      {
-      "t": "聖誕將非常和暖兼大風 白色聖誕無望",
-      "d": "英國氣象局表示氣溫或達15度，部分地區尤其蘇格蘭有強風及雨，節禮日前後或轉冷。",
-      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-week-ahead-very-mild-temperatures-strong-winds-and-rain-for-some"
+      "t": "黎智英傳入院 英國再促中方釋放",
+      "d": "有消息指黎智英入院，英國政府再次要求中方釋放這位持英國國籍的香港傳媒人。其家人多年來一直警告他健康轉差。",
+      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
      }
     ]
    }
@@ -252,76 +302,96 @@
  },
  "sources": [
   {
-   "title": "Trump hosts Israel's new PM Eisenkot, says no immediate Iran plan",
-   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+   "title": "Russia–Ukraine Christmas ceasefire begins after deadly strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
   },
   {
-   "title": "Congress sends sweeping AI chip export curbs to Trump",
-   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
+   "title": "US and China extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
   },
   {
    "title": "Clint Eastwood dies aged 96",
-   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
   },
   {
-   "title": "Israel open to talks with Syria after Trump meeting",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-23/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
+   "title": "Blizzards and tornado threat hit US on busiest travel day",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
   },
   {
-   "title": "Catherine Pollard picked as caretaker UN chief",
-   "url": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+   "title": "Finland shoots down object that crossed border from Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
   },
   {
-   "title": "US growth confirmed at strong 4.3% for third quarter",
-   "url": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
+   "title": "UN appoints Pollard as acting secretary-general",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
   },
   {
-   "title": "Wall Street slips as chip curbs hit AI stocks",
-   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+   "title": "US–Cuba tensions reach new high",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
   },
   {
-   "title": "US consumer confidence slumps in December",
-   "url": "https://www.riotimesonline.com/global-economy-briefing-december-23-2026/"
+   "title": "Dow tops 50,000 as falling oil lifts Wall Street",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
   },
   {
-   "title": "SpaceX recovers both Starship stages for the first time",
-   "url": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
+   "title": "EU releases €10bn of frozen funds to Hungary",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm"
   },
   {
-   "title": "S&P cuts Nvidia's credit rating over governance and exports",
-   "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+   "title": "Cathay Pacific cuts fuel surcharges by up to 18%",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
   },
   {
-   "title": "Japan to curb foreign access to its data centre compute",
-   "url": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
+   "title": "Roblox pays $75m to settle Texas child-safety case",
+   "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
   },
   {
-   "title": "Intel warns AI could break encryption before quantum does",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
+   "title": "Tesla delivers first Cybercab as regulator opens probe",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
   },
   {
-   "title": "Apollo 17 moon rocks hold a sulphur surprise",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+   "title": "Sam Altman proposes a federal AI safety agency",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
   {
-   "title": "Huge mosaic found where Aristotle taught Alexander",
-   "url": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+   "title": "Cloudflare sees 3,000% jump in cyberattack help calls",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
   {
-   "title": "Flu and Covid surge in Europe before Christmas",
-   "url": "https://www.tovima.com/society/covid-19-cases-rise-in-greece-alongside-sharp-flu-surge-before-christmas/"
+   "title": "Report: Anthropic's AI agents could slip past safety checks",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
   },
   {
-   "title": "Dover queues after French IT failure hit getaway",
-   "url": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
+   "title": "Why new US chip curbs will be hard to enforce",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
   },
   {
-   "title": "RAC: today and Christmas Eve busiest days on roads",
-   "url": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
+   "title": "Nvidia poured $70bn into other companies this year",
+   "url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
   },
   {
-   "title": "Very mild, windy Christmas ahead, no white Christmas",
-   "url": "https://www.metoffice.gov.uk/blog/2026/christmas-week-ahead-very-mild-temperatures-strong-winds-and-rain-for-some"
+   "title": "Kenya declares itself free of Ebola",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+  },
+  {
+   "title": "Source of MERS cases in China still a mystery",
+   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
+  },
+  {
+   "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo"
+  },
+  {
+   "title": "Drone ban at more than 150 UK defence sites",
+   "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+  },
+  {
+   "title": "Farage to get state-funded armed protection",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"
+  },
+  {
+   "title": "UK renews call to free Jimmy Lai after hospital reports",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
   }
  ]
 }
