@@ -207,8 +207,10 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
 .page.on iframe.dash.play { pointer-events: auto; }   /* the dashboard pages take taps and scrolling; ‹ 上一頁 / 下一頁 › move on */
 #nav { position: absolute; z-index: 8; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 1.2vmin); transform: translateX(-50%); display: flex; align-items: center; gap: 2.4vmin; }
 #nav #dots { position: static; transform: none; }
-#nav button { border: 0; border-radius: 999px; padding: 1vmin 3vmin; min-height: 44px; font: 800 max(16px, 2.6vmin) var(--body); background: rgba(255,255,255,.85); color: #1b1714;
-  box-shadow: 0 .6vmin 2vmin rgba(0,0,0,.3); -webkit-tap-highlight-color: transparent; white-space: nowrap; }
+/* ‹ › small round buttons at the middle of the far left and right edges (Billy, 2026-12-24) */
+.pn { position: absolute; z-index: 8; top: 50%; margin-top: -22px; width: 44px; height: 44px; border: 0; border-radius: 50%; padding: 0 0 3px;
+  font: 700 30px/1 var(--body); background: rgba(255,255,255,.55); color: #1b1714; box-shadow: 0 .4vmin 1.4vmin rgba(0,0,0,.25); -webkit-tap-highlight-color: transparent; }
+#prevB { left: max(6px, env(safe-area-inset-left, 0px)); } #nextB { right: max(6px, env(safe-area-inset-right, 0px)); }
 #cityFrame { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }   /* page 4: ../cities.html (UK + Hong Kong weather) */
 </style>
 </head>
@@ -249,7 +251,8 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   <section class="page" id="ukPage" aria-label="英國角落"><iframe class="dash play" data-src="../index.html?parents=puk" title="英國角落" scrolling="no"></iframe></section>
 
   <div id="warnbar" hidden></div>
-  <div id="nav"><button id="prevB" type="button">‹ 上一頁</button><div id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button id="nextB" type="button">下一頁 ›</button></div>
+  <button id="prevB" class="pn" type="button" aria-label="上一頁">‹</button><button id="nextB" class="pn" type="button" aria-label="下一頁">›</button>
+  <div id="nav"><div id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 
   <div id="dock">
     <button id="say" type="button" aria-label="講俾我聽"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.3 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>講俾我聽</span></button>
@@ -661,8 +664,9 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     var f = $(PAGES[i]).querySelector('iframe.dash'); if (f && !f.src) f.src = f.getAttribute('data-src');
     try { $('gameFrame').contentWindow.pageOn(i === 7); } catch (e) {}   // the game stops when its page goes
   }
+  var photosFrom = Date.now();
   function setPage(i) {
-    frameOn(i);
+    frameOn(i); if (i === 0 && page !== 0) photosFrom = Date.now();
     page = i; if (i && idx >= 0 && $('photos').children[idx]) HomeSound.stop($('photos').children[idx]);
     for (var k = 0; k < PAGES.length; k++) { $(PAGES[k]).className = $(PAGES[k]).className.replace(/\s*on/g, '') + (k === i ? ' on' : ''); $('dots').children[k].className = k === i ? 'on' : ''; }
     document.body.className = document.body.className.replace(/\s*(compact|cwx)/g, '') + (i ? ' compact' : '') + (i === 3 ? ' cwx' : '');
@@ -674,12 +678,12 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     timer = setTimeout(function () {
       if (busy() || (page === 0 && HomeSound.playing())) { loop(); return; }   // a video plays to its end
       step(); loop();
-    }, (page === 0 ? S.photoSec : page === 4 ? S.infoSec * 2 : page >= 8 ? 60 : page >= 5 ? 120 : S.infoSec) * 1000);
+    }, (page === 0 ? S.photoSec : page === 4 ? 300 : 60) * 1000);   // Billy, 2026-12-23: home 5 min, photos 5 min, others 1 min
   }
   function step() {
     var els = $('photos').children; if (idx >= 0 && els[idx]) HomeSound.stop(els[idx]);
     if (page === 3) { setPage(0); nextPhoto(); return; }
-    if (page === 0) { shown++; if (shown % S.every === 0) { info++; setPage(INFO[(info - 1) % INFO.length]); } else nextPhoto(); }
+    if (page === 0) { if (Date.now() - photosFrom >= 300000) { info++; setPage(INFO[(info - 1) % INFO.length]); } else nextPhoto(); }   // photos for 5 minutes
     else if (page === 4) setPage(3);   // home -> UK | HK weather -> photos
     else setPage(4);
   }
