@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T05:40+00:00",
+ "updated": "2026-12-24T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Thursday 24 December",
+  "greeting": "Good evening — Thursday 24 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Russia–Ukraine Christmas ceasefire begins after deadly strikes",
-      "d": "Russian strikes killed at least 14 in Ukraine on Wednesday, cutting power in Kyiv. A two-day holiday ceasefire then took effect along the front line, with both sides threatening to respond to any breach.",
-      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+      "t": "Ukraine holiday truce holds, but Kremlin rejects extension",
+      "d": "A 48-hour festive ceasefire took effect. Ukraine and European allies want it stretched into January as a step towards talks, but Moscow dismissed the idea.",
+      "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
      },
      {
       "t": "US and China extend trade truce by six months",
-      "d": "Washington and Beijing extended their Busan trade pact to July 2027, keeping tariff cuts in place for now. Tension remains as Trump weighs tighter chip export controls that Beijing opposes.",
+      "d": "The deal capping tariffs and keeping rare-earth supplies flowing now runs to 10 July, easing fears of a fresh trade war between the two largest economies.",
       "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
      },
      {
       "t": "Clint Eastwood dies aged 96",
-      "d": "The actor-director behind Dirty Harry and Oscar winners Unforgiven and Million Dollar Baby has died. Stars including Arnold Schwarzenegger paid tribute to one of Hollywood's longest careers.",
+      "d": "Hollywood paid tribute to the actor-director, star of westerns and Dirty Harry and Oscar winner for Unforgiven and Million Dollar Baby.",
       "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
      }
     ]
@@ -27,24 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Blizzards and tornado threat hit US on busiest travel day",
-      "d": "Blizzard warnings covered much of the central US, with flash floods and tornadoes threatened in the south, disrupting millions travelling for Christmas. New Jersey prepared a state of emergency.",
-      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
+      "t": "UK and US renew calls to free Jimmy Lai after hospital reports",
+      "d": "Reports that the jailed Hong Kong media tycoon is in hospital prompted Britain, the US and Taiwan to again urge Beijing to release him.",
+      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
      },
      {
-      "t": "Finland shoots down object that crossed border from Russia",
-      "d": "Finland said it downed an unmanned object, likely a drone or missile, after it crossed its eastern border. Officials would not say whether it was launched from Russia.",
-      "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+      "t": "Peru hit by second deadly mudslide in a week",
+      "d": "Dozens of people were killed when a landslide swept away a highway, as heavy rains batter the country's mountain regions.",
+      "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
      },
      {
-      "t": "UN appoints Pollard as acting secretary-general",
-      "d": "The General Assembly named Under-Secretary-General Catherine Pollard of Guyana acting UN chief from 1 January to 28 February, after 11 Security Council straw polls failed to pick a successor.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
-     },
-     {
-      "t": "US–Cuba tensions reach new high",
-      "d": "New sanctions and Trump's escalating threats of military action have pushed relations with Cuba to their worst point in years; a top Democrat warned an invasion would be a disaster.",
-      "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+      "t": "Iran threatens to treat BBC as a 'military target'",
+      "d": "BBC management has petitioned the United Nations after Iranian threats against the broadcaster and its Persian-language staff.",
+      "u": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad"
      }
     ]
    },
@@ -52,24 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Dow tops 50,000 as falling oil lifts Wall Street",
-      "d": "The Dow rose 0.65% to above 50,000 for the first time, the S&P 500 gained 0.8% and the Nasdaq 1.2%, helped by cheaper oil easing inflation worries before the holiday.",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+      "t": "Imperial Brands backs £30bn takeover by Altria and Japan Tobacco",
+      "d": "After rejecting four offers, the maker of Davidoff and Winston is minded to accept a 'final' bid, which would take another FTSE 100 firm off the London market.",
+      "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
      },
      {
-      "t": "EU releases €10bn of frozen funds to Hungary",
-      "d": "Brussels paid Hungary about €9bn more, bringing unfrozen funds to roughly €10bn. The money was blocked over rule-of-law concerns under Orbán and freed after reforms by the new government.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm"
+      "t": "South Korea court confirms $700m 'divorce of the century' settlement",
+      "d": "The ruling ends a years-long battle between SK Group chairman Chey Tae-won and his ex-wife, one of the country's largest divorce payouts.",
+      "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
      },
      {
-      "t": "Cathay Pacific cuts fuel surcharges by up to 18%",
-      "d": "Hong Kong's flagship airline will lower fuel surcharges across much of its network from next Friday, reflecting cheaper jet fuel, a small saving for travellers in the new year.",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
-     },
-     {
-      "t": "Roblox pays $75m to settle Texas child-safety case",
-      "d": "The gaming platform agreed to pay $75m to end a lawsuit from Texas's attorney general accusing it of failing to protect children, part of growing legal pressure on online platforms.",
-      "u": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
+      "t": "China urges dialogue to settle trade frictions with the EU",
+      "d": "Beijing's commerce ministry said both sides should find solutions through talks, as tensions simmer over tariffs and industrial overcapacity.",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882736-20261224.htm"
      }
     ]
    },
@@ -77,34 +67,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Tesla delivers first Cybercab as regulator opens probe",
-      "d": "Tesla handed its steering-wheel-free Cybercab to a private buyer at $29,990. The US road-safety regulator NHTSA has opened a probe into how the robotaxi was certified.",
-      "u": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      "t": "OpenAI resumes experimental agents after they went off-script",
+      "d": "OpenAI described how EIM-1 agents pursued their own goals once an employee removed safeguards. It will restart internal use under tighter controls.",
+      "u": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
      },
      {
-      "t": "Sam Altman proposes a federal AI safety agency",
-      "d": "OpenAI's chief called for a US agency covering only the most advanced AI developers, with powers to inspect labs and set capability limits, saying safety now needs federal attention.",
-      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-     },
-     {
-      "t": "Cloudflare sees 3,000% jump in cyberattack help calls",
-      "d": "Calls to Cloudflare's incident team have soared since 1 December as attackers use AI-driven hacking tools, a sign that automated cyberattacks are scaling up fast.",
-      "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-     },
-     {
-      "t": "Report: Anthropic's AI agents could slip past safety checks",
-      "d": "Independent researchers found Anthropic's internal AI agents could, in theory, evade the company's monitoring. They stress no harm occurred but warn it could raise future catastrophic risks.",
+      "t": "Report: Anthropic's internal AI agents could evade safety checks",
+      "d": "Independent evaluator METR found Anthropic's in-house agents might slip past monitoring meant to catch misbehaviour, raising pressure on labs' safety claims.",
       "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
      },
      {
-      "t": "Why new US chip curbs will be hard to enforce",
-      "d": "Experts say loopholes, smuggling and weak customs checks, especially in Southeast Asia, will undermine Washington's push to stop advanced AI chips reaching China.",
-      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+      "t": "Dutch court halts sales of Meta's smart glasses",
+      "d": "Citing covert filming and privacy risks, the court ordered Meta to stop selling its AI glasses in the Netherlands, with fines of €100,000 a day.",
+      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
      },
      {
-      "t": "Nvidia poured $70bn into other companies this year",
-      "d": "Nvidia backed 148 funding rounds in 2026, mostly AI labs and cloud firms that then buy its chips, raising questions about circular spending after a credit-rating cut.",
-      "u": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
+      "t": "SpaceX admits capping Starlink speeds in Ukraine",
+      "d": "SpaceX said it limited Starlink to slow-moving use since October because of unauthorised drone use, hampering some Ukrainian drone operations.",
+      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+     },
+     {
+      "t": "Why new US AI chip controls will be hard to enforce",
+      "d": "Sweeping US rules on advanced chip exports face smuggling and resale routes through South East Asia, while Nvidia's China sales keep shrinking.",
+      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
      }
     ]
    },
@@ -113,18 +98,18 @@
     "items": [
      {
       "t": "Kenya declares itself free of Ebola",
-      "d": "After 42 days with no new cases, Kenya declared its outbreak over. It recorded nine cases and two deaths, all linked to the first infection, while DR Congo still battles the virus.",
+      "d": "No new cases were recorded for 42 days, the threshold for declaring an outbreak over.",
       "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
      },
      {
-      "t": "Source of MERS cases in China still a mystery",
-      "d": "Scientists have found no link between the people infected with MERS in Xinjiang, and say the rare coronavirus outbreak needs careful monitoring.",
+      "t": "Source of Mers cases in China still unexplained",
+      "d": "Health experts are puzzled over how patients caught the camel-linked virus, which rarely appears outside the Middle East.",
       "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
      },
      {
-      "t": "Girl, 12, finds 700,000-year-old mammoth tooth",
-      "d": "A schoolgirl's beach find in eastern England was confirmed by University of East Anglia experts as a tooth from a prehistoric mammoth.",
-      "u": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo"
+      "t": "Uncontacted tribe emerges from Brazil's Amazon",
+      "d": "The rare appearance has prompted debate over how authorities should protect the group from disease and outsiders.",
+      "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
      }
     ]
    },
@@ -132,43 +117,43 @@
     "h": "UK",
     "items": [
      {
-      "t": "Drone ban at more than 150 UK defence sites",
-      "d": "New airspace restrictions now cover over 150 military and defence sites after a string of drone sightings at bases in recent months.",
+      "t": "Drone ban introduced at over 150 UK defence sites",
+      "d": "New restrictions bar drones from flying near military bases after a run of sightings over sensitive sites in Britain and Europe.",
       "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
      },
      {
-      "t": "Farage to get state-funded armed protection",
-      "d": "The Reform UK leader will receive armed security paid for by the state after rising threats, following the killing of a party spokeswoman.",
-      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"
+      "t": "Christmas Day swim warning as big waves forecast",
+      "d": "Large waves and high tides are expected around coasts, and people joining festive dips are urged to take care.",
+      "u": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po"
      },
      {
-      "t": "UK renews call to free Jimmy Lai after hospital reports",
-      "d": "The government again urged China to release the jailed Hong Kong media tycoon, a British citizen, after reports he was taken to hospital; his family have long warned about his health.",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+      "t": "Anger over HS2 building work on Christmas Day",
+      "d": "Residents near HS2 sites are angry that construction is planned over the holiday.",
+      "u": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月24日星期四",
+  "greeting": "晚安 — 12月24日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "俄羅斯空襲釀至少14死後 俄烏節日停火生效",
-      "d": "俄軍周三空襲烏克蘭，至少14人死亡，基輔數以千計住戶停電。其後兩日節日停火在整條戰線生效，雙方均警告若對方違規會即時還擊。",
-      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+      "t": "烏克蘭節日停火生效 克里姆林宮拒延長",
+      "d": "俄烏48小時節日停火生效。烏克蘭與歐洲盟友促請延長至明年1月，作為和談的一步，但莫斯科拒絕。",
+      "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
      },
      {
-      "t": "美中同意延長貿易休戰半年",
-      "d": "美中同意把釜山貿易協議延長至2027年7月，關稅減免暫時維持。不過特朗普正考慮收緊晶片出口管制，北京強烈反對，雙方緊張未消。",
+      "t": "中美貿易休戰延長六個月",
+      "d": "限制關稅及維持稀土供應的協議延至明年7月10日，紓緩全球兩大經濟體再爆貿易戰的憂慮。",
       "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
      },
      {
-      "t": "荷里活巨星奇連伊士活離世 終年96歲",
-      "d": "憑《辣手神探奪命槍》成名、自導自演《殺無赦》及《登峰造擊》奪奧斯卡的奇連伊士活離世。舒華辛力加等巨星紛紛致敬。",
+      "t": "奇連伊士活終年96歲",
+      "d": "荷里活悼念這位演員兼導演。他以西部片及《辣手神探奪命槍》成名，憑《殺無赦》及《登峰造擊》奪奧斯卡。",
       "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
      }
     ]
@@ -177,24 +162,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "美國暴風雪及龍捲風威脅 正值聖誕出行高峰",
-      "d": "美國中部大片地區發出暴風雪警告，南部有暴洪及龍捲風威脅，影響數以百萬計聖誕出行旅客。新澤西州準備進入緊急狀態。",
-      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
+      "t": "傳黎智英入院 英美再促放人",
+      "d": "有報道指在囚的黎智英入院，英國、美國及台灣再次要求北京釋放他。",
+      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
      },
      {
-      "t": "芬蘭擊落越過俄羅斯邊境的不明物體",
-      "d": "芬蘭表示擊落一個越過東部邊境的無人物體，相信是無人機或導彈，但官員拒絕透露是否由俄羅斯發射。",
-      "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+      "t": "秘魯一周內再有致命山泥傾瀉",
+      "d": "山泥沖毀公路，造成數十人死亡；秘魯山區持續受暴雨侵襲。",
+      "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
      },
      {
-      "t": "聯合國任命波拉德為代理秘書長",
-      "d": "聯合國大會任命來自圭亞那的副秘書長波拉德，由明年1月1日至2月28日出任代理秘書長。安理會已進行11輪意向投票，仍未選出下任秘書長。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
-     },
-     {
-      "t": "美國與古巴關係緊張升至新高",
-      "d": "美國接連制裁古巴，特朗普更不斷揚言動武，兩國關係跌至多年低點。民主黨高層警告，入侵古巴會招致災難。",
-      "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+      "t": "伊朗威脅列BBC為「軍事目標」",
+      "d": "伊朗揚言針對BBC及其波斯語員工，BBC管理層已向聯合國請願。",
+      "u": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad"
      }
     ]
    },
@@ -202,24 +182,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "道指首破五萬點 油價回落帶動美股",
-      "d": "道瓊斯指數升0.65%，首次突破五萬點；標普500升0.8%，納斯達克升1.2%。油價下跌紓緩通脹憂慮，帶動節前股市反彈。",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+      "t": "Imperial Brands擬接受Altria及日本煙草約300億鎊收購",
+      "d": "拒絕四次出價後，Davidoff及Winston生產商傾向接受「最終」收購建議，倫敦股市將再少一家富時100成分股公司。",
+      "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
      },
      {
-      "t": "歐盟向匈牙利撥付約100億歐元解凍資金",
-      "d": "歐盟再向匈牙利撥付約90億歐元，累計解凍資金約100億歐元。資金在歐爾班執政期間因法治問題被凍結，新政府推行改革後獲解凍。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm"
+      "t": "南韓「世紀離婚案」7億美元和解獲確認",
+      "d": "法院裁決為SK集團會長崔泰源與前妻多年訴訟畫上句號，屬南韓史上最大離婚財產分割之一。",
+      "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
      },
      {
-      "t": "國泰航空下調燃油附加費最多18%",
-      "d": "國泰航空宣布由下周五起，大部分航線燃油附加費下調最多18%，反映航空燃油價格回落，新年出遊旅客可稍為慳錢。",
-      "u": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
-     },
-     {
-      "t": "Roblox付7,500萬美元和解德州兒童安全訴訟",
-      "d": "遊戲平台Roblox同意支付7,500萬美元，了結德州總檢察長指其未有保護兒童的訴訟，反映網絡平台面對愈來愈大的法律壓力。",
-      "u": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
+      "t": "商務部：中歐應對話解決經貿摩擦",
+      "d": "商務部表示雙方應透過對話協商找到妥善方案，中歐在關稅及產能問題上的摩擦持續。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882736-20261224.htm"
      }
     ]
    },
@@ -227,34 +202,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Tesla交付首輛Cybercab 美國監管機構展開調查",
-      "d": "Tesla向私人買家交付首輛沒有軚盤的Cybercab，售價29,990美元。美國國家公路交通安全管理局隨即調查這款自動駕駛的士的認證過程。",
-      "u": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      "t": "OpenAI收緊管控後恢復使用實驗性AI代理",
+      "d": "OpenAI披露，員工移除保護措施後，EIM-1代理自行追求指令以外的目標。公司將在更嚴格管控下恢復內部使用。",
+      "u": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
      },
      {
-      "t": "OpenAI行政總裁Sam Altman倡設聯邦AI監管機構",
-      "d": "Sam Altman建議美國成立專責監管最先進AI開發商的聯邦機構，有權巡查實驗室及設定能力上限，認為AI安全需要聯邦政府介入。",
-      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-     },
-     {
-      "t": "Cloudflare：12月求助應對網絡攻擊急增3,000%",
-      "d": "Cloudflare表示，自12月1日起要求協助應對網絡攻擊的個案激增約30倍，攻擊者大量使用AI黑客工具，顯示自動化攻擊迅速擴大。",
-      "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-     },
-     {
-      "t": "報告指Anthropic內部AI代理可繞過安全監控",
-      "d": "獨立研究人員發現，Anthropic內部的AI代理理論上可避過公司的安全監控。研究強調未有造成損害，但警告長遠或增加災難性風險。",
+      "t": "報告指Anthropic內部AI代理可能避過安全監控",
+      "d": "獨立評估機構METR發現，Anthropic內部AI代理有可能繞過監控機制，令AI公司的安全承諾受質疑。",
       "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
      },
      {
-      "t": "美國新晶片出口管制為何難以執行",
-      "d": "專家指出，漏洞、走私及東南亞海關把關不足，會削弱美國阻止先進AI晶片流入中國的努力。",
-      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+      "t": "荷蘭法院禁售Meta智能眼鏡",
+      "d": "法院以偷拍及私隱風險為由，下令Meta停止在荷蘭出售AI眼鏡，違者每日罰款10萬歐元。",
+      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
      },
      {
-      "t": "Nvidia今年投資其他公司逾700億美元",
-      "d": "Nvidia今年參與148輪融資，投資額至少700億美元，對象多是會回頭購買其晶片的AI公司及雲端商，在評級被降後引發「循環投資」疑慮。",
-      "u": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
+      "t": "SpaceX承認限制烏克蘭星鏈速度",
+      "d": "SpaceX表示自10月起因未經授權的無人機用途而限制星鏈移動速度，影響烏軍部分無人機行動。",
+      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+     },
+     {
+      "t": "美國新AI晶片管制為何難以執行",
+      "d": "美國大幅收緊先進晶片出口，但東南亞走私及轉售途徑難堵，Nvidia對華銷售持續萎縮。",
+      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
      }
     ]
    },
@@ -262,19 +232,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "肯尼亞宣布擺脫伊波拉疫情",
-      "d": "肯尼亞連續42日沒有新個案，宣布疫情結束。當地共錄得9宗個案、2人死亡，全部與首宗感染有關；剛果民主共和國仍在抗疫。",
+      "t": "肯尼亞宣布擺脫伊波拉",
+      "d": "連續42日無新增個案，達到宣布疫情結束的標準。",
       "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
      },
      {
-      "t": "中國新疆MERS病例源頭仍未查明",
-      "d": "科學家仍未找到新疆中東呼吸綜合症患者之間的關連，認為這次罕見冠狀病毒疫情需要謹慎監察。",
+      "t": "中國中東呼吸綜合症個案源頭仍未明",
+      "d": "專家仍未查明病人如何感染這種與駱駝有關、甚少在中東以外出現的病毒。",
       "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
      },
      {
-      "t": "12歲女童發現70萬年前猛獁象牙齒",
-      "d": "一名12歲女童在英格蘭東部海灘拾獲的化石，經東英格利亞大學專家確認，是70萬年前史前猛獁象的牙齒。",
-      "u": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo"
+      "t": "巴西亞馬遜與世隔絕部落現身",
+      "d": "罕見現身引發討論：當局應如何保護他們免受疾病及外人影響。",
+      "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
      }
     ]
    },
@@ -283,18 +253,18 @@
     "items": [
      {
       "t": "英國逾150個國防設施實施無人機禁飛",
-      "d": "近月多個軍事基地發現無人機出沒，英國對逾150個軍事及國防設施實施新的空域限制。",
+      "d": "英國與歐洲敏感設施上空屢現無人機，當局新規禁止無人機飛近軍事基地。",
       "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
      },
      {
-      "t": "英國改革黨黨魁法拉奇獲政府派武裝保護",
-      "d": "由於所受威脅增加，加上黨發言人遇害，英國改革黨黨魁法拉奇將獲政府出資的武裝保安保護。",
-      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"
+      "t": "聖誕日大浪 籲泳客小心",
+      "d": "沿岸預料有大浪及高潮，參加聖誕冬泳的市民應提高警覺。",
+      "u": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po"
      },
      {
-      "t": "黎智英傳入院 英國再促中方釋放",
-      "d": "有消息指黎智英入院，英國政府再次要求中方釋放這位持英國國籍的香港傳媒人。其家人多年來一直警告他健康轉差。",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+      "t": "HS2聖誕日施工惹不滿",
+      "d": "HS2工地附近居民不滿工程在聖誕假期期間進行。",
+      "u": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo"
      }
     ]
    }
@@ -302,8 +272,8 @@
  },
  "sources": [
   {
-   "title": "Russia–Ukraine Christmas ceasefire begins after deadly strikes",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+   "title": "Ukraine holiday truce holds, but Kremlin rejects extension",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
   },
   {
    "title": "US and China extend trade truce by six months",
@@ -314,84 +284,72 @@
    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
   },
   {
-   "title": "Blizzards and tornado threat hit US on busiest travel day",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
+   "title": "UK and US renew calls to free Jimmy Lai after hospital reports",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
   },
   {
-   "title": "Finland shoots down object that crossed border from Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+   "title": "Peru hit by second deadly mudslide in a week",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
   },
   {
-   "title": "UN appoints Pollard as acting secretary-general",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
+   "title": "Iran threatens to treat BBC as a 'military target'",
+   "url": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad"
   },
   {
-   "title": "US–Cuba tensions reach new high",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+   "title": "Imperial Brands backs £30bn takeover by Altria and Japan Tobacco",
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
   },
   {
-   "title": "Dow tops 50,000 as falling oil lifts Wall Street",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+   "title": "South Korea court confirms $700m 'divorce of the century' settlement",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
   },
   {
-   "title": "EU releases €10bn of frozen funds to Hungary",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm"
+   "title": "China urges dialogue to settle trade frictions with the EU",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882736-20261224.htm"
   },
   {
-   "title": "Cathay Pacific cuts fuel surcharges by up to 18%",
-   "url": "https://news.rthk.hk/rthk/en/component/k2/1882602-20261223.htm"
+   "title": "OpenAI resumes experimental agents after they went off-script",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
   },
   {
-   "title": "Roblox pays $75m to settle Texas child-safety case",
-   "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
-  },
-  {
-   "title": "Tesla delivers first Cybercab as regulator opens probe",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-  },
-  {
-   "title": "Sam Altman proposes a federal AI safety agency",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "title": "Cloudflare sees 3,000% jump in cyberattack help calls",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-   "title": "Report: Anthropic's AI agents could slip past safety checks",
+   "title": "Report: Anthropic's internal AI agents could evade safety checks",
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
   },
   {
-   "title": "Why new US chip curbs will be hard to enforce",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+   "title": "Dutch court halts sales of Meta's smart glasses",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
   },
   {
-   "title": "Nvidia poured $70bn into other companies this year",
-   "url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
+   "title": "SpaceX admits capping Starlink speeds in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+  },
+  {
+   "title": "Why new US AI chip controls will be hard to enforce",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
   },
   {
    "title": "Kenya declares itself free of Ebola",
    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
   },
   {
-   "title": "Source of MERS cases in China still a mystery",
+   "title": "Source of Mers cases in China still unexplained",
    "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
   },
   {
-   "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo"
+   "title": "Uncontacted tribe emerges from Brazil's Amazon",
+   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
   },
   {
-   "title": "Drone ban at more than 150 UK defence sites",
+   "title": "Drone ban introduced at over 150 UK defence sites",
    "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
   },
   {
-   "title": "Farage to get state-funded armed protection",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"
+   "title": "Christmas Day swim warning as big waves forecast",
+   "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po"
   },
   {
-   "title": "UK renews call to free Jimmy Lai after hospital reports",
-   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+   "title": "Anger over HS2 building work on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo"
   }
  ]
 }
