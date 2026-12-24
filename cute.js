@@ -578,7 +578,7 @@
 
   /* ---------- when visitors come ---------- */
   function pool() {
-    var p = [['cat', 3], ['cuckoo', 2], ['pom', cfg.pom || 0]];
+    var p = [['cat', cfg.cat === false ? 0 : 3], ['cuckoo', 2], ['pom', cfg.pom || 0]];   // CONFIG.cute.cat: false = no cat
     if (winter()) p.push(['snow', 3]);
     if (raining()) p.push(['duck', 4]);
     if (cold()) p.push(['snowman', 3]);
@@ -590,7 +590,7 @@
   function randomOne() {
     var p = pool(), sum = 0; p.forEach(function (x) { sum += x[1]; });
     var r = Math.random() * sum; for (var i = 0; i < p.length; i++) { r -= p[i][1]; if (r < 0) return p[i][0]; }
-    return 'cat';
+    return cfg.cat === false ? 'cuckoo' : 'cat';
   }
   var nextAt = Date.now() + rand(1, 3) * 60e3, lastHour = new Date().getHours(), wasRain = null, wasCold = null, bdayShown = '';
   function soon() { nextAt = Date.now() + rand(EVERY[0], EVERY[1]) * 60e3; }
@@ -601,7 +601,7 @@
     if (!wasAwake) { wasAwake = true; dogAt = Date.now() + 20e3; }
     if (DOG[0] > 0 && Date.now() >= dogAt) { if (play('pom')) { dogAt = Date.now() + rand(DOG[0], DOG[1]) * 60e3; return; } dogAt = Date.now() + 15e3; }
     var d = new Date(), h = d.getHours();
-    if (h !== lastHour && d.getMinutes() === 0) { lastHour = h; if (play(Math.random() < 0.5 ? 'cat' : 'cuckoo')) soon(); return; }
+    if (h !== lastHour && d.getMinutes() === 0) { lastHour = h; if (play(cfg.cat !== false && Math.random() < 0.5 ? 'cat' : 'cuckoo')) soon(); return; }
     if (h !== lastHour) lastHour = h;
     if (cur()) {   // weather just changed
       var rn = raining(), cd = cold();
