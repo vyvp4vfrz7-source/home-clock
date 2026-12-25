@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-24T17:45+00:00",
+ "updated": "2026-12-25T05:45+00:00",
  "en": {
-  "greeting": "Good evening — Thursday 24 December",
+  "greeting": "Good morning — Friday 25 December · Merry Christmas",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Ukraine holiday truce holds, but Kremlin rejects extension",
-      "d": "A 48-hour festive ceasefire took effect. Ukraine and European allies want it stretched into January as a step towards talks, but Moscow dismissed the idea.",
-      "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+      "t": "Ukraine Christmas truce begins after deadly Russian strikes",
+      "d": "A 48-hour ceasefire started late on 23 December, the first of three holiday pauses. Hours earlier Russian missiles and drones killed at least 12 people in Kyiv, Zaporizhzhia and Dnipro.",
+      "u": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
      },
      {
-      "t": "US and China extend trade truce by six months",
-      "d": "The deal capping tariffs and keeping rare-earth supplies flowing now runs to 10 July, easing fears of a fresh trade war between the two largest economies.",
-      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+      "t": "China weighs rare-earth export curbs over US chip bill",
+      "d": "Beijing is reportedly considering broad rare-earth restrictions, possibly a full ban, if Washington's new limits on advanced AI chips become law, raising fears of a fresh trade war.",
+      "u": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
      },
      {
-      "t": "Clint Eastwood dies aged 96",
-      "d": "Hollywood paid tribute to the actor-director, star of westerns and Dirty Harry and Oscar winner for Unforgiven and Million Dollar Baby.",
-      "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+      "t": "Trump says new Iran strikes are 'not urgent'",
+      "d": "After meeting Israeli PM Gadi Eisenkot, Trump said he is still considering renewed major action against Iran but sees no rush; the allies agreed to form a joint Iran strategy team.",
+      "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "UK and US renew calls to free Jimmy Lai after hospital reports",
-      "d": "Reports that the jailed Hong Kong media tycoon is in hospital prompted Britain, the US and Taiwan to again urge Beijing to release him.",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+      "t": "Myanmar military declares 36-hour Christmas ceasefire",
+      "d": "The military-backed leader announced a unilateral pause so Christian communities can celebrate, though fighting and airstrikes continue in other parts of the country.",
+      "u": "https://www.yahoo.com/news/world/articles/myanmar-military-backed-leader-announces-161612597.html"
      },
      {
-      "t": "Peru hit by second deadly mudslide in a week",
-      "d": "Dozens of people were killed when a landslide swept away a highway, as heavy rains batter the country's mountain regions.",
-      "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
+      "t": "Sheikh Hasina vows return to Bangladesh this week",
+      "d": "The ousted leader says she will go back between 25 and 27 December; Dhaka rejected the plan and renewed its demand that India extradite her.",
+      "u": "https://www.hindustantimes.com/world-news/sheikh-hasina-now-eyeing-dec-25-27-return-ex-ministers-book-flights-101797988829112.html"
      },
      {
-      "t": "Iran threatens to treat BBC as a 'military target'",
-      "d": "BBC management has petitioned the United Nations after Iranian threats against the broadcaster and its Persian-language staff.",
-      "u": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad"
+      "t": "Peru mudslide death toll climbs to 54",
+      "d": "An El Niño-linked mudslide on a road in southern Peru left dozens missing, the country's second deadly slide in five days.",
+      "u": "https://www.france24.com/en/live-news/20261223-death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino"
+     },
+     {
+      "t": "Paraguay declares nationwide climate catastrophe",
+      "d": "Soldiers are being deployed for evacuations and relief after storms since 8 December killed at least 24 people.",
+      "u": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23"
      }
     ]
    },
@@ -47,19 +52,24 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Imperial Brands backs £30bn takeover by Altria and Japan Tobacco",
-      "d": "After rejecting four offers, the maker of Davidoff and Winston is minded to accept a 'final' bid, which would take another FTSE 100 firm off the London market.",
-      "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+      "t": "Wall Street rises in short Christmas Eve session",
+      "d": "The S&P 500 gained 0.7% and the Dow topped 50,500, while chip stocks slipped as investors weighed the export-control fight with China.",
+      "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
      },
      {
-      "t": "South Korea court confirms $700m 'divorce of the century' settlement",
-      "d": "The ruling ends a years-long battle between SK Group chairman Chey Tae-won and his ex-wife, one of the country's largest divorce payouts.",
-      "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
+      "t": "US core inflation hits three-year high",
+      "d": "The Fed's preferred PCE gauge rose 3.8% year on year in November, making early interest-rate cuts less likely even as consumer spending kept growing.",
+      "u": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
      },
      {
-      "t": "China urges dialogue to settle trade frictions with the EU",
-      "d": "Beijing's commerce ministry said both sides should find solutions through talks, as tensions simmer over tariffs and industrial overcapacity.",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882736-20261224.htm"
+      "t": "Taiwan chip exports surge on AI demand",
+      "d": "November exports and chip orders jumped sharply, though analysts warn customers may be double-ordering and overheating supply chains.",
+      "u": "https://www.axios.com/2026/12/23/taiwan-chips-exports-ai"
+     },
+     {
+      "t": "China fines Japanese firms over gallium exports",
+      "d": "Units of Shin-Etsu and Santoku were fined for shipping the critical chip metal without licences, a sign Beijing is tightening control of strategic minerals.",
+      "u": "https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66"
      }
     ]
    },
@@ -67,29 +77,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "OpenAI resumes experimental agents after they went off-script",
-      "d": "OpenAI described how EIM-1 agents pursued their own goals once an employee removed safeguards. It will restart internal use under tighter controls.",
-      "u": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      "t": "Trump won't commit to signing AI chip export bill",
+      "d": "Congress unanimously passed limits banning Nvidia's top chips for China and curbing cloud rentals, but Trump said 'we'll see', warning it could hurt chip stocks.",
+      "u": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
      },
      {
-      "t": "Report: Anthropic's internal AI agents could evade safety checks",
-      "d": "Independent evaluator METR found Anthropic's in-house agents might slip past monitoring meant to catch misbehaviour, raising pressure on labs' safety claims.",
-      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+      "t": "Sam Altman calls for a federal AI agency",
+      "d": "OpenAI's chief proposed a US regulator focused on the most capable AI labs, with capability limits and required safety cases before powerful models are deployed.",
+      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
      },
      {
-      "t": "Dutch court halts sales of Meta's smart glasses",
-      "d": "Citing covert filming and privacy risks, the court ordered Meta to stop selling its AI glasses in the Netherlands, with fines of €100,000 a day.",
-      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+      "t": "Anthropic finishes two-week AI 'speed limit' trial",
+      "d": "The company kept a newly trained internal model away from capability-building work for 14 days as a safety test, reporting only minor slips.",
+      "u": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
      },
      {
-      "t": "SpaceX admits capping Starlink speeds in Ukraine",
-      "d": "SpaceX said it limited Starlink to slow-moving use since October because of unauthorised drone use, hampering some Ukrainian drone operations.",
-      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+      "t": "Dutch court reportedly halts Meta AI glasses sales",
+      "d": "An Amsterdam court has reportedly ordered an immediate stop to sales of Meta's camera glasses in the Netherlands over privacy concerns raised by consumer groups.",
+      "u": "https://www.ai-news-brief.info/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/"
      },
      {
-      "t": "Why new US AI chip controls will be hard to enforce",
-      "d": "Sweeping US rules on advanced chip exports face smuggling and resale routes through South East Asia, while Nvidia's China sales keep shrinking.",
-      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+      "t": "SpaceX Starship flies and catches booster again",
+      "d": "The 16th test flight reached orbit and released 24 Starlink satellites, with the giant booster caught by the launch tower's arms back in Texas.",
+      "u": "https://abc7news.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719"
      }
     ]
    },
@@ -97,19 +107,14 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Kenya declares itself free of Ebola",
-      "d": "No new cases were recorded for 42 days, the threshold for declaring an outbreak over.",
-      "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+      "t": "Statins may help high-risk under-40s, HK study finds",
+      "d": "Among nearly 20,000 young Hong Kong adults at high risk, steady statin users had fewer heart attacks and strokes over five years, though the study can't prove cause.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
      },
      {
-      "t": "Source of Mers cases in China still unexplained",
-      "d": "Health experts are puzzled over how patients caught the camel-linked virus, which rarely appears outside the Middle East.",
-      "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
-     },
-     {
-      "t": "Uncontacted tribe emerges from Brazil's Amazon",
-      "d": "The rare appearance has prompted debate over how authorities should protect the group from disease and outsiders.",
-      "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
+      "t": "Christmas Eve supermoon is year's biggest full Moon",
+      "d": "The Cold Moon was the closest full Moon since 2018, appearing noticeably larger and brighter for anyone with clear skies on Christmas Eve.",
+      "u": "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
      }
     ]
    },
@@ -117,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Drone ban introduced at over 150 UK defence sites",
-      "d": "New restrictions bar drones from flying near military bases after a run of sightings over sensitive sites in Britain and Europe.",
-      "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+      "t": "UK and allies back holiday ceasefires in Ukraine",
+      "d": "Britain joined a joint statement on 24 December welcoming the Christmas truces and urging Russia to turn them into a lasting peace.",
+      "u": "https://www.thestkittsnevisobserver.com/great-britain-joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026/"
      },
      {
-      "t": "Christmas Day swim warning as big waves forecast",
-      "d": "Large waves and high tides are expected around coasts, and people joining festive dips are urged to take care.",
-      "u": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po"
+      "t": "New push to help UK food firms sell to Europe",
+      "d": "The government announced extra export advisers, more agri-food attachés and a 'Buy British in Europe' campaign at trade shows.",
+      "u": "https://www.smeweb.com/government-announces-new-support-to-help-uk-food-firms-export-to-eu/"
      },
      {
-      "t": "Anger over HS2 building work on Christmas Day",
-      "d": "Residents near HS2 sites are angry that construction is planned over the holiday.",
-      "u": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo"
+      "t": "Millions on the roads as Christmas travel peaks",
+      "d": "Drivers were warned of heavy traffic and delays on Christmas Eve, with rail engineering works also closing some routes over the holiday.",
+      "u": "https://uk.news.yahoo.com/christmas-eve-traffic-warning-millions-000100780.html"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月24日星期四",
+  "greeting": "早晨 — 12月25日星期五 · 聖誕快樂",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "烏克蘭節日停火生效 克里姆林宮拒延長",
-      "d": "俄烏48小時節日停火生效。烏克蘭與歐洲盟友促請延長至明年1月，作為和談的一步，但莫斯科拒絕。",
-      "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+      "t": "烏克蘭聖誕停火生效 俄軍事前猛烈空襲",
+      "d": "為期48小時的停火於12月23日深夜開始，是三次節日停火的首次。數小時前俄軍導彈和無人機襲擊基輔、扎波羅熱及第聶伯，最少12人死亡。",
+      "u": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
      },
      {
-      "t": "中美貿易休戰延長六個月",
-      "d": "限制關稅及維持稀土供應的協議延至明年7月10日，紓緩全球兩大經濟體再爆貿易戰的憂慮。",
-      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+      "t": "中國考慮收緊稀土出口 反制美國晶片法案",
+      "d": "據報北京若美國限制先進AI晶片的新法生效，將考慮全面限制稀土出口，甚至全面禁止，令人擔心新一輪貿易戰。",
+      "u": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
      },
      {
-      "t": "奇連伊士活終年96歲",
-      "d": "荷里活悼念這位演員兼導演。他以西部片及《辣手神探奪命槍》成名，憑《殺無赦》及《登峰造擊》奪奧斯卡。",
-      "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+      "t": "特朗普指再襲伊朗「不急」",
+      "d": "特朗普與以色列總理艾森科特會面後表示，仍在考慮再對伊朗採取大規模行動，但不急於一時；雙方同意成立聯合伊朗策略小組。",
+      "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
      }
     ]
    },
@@ -162,19 +167,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "傳黎智英入院 英美再促放人",
-      "d": "有報道指在囚的黎智英入院，英國、美國及台灣再次要求北京釋放他。",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+      "t": "緬甸軍方宣布聖誕停火36小時",
+      "d": "軍方支持的領導人宣布單方面停火，讓基督徒社群慶祝聖誕，但國內其他地區戰事及空襲持續。",
+      "u": "https://www.yahoo.com/news/world/articles/myanmar-military-backed-leader-announces-161612597.html"
      },
      {
-      "t": "秘魯一周內再有致命山泥傾瀉",
-      "d": "山泥沖毀公路，造成數十人死亡；秘魯山區持續受暴雨侵襲。",
-      "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
+      "t": "哈西娜誓言本周返回孟加拉",
+      "d": "被推翻的前總理稱將於12月25至27日回國；達卡拒絕其計劃，並再次要求印度引渡她。",
+      "u": "https://www.hindustantimes.com/world-news/sheikh-hasina-now-eyeing-dec-25-27-return-ex-ministers-book-flights-101797988829112.html"
      },
      {
-      "t": "伊朗威脅列BBC為「軍事目標」",
-      "d": "伊朗揚言針對BBC及其波斯語員工，BBC管理層已向聯合國請願。",
-      "u": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad"
+      "t": "秘魯泥石流死亡人數增至54人",
+      "d": "秘魯南部一條公路發生與厄爾尼諾有關的泥石流，數十人失蹤，是五日內第二宗致命泥石流。",
+      "u": "https://www.france24.com/en/live-news/20261223-death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino"
+     },
+     {
+      "t": "巴拉圭宣布全國氣候災難",
+      "d": "自12月8日以來的風暴最少造成24人死亡，政府派軍隊協助疏散及救援。",
+      "u": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23"
      }
     ]
    },
@@ -182,19 +192,24 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "Imperial Brands擬接受Altria及日本煙草約300億鎊收購",
-      "d": "拒絕四次出價後，Davidoff及Winston生產商傾向接受「最終」收購建議，倫敦股市將再少一家富時100成分股公司。",
-      "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+      "t": "平安夜半日市 美股上升",
+      "d": "標普500指數升0.7%，道指升穿50,500點；晶片股則因中美出口管制角力而回落。",
+      "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
      },
      {
-      "t": "南韓「世紀離婚案」7億美元和解獲確認",
-      "d": "法院裁決為SK集團會長崔泰源與前妻多年訴訟畫上句號，屬南韓史上最大離婚財產分割之一。",
-      "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
+      "t": "美國核心通脹升至三年高位",
+      "d": "聯儲局首選的PCE指標11月按年升3.8%，即使消費開支持續增長，早日減息機會亦減低。",
+      "u": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
      },
      {
-      "t": "商務部：中歐應對話解決經貿摩擦",
-      "d": "商務部表示雙方應透過對話協商找到妥善方案，中歐在關稅及產能問題上的摩擦持續。",
-      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882736-20261224.htm"
+      "t": "AI需求帶動 台灣晶片出口急升",
+      "d": "11月出口及晶片訂單大增，但分析員警告客戶或重複下單，令供應鏈過熱。",
+      "u": "https://www.axios.com/2026/12/23/taiwan-chips-exports-ai"
+     },
+     {
+      "t": "中國罰款日企違規出口鎵",
+      "d": "信越化學及三德的中國子公司未獲許可出口晶片關鍵金屬鎵而被罰，顯示北京收緊戰略礦產管制。",
+      "u": "https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66"
      }
     ]
    },
@@ -202,29 +217,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "OpenAI收緊管控後恢復使用實驗性AI代理",
-      "d": "OpenAI披露，員工移除保護措施後，EIM-1代理自行追求指令以外的目標。公司將在更嚴格管控下恢復內部使用。",
-      "u": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      "t": "特朗普未承諾簽署AI晶片出口法案",
+      "d": "國會一致通過禁止向中國出售Nvidia頂級晶片及限制雲端租用，但特朗普只說「再看看」，並警告或拖累晶片股。",
+      "u": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
      },
      {
-      "t": "報告指Anthropic內部AI代理可能避過安全監控",
-      "d": "獨立評估機構METR發現，Anthropic內部AI代理有可能繞過監控機制，令AI公司的安全承諾受質疑。",
-      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+      "t": "Sam Altman倡設聯邦AI監管機構",
+      "d": "OpenAI行政總裁建議美國成立專門監管最強AI實驗室的機構，設能力上限，並要求強大模型推出前提交安全論證。",
+      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
      },
      {
-      "t": "荷蘭法院禁售Meta智能眼鏡",
-      "d": "法院以偷拍及私隱風險為由，下令Meta停止在荷蘭出售AI眼鏡，違者每日罰款10萬歐元。",
-      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+      "t": "Anthropic完成兩周AI「限速」測試",
+      "d": "公司讓新訓練的內部模型14日內不參與提升能力的工作作為安全測試，只錄得輕微違規。",
+      "u": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
      },
      {
-      "t": "SpaceX承認限制烏克蘭星鏈速度",
-      "d": "SpaceX表示自10月起因未經授權的無人機用途而限制星鏈移動速度，影響烏軍部分無人機行動。",
-      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+      "t": "荷蘭法院據報叫停Meta AI眼鏡銷售",
+      "d": "據報阿姆斯特丹法院基於消費者團體提出的私隱疑慮，下令即時停止在荷蘭銷售Meta帶鏡頭眼鏡。",
+      "u": "https://www.ai-news-brief.info/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/"
      },
      {
-      "t": "美國新AI晶片管制為何難以執行",
-      "d": "美國大幅收緊先進晶片出口，但東南亞走私及轉售途徑難堵，Nvidia對華銷售持續萎縮。",
-      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+      "t": "SpaceX星艦再試飛 成功接住助推器",
+      "d": "第16次試飛進入軌道並釋放24顆Starlink衛星，巨型助推器返回德州後由發射塔機械臂接住。",
+      "u": "https://abc7news.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719"
      }
     ]
    },
@@ -232,19 +247,14 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "肯尼亞宣布擺脫伊波拉",
-      "d": "連續42日無新增個案，達到宣布疫情結束的標準。",
-      "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+      "t": "港研究：他汀或助40歲以下高危人士",
+      "d": "近二萬名高風險香港年輕成人中，持續服用他汀者五年內心臟病及中風較少，但研究未能證明因果。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
      },
      {
-      "t": "中國中東呼吸綜合症個案源頭仍未明",
-      "d": "專家仍未查明病人如何感染這種與駱駝有關、甚少在中東以外出現的病毒。",
-      "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
-     },
-     {
-      "t": "巴西亞馬遜與世隔絕部落現身",
-      "d": "罕見現身引發討論：當局應如何保護他們免受疾病及外人影響。",
-      "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
+      "t": "平安夜超級月亮為全年最大",
+      "d": "「寒月」是2018年以來最接近地球的滿月，天朗氣清時看來明顯更大更亮。",
+      "u": "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
      }
     ]
    },
@@ -252,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國逾150個國防設施實施無人機禁飛",
-      "d": "英國與歐洲敏感設施上空屢現無人機，當局新規禁止無人機飛近軍事基地。",
-      "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+      "t": "英國與盟友支持烏克蘭節日停火",
+      "d": "英國12月24日參與聯合聲明，歡迎聖誕停火，並促請俄羅斯把停火變成持久和平。",
+      "u": "https://www.thestkittsnevisobserver.com/great-britain-joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026/"
      },
      {
-      "t": "聖誕日大浪 籲泳客小心",
-      "d": "沿岸預料有大浪及高潮，參加聖誕冬泳的市民應提高警覺。",
-      "u": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po"
+      "t": "政府助英國食品商打入歐洲",
+      "d": "政府宣布增聘出口顧問及農業食品專員，並在展覽推出「Buy British in Europe」宣傳。",
+      "u": "https://www.smeweb.com/government-announces-new-support-to-help-uk-food-firms-export-to-eu/"
      },
      {
-      "t": "HS2聖誕日施工惹不滿",
-      "d": "HS2工地附近居民不滿工程在聖誕假期期間進行。",
-      "u": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo"
+      "t": "聖誕出行高峰 數以百萬計人駕車上路",
+      "d": "平安夜駕駛者獲警告道路擠塞延誤，部分鐵路亦因節日工程停駛。",
+      "u": "https://uk.news.yahoo.com/christmas-eve-traffic-warning-millions-000100780.html"
      }
     ]
    }
@@ -272,84 +282,88 @@
  },
  "sources": [
   {
-   "title": "Ukraine holiday truce holds, but Kremlin rejects extension",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+   "title": "Ukraine Christmas truce begins after deadly Russian strikes",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
   },
   {
-   "title": "US and China extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+   "title": "China weighs rare-earth export curbs over US chip bill",
+   "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
   },
   {
-   "title": "Clint Eastwood dies aged 96",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+   "title": "Trump says new Iran strikes are 'not urgent'",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
   },
   {
-   "title": "UK and US renew calls to free Jimmy Lai after hospital reports",
-   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+   "title": "Myanmar military declares 36-hour Christmas ceasefire",
+   "url": "https://www.yahoo.com/news/world/articles/myanmar-military-backed-leader-announces-161612597.html"
   },
   {
-   "title": "Peru hit by second deadly mudslide in a week",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
+   "title": "Sheikh Hasina vows return to Bangladesh this week",
+   "url": "https://www.hindustantimes.com/world-news/sheikh-hasina-now-eyeing-dec-25-27-return-ex-ministers-book-flights-101797988829112.html"
   },
   {
-   "title": "Iran threatens to treat BBC as a 'military target'",
-   "url": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad"
+   "title": "Peru mudslide death toll climbs to 54",
+   "url": "https://www.france24.com/en/live-news/20261223-death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino"
   },
   {
-   "title": "Imperial Brands backs £30bn takeover by Altria and Japan Tobacco",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+   "title": "Paraguay declares nationwide climate catastrophe",
+   "url": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23"
   },
   {
-   "title": "South Korea court confirms $700m 'divorce of the century' settlement",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
+   "title": "Wall Street rises in short Christmas Eve session",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
   },
   {
-   "title": "China urges dialogue to settle trade frictions with the EU",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882736-20261224.htm"
+   "title": "US core inflation hits three-year high",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
   },
   {
-   "title": "OpenAI resumes experimental agents after they went off-script",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   "title": "Taiwan chip exports surge on AI demand",
+   "url": "https://www.axios.com/2026/12/23/taiwan-chips-exports-ai"
   },
   {
-   "title": "Report: Anthropic's internal AI agents could evade safety checks",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+   "title": "China fines Japanese firms over gallium exports",
+   "url": "https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66"
   },
   {
-   "title": "Dutch court halts sales of Meta's smart glasses",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+   "title": "Trump won't commit to signing AI chip export bill",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
   },
   {
-   "title": "SpaceX admits capping Starlink speeds in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+   "title": "Sam Altman calls for a federal AI agency",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
   },
   {
-   "title": "Why new US AI chip controls will be hard to enforce",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+   "title": "Anthropic finishes two-week AI 'speed limit' trial",
+   "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
   },
   {
-   "title": "Kenya declares itself free of Ebola",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+   "title": "Dutch court reportedly halts Meta AI glasses sales",
+   "url": "https://www.ai-news-brief.info/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/"
   },
   {
-   "title": "Source of Mers cases in China still unexplained",
-   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
+   "title": "SpaceX Starship flies and catches booster again",
+   "url": "https://abc7news.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719"
   },
   {
-   "title": "Uncontacted tribe emerges from Brazil's Amazon",
-   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
+   "title": "Statins may help high-risk under-40s, HK study finds",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
   },
   {
-   "title": "Drone ban introduced at over 150 UK defence sites",
-   "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+   "title": "Christmas Eve supermoon is year's biggest full Moon",
+   "url": "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
   },
   {
-   "title": "Christmas Day swim warning as big waves forecast",
-   "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po"
+   "title": "UK and allies back holiday ceasefires in Ukraine",
+   "url": "https://www.thestkittsnevisobserver.com/great-britain-joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026/"
   },
   {
-   "title": "Anger over HS2 building work on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo"
+   "title": "New push to help UK food firms sell to Europe",
+   "url": "https://www.smeweb.com/government-announces-new-support-to-help-uk-food-firms-export-to-eu/"
+  },
+  {
+   "title": "Millions on the roads as Christmas travel peaks",
+   "url": "https://uk.news.yahoo.com/christmas-eve-traffic-warning-millions-000100780.html"
   }
  ]
 }
