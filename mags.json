@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:58Z",
+ "updated": "2026-12-25T06:30Z",
  "mags": [
   {
    "key": "soho",
@@ -293,14 +293,14 @@
      "img": ""
     },
     {
-     "t": "Here's What Surprised the Brightest Minds in 2026—and Their Bets for 2027",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlpDTGUzeVJGSkN4Xzl3bnZfcFZERktKV2FGZVJqRmNlY21jWWZETU5kakhIYXRycm9yV3NhdzZDSTlBR1dtalotcGEya3RlVmd0cURNb2pjb2pjZ0tfNkRub3ZmQkhSRWRLcXg3ZktLcjZNX1NGajQ1dGs5dEVwM2t4SlA?oc=5",
+     "t": "Christmas Around the World, Seen Through the Eyes of Nat Geo Photographers",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2hhTzRKY2ZzaXUtdE9XTEhZUGlJTWRyVlhSTnJpTWlPai1RcXI0QTNrV01xQ1ZuRW54NTJOdVdpbENhRVQ4aGJlQ0FqUDBTdFlrS09vdXJtWWYzdU1tZ19CMl8tU2QyV2Y3UlZUZjFDdUtPcTlGWGwwTHdoMzdjS21vZDJZVFVqakdUckRxN0dkOVhKNFZDbnN4aTFGLTNiaGc?oc=5",
      "d": "",
      "img": ""
     },
     {
-     "t": "Why the World’s Newest Mammal Is a Biological Marvel",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDNVBIMUV1clp5cHlXYXV1SEpJWjFiNUM5bkpHbDhMOWVVelNXd3ZQN3NPVTE3Sm9FVGZqVW1jdmtBQk4zVUljenF0dGFwajk3aDVoT2VCaHk2LW5hUmh3ZzUzMjl6SFA0bkotZlFmZmU3aGF5SlE?oc=5",
+     "t": "In the Footsteps of John the Baptist, an Ancient Religion Keeps the Faith",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0xRYzJONDBDakxlelp3ZWpqRVBSZVRkYlYwMzVScEtsRHhlZjZVUFc2V1hNem5qYVZobjlwakNKcmFCTkNYN0ZrR1dWVmZHUmdFWHpReVE4RV8waFNZNnJ3RnptMFFaWFE5YnB4bDlUUUFpSmlHRnl5Y1dpODUwZTJoa3NZSVhjNkxXSVln?oc=5",
      "d": "",
      "img": ""
     }
@@ -313,10 +313,34 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61340/el-nino-peru-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61351/christmas-tree-smell-orange-slices-cinnamon-pine-cones-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "Christmas Tree Scent May Fade Within Days, but Researchers Are Looking for Ways to Keep Trees Fragrant Longer",
+     "u": "https://www.discovermagazine.com/christmas-tree-scent-may-fade-within-days-but-researchers-are-looking-for-ways-to-keep-trees-fragrant-longer-50182",
+     "d": "Learn more about that iconic Christmas tree smell and how scientists are trying to create trees that can smell good longer.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61351/christmas-tree-smell-orange-slices-cinnamon-pine-cones-t.jpg"
+    },
+    {
+     "t": "Mistletoe’s Genome Is Over 30 Times Larger Than the Human Genome and Just Earned a Guinness World Record",
+     "u": "https://www.discovermagazine.com/mistletoe-s-genome-is-over-30-times-larger-than-the-human-genome-and-just-earned-a-guinness-world-record-50185",
+     "d": "Learn how mistletoe’s enormous genome earned a Guinness World Records title and why the plant carries so much more DNA than we do.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61364/miseltoe-t.jpg"
+    },
+    {
+     "t": "10 New Dinosaur Discoveries From 2026 Include a “Hell Chicken” and a Heron-Like Hunter",
+     "u": "https://www.discovermagazine.com/10-new-dinosaur-discoveries-from-2026-include-a-hell-chicken-and-a-heron-like-hunter-50183",
+     "d": "These dinosaur discoveries of 2026 include a predator that waited about a century in a museum and a Jurassic giant first found by a shepherd.",
+     "img": "https://cdn.discovermagazine.com/undefined"
+    },
+    {
+     "t": "Tree-Damaging Beetles May Have a Genetic Advantage That Helps Them Adapt to New Hosts",
+     "u": "https://www.discovermagazine.com/tree-damaging-beetles-may-have-a-genetic-advantage-that-helps-them-adapt-to-new-hosts-50178",
+     "d": "Learn why twig girdler longhorn beetles are uniquely primed to adapt to different hosts — and what that could mean for America’s trees.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61344/oncideres-impluviata-t.jpg"
+    },
     {
      "t": "4,000-Year-Old Wall May Have Protected Ancient Peruvians Against El Niño",
      "u": "https://www.discovermagazine.com/4-000-year-old-wall-may-have-protected-ancient-peruvians-against-el-ni-o-50176",
@@ -340,30 +364,6 @@
      "u": "https://www.discovermagazine.com/this-elusive-shark-was-known-only-from-dead-specimens-until-a-biologist-found-it-alive-on-youtube-50175",
      "d": "Learn how a biologist’s YouTube search uncovered the first footage of living smoothooth blacktip sharks, offering clues to where they live and how to protect them.",
      "img": "https://cdn.discovermagazine.com/assets/image/61348/blacktip-reef-shark-t.jpg"
-    },
-    {
-     "t": "A Different Strain of Mpox Is Spreading in at Least 31 States, Prompting a CDC Health Advisory",
-     "u": "https://www.discovermagazine.com/a-different-strain-of-mpox-is-spreading-in-at-least-31-states-prompting-a-cdc-health-advisory-50181",
-     "d": "Learn how clade Ib mpox is spreading within the United States, what’s known about its severity, and who should consider vaccination.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61347/monkeypox-virus-orthopoxvirus-t.jpg"
-    },
-    {
-     "t": "At About 75 Years Old, the World's Oldest Known Wild Bird Has Been Spotted Nesting",
-     "u": "https://www.discovermagazine.com/at-about-75-years-old-the-world-s-oldest-known-wild-bird-has-been-spotted-nesting-50180",
-     "d": "Learn more about Wisdom, the oldest known wild bird, and apparently, a new love interest on the scene.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61346/laysan-albatross-t.jpg"
-    },
-    {
-     "t": "Stone Age Toolmaking May Share an Evolutionary Link With Language in the Brain",
-     "u": "https://www.discovermagazine.com/stone-age-toolmaking-may-share-an-evolutionary-link-with-language-in-the-brain-50174",
-     "d": "Learn more about how teaching modern humans to make Stone Age tools helped an experimental archaeologist discover an evolutionary link between language and toolmaking.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61342/toolmaking-process-acheulean-t.jpg"
-    },
-    {
-     "t": "Stephen Hawking's Chronology Protection Conjecture May Explain Why We Can't Travel Backwards in Time",
-     "u": "https://www.discovermagazine.com/stephen-hawking-s-chronology-protection-conjecture-may-explain-why-we-can-t-travel-backwards-in-time-50173",
-     "d": "Learn more about the chronology protection agency, famously summarized by Hawking.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61339/time-warp-time-travel-t.jpg"
     }
    ]
   }
