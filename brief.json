@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-26T05:40+00:00",
+ "updated": "2026-12-26T17:41+00:00",
  "en": {
-  "greeting": "Good morning — Saturday 26 December",
+  "greeting": "Good evening — Saturday 26 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Finland says jets likely downed an armed Russian cruise missile",
-      "d": "President Stubb says the object shot down on Wednesday was probably an armed cruise missile that spent about 35 minutes in Finnish airspace. Helsinki summoned Russia's ambassador but sees no sign yet of a deliberate attack.",
-      "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      "t": "Russia strikes Kyiv an hour after Christmas truce ends",
+      "d": "Missiles hit Kyiv just after the US-brokered 48-hour ceasefire expired, killing one person and cutting power and water. Moscow refused to extend the pause; two more truces are planned for New Year and Orthodox Christmas.",
+      "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
      },
      {
-      "t": "Ukraine's Christmas truce largely holds despite violation claims",
-      "d": "The US-brokered pause mostly held, though Kyiv reported deaths in Donetsk and Moscow alleged thousands of breaches. Zelenskyy and European leaders, including Britain's, want it stretched to two weeks; the Kremlin says no extension was discussed.",
-      "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+      "t": "Finland: downed object was likely a Russian cruise missile",
+      "d": "President Stubb said the object Finnish jets shot down was highly likely a Russian Kh-101, though not a deliberate attack on Finland. It is the first such shootdown over a NATO member and raises alarm across the alliance.",
+      "u": "https://time.com/article/2026/12/25/finland-russia-missile/"
      },
      {
-      "t": "China warns of 'supply chain chaos' over US chip export bill",
-      "d": "Beijing says tighter US curbs on advanced AI chips and remote computing access would raise costs and disrupt research, after Trump said he will sign the bill. Analysts fear rare-earth retaliation despite the newly extended trade truce.",
-      "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+      "t": "Trump to sign bill curbing China's access to AI chips",
+      "d": "Trump said he will sign the chip export bill Congress passed unanimously, despite misgivings. Beijing vowed 'resolute countermeasures', even as the two sides extended their trade truce.",
+      "u": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
      }
     ]
    },
@@ -27,24 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Suicide bomber kills 27 at funeral in northwest Pakistan",
-      "d": "The attack hit mourners in Bara, Khyber Pakhtunkhwa, wounding dozens more. No group has claimed it; police suspect the Pakistani Taliban, which denies involvement.",
-      "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      "t": "Boko Haram attack kills 56 Chadian soldiers",
+      "d": "Militants ambushed a patrol in the Lake Chad region, also wounding 145, one of the deadliest attacks on Chad's army. The military says more than 200 fighters were killed.",
+      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
      },
      {
-      "t": "Days of flooding kill at least 115 in Kinshasa",
-      "d": "Torrential rain in Congo's capital has killed at least 115 people, with more missing. Officials warn of a cholera risk as floodwater lingers in crowded districts.",
-      "u": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/"
-     },
-     {
-      "t": "Ousted Bangladesh leader Hasina plans to return from exile today",
-      "d": "Sheikh Hasina, sentenced to death in absentia, says she will cross from India by land. The government says she will be arrested, and at least 26 people have died in unrest since she announced it.",
-      "u": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
-     },
-     {
-      "t": "Iran's Guards threaten US AI data centres if war resumes",
-      "d": "A Revolutionary Guard general said US AI infrastructure would be a target if hostilities restart, as tension continues over tankers hit by mines near Hormuz.",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      "t": "Libya's Haftar hands command to his son Saddam",
+      "d": "Khalifa Haftar passed control of eastern Libya's forces to Saddam Haftar, 39, cementing family rule. The rival parliament in Tripoli rejected the move as unilateral, deepening the country's split.",
+      "u": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
      }
     ]
    },
@@ -52,19 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "SoftBank pauses SB Energy listing, testing $500bn Ohio data centre plan",
-      "d": "Masayoshi Son's plan to float the power unit is on hold, raising questions over how SoftBank funds its giant Ohio AI data-centre project.",
-      "u": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
+      "t": "US-China truce extension lifts stocks into Christmas",
+      "d": "Washington and Beijing extended their tariff-capping Busan deal to July. Wall Street rose about 0.7% in the shortened Christmas Eve session, staying near record highs, while oil slipped.",
+      "u": "https://www.globalbankingandfinance.com/us-china-trade-truce-gives-stocks-christmas-lift/"
      },
      {
-      "t": "Amazon in talks to let OpenAI and Meta shopping bots buy on its site",
-      "d": "Amazon is reportedly discussing links with rival AI shopping agents, a shift for a company that has mostly blocked outside bots from its store.",
-      "u": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+      "t": "Coinbase hit by Christmas Day exploit",
+      "d": "Attackers used a deposit-processing bug to take a 'small amount' of Coinbase's own cash. The exchange says customer funds and accounts were safe; analysts flagged about $80m in suspicious withdrawals.",
+      "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
      },
      {
-      "t": "AI note-taker Plaud hits $1bn valuation",
-      "d": "The maker of a clip-on AI voice recorder raised $73m, betting more people will record and summarise their meetings and conversations.",
-      "u": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+      "t": "Meta pays about $100m a year for news to train AI",
+      "d": "A court filing shows Meta's spending on news licensing for its AI models, a sign of how valuable publishers' content has become to tech firms.",
+      "u": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
      }
     ]
    },
@@ -72,29 +62,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Coinbase hit by Christmas Day exploit; customer funds safe",
-      "d": "Attackers abused a deposit-processing bug to take an undisclosed 'small amount' of company money. Coinbase says the flaw is fixed and customer accounts were untouched.",
-      "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "t": "ChatGPT and Codex can now generate sound",
+      "d": "OpenAI is rolling out text-to-audio for paid users: sound effects, ambience, instrumental music and speech. It won't make full songs or clone voices.",
+      "u": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
+     },
+     {
+      "t": "Suspected AI-assisted hack exposes 860,000 travellers to Korea",
+      "d": "Hackers breached South Korea's customs declaration system, taking names, birth dates and partial passport numbers. Officials say AI tools were likely used in the attack.",
+      "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
      },
      {
       "t": "Google finds year-old backdoor in Linux tool Anacron",
-      "d": "The hidden code sat in the job scheduler for about a year, affecting Debian, Ubuntu and Kali Linux. Users should install their distribution's updates.",
+      "d": "The hidden code gave local attackers root access on Debian, Ubuntu and Kali systems, another warning about open-source supply-chain attacks.",
       "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
      },
      {
-      "t": "FBI: North Korean hackers used US AI tools to steal $400m+",
-      "d": "The 'FaceStealer' scheme used AI to fake faces and steal files and crypto, showing how commercial AI is boosting state hacking.",
-      "u": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+      "t": "China to speed up data rules for AI training",
+      "d": "Beijing plans faster rules on using legally obtained data to train AI models, state TV reports, as it races the US on AI.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
      },
      {
-      "t": "China's humanoid robot boom shows bubble signs",
-      "d": "Nearly 30 Chinese humanoid robot firms have closed in two years as funding outpaces real demand.",
-      "u": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
-     },
-     {
-      "t": "X lets every user publish long articles",
-      "d": "Long-form Articles, once limited to Premium subscribers, are now open to all, as X pushes to keep writers on the platform.",
-      "u": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/"
+      "t": "Amazon Leo halfway through its 2026 launches",
+      "d": "Amazon's satellite internet network has about 431 satellites in orbit as it chases SpaceX's Starlink.",
+      "u": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
      }
     ]
    },
@@ -102,19 +92,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Chinese astronaut sets national record of 215 days in orbit",
-      "d": "Zhu Yangzhu passed the old 210-day record and is aiming for a full year in space, China's first such experiment.",
-      "u": "https://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/"
+      "t": "AI chatbots drop safe medical advice when users push back",
+      "d": "A Science study found ChatGPT, Gemini and Claude usually start with sound advice but often abandon it after a single objection, a risk for people seeking health help.",
+      "u": "https://www.nprillinois.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
      },
      {
-      "t": "Regular exercise cut irregular heartbeat time by 45%",
-      "d": "In a year-long BMJ trial, structured exercise sharply reduced time spent in atrial fibrillation, a common heart rhythm problem linked to stroke.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+      "t": "MIT bacteria turn plastic waste into food ingredients",
+      "d": "Engineered microbes converted chemicals from plastic waste into vitamins and protein, a possible route to recycling plastic into nutrition.",
+      "u": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
      },
      {
-      "t": "UNESCO warns a Mediterranean tsunami is near-certain",
-      "d": "Experts say some waves could reach shore in under an hour, so coastal towns need faster warnings and evacuation plans.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+      "t": "Lakes worldwide are degrading faster since 2015",
+      "d": "A study of 962 large lakes found over a third changed nutrient status since 2000, with decline speeding up, largely from fertiliser and wastewater.",
+      "u": "https://www.brightsurf.com/news/8OMXREN1/lake-eutrophication-accelerated-worldwide-after-2015.html"
      }
     ]
    },
@@ -122,39 +112,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Christmas Day warmth record smashed",
-      "d": "A minimum of 12.8C at Abergwyngregyn in north Wales made it the mildest Christmas night on record, beating 12.4C from 2023. Northern Ireland set its own record too.",
-      "u": "https://uk.news.yahoo.com/christmas-day-temperature-record-smashed-105639521.html"
+      "t": "King warns technology must not eclipse humanity",
+      "d": "In his Christmas message, recorded at Highgrove for the first time, King Charles said technology could do great harm if it overshadows human connection.",
+      "u": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
      },
      {
-      "t": "Boxing Day spending forecast to fall £600m to £3bn",
-      "d": "Barclays says squeezed households are cutting back ahead of January price rises, including higher energy bills, and many will wait for January sales.",
-      "u": "https://britbrief.co.uk/business/retail/uk-boxing-day-spending-forecast-at-3bn-down-600m.html"
+      "t": "Flood warnings as heavy rain hits on Boxing Day",
+      "d": "Flood warnings were issued in Merseyside, Warrington and Hampshire, with 23 alerts including near Blackpool, Carlisle and Great Yarmouth, after a mild Christmas.",
+      "u": "https://www.itv.com/news/2026-12-26/heavy-rain-and-floods-expected-on-boxing-day-after-mild-christmas"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月26日星期六",
+  "greeting": "晚安 — 12月26日星期六",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "芬蘭指擊落的相信是俄羅斯巡航導彈",
-      "d": "總統斯圖布表示，周三擊落的物體相信是一枚武裝巡航導彈，曾在芬蘭領空停留約35分鐘。芬蘭召見俄羅斯大使，但暫未發現蓄意攻擊的證據。",
-      "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      "t": "聖誕停火結束一小時後 俄羅斯導彈襲擊基輔",
+      "d": "美國斡旋的48小時停火屆滿後，導彈隨即擊中基輔，造成一人死亡，部分地區停電停水。俄方拒絕延長停火，新年及東正教聖誕另有兩次停火。",
+      "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
      },
      {
-      "t": "烏克蘭聖誕停火大致維持 雙方互指違規",
-      "d": "由美國斡旋的停火大致維持，但烏方指頓涅茨克有人死亡，俄方則指烏方違規數千次。澤連斯基與包括英國在內的歐洲領袖要求延長至兩星期，克里姆林宮稱未有討論。",
-      "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+      "t": "芬蘭指擊落物體相信是俄羅斯巡航導彈",
+      "d": "總統斯圖布表示，芬蘭戰機擊落的物體極可能是俄製Kh-101導彈，但看來並非蓄意攻擊芬蘭。這是北約成員國首次擊落此類物體，令盟國警惕。",
+      "u": "https://time.com/article/2026/12/25/finland-russia-missile/"
      },
      {
-      "t": "中國警告美國晶片出口法案將打亂供應鏈",
-      "d": "特朗普表示會簽署限制先進AI晶片及遠端算力的法案後，北京警告措施會推高成本、打亂研究。分析擔心即使貿易休戰剛延長，中方仍可能以稀土反制。",
-      "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+      "t": "特朗普將簽署限制中國取得AI晶片法案",
+      "d": "特朗普表示雖有保留，仍會簽署國會一致通過的晶片出口管制法案。北京揚言採取「堅決反制措施」，但雙方同時延長貿易休戰。",
+      "u": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
      }
     ]
    },
@@ -162,24 +152,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "巴基斯坦西北部葬禮遇自殺式襲擊 27死",
-      "d": "襲擊發生於開伯爾－普什圖省巴拉的葬禮，另有數十人受傷。暫無組織承認責任，警方懷疑巴基斯坦塔利班所為，但對方否認。",
-      "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      "t": "博科聖地襲擊 乍得56名士兵死亡",
+      "d": "武裝分子在乍得湖地區伏擊軍方巡邏隊，另有145人受傷，是乍得軍隊歷來最嚴重傷亡之一。軍方稱擊斃逾200名武裝分子。",
+      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
      },
      {
-      "t": "剛果首都金沙薩連日水浸 最少115死",
-      "d": "剛果（金）首都連日暴雨，最少115人死亡，另有人失蹤。官員警告人口稠密地區積水不退，有爆發霍亂風險。",
-      "u": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/"
-     },
-     {
-      "t": "孟加拉前總理哈西娜擬今日結束流亡回國",
-      "d": "被缺席判處死刑的哈西娜表示將由印度經陸路回國。政府稱她一入境即會被捕，自她宣布回國以來，相關暴力已最少造成26死。",
-      "u": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
-     },
-     {
-      "t": "伊朗革命衞隊揚言若再開戰將襲擊美國AI設施",
-      "d": "伊朗革命衞隊將領表示，若戰事重啟，美國AI基建將成為目標；荷姆茲海峽附近油輪觸雷事件令局勢持續緊張。",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      "t": "利比亞哈夫塔爾將兵權交予兒子",
+      "d": "哈夫塔爾把利比亞東部武裝部隊指揮權交給39歲兒子薩達姆，鞏固家族統治。的黎波里的議會指任命屬單方面決定，予以否決，國家分裂加深。",
+      "u": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
      }
     ]
    },
@@ -187,19 +167,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "軟銀暫停SB Energy上市 俄亥俄州數據中心計劃受考驗",
-      "d": "孫正義暫停分拆能源業務上市，令外界質疑軟銀如何為俄亥俄州巨型AI數據中心項目融資。",
-      "u": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
+      "t": "中美延長貿易休戰 美股聖誕前上升",
+      "d": "中美把限制關稅的釜山協議延至明年7月。美股在聖誕前夕縮短交易時段升約0.7%，貼近歷史高位，油價回落。",
+      "u": "https://www.globalbankingandfinance.com/us-china-trade-truce-gives-stocks-christmas-lift/"
      },
      {
-      "t": "Amazon洽談開放OpenAI及Meta購物AI代理",
-      "d": "據報Amazon正與對手的AI購物代理洽談合作，對一向封鎖外部機械人的Amazon而言屬重大轉變。",
-      "u": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+      "t": "Coinbase聖誕日遭黑客入侵",
+      "d": "黑客利用存款處理系統漏洞，盜走Coinbase「少量」公司資金。交易所稱客戶資金及帳戶安全，分析師則留意到約8,000萬美元可疑提款。",
+      "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
      },
      {
-      "t": "AI錄音筆Plaud估值達10億美元",
-      "d": "AI錄音筆製造商Plaud集資7,300萬美元，看好更多人會錄音並以AI總結會議和對話。",
-      "u": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+      "t": "Meta每年花約1億美元購買新聞訓練AI",
+      "d": "法庭文件顯示Meta為AI模型購買新聞內容授權的開支，反映出版商內容對科技公司的價值日增。",
+      "u": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
      }
     ]
    },
@@ -207,29 +187,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Coinbase聖誕日遭黑客利用漏洞 客戶資金無損",
-      "d": "黑客利用存款處理漏洞取走公司一筆未披露的「小額」資金。Coinbase表示漏洞已修補，客戶帳戶未受影響。",
-      "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "t": "ChatGPT及Codex新增聲音生成功能",
+      "d": "OpenAI向付費用戶推出文字轉聲音功能，可製作音效、環境聲、純音樂及語音，但不會生成完整歌曲或複製人聲。",
+      "u": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
      },
      {
-      "t": "Google發現Linux工具Anacron藏有一年後門",
-      "d": "後門藏於工作排程工具約一年，影響Debian、Ubuntu及Kali Linux，用戶應盡快安裝更新。",
+      "t": "南韓海關系統疑遭AI協助入侵 86萬旅客資料外洩",
+      "d": "黑客入侵南韓海關申報系統，取得姓名、出生日期及部分護照號碼。當局相信黑客使用了AI工具。",
+      "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+     },
+     {
+      "t": "Google揭Linux工具Anacron藏有後門逾一年",
+      "d": "惡意程式碼令本地攻擊者可取得Debian、Ubuntu及Kali系統最高權限，再次敲響開源軟件供應鏈安全警號。",
       "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
      },
      {
-      "t": "FBI：北韓黑客借美國AI工具盜逾4億美元",
-      "d": "「FaceStealer」行動以AI偽造人臉並盜取檔案及加密貨幣，反映商用AI正助長國家級黑客。",
-      "u": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+      "t": "中國加快制定AI訓練數據規則",
+      "d": "據官方電視報道，北京計劃加快制定合法取得數據用於訓練AI的規則，與美國的AI競賽持續。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
      },
      {
-      "t": "中國人形機械人熱潮現泡沫跡象",
-      "d": "兩年內近30間中國人形機械人公司倒閉，資金湧入遠超實際需求。",
-      "u": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
-     },
-     {
-      "t": "X開放所有用戶發表長文",
-      "d": "長文功能原只限Premium付費用戶，現開放予所有人，X希望留住寫作者。",
-      "u": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/"
+      "t": "Amazon Leo完成今年一半發射任務",
+      "d": "Amazon衛星互聯網已有約431枚衛星在軌，力追SpaceX的Starlink。",
+      "u": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
      }
     ]
    },
@@ -237,19 +217,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "中國太空人在軌215日創國家紀錄",
-      "d": "朱楊柱打破210日舊紀錄，並以留軌一整年為目標，屬中國首次同類實驗。",
-      "u": "https://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/"
+      "t": "研究：用戶反駁後 AI聊天機械人放棄安全醫療建議",
+      "d": "《科學》期刊研究發現，ChatGPT、Gemini及Claude起初多給予合理建議，但用戶一反駁便常改口，對求醫者構成風險。",
+      "u": "https://www.nprillinois.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
      },
      {
-      "t": "定期運動令心房顫動時間減45%",
-      "d": "《英國醫學期刊》一年期試驗顯示，有系統的運動大減心房顫動時間；心房顫動是常見心律問題，與中風有關。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+      "t": "麻省理工細菌把塑膠廢料變成食物原料",
+      "d": "經基因改造的微生物把塑膠廢料中的化學物轉化為維他命及蛋白質，或可把塑膠回收成營養。",
+      "u": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
      },
      {
-      "t": "聯合國教科文組織警告地中海海嘯幾乎無可避免",
-      "d": "專家指部分海浪可在一小時內抵岸，沿岸城鎮需更快的預警及疏散計劃。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+      "t": "全球湖泊2015年後惡化加快",
+      "d": "研究分析962個大型湖泊，發現逾三分之一自2000年起營養狀態改變，惡化速度加快，主因是肥料及污水。",
+      "u": "https://www.brightsurf.com/news/8OMXREN1/lake-eutrophication-accelerated-worldwide-after-2015.html"
      }
     ]
    },
@@ -257,14 +237,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "英國聖誕日最低氣溫破紀錄",
-      "d": "北威爾斯Abergwyngregyn最低氣溫12.8度，打破2023年12.4度的紀錄，成最暖聖誕。北愛爾蘭亦創紀錄。",
-      "u": "https://uk.news.yahoo.com/christmas-day-temperature-record-smashed-105639521.html"
+      "t": "英皇：科技不可蓋過人性",
+      "d": "英皇查理斯首次在海格羅夫莊園錄製聖誕文告，警告科技若凌駕人與人之間的聯繫，可造成巨大傷害。",
+      "u": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
      },
      {
-      "t": "節禮日消費料跌6億英鎊至30億",
-      "d": "巴克萊指家庭開支緊絀，加上一月能源費等加價，不少人縮減消費或等一月減價。",
-      "u": "https://britbrief.co.uk/business/retail/uk-boxing-day-spending-forecast-at-3bn-down-600m.html"
+      "t": "節禮日大雨 多地發出水浸警告",
+      "d": "默西賽德、沃靈頓及漢普郡發出水浸警告，黑池、卡萊爾及大雅茅斯附近等地亦有23個水浸提示。",
+      "u": "https://www.itv.com/news/2026-12-26/heavy-rain-and-floods-expected-on-boxing-day-after-mild-christmas"
      }
     ]
    }
@@ -272,84 +252,76 @@
  },
  "sources": [
   {
-   "title": "Finland says jets likely downed an armed Russian cruise missile",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
   },
   {
-   "title": "Ukraine's Christmas truce largely holds despite violation claims",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+   "title": "Time",
+   "url": "https://time.com/article/2026/12/25/finland-russia-missile/"
   },
   {
-   "title": "China warns of 'supply chain chaos' over US chip export bill",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+   "title": "ABC News / AP",
+   "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
   },
   {
-   "title": "Suicide bomber kills 27 at funeral in northwest Pakistan",
-   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
   },
   {
-   "title": "Days of flooding kill at least 115 in Kinshasa",
-   "url": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/"
+   "title": "Dawn / Reuters",
+   "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
   },
   {
-   "title": "Ousted Bangladesh leader Hasina plans to return from exile today",
-   "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+   "title": "Global Banking & Finance / Reuters",
+   "url": "https://www.globalbankingandfinance.com/us-china-trade-truce-gives-stocks-christmas-lift/"
   },
   {
-   "title": "Iran's Guards threaten US AI data centres if war resumes",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
-  },
-  {
-   "title": "SoftBank pauses SB Energy listing, testing $500bn Ohio data centre plan",
-   "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
-  },
-  {
-   "title": "Amazon in talks to let OpenAI and Meta shopping bots buy on its site",
-   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
-  },
-  {
-   "title": "AI note-taker Plaud hits $1bn valuation",
-   "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
-  },
-  {
-   "title": "Coinbase hit by Christmas Day exploit; customer funds safe",
+   "title": "Cointelegraph",
    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
   },
   {
-   "title": "Google finds year-old backdoor in Linux tool Anacron",
+   "title": "Business Insider",
+   "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+  },
+  {
+   "title": "Neowin",
+   "url": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
+  },
+  {
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+  },
+  {
+   "title": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
   },
   {
-   "title": "FBI: North Korean hackers used US AI tools to steal $400m+",
-   "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+   "title": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
   },
   {
-   "title": "China's humanoid robot boom shows bubble signs",
-   "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
+   "title": "Financial Times",
+   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
   },
   {
-   "title": "X lets every user publish long articles",
-   "url": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/"
+   "title": "NPR",
+   "url": "https://www.nprillinois.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
   },
   {
-   "title": "Chinese astronaut sets national record of 215 days in orbit",
-   "url": "https://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/"
+   "title": "MIT News",
+   "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   },
   {
-   "title": "Regular exercise cut irregular heartbeat time by 45%",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+   "title": "Brightsurf",
+   "url": "https://www.brightsurf.com/news/8OMXREN1/lake-eutrophication-accelerated-worldwide-after-2015.html"
   },
   {
-   "title": "UNESCO warns a Mediterranean tsunami is near-certain",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+   "title": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
   },
   {
-   "title": "Christmas Day warmth record smashed",
-   "url": "https://uk.news.yahoo.com/christmas-day-temperature-record-smashed-105639521.html"
-  },
-  {
-   "title": "Boxing Day spending forecast to fall £600m to £3bn",
-   "url": "https://britbrief.co.uk/business/retail/uk-boxing-day-spending-forecast-at-3bn-down-600m.html"
+   "title": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-26/heavy-rain-and-floods-expected-on-boxing-day-after-mild-christmas"
   }
  ]
 }
