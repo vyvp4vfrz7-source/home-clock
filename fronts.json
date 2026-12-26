@@ -1,58 +1,70 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'A fistful of memories and 'Have more babies'",
-  "d": "A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.",
-  "u": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o",
-  "when": "2026-12-24T08:57:45+00:00"
+  "t": "'The King and AI' and 'Cancer waiting time target missed'",
+  "d": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+  "u": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+  "when": "2026-12-25T23:50:51+00:00"
  },
  "papers": [
   {
    "k": "the_times",
    "en": "The Times",
    "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/5fe5/live/41bb9330-ff29-11f1-857b-116d6e26972c.jpg",
-   "head": "Mansion tax wipes £90k off pensionsers' savings",
-   "sum": "Some pensioners will need to set aside an average of £90,000 over the course of their retirement to pay for Labour's mansion tax, according to the Times. The paper writes that pensioners whose homes are worth more than £2m \"face annual council tax increases of between £2,500 and £7,500 a year, regardless of their income\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/67ab/live/354d84e0-00b5-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "ADHD bill doubles in year",
+   "sum": "NHS spending on two private ADHD clinics has more than doubled in a year to surpass £50m, the Times reports. It writes that the NHS is outsourcing thousands of assessments to ADHD360 and Care ADHD, two private equity-owned firms that \"diagnose the condition by video call\".",
    "top": [
     {
-     "t": "A year in politics by Peter Brookes 2026",
-     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXRMRjJmTVhJOXVFUkY4cFd0dHZsRDJIN1NfWDlJMy0wV20tU1lzTU42T3YtMlpNTS1QaURMUllGN0FDZ3pGX19nQ3MxT1V2M0Jfd3JURmJ0SlR4UTdaNGZyYzBlMF9jWENCRnN1b0JKRmphTU1qMHVmUnhCUTNyTkxOUTdxNDBDSDcyUXZyU2VJdnpw?oc=5"
-    },
-    {
-     "t": "Chester the kitten on the road to recovery in his ‘purrari’",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFLdU40cnJENTQzMGFId010Z0o1Q0ptMi1abE5KUVhxbWk4SW53bEFZQV9YLVNPNEJrY28xM3UxMGdkSVFmUzhnTGkzcFJrZ3lKa1libHl0akV6NWJWR0hud1RWb1hWNTNjZFBHdHItdVdsaWpqR2RVS2dYcmxvVS0xeFhkdWplZG14WDlqbTZzcVh2MFAwM2dOOEw?oc=5"
-    },
-    {
-     "t": "Javier Milei: The US will help Argentina ‘recover’ Falkland Islands",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM3Zld2dzZDMwWmlWWUlvbF9QSEtWRDlMTUVFN0NzVXZTLTFES1BjczNOalBhTkxmc0s4dlZvbXU1RzVabXB6N0d1VEYwWjczeHUwcHY3NXgtclF5RndTUkFfQURnQlhiTEU0VzdOYVA1cXN3ak0zaXlySFp6WUJGWUpFXzNjRTI0UldQb1dOMlFRNTlhcFE?oc=5"
-    },
-    {
-     "t": "Harry Potter and the Philosopher’s Stone review — full of magical thrills",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHVvQ1p5M216WEVwaWpJcjJWN1ZZUmJ0NVpUc0xlXzZKVHR2OWpodmxrbEZXSFY5Z0lWeGg2dXNwWTNnazFwQ0hVeGh6bzdhMmxDZkw4RzI2ZHlMMG9uSnJ2TTdMU3VzQTJuUlNPeWdNcUtvZXdCOEE1dE9oSjZ6S0VuVzUtRmo1aV9HdDdEaDFsVjFxWDRGajRRSi1YS3hsbXF1RFdreGZXZHB0RDc0?oc=5"
+     "t": "I lost my daughter in Crans-Montana fire. I can’t bear to think of her last moments",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVJmLTlGNHVSUXdDbXJxSUk2LTU2c0VRVXVuV3VPdnJVZ21zV1Y2Sk9mN3dsU2ZzVzh3WHNvUVlTMndSek1mb0ZHTnpDQVEtX3ZZb3I0T1NvaEUtaTJpa2Z2em9sOXZyeEIyVUVUMG41cF9Da2lUT0FFRUhWOXZMMEtrTzF0YUp3RUM5MVhGeVN4Ql9EXzI3T3FBa2RTT0tBeU50eQ?oc=5"
     },
     {
      "t": "Pig hotel chain refuses to charge fees to access its facilities",
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzFldGpEQ0YyOEV5RW9jWVZrSUZuczdYSTFyYjlMNF9VSWwtcDNtRmRvUTh3VV90OTRLWTJBdXJmbm9TTm50Tm1oVmN4aXE5R3hOV0EtZjZBaE4wYmMtcWtsZUxqbVNqUzltNE1yNzdYS1BFLTlYSzNKeGxsNDRqRFlnZWQ0S3N5WThlbWRKazU2a0JSTlcyT2d2NWt6Qks5dFFua2RRLXQ5d3dZNmxtQTdRLTZ3MlJQU0JNalRNMnBCUQ?oc=5"
+    },
+    {
+     "t": "Reject talk of a divided nation, says Archbishop of Canterbury",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVVfV3A1NkpSUzJxaGU5MGlkazM1LW45ZGFJT21pMGpYZFdWSTdGOEhfVkEzV3UzcUF2eVFZMlcwaUtSYnJzX01jaVZIMHVnU2RiQjlvaTJoOGZZOC11SUZnZTdBeExxb1NVeEJYNmJ6VWdnOVRObGZ6Sm40UjByTks5YVNrOWFkNGRIZm5JdUp1c09SVzdtOVFwaXJoUWw0OEhsQw?oc=5"
+    },
+    {
+     "t": "I used to hate my tiny garden — but here’s what it taught me",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdU9ZUUs2N3RYVUwxU214bkVHb25mLWZOZkpTTFNIUmNmUjNyVER4clV2by0yOXprU18zV2NlR3Q1SU5FUlNueG9QWVpLdko2a1FRRmhFQjQwMHczM1BIUHRnM1Jsb1pua1dHOXgySnVCS2RoRy1RWWpaS05FbzRJbTFpREpWVXIxdEl2VWlBTEF2elJFRF9BUV94SFdJeWQzQS1V?oc=5"
+    },
+    {
+     "t": "A year in politics by Peter Brookes 2026",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXRMRjJmTVhJOXVFUkY4cFd0dHZsRDJIN1NfWDlJMy0wV20tU1lzTU42T3YtMlpNTS1QaURMUllGN0FDZ3pGX19nQ3MxT1V2M0Jfd3JURmJ0SlR4UTdaNGZyYzBlMF9jWENCRnN1b0JKRmphTU1qMHVmUnhCUTNyTkxOUTdxNDBDSDcyUXZyU2VJdnpw?oc=5"
     }
    ]
   },
   {
-   "k": "daily_telegraph",
-   "en": "The Daily Telegraph",
-   "zh": "每日電訊報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/952/cpsprodpb/b546/live/d3d851a0-ff28-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "BBC to take £1bn from families who never watch",
-   "sum": "Households that do not watch the BBC will pay up to £1bn under the new government plan to fund the broadcaster, according to analysis by the paper. It says that 7.7 million households that do not watch the broadcaster will be forced to pay by 2038.",
+   "k": "the_guardian",
+   "en": "The Guardian",
+   "zh": "衞報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/6946/live/3fabb3f0-00b3-11f2-857b-116d6e26972c.jpg",
+   "head": "Nine in 10 trusts miss cancer waiting time target",
+   "sum": "Nearly all hospitals in England are failing to meet key NHS waiting time targets for cancer treatment, according to a Guardian investigation. It found that just 10 NHS acute hospital trusts were reaching the target, which is for at least 85% of patients to wait no more than 62 days to start treatment after referral.",
    "top": [
     {
-     "t": "21 readers vacuuming, 25 coffee machines grinding: A year of the Telegraph Recommended Community",
-     "u": "https://www.telegraph.co.uk/recommended/get-involved/telegraph-recommended-community-2026/"
+     "t": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanlZSVZCejVaTXh0LTFDMXFCN2N1ZGtnNG5VSXZBeGJaSUxPY0ctMEZoRjF2V0hBVEVNNngyZ19CMEZ6YV81aWc4NXhHUXpzRjJwQXRJYVdFMk9PLXNPdjY4ZnVWZTg2UmYtdDR3cndBQ1RTa2FOOTBJSG11RW0zTVlxYkVHRnFIaVg5OWNHQTItQzQ?oc=5"
     },
     {
-     "t": "The fortune tellers studying the stars to pick day of mothers’ caesarean",
-     "u": "https://www.telegraph.co.uk/global-health/women-and-girls/fortune-tellers-studying-the-stars-to-pick-caesarean-date/"
+     "t": "Most Britons uncomfortable over use of smart glasses, poll finds",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWpRMUoxMmstdTlBYlpWUVp4NGF5bVBtYi0ycU9EbktUSDRocHB3Tzk4OGNlN0RCbGRxYmNxU1l2UzZMTDA3Y0UzN3R4VS1FLUozdkJmM19LYnFFd0JKNHVldDV1SzF0OXE3Vk5TQk1pZk1DM2Jid0VYRl82SUdZeng2R3g0dUoteks4Zll6T0hNdkxsdGsza3dVWVJHWUhGNkY5Y21nNXZQaENiQUE?oc=5"
+    },
+    {
+     "t": "Alarm at US building new Jerusalem embassy on Palestinian land",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3FsdHNhcnZKUkR3Q2pWbmRLekFWWUhtb3pmV0hXdTRzN3pkUEpkaVlxZ2hEWHhDNFZjQ1NXbmdRV3BDN1M1aG0wUExTY25aZmJuWGRVNTJLTFd3MTR5Q3kxd3BaWFNUYUUzSHVHNl9aZGE5bGxKOUloUlZnWkM1dmdqRk81UXVOb3dFbWQ4a1ZGVW4zMWlUWHZ6bk5LZEF0UHpGNlBIQ1NOWFdwUUNB?oc=5"
+    },
+    {
+     "t": "Children’s and teens roundup – the best new picture books and novels",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk5TNEhiVy1GeUI3enpvWWoyOHJoeEl6UTZCcTdoNGFwckVmbjV0R09hQ1lldWs2bkFfV2JobUhBdUl1U0VxWDliOXBKbUQ4Rm9QOEVjNC00dEZ5WG9XbTJzQTN5N3BMMDdWbmV4T1NqYUVoYmNOS0JyM1BCdF9fZWEzeEVFYlpjM0ZJSkJPZ1JPaHpsVVQxSkZqT0FHS3FWSXhJZHVLa1VqbXpNM09FVA?oc=5"
+    },
+    {
+     "t": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObF9xM2loZmloV0lMZTI1Smk2WXVYY2NnNmJBWW9MSGJfazNRSlpRZUtCbGZMdFdhX0FMNTZOTjdwV2lkSk5Xd3FwakNqS29BSEJTREFnMXR1N1E5MU1VS3pibURlT2wxdE5vWmZnT1lOSVdSVUotanN2WWJWMk5oR2g2dXNHSzMyN040Sm00cUhvdE1yV2xWVUVDSEJCNjFtZmRCYzJKeHFsV2dYMGVxb0lyQQ?oc=5"
     }
    ]
   },
@@ -60,29 +72,29 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/670e/live/7fc9fca0-ff26-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "Joanne Young case 'tip of the iceberg' warns UN expert",
-   "sum": "The Independent highlights an exclusive interview with the UN special rapporteur on violence against women, Reem Alsalem, who says that the Joanne Young drug rape trial case is just the \"tip of the iceberg\". \"Dehumanising\" online porn is to blame for the surge in covert sexual abuse, the rapporteur says. The paper also mourns \"Hollywood's tough guy\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/1b06/live/56079f00-00b4-11f2-857b-116d6e26972c.jpg",
+   "head": "Reverse Brexit to stay as PM, pollster warns Burnham",
+   "sum": "Andy Burnham should \"reverse Brexit\" to stay on as prime minister, according to an elections expert quoted in the Independent. Sir John Curtice says Burnham should \"ignore warnings from Red Wall MPs and embrace Labour voters' overwhelming support for rejoining EU\".",
    "top": [
     {
-     "t": "HBO’s Harry Potter is a beautiful but pointless cash grab – review",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW8zYXV3MzVCMzFEWlNXSzdaRG9NUWNpaVQtazRSUE43bnlpamZyc2JPay11ZmFDVWVoVWZBT2doZUt3WFpYbU1nTG81dUZGSFl0ZVB5eC1fMTdXU21HUDJzdmd1MDFNWjhOZGRZNjhsaVR6bXVQZ09waWI5ZDBKNDBLSUFwWjR4WHBsZWNWbEFaWVpBN01JUGJyZFM2eXp4aHkzZXNFZDA1UXBCazVxZHc4SVp5UQ?oc=5"
+     "t": "Trump posts rambling Christmas Day tirade at ‘crime-infested’ cities before claiming America’s in ‘rarefied territory’",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2ZRRDVEZTR0aEtweUE5SGo4U0p2S19tTUFMVDQ1cXV5UmFsUFNFcGlwZ0FkcXpGQ2tLWDNieEJRblZ4OUdESWtzTjBZbmJBeDFRSUZjeWpvYTYzZXpQNUp1Ty1ReHBKMGZIR20zaU5QTzJjTlROYWNJaV9hdWtHR05SVlpiaklsMlM2X2xDQjZmclBJcTlwYXhRbTV0NXI5S0Q0RjVOVTNNdzcxU3c?oc=5"
     },
     {
-     "t": "Queen Camilla misses Sandringham service as she recovers from flu",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2QyNFlxRlpiNzRDRV9Hb1NBVDJTRGlvYXZVZkpzVUhpeERraUxhNlFwRlYwYlBpZkY5bmhtN0Q4Z0NlZE5SMlJfTlRkS2FNdEtta0F3LW56eW0ybjRacFRaeFhNWmpmdzIxRGFBbENEbzB5TnZXQUpTcHJWM3g3QjI1ckEzZ3R2QlNFQllmb0N1a2tMeXN2M0FKaWQ1Z3VKZnVPQUJBX0p5UQ?oc=5"
+     "t": "UK reaches new record minimum Christmas Day temperature",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3I1VDI4VjYxQ1FyU0k1MkJTU1ZRcUdVUUdWUU9POXNKY1ZibUkzalA2dlRWdXEzYkJ6bzltbVUzcHFpakFhZ3FWeXRzUEFfTE1TR0s5VkYzVzhfM0QtemJtZktNajREaGJzNEV1OXV6NGFJOTlpM3d0WGZVNXlyRXlMUXlqZEJmbFhQOEhHaUdOZmFvT2dhZ2VVSlZudw?oc=5"
     },
     {
-     "t": "New UK record minimum temperature reached on Christmas Day",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFlGTzJpTEk1QWJRdk9aTmFZa1djbVZnN1M0Z1BrQWNjcnl1Q3MxNENONElfaTFfMUFCZEdGd0pFZzBCdjRINDRnX2JtdHlud0YyVUNGdmxlSHdXVkt1Ty1FeDlQcDRJREd0dmd1Z0ZJSTlvSlFBSl94d1hRSzl1ejJYZ1Y4TGpHaWlueVJJOS1NUmp1VElrSm4xeWY5elp6TE9BbnlPbjlPVVgyRzVzQUpaNHB2dw?oc=5"
+     "t": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5"
     },
     {
-     "t": "Vladimir Putin directly responds to Andy Burnham’s Ukraine stance",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWlzRXliQ3Vob0p3NkNOcFNXSGR0RlVkT3VDTFJHUUI1UVpuVHBBU01teGg5TWZjN1ZsSUpKUzNyN1hJOU9ac1Q2bFY3RnJ5dUhCZ0VvSmJUWW5mTFdTNl96di02VkMyYVoyd09lRHpKbU1mOVpWNXhhT2NNdzJQdnpmWm03X2s5UmQtejVMb2NjLWhCeDJlS2RfRGxDb1E?oc=5"
+     "t": "Coroner confirms cause of death for Hollywood legend Clint Eastwood",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnVsY1B4OVo5c0QxRENoVkpCUU51SE5fU3ZkYlRzZ3o1Y0dsbzNFWGx5TktCY3QxWnlZNF9EVUZJdmNLcUJNUWlLOTY0UmNCYmRONkhoTENMMGw2VEYwUUNYTTNUYU5fdWpUZjVQVGFtNW01eHF2Q01mVTdNX3hDWUtaeG5na2RCR3U2Y1I3NkVHTWhMbG51WXlCTQ?oc=5"
     },
     {
-     "t": "Australia witnesses rare white Christmas after freak summer snowfall",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXFfd0ZVekJlRnREUkIyOGhVN0pkbGRidUw0b1JESWpMZzZtbW13ZWYwc0lra2t5Si1zWU9EVWVjT2JCc0pLSFZhdXB6QVl3MnlmYnU1NHhhSE1pNXNwTExfbDBsT2I1aDVRdHU1alk5cUc3Sk9WcjczM3Z2ZHN2dkgtdVdwY0EtenkwZTlRSkliWjItVFVKUVdNYU5uZ3hxclpVNG5tai13TEJYS1NaQUlJOUNPUQ?oc=5"
+     "t": "The King’s Speech: Read Charles’s 2026 Christmas message in full",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmgxbEZGQkFaWEp6TXlPSVI0a0ttMzR5VjZ4TU5SVGVjQTh3cEVTNi1VaVluT1pqdkFDbXdsLUJrc05WMEpXMFRNY2gteVR1VFZVVHEzSUVKVzY2akZwNGhadjBJc05FU1FRejZkejdvcHZsZ3lTdnBOUXlnRlZQWkUxdllzQk9HdlpBY3ozMU0wVTQ?oc=5"
     }
    ]
   },
@@ -90,10 +102,18 @@
    "k": "i",
    "en": "The i Paper",
    "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1552/cpsprodpb/bb3a/live/abc07730-ff2b-11f1-857b-116d6e26972c.jpg",
-   "head": "Hospitals paid £33 a patient to cut waiting lists",
-   "sum": "\"Clint Eastwood rides into the sunset,\" writes the i Paper, which prominently features tributes to the \"legendary\" filmmaker. Their front page also highlights a danger that the government could miss a \"key NHS target\" to cut waiting times. Hospitals will be paid £33 for every patient they can remove from waiting lists \"within weeks\", the paper reports.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/831/cpsprodpb/4632/live/c3939170-00b7-11f2-857b-116d6e26972c.jpg",
+   "head": "King's warning on AI: don't let machines eclipse our humanity",
+   "sum": "Pope Leo XIV also expressed concerns about technology in his Christmas message, the i Paper writes. He urged the world to \"recover our awareness of what it means to be human\".",
    "top": [
+    {
+     "t": "China might have a grand plan, but it has big problems too",
+     "u": "https://inews.co.uk/news/world/china-grand-plan-big-problems-5006255"
+    },
+    {
+     "t": "The four hidden messages in the King’s Christmas speech",
+     "u": "https://inews.co.uk/news/politics/four-hidden-messages-kings-christmas-speech-4982248"
+    },
     {
      "t": "Burnham’s polling bounce ‘maxed out’ despite Reform slump",
      "u": "https://inews.co.uk/news/politics/burnhams-polling-bounce-maxed-out-despite-reform-slump-4968843"
@@ -105,14 +125,6 @@
     {
      "t": "The woman who took on Trump and Putin is ready to change the world",
      "u": "https://inews.co.uk/news/world/firebrand-defied-trump-russia-big-plans-2027-4990089"
-    },
-    {
-     "t": "How JK Rowling spends her £1bn fortune",
-     "u": "https://inews.co.uk/inews-lifestyle/how-jk-rowling-spends-1bn-fortune-4969829"
-    },
-    {
-     "t": "Richard Gere: Hollywood shunned me for calling out China – but I am not the victim",
-     "u": "https://inews.co.uk/news/politics/richard-gere-hollywood-shunned-me-4969350"
     }
    ]
   },
@@ -120,9 +132,9 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/122c/live/50d61930-ff24-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "Minister: British women need to have more babies",
-   "sum": "The death of \"Hollywood legend\" Eastwood also features on the front page of the Daily Mail, but the paper leads on an interview with Labour minister Bridget Phillipson who has again called on British women to have more children. She told the paper that there was a \"national imperative\" to improve the UK's low birth rate.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/3e13/live/f01472b0-00b1-11f2-857b-116d6e26972c.jpg",
+   "head": "Charles: AI must not eclipse light of humanity",
+   "sum": "The King used his \"deeply personal\" Christmas message to warn that \"it's now Man vs Machine\", according to the Daily Mail. The front page features a photo of Prince Louis and Prince George smiling with their grandfather at Sandringham.",
    "top": [
     {
      "t": "Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family",
@@ -137,12 +149,12 @@
      "u": "https://www.dailymail.com/news/article-16390967/Grandmother-fined-littering-tissue-pocket-change-rough-sleeper.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America",
-     "u": "https://www.dailymail.com/news/article-16390435/Death-Hollywood-colossus-Clint-Eastwood-winner-four-Oscars-father-eight-children-six-different-women-passes-aged-96.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Trump's own in-law ditches MAGA in glitzy French makeover: Behind the gilded doors of Charles Kushner's Paris mansion after sex tape scandal",
+     "u": "https://www.dailymail.com/news/article-16354129/charles-kushner-maga-paris-mansion-scandal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Girl, 8, will die agonizing death after being diagnosed with dementia, with parents now desperately fundraising to try and help her",
-     "u": "https://www.dailymail.com/news/article-16392975/Girl-eight-dementia-money-fundraising.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Two brothers killed alongside three children in devastating Tasmania boating tragedy are named as heartbreaking tributes pour in",
+     "u": "https://www.dailymail.com/news/article-16394363/tasmania-boating-tragedy-brothers-identified-adrian-andrewslater.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -150,29 +162,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/9a59/live/55dc3ba0-ff27-11f1-857b-116d6e26972c.jpg",
-   "head": "The man with no equal",
-   "sum": "The iconic photo of Eastwood in The Good, the Bad and the Ugly is also the front page photo for the Daily Mirror. The paper writes he was \"the man with no equal\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/2eea/live/08d1b840-00b1-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "The King and AI",
+   "sum": "Several of Saturday's papers lead with the Christmas message of King Charles III that humanity must \"never allow\" itself to be eclipsed by rapid advancements in technology. \"The King and AI\" is the splash for the Daily Mirror, which also features photos of senior royals attending church at Sandringham on Christmas Day.",
    "top": [
     {
-     "t": "Mum issues warning after boy, six, needed urgent surgery after swallowing seven tiny magnets from a toy",
-     "u": "https://www.mirror.co.uk/news/uk-news/mum-issues-warning-after-boy-38012304"
+     "t": "Man arrested after incident at Christmas eve mass service in Newbury",
+     "u": "https://www.mirror.co.uk/news/uk-news/newbury-church-service-man-arrested-38013470"
     },
     {
-     "t": "Jake Paul faces huge bill after offering to give up all of boxing prize money",
-     "u": "https://www.mirror.co.uk/sport/boxing/jake-paul-prize-money-doumbe-38012821"
+     "t": "Autistic boy, 5, vanishes on Christmas Day wearing ‘Shrek’ pyjamas in NYC",
+     "u": "https://www.mirror.co.uk/news/us-news/autistic-boy-5-vanishes-christmas-38013462"
     },
     {
-     "t": "Prince George towers over Charlotte and Louis as he walks to Christmas service with William",
-     "u": "https://www.mirror.co.uk/news/royals/prince-george-towers-over-charlotte-38012607"
+     "t": "Sixty days worth of sewage 'dumped in English waters last Boxing Day'",
+     "u": "https://www.mirror.co.uk/news/politics/boxing-day-swim-sewage-water-38012800"
     },
     {
-     "t": "State pension age reduce to 65 call January update as MPs to challenge DWP in debate",
-     "u": "https://www.mirror.co.uk/money/state-pension-age-reduce-65-38012763"
+     "t": "Burnham backs Premier League call for fans to check on mates who are struggling",
+     "u": "https://www.mirror.co.uk/news/politics/premier-league-mental-health-burnham-38009986"
     },
     {
-     "t": "First image of UK's longest-serving prisoner in 50 years as he spends his 52nd Christmas behind bars",
-     "u": "https://www.mirror.co.uk/news/uk-news/first-image-uks-longest-serving-37823142"
+     "t": "Call to strengthen fox hunting ban and 'finish the job' ahead of Boxing Day hunts",
+     "u": "https://www.mirror.co.uk/news/politics/fox-hunting-ban-boxing-day-38001020"
     }
    ]
   },
@@ -180,29 +192,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/47c9/live/21ffd640-ff2a-11f1-857b-116d6e26972c.jpg",
-   "head": "You made our days, Clint",
-   "sum": "\"You made our days, Clint,\" is the headline for the Sun, which reports that the father of eight children died at his ranch in California from \"natural causes\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/11d4/live/9597ad20-00b6-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "The King and A.I",
+   "sum": "The King's \"stark warning\" over technology was made in his first festive address recorded at his private home in Highgrove, Gloucestershire, the Sun notes under the same headline .",
    "top": [
     {
-     "t": "Cops probe neighbour row after half of semi-detached house demolished – leaving mum living in freezing home",
-     "u": "https://www.thesun.co.uk/news/41502971/neighbour-demolishes-half-semi-detached-house/"
+     "t": "Man, 41, ‘throws raw eggs at children on stage’ during nativity performance as police called to scene",
+     "u": "https://www.thesun.co.uk/news/41506011/man-throws-eggs-at-nativity-children/"
     },
     {
-     "t": "Inside UFO doomsday cult ‘The Seekers’ that saw believers wait to be abducted by aliens while singing Christmas carols",
-     "u": "https://www.thesun.co.uk/news/17136122/the-seekers-ufo-doomsday-cult-christmas-carols-dorothy-martin/"
+     "t": "Burnham’s grand ten-year plan is a gift-wrapped festive fairytale that will empty hard-working Brits’ wallets",
+     "u": "https://www.thesun.co.uk/news/41505495/burnham-ten-year-plan-empty-brits-wallets/"
     },
     {
-     "t": "Murder probe after man stabbed to death in house & second attacked in street nearby – as suspect, 43, arrested",
-     "u": "https://www.thesun.co.uk/news/41503842/murder-probe-man-stabbed-arrest/"
+     "t": "Burnham’s 10-year plan could cost hard-pressed Brits £338bn as experts compare blueprint to ‘wish list from spoilt kid’",
+     "u": "https://www.thesun.co.uk/news/41505550/burnham-plan-costs-brits-billions/"
     },
     {
-     "t": "Five family members including 4 children die in house fire as boy, 11, survives after trying to save siblings",
-     "u": "https://www.thesun.co.uk/news/41503757/house-fire-family-dies-south-africa/"
+     "t": "Reality TV star, 33, found dead at dumping site after neighbours heard gunshots as police probe ‘murder’",
+     "u": "https://www.thesun.co.uk/news/41505548/reality-star-murdered-dumping-site/"
     },
     {
-     "t": "The deadliest Christmas murders from slaughter over presents to two-day shooting spree that left six dead",
-     "u": "https://www.thesun.co.uk/news/17136726/deadliest-christmas-murders-mass-killing-jonbenet/"
+     "t": "Police probe launched after Santa, 42, shot at on sleigh ride while delivering presents to children",
+     "u": "https://www.thesun.co.uk/news/41505927/police-probe-santa-shot-sleigh/"
     }
    ]
   },
@@ -210,98 +222,59 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/52c7/live/28b03f90-ff28-11f1-b462-6bbda1ac84cb.jpg",
-   "head": "Thousands of thank yous for caring",
-   "sum": "The Daily Express expresses gratitude to its readers for donating to its Christmas appeal. The £45,000 raised will help the Royal Voluntary Service \"open more meeting clubs\" over the Christmas period for lonely people.",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/8a15/live/b191eab0-00b4-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "'Disastrous' PM leading UK into slump",
+   "sum": "The UK is \"heading for a slump next year amid warnings of surging household costs and soaring unemployment\", according to a Centre for Economics and Business Research report cited by the Daily Express. The new data underscores what the paper describes as a \"disastrous\" start for the prime minister.",
+   "top": [
+    {
+     "t": "Every supermarket and shop staying closed on Boxing Day 2026",
+     "u": "https://www.express.co.uk/life-style/life/2275305/supermarket-shop-boxing-day-closures-2026"
+    },
+    {
+     "t": "Christmas Day tragedy as woman 'murdered' and man arrested by police",
+     "u": "https://www.express.co.uk/news/uk/2277092/christmas-day-tragedy-woman-murdered"
+    },
+    {
+     "t": "UK ticket-holder scoops £44.8 million Euromillions jackpot in Christmas draw",
+     "u": "https://www.express.co.uk/news/uk/2277090/uk-ticket-holder-scoops-448-million"
+    },
+    {
+     "t": "Brits face Christmas warning over 1 popular gift – victims lose £1,680",
+     "u": "https://www.express.co.uk/news/uk/2277086/brits-face-christmas-warning-1"
+    },
+    {
+     "t": "DWP urged to change Blue Badge rules as new petition launched",
+     "u": "https://www.express.co.uk/news/uk/2277062/dwp-change-blue-badge-rules"
+    }
+   ]
   },
   {
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261225/daily_star.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/ede9/live/71c3b790-00b1-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "The King & A.I",
+   "sum": "The Daily Star also lands on the same headline. It quotes the King as saying \"selfless humanity\" must come first.",
    "top": [
     {
-     "t": "Brits take to the water and enjoy warmest Christmas day ever in skimpy costumes",
-     "u": "https://www.dailystar.co.uk/news/latest-news/brits-take-water-enjoy-warmest-38012806"
+     "t": "Prince William's brutal Christmas 'message' to Harry and Meghan as he's 'done pretending'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/prince-williams-brutal-christmas-message-38013448"
     },
     {
-     "t": "Police probe bitter neighbours row after one demolishes semi detached home",
-     "u": "https://www.dailystar.co.uk/news/latest-news/police-probe-bitter-neighbours-row-38012701"
+     "t": "UK ticket-holder scoops £44.8 million Euromillions jackpot in Christmas draw",
+     "u": "https://www.dailystar.co.uk/news/latest-news/uk-ticket-holder-scoops-448-38013441"
     },
     {
-     "t": "Full Christmas day menu for prisoners and what they eat behind bars",
-     "u": "https://www.dailystar.co.uk/news/uk-news/full-christmas-day-menu-prisoners-37862067"
+     "t": "Royal family slammed for strange Christmas tradition - 'it's patronising, especially for poor Brits'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/royal-family-slammed-strange-christmas-38013352"
     },
     {
-     "t": "Putin wages war of words against PM Andy Burnham in furious Christmas rant",
-     "u": "https://www.dailystar.co.uk/news/latest-news/putin-wages-war-words-against-38012601"
+     "t": "Britain's worst Christmas presents of 2026 - Phil Mitchell's face to Lynx Africa",
+     "u": "https://www.dailystar.co.uk/news/latest-news/britains-worst-christmas-presents-2026-38013273"
     },
     {
-     "t": "Royal family's bizarre Christmas gifts – from toilet seats to cheeky shower caps",
-     "u": "https://www.dailystar.co.uk/news/uk-news/royal-familys-bizarre-christmas-gifts-37862894"
-    }
-   ]
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261225/herald.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Visually impaired Glasgow student has one wish this Christmas",
-     "u": "https://www.heraldscotland.com/news/26847463.visually-impaired-glasgow-student-one-christmas-wish/?ref=rss"
-    },
-    {
-     "t": "Rescue skills tested on dry land as RNLI volunteers come to aid of injured biker",
-     "u": "https://www.heraldscotland.com/news/26847458.buckie-rnli-crew-assists-injured-biker-ahead-christmas-training/?ref=rss"
-    },
-    {
-     "t": "Met Office warns of Boxing Day rain, flooding, and travel disruption in Scotland",
-     "u": "https://www.heraldscotland.com/news/26847448.heavy-rain-set-disrupt-boxing-day-travel-across-scotland/?ref=rss"
-    },
-    {
-     "t": "Christmas Day baby joy for parents across Scotland",
-     "u": "https://www.heraldscotland.com/news/26847421.christmas-day-baby-joy-parents-across-scotland/?ref=rss"
-    },
-    {
-     "t": "Boxing Day charity dip in Ayr postponed due to weather",
-     "u": "https://www.heraldscotland.com/news/26847415.weather-postpones-ayrshire-cancer-supports-boxing-day-dip/?ref=rss"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261225/daily_record.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "UK breaks record for warmest Christmas Day morning according to the Met Office",
-     "u": "https://www.dailyrecord.co.uk/lifestyle/uk-breaks-record-warmest-christmas-38012801"
-    },
-    {
-     "t": "'Nothing is left out' - critics divided over new Harry Potter series",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/nothing-left-out-critics-divided-38012752"
-    },
-    {
-     "t": "Historic Scots hotel plunged into administration days before Christmas",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/historic-scots-hotel-plunged-administration-38012603"
-    },
-    {
-     "t": "Boxing day weather warning: Met office issue yellow alert for 19 areas of Scotland",
-     "u": "https://www.dailyrecord.co.uk/lifestyle/boxing-day-weather-warning-met-38012483"
-    },
-    {
-     "t": "First Christmas babies in Scotland as maternity wards welcome bundles of joy",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/first-christmas-babies-scotland-maternity-38012303"
+     "t": "Children forced to open presents on Christmas Day next to murdered mum's body",
+     "u": "https://www.dailystar.co.uk/news/world-news/children-forced-open-presents-christmas-37992907"
     }
    ]
   }
