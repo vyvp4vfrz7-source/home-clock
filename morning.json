@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-25T05:56+00:00",
+ "updated": "2026-12-26T05:55+00:00",
  "morning": {
-  "title_en": "Friday 25 December",
-  "title_zh": "12月25日 星期五",
+  "title_en": "Saturday 26 December",
+  "title_zh": "12月26日 星期六",
   "top": [
    {
     "f": "🇺🇦",
-    "en": "Russia–Ukraine Christmas ceasefire takes effect",
-    "es": "A 48-hour truce between Russia and Ukraine began late on Christmas Eve and is due to last until Friday night, UK time.",
-    "d": "The ceasefire started at 21:01 GMT on Wednesday, which was just after 11pm in Kyiv and just after midnight in Moscow. It is meant to cover Christmas Eve night and the whole of Christmas Day, ending at 21:01 GMT on Friday. It is the first of three short holiday truces: two more are planned over the next two weeks, for New Year and for Orthodox Christmas in early January.\n\nThe pauses grew out of separate phone calls that US President Donald Trump held with the Russian and Ukrainian leaders on 11 December, after which both sides said they supported the idea. In the days just before the truce, Russia carried out heavy strikes on Ukrainian cities.\n\nUkraine's President Volodymyr Zelenskyy said his negotiators had talked with US officials before the ceasefire began. He said Ukraine was ready to do what was needed to make it work, but would respond in kind if Russia broke it. He also said another prisoner exchange was being prepared and he hoped it would happen soon. A truce this short does not end the war, but if it holds it could help build trust for wider talks.",
-    "zh": "俄烏聖誕停火生效",
-    "zs": "俄烏48小時停火於平安夜深夜開始，預計維持至英國時間周五晚。",
-    "zd": "停火由格林威治時間周三晚上9時01分開始，即基輔時間晚上11時許、莫斯科時間午夜過後，涵蓋平安夜晚上及整個聖誕節，至周五晚上9時01分結束。這是三次節日短暫停火中的第一次，之後兩星期內仲會喺新年同東正教聖誕節（1月初）再各停火一次。\n\n停火源於美國總統特朗普12月11日分別同俄烏兩國領袖通電話，雙方其後表示支持建議。不過停火前幾日，俄羅斯仍然猛烈空襲烏克蘭城市。\n\n烏克蘭總統澤連斯基表示，烏方談判團隊在停火前已同美方會談；烏克蘭會盡力確保停火落實，但如果俄方違反，就會以同樣方式還擊。佢又話正準備新一輪交換戰俘，希望好快實現。咁短嘅停火唔會結束戰爭，但如果守得住，或有助建立互信，為更廣泛談判鋪路。",
-    "u": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217",
-    "src": "Anadolu Agency"
-   },
-   {
-    "f": "🌍",
-    "en": "US and China extend trade truce to July",
-    "es": "Washington and Beijing agreed to keep tariffs frozen for six more months, extending their \"Busan\" trade truce until 10 July.",
-    "d": "US Treasury Secretary Scott Bessent announced that the Busan Agreement, which was due to run out in January, will now last until 10 July. Under the truce, which has held for 13 months, both countries keep tariffs at their current levels instead of raising them, while talks on a bigger deal carry on. A similar extension was agreed in September, so this one was widely expected.\n\nPresident Donald Trump said the deal came from his \"strong relationship\" with China's President Xi Jinping and would avoid more tariff escalation. The two leaders met for the fourth time at the G20 summit in Miami on 15 December. Bessent said the extension avoids \"unnecessary disruption\" to the economy. China had not commented officially, but Foreign Minister Wang Yi said the Miami meeting sent a positive signal.\n\nTensions remain. Congress has just passed tough new limits on selling advanced AI chips to China, after a scandal involving Nvidia's boss, and a 15-year ban on Chinese car imports. Beijing has threatened \"countermeasures\", and Trump has hinted he could veto the chip curbs, reportedly warning they could cause a large trade war. For families and businesses, the truce means no new tariff shock for now.",
-    "zh": "中美貿易休戰延至7月",
-    "zs": "中美同意將「釜山」貿易休戰延長六個月至7月10日，關稅維持不變。",
-    "zd": "美國財長貝森特宣布，原定1月屆滿嘅《釜山協議》延長至7月10日。休戰已維持13個月，兩國將關稅凍結喺現有水平，唔再加碼，同時繼續傾更大嘅協議。9月時已延長過一次，所以今次延長早在預料之中。\n\n美國總統特朗普表示，協議源於佢同國家主席習近平嘅「良好關係」，可避免關稅再升級。兩人12月15日喺邁阿密二十國集團峰會作第四次會面。貝森特話，延長可以避免經濟受到「不必要嘅干擾」。中方未有正式回應，但外長王毅表示邁阿密會面釋出正面信號。\n\n不過緊張關係仍在。美國國會剛通過收緊向中國出售先進人工智能晶片嘅法案，起因係涉及英偉達總裁嘅醜聞，又通過15年禁止進口中國汽車。北京揚言採取「反制措施」，特朗普則暗示可能否決晶片法案，據報警告會引發大規模貿易戰。對家庭同企業而言，休戰意味暫時唔會有新嘅關稅衝擊。",
-    "u": "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10",
-    "src": "Korea Times"
+    "en": "Russian missiles hit Kyiv as Christmas truce ends",
+    "es": "About an hour after a 48-hour Christmas ceasefire expired late on Friday, Russian ballistic missiles struck Kyiv, cutting power and water in parts of the city.",
+    "d": "Kyiv's mayor, Vitali Klitschko, warned residents at 12:11am on Saturday that the capital was under ballistic missile attack and told them to take cover. He said an infrastructure site was hit, and local media reported power and water cuts across the city. There was no early news of casualties.\n\nThe truce, brokered by the United States, began late on Christmas Eve and was the first of three planned 48-hour holiday pauses. It sharply cut large-scale attacks, but both sides traded blame: Ukraine said Russian strikes killed two people in Donetsk during the pause, while Russia claimed more than 3,000 Ukrainian breaches, mostly by drones. Hours before it started, Russian attacks on Kyiv killed at least seven people. Ukraine asked to stretch the pause to 8 January, but Moscow refused, saying President Putin had received no concrete proposal.\n\nBritain, France, Germany, Italy, Poland and the EU had called the truce a unique chance for peace. Two more 48-hour pauses are planned, starting on 30 December and 5 January for New Year and Orthodox Christmas. US-led peace talks have made little progress, and Russia still holds about a fifth of Ukraine.",
+    "zh": "聖誕停火結束 俄導彈襲基輔",
+    "zs": "為期48小時嘅聖誕停火周五深夜屆滿約一小時後，俄羅斯彈道導彈襲擊基輔，部分地區停電停水。",
+    "zd": "基輔市長基里琴科周六凌晨12時11分警告市民，首都正遭彈道導彈攻擊，叫大家立即躲避。佢話有基建設施被擊中，當地傳媒報道全市多處停電停水，暫時未有傷亡消息。\n\n今次停火由美國促成，聖誕前夕深夜開始，係三次節日停火嘅第一次。大規模攻擊明顯減少，但雙方互相指責：烏克蘭話停火期間俄軍喺頓涅茨克炸死兩人，俄方就聲稱烏方違規超過3,000次，大部分係無人機。停火開始前幾個鐘，俄軍空襲基輔至少炸死七人。烏克蘭要求延長停火至1月8日，但莫斯科拒絕，話普京未收到具體建議。\n\n英、法、德、意、波蘭同歐盟曾形容停火係邁向和平嘅難得機會。12月30日同1月5日仲會有兩次48小時停火，迎接新年同東正教聖誕。美國主導嘅和談進展有限，俄羅斯仍然佔領烏克蘭約五分之一領土。",
+    "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+    "src": "Al Jazeera"
    },
    {
     "f": "🇮🇷",
-    "en": "Trump weighs restarting Iran strikes as tankers hit",
-    "es": "President Trump says he is \"thinking\" about resuming military operations against Iran, but nothing is urgent, as more tankers were attacked near Iraq.",
-    "d": "Speaking to Axios on Wednesday, Trump said he was considering restarting operations against Iran but stressed \"nothing urgent, nothing quick\". He had just held his first face-to-face talks with Israel's Prime Minister Gadi Eisenkot at Mar-a-Lago in Florida, and said the two agreed Iran \"can't have chemical weapons\". Trump claimed the Iranian government is \"dying\", has \"no money\", and that its navy and air force are \"gone\", adding that a decision would come if Iran does not \"virtually surrender\".\n\nThe war began in February with joint US and Israeli strikes that killed several top Iranian leaders, including Supreme Leader Ayatollah Ali Khamenei. A memorandum of understanding was signed in June, but talks have stalled. The US is blockading Iran's ports, while Iran claims control of the Strait of Hormuz, the narrow sea lane through which much of the world's oil passes, and keeps attacking ships.\n\nOn Wednesday, Iraq's military said two more tankers were hit by drones or projectiles near Basra, causing limited damage and no injuries. Another tanker was struck there earlier in the week, and two were attacked off the UAE. Shipping and oil prices remain at risk.",
-    "zh": "特朗普考慮再打伊朗",
-    "zs": "特朗普表示正「考慮」恢復對伊朗軍事行動，但不急；伊拉克附近再有油輪遇襲。",
-    "zd": "特朗普周三接受Axios訪問時表示，正考慮恢復對伊朗嘅軍事行動，但強調「唔急、唔會好快」。佢剛喺佛州海湖莊園首次同以色列總理艾森科特面對面會談，話雙方同意伊朗「唔可以擁有化學武器」。特朗普聲稱伊朗政權「快死」、「冇錢」，海軍同空軍「已經冇咗」，又話如果伊朗唔「幾乎投降」，就會作出決定。\n\n戰爭喺2月由美國同以色列聯合空襲揭開序幕，炸死包括最高領袖哈梅內伊在內多名伊朗高層。雙方6月簽咗諒解備忘錄，但談判停滯。美國封鎖伊朗港口，伊朗就聲稱控制全球石油要道霍爾木茲海峽，並持續襲擊船隻。\n\n伊拉克軍方周三表示，巴士拉附近再有兩艘油輪被無人機或飛彈擊中，損毀輕微、無人受傷。同一水域本周較早時亦有油輪遇襲，阿聯酋對開海面亦有兩艘被攻擊。航運同油價風險持續。",
-    "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063",
-    "src": "ABC News"
+    "en": "Mines hit tankers near Hormuz as Iran war stalls",
+    "es": "Iran says oil tankers caught fire after hitting sea mines near the Strait of Hormuz, as President Trump again warned Tehran and the war stays deadlocked.",
+    "d": "Iran's navy said two oil tankers caught fire after striking naval mines east of the Strait of Hormuz, a day after Iran reported four tankers hit. Mines are causing near-daily blasts there despite a US naval blockade. Before the war, about a quarter of the world's sea-borne oil trade passed through the strait.\n\nOn Christmas Eve, speaking to troops from his Mar-a-Lago home, Donald Trump said Iran would not be \"around too long\" if it did not co-operate, claimed its navy and air force were destroyed, but said there was no immediate plan for more action. Iran's foreign minister, Abbas Araghchi, said the war was forced on Iran and would end if the US accepted Tehran's conditions. Meanwhile an Iran-aligned Iraqi group claimed a drone attack on a US base in Kuwait.\n\nDiplomacy has largely stalled since a peace memorandum was abandoned in July. Analysts are split between hopes of a deal and fears of a bumpy 2027. Oil prices jumped from about $60 a barrel a year ago to over $110 in March, and are now near $89.",
+    "zh": "荷姆茲水雷炸油輪 伊朗戰事膠着",
+    "zs": "伊朗話有油輪喺荷姆茲海峽附近觸發水雷起火；特朗普再警告德黑蘭，戰事仍然僵持。",
+    "zd": "伊朗海軍話，兩艘油輪喺荷姆茲海峽以東觸發水雷起火；前一日伊朗已報有四艘油輪中雷。雖然美國實施海上封鎖，嗰度幾乎日日都有爆炸。戰前全球約四分之一海運石油經呢條海峽運送。\n\n特朗普聖誕前夕喺海湖莊園同軍人通話時話，伊朗如果唔合作就「撐唔到幾耐」，又聲稱伊朗海空軍已被摧毀，但話暫時冇即時行動計劃。伊朗外長阿拉格齊就話，戰爭係強加於伊朗，只要美國接受德黑蘭嘅條件就會結束。另外，一個親伊朗伊拉克武裝聲稱用無人機襲擊科威特美軍基地。\n\n自從7月和平備忘錄告吹，外交大致停滯，分析員對2027年睇法分歧，有人期望達成協議，有人預料會更動盪。油價由一年前每桶約60美元，3月曾升穿110美元，而家約89美元。",
+    "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+    "src": "Al Jazeera"
    },
    {
-    "f": "🇲🇾",
-    "en": "Malaysia's Umno quits Anwar's government",
-    "es": "All 12 ministers and deputy ministers from Umno, one of Malaysia's main parties, resigned from Prime Minister Anwar Ibrahim's unity government.",
-    "d": "Umno's secretary-general, Asyraf Wajdi Dusuki, posted all 12 resignation letters on Facebook on Wednesday: seven Cabinet ministers and five deputy ministers. He said the party had lost confidence in the prime minister and that the joint walkout showed Umno was united.\n\nThe split began with a Cabinet reshuffle. On Monday, Ahmad Zahid Hamidi, chairman of the Barisan Nasional (BN) coalition and deputy prime minister, said BN would leave the government after Anwar moved to replace him with Defence Minister Mohamed Khaled Nordin, another senior Umno figure. Anwar also gave up his own job as finance minister, handing it to Treasury official Johan Mahmood Merican. But Mohamed Khaled skipped Tuesday's swearing-in and turned the promotion down, saying he could not accept it without his party's support; his resignation as defence minister takes effect on Thursday.\n\nBN's departure takes 30 lawmakers out of the government's camp. Anwar still has 126 seats, 16 more than the simple majority needed to govern, so his government is not about to fall. But it is weaker, and his final Cabinet line-up is still unclear.",
-    "zh": "巫統退出安華政府",
-    "zs": "馬來西亞巫統全部12名正副部長辭職，退出首相安華嘅團結政府。",
-    "zd": "巫統秘書長阿斯拉夫周三喺Facebook貼出全部12封辭職信，包括7名內閣部長同5名副部長。佢表示巫統已對首相失去信心，集體退出顯示黨內團結。\n\n分裂源於內閣改組。國陣主席、副首相阿末扎希周一表示，安華打算以另一名巫統高層、國防部長莫哈末哈立取代佢，國陣因此退出政府。安華同時辭去兼任嘅財政部長，交由財政部官員約翰馬末接任。不過莫哈末哈立缺席周二宣誓，並拒絕升職，話冇黨嘅支持唔可以接受；佢辭去國防部長一職周四生效。\n\n國陣退出令政府陣營少咗30名議員。安華仍有126席，比執政所需簡單多數多16席，政府未至於倒台，但實力削弱，最終內閣名單仍未明朗。",
-    "u": "https://www.thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt",
-    "src": "The Standard"
+    "f": "🇫🇮",
+    "en": "Finland likely shot down armed Russian cruise missile",
+    "es": "Finland's president says an object its air force downed over central Finland was \"highly likely\" an armed Russian Kh-101 cruise missile.",
+    "d": "The object entered Finnish airspace from Russia on Wednesday 23 December and flew for about 35 minutes before it was shot down over a forest near Pihtipudas, in central Finland. Nobody was hurt. President Alexander Stubb said it was highly likely a Kh-101, a cruise missile that Russian bombers have fired widely at Ukrainian cities and power plants, and which can carry a 450kg warhead.\n\nIf confirmed, it would be the first time a Russian cruise missile has been intercepted in the Nordic or Baltic region since Russia's full invasion of Ukraine in 2022. Finland's air force chief called it the country's first fight with a hostile target on its own soil since the Second World War. Russian air traffic controllers had warned Finland that something was approaching.\n\nStubb said nothing suggested Finland was deliberately targeted and that it faces no direct military threat. Finland summoned Russia's ambassador. The Kremlin said it would wait for an investigation, while NATO chief Mark Rutte blamed Russia's war and the EU promised full support. Finland, which joined NATO in 2023, shares a 1,340km border with Russia.",
+    "zh": "芬蘭疑擊落俄軍巡航導彈",
+    "zs": "芬蘭總統表示，空軍喺芬蘭中部擊落嘅物體「好大機會」係攜帶彈頭嘅俄羅斯Kh-101巡航導彈。",
+    "zd": "呢個物體12月23日周三由俄羅斯進入芬蘭領空，飛行約35分鐘後，喺中部皮赫蒂普達斯附近森林上空被擊落，無人受傷。總統史達博話，佢好大機會係Kh-101巡航導彈，俄軍轟炸機經常用嚟襲擊烏克蘭城市同發電設施，可攜帶450公斤彈頭。\n\n如果證實，將會係2022年俄羅斯全面入侵烏克蘭以來，北歐或波羅的海地區首次攔截俄羅斯巡航導彈。芬蘭空軍司令形容，係二戰以來芬蘭首次喺本土同敵對目標交戰。事前俄羅斯航空交通管制員曾通知芬蘭有物體接近。\n\n史達博話，暫時冇跡象顯示芬蘭係被刻意針對，亦冇面對直接軍事威脅。芬蘭已召見俄羅斯大使。克里姆林宮話會等調查結果，北約秘書長呂特歸咎俄羅斯發動戰爭，歐盟就承諾全力支持。芬蘭2023年加入北約，同俄羅斯有1,340公里邊界。",
+    "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+    "src": "Al Jazeera"
    },
    {
     "f": "🌍",
-    "en": "Guterres leaves the UN after ten years",
-    "es": "António Guterres ends his second and final term as UN Secretary-General on 31 December, with the world body weaker than when he started.",
-    "d": "Guterres, a former Portuguese prime minister born in Lisbon in 1949, who also spent ten years as the UN's refugee chief, has led the United Nations since January 2017. His term ends on Thursday next week, and the Security Council has failed to agree on a permanent successor after 11 rounds of informal voting.\n\nHis best-known success came in 2022, when he helped broker the Black Sea grain deal in Istanbul, which let Ukraine export grain again for several months. But he has admitted that the UN's influence has fallen sharply. Vetoes by the Security Council's permanent members, especially the US and Russia, blocked action on Ukraine, Gaza and Sudan. He told the Financial Times that a secretary-general has \"no powers, only a voice and some convening capacity\".\n\nHe called the lack of progress on climate change his greatest regret, after a disappointing COP31 summit in Antalya in November. Reforms he pushed for, of the Security Council, the IMF and the World Bank, have not happened. Some former officials say his quiet style made the UN less visible as a peacemaker, which he rejects. He says it is time to go home to Lisbon, but has not said what he will do next.",
-    "zh": "古特雷斯告別聯合國",
-    "zs": "聯合國秘書長古特雷斯12月31日結束第二個亦係最後一個任期，聯合國影響力已大不如前。",
-    "zd": "古特雷斯1949年生於里斯本，曾任葡萄牙總理，亦做過十年聯合國難民署署長，2017年1月起出任秘書長。佢下周四卸任，但安理會經過11輪非正式投票，仍未能就正式繼任人達成共識。\n\n佢最為人熟悉嘅成就，係2022年喺伊斯坦堡促成黑海糧食協議，令烏克蘭可以恢復出口糧食幾個月。不過佢承認聯合國影響力大跌：安理會常任理事國，特別係美國同俄羅斯動用否決權，令聯合國對烏克蘭、加沙同蘇丹都束手無策。佢對《金融時報》說，秘書長「冇權力，只有一把聲同召集能力」。\n\n佢形容氣候變化冇進展係最大遺憾，11月喺安塔利亞舉行嘅COP31峰會結果令人失望。佢推動嘅安理會、國際貨幣基金組織同世界銀行改革亦未實現。有前官員批評佢低調嘅作風令聯合國調停角色淡出，佢就唔認同。佢話係時候返里斯本，但未決定下一步做乜。",
-    "u": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power",
-    "src": "Euronews"
+    "en": "Pope Leo's Christmas plea for Gaza, Sudan, Ukraine",
+    "es": "In his Christmas Day blessing, Pope Leo XIV spoke of children suffering in Ukraine, Gaza and Sudan and warned about artificial intelligence and profit-driven societies.",
+    "d": "Pope Leo XIV gave the traditional Christmas \"Urbi et Orbi\" blessing, meaning \"to the city and the world\", from the balcony of St Peter's Basilica to about 25,000 people in the square below.\n\nHe named three crises. In Ukraine, he said, children live in cold and darkness as more civilians are killed. In Gaza, children's suffering is getting worse because there is not enough humanitarian aid, made harder by recent heavy rain. In Sudan, he spoke of hungry children in a war that seems endless, with millions lacking food and medicine. He said grave violations of international humanitarian law were taking place, and blamed wars and injustice on a failure to respect the dignity of every person.\n\nIn an earlier sermon inside the basilica, the leader of the world's Catholics warned about the dangers of artificial intelligence and of economic interests trying to control people. Technology is only good, he said, if it keeps humans at its centre. He added that societies driven by a \"thirst for profit and success\" are full of darkness, and that God values people above market efficiency.",
+    "zh": "教宗聖誕祝福 關注加沙蘇丹烏克蘭",
+    "zs": "教宗良十四世發表聖誕文告，提到烏克蘭、加沙同蘇丹兒童受苦，並警告人工智能同唯利是圖嘅社會。",
+    "zd": "教宗良十四世喺聖伯多祿大殿露台，向廣場上約25,000人發表傳統聖誕「致羅馬城及全世界」文告同祝福。\n\n佢點名三個危機：烏克蘭兒童喺寒冷同黑暗中生活，更多平民被殺；加沙人道援助不足，加上近日大雨，兒童處境更差；蘇丹戰爭好似冇盡頭，兒童捱餓，數以百萬計人缺乏食物同藥物。佢話有人嚴重違反國際人道法，又指戰爭同不公義源於冇尊重每個人嘅尊嚴。\n\n較早時喺大殿內講道，教宗警告人工智能嘅危險，批評有經濟利益企圖操控人類。佢話科技只有以人為本先係好事，又指一個社會如果只顧「追逐利潤同成功」，就會充滿黑暗，而上帝重視人多過市場效率。",
+    "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+    "src": "Al Jazeera"
+   },
+   {
+    "f": "🇳🇬",
+    "en": "Christmas charity stampede kills 19 in Nigeria",
+    "es": "At least 19 people died and 12 were hurt in a crush at a Christmas charity handout in Calabar, southern Nigeria, police said.",
+    "d": "The stampede happened in Calabar, capital of Cross River State, where crowds had gathered to collect food and other gifts at a Christmas charity event linked to a senator. Police said the dead were 15 women and four men, including a child. Residents said rumours of a rice give-away drew the crowds, although no rice was actually being handed out. Police were sent to break up the crowd and an investigation is under way.\n\nAmnesty International Nigeria called for an immediate inquiry and blamed President Bola Tinubu's government for failing to make sure people have enough to eat. It said millions of Nigerians are close to starvation and that rising food prices are pushing more families into poverty. According to Amnesty, more than 180 people have died in rice-sharing stampedes across the country since May 2023, deaths it called \"avoidable\". It said people had been gathering for days, expecting rice tied to Senator Asuquo Ekpenyong.\n\nThe event was held at the office of the City Boy Movement, a youth group backing Tinubu's re-election in January's election, which said it had not organised it.",
+    "zh": "尼日利亞聖誕派米人踩人 19死",
+    "zs": "尼日利亞南部卡拉巴爾一個聖誕慈善派物資活動發生人踩人，警方話最少19死12傷。",
+    "zd": "事件發生喺克羅斯河州首府卡拉巴爾，大批人聚集領取一個同參議員有關嘅聖誕慈善活動派發嘅食物同物品。警方話死者包括15名女性同4名男性，當中有一名小童。居民話，坊間傳言會派米吸引大批人到場，但實際上根本冇派米。警方派員驅散人群，事件仍在調查。\n\n國際特赦組織尼日利亞分會要求即時調查，批評總統提努布政府冇確保人民有足夠食物。佢話數以百萬計尼日利亞人瀕臨飢餓，食品價格上升令更多家庭陷入貧窮。特赦組織指，2023年5月以來全國派米人踩人事件已造成超過180人死亡，形容係「可以避免」。佢又話人群已聚集咗幾日，以為參議員埃克彭延會派米。\n\n活動喺支持提努布明年1月連任嘅青年團體「城市男孩運動」辦事處舉行，該團體話活動唔係佢哋主辦。",
+    "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+    "src": "Al Jazeera"
    }
   ],
   "regions": [
@@ -67,34 +67,24 @@
     "nz": "英國",
     "s": [
      {
-      "en": "Christmas Day could be the UK's warmest ever",
-      "es": "Forecasters say temperatures could reach 15 or 16C in places today, close to the Christmas Day record set more than a century ago.",
-      "d": "The Met Office expects temperatures of 13 to 14C widely across the UK on Christmas Eve and Christmas Day, and possibly 15 or 16C in some places. The record for the warmest Christmas Day is 15.6C, set at Killerton in Devon in 1920. Forecasters gave a 30% chance of beating it, and a 70% chance of breaking the record for the mildest Christmas night, 12.4C, set in 2023.\n\nThe reason is south-westerly winds pulling warm air up towards Britain. That same weather pattern also brings strong winds and rain, mainly in the north and west. Gusts of more than 50mph are possible in exposed places such as Scotland and the Pennines, so anyone travelling to family should check before setting off.\n\nA traditional white Christmas is very unlikely. There is only a small chance of sleet or snow over high ground in north-west Scotland late on Christmas Day. From Boxing Day, temperatures are expected to drop back closer to normal, with a cooler trend into next week and the start of 2027.",
-      "zh": "英國或迎史上最暖聖誕",
-      "zs": "氣象局預測今日部分地區氣溫可達15至16度，接近一百多年前創下嘅聖誕節紀錄。",
-      "zd": "英國氣象局預計，平安夜同聖誕節全國大部分地方氣溫達13至14度，部分地區或達15至16度。聖誕節最高溫紀錄係1920年德文郡Killerton錄得嘅15.6度，氣象局估計今年打破紀錄機會有30%；而打破2023年創下、12.4度嘅聖誕夜最暖紀錄，機會更高達70%。\n\n天氣咁暖，係因為西南風將暖空氣吹向英國。同一天氣形勢亦帶來強風同雨，主要影響北部同西部，蘇格蘭同奔寧山脈等空曠地方陣風或超過每小時50英里，探親出門前最好留意天氣。\n\n白色聖誕機會極微，只有蘇格蘭西北高地喺聖誕節深夜有少許機會出現雨夾雪或雪。節禮日起氣溫預料回落至接近正常，下星期以至2027年初會轉涼。",
-      "u": "https://www.metoffice.gov.uk/blog/2026/deep-dive-could-christmas-2026-be-the-warmest-on-record",
-      "src": "Met Office"
+      "en": "King warns tech could do 'great harm'",
+      "es": "In his Christmas Day message, recorded for the first time at his Highgrove home, King Charles said new technology could bring great good or great harm.",
+      "d": "The King's fifth Christmas broadcast was shown at 3pm and filmed mostly in the entrance hall of Highgrove House, his private home near Tetbury in Gloucestershire, with extra scenes from the gardens he has looked after for decades.\n\nTechnology was the main theme. He began by remembering King George V's first royal Christmas broadcast almost a century ago, then said new technologies have almost limitless potential \"for tremendous good and also for great harm\". He urged people not to let technology eclipse \"that light of humanity within us\", and said it is our capacity for selfless kindness that sets people apart from machines. He said Jesus's teaching offers a guide for moral choices, and that people he met on his travels gave him \"great hope\".\n\nHe also mentioned his state visit to the United States for the 250th anniversary of American independence and the Bayeux Tapestry coming to Britain. He asked listeners to help those facing hostility, hardship or loneliness, and wished everyone a new year of truth, kindness and forgiveness. Last year's message was recorded at Westminster Abbey.",
+      "zh": "英王聖誕文告：科技或帶來大害",
+      "zs": "英王查理斯三世首次喺海格羅夫莊園錄製聖誕文告，話新科技可以帶嚟巨大好處，亦可以造成極大傷害。",
+      "zd": "今年係英王第五次發表聖誕文告，下午3時播出，主要喺佢位於格洛斯特郡泰特伯里附近嘅私人居所海格羅夫莊園大堂拍攝，亦有佢打理咗幾十年嘅花園畫面。\n\n文告主題係科技。佢先回顧近一百年前英王喬治五世首次聖誕廣播，然後話新科技潛力幾乎無限，「可以帶嚟巨大好處，亦可以造成極大傷害」。佢呼籲大家唔好俾科技遮蓋「我哋內心嘅人性之光」，又話人類無私嘅善良，正正係人同機器嘅分別。佢認為耶穌嘅教導可以指引道德抉擇，而佢喺各地遇到嘅人令佢「充滿希望」。\n\n佢亦提到為美國獨立250周年進行國事訪問，以及貝葉掛毯運到英國。佢呼籲大家幫助面對敵意、困苦或孤獨嘅人，並祝大家新一年充滿真誠、善良同寬恕。去年文告喺西敏寺錄製。",
+      "u": "https://www.thepinknews.com/2026/12/25/kings-speech-2026-charles-warns-tech-could-do-great-harm-in-first-message-from-highgrove/",
+      "src": "PinkNews"
      },
      {
-      "en": "UK economy grew less than first thought",
-      "es": "Official figures show the economy grew 0.6% between July and September, a little weaker than the first estimate of 0.7%.",
-      "d": "The Office for National Statistics (ONS) revised growth for the third quarter down slightly, saying advertising and renting and leasing businesses did less well than first thought. Its economics director, Liz McKeown, said the overall picture was \"much the same\". Growth in the previous quarter stayed at 0.5%.\n\nServices drove the growth. The biggest single boost came from computer programming and consultancy, which the ONS linked to firms working on artificial intelligence (AI) and cloud computing. Factory and other production output rose, but construction shrank.\n\nThe outlook is gloomier. The ONS has already reported zero growth in October, as the economy's earlier ability to cope with higher energy and borrowing costs began to fade. Household energy bills are set to jump in January when the price cap rises. Kit Rees of investment firm Quilter said the Bank of England may raise interest rates early next year to fight rising inflation, which would make mortgages and loans dearer. She added that AI spending is doing much of the heavy lifting, so any global crackdown on the AI sector could hurt the UK in 2027.",
-      "zh": "英國經濟增長遜預期",
-      "zs": "官方數據顯示，英國7至9月經濟增長0.6%，略低於初步估計嘅0.7%。",
-      "zd": "國家統計局將第三季增長輕微下調，指廣告同租賃業表現比原先估計差。統計局經濟統計總監McKeown表示，整體情況「大致一樣」。第二季增長維持0.5%不變。\n\n增長主要靠服務業帶動，最大貢獻來自電腦編程同顧問服務，統計局指同人工智能及雲端運算企業有關。生產業有增長，但建造業收縮。\n\n前景就較為暗淡。統計局早前公布10月經濟零增長，經濟抵禦能源同借貸成本上升嘅能力開始減弱。1月能源價格上限上調，家庭電費煤氣費將大增。投資公司Quilter策略師Rees表示，英倫銀行明年初或會加息對抗通脹，屆時按揭同貸款會更貴。佢又指人工智能投資承擔咗大部分增長，如果全球收緊人工智能行業，2027年英國經濟或受打擊。",
-      "u": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens",
-      "src": "Euronews"
-     },
-     {
-      "en": "King's Christmas message filmed at Highgrove",
-      "es": "King Charles's Christmas broadcast airs at 3pm today, recorded for the first time at Highgrove, his private home in Gloucestershire.",
-      "d": "The King recorded this year's message in early December at Highgrove House, the Gloucestershire home whose gardens he has spent more than 40 years transforming. It is the first time he has chosen to film his annual Christmas address there. The broadcast will be shown at 3pm on BBC, ITV and Sky, and on the Royal Family's YouTube channel.\n\nBuckingham Palace has not revealed what the King will say, but its message for the season is kindness. The Royal Family's social media account posted that \"little acts of kindness can be the greatest gift of all\".\n\nThe Palace has linked the theme to a reception at Windsor Castle on 15 December about loneliness at Christmas, where the King and Queen Camilla met charities that help lonely people, along with speakers and fundraisers. Many people spend the festive season alone, and charities say a phone call or visit can make a big difference. Separately, a documentary by actor Sir Idris Elba about the King's Trust, the King's youth charity, is due on Netflix from Boxing Day.",
-      "zh": "英皇聖誕致辭首次於海格羅夫拍攝",
-      "zs": "英皇查理斯聖誕致辭今日下午3時播出，首次喺佢格洛斯特郡私人住所海格羅夫錄製。",
-      "zd": "英皇12月初喺格洛斯特郡海格羅夫莊園錄製今年致辭，佢花咗超過40年打理嗰度嘅花園，今次係佢首次選擇喺嗰度拍攝每年嘅聖誕講話。致辭下午3時喺BBC、ITV、Sky同王室YouTube頻道播出。\n\n白金漢宮未有透露講話內容，但今個節日嘅主題係「善意」，王室社交媒體帖文話「小小嘅善舉可以係最好嘅禮物」。\n\n王室將主題連繫到12月15日喺溫莎堡舉行、關注聖誕孤獨問題嘅招待會，英皇同皇后卡米拉當日會見咗幫助孤獨人士嘅慈善團體、講者同籌款人。好多人節日獨自度過，慈善團體話一個電話或探訪已經好有幫助。另外，演員艾巴拍攝、講述英皇青年慈善機構King's Trust嘅紀錄片，節禮日起喺Netflix播放。",
-      "u": "https://www.lbc.co.uk/article/when-king-speech-christmas-2026-5Hjdpnx_2/",
-      "src": "LBC"
+      "en": "Record warm Christmas night across the UK",
+      "es": "The Met Office says Christmas Day 2026 set a new UK record for the warmest Christmas minimum temperature, 12.8C in North Wales.",
+      "d": "The temperature never fell below 12.8C at Abergwyngregyn in Gwynedd, North Wales, beating the previous Christmas Day record for the highest minimum, 12.4C, set in 2023 at East Malling in Kent and in Exeter. Northern Ireland also set its own record of 11.5C, at Castle Espie and Killowen in County Down. A \"minimum\" temperature is the lowest reading of the day, so these were unusually mild nights.\n\nThe Met Office had predicted an \"exceptionally mild\" Christmas, with daytime highs possibly near the all-time UK Christmas record of 15.6C, set in Devon in 1920. It has been a year of records: the UK's long-standing June heat record from 1976 was also broken in 2026.\n\nThe weather turns cooler and showery from Boxing Day. Yellow rain warnings cover parts of southern Scotland on Saturday, with possible flooding and travel disruption, and showers are forecast for northern England, Wales and the Midlands, with snow possible on Scottish hills. The RNLI urged Christmas swimmers to think about the risks of cold water and choppy seas.",
+      "zh": "英國聖誕夜錄得最暖紀錄",
+      "zs": "英國氣象局話，今年聖誕日北威爾斯最低氣溫12.8度，打破英國聖誕日最高最低氣溫紀錄。",
+      "zd": "北威爾斯格溫內斯郡阿伯格溫格雷金全日最低氣溫只係12.8度，打破2023年肯特郡東莫靈同埃克塞特創下嘅12.4度聖誕日紀錄。北愛爾蘭唐郡兩個地方亦錄得11.5度，創當地紀錄。「最低氣溫」即係全日最低讀數，代表晚上異常溫暖。\n\n氣象局之前預測聖誕「異常溫和」，日間最高氣溫可能接近1920年德文郡創下嘅15.6度聖誕紀錄。今年英國多項紀錄被打破，包括1976年以來嘅6月高溫紀錄。\n\n由節禮日開始天氣轉涼，有陣雨。蘇格蘭南部周六有黃色暴雨警告，可能出現水浸同交通受阻；英格蘭北部、威爾斯同中部會有驟雨，蘇格蘭山區可能落雪。皇家救生艇協會提醒聖誕游泳人士注意冷水同大浪風險。",
+      "u": "https://www.itv.com/news/2026-12-25/new-uk-record-minimum-temperature-reached-on-christmas-day",
+      "src": "ITV News"
      }
     ]
    },
@@ -104,24 +94,24 @@
     "nz": "美國",
     "s": [
      {
-      "en": "Huge storm disrupts Christmas travel across US",
-      "es": "A powerful winter storm brought snow, thunderstorms and flooding to the central and eastern US on the busiest travel day of the holidays.",
-      "d": "Christmas Eve was expected to be the busiest day of the holiday travel season, with about 50,000 flights. But a large winter storm moving east brought heavy snow to the upper Midwest, severe thunderstorms in the East and along the Gulf of Mexico, and heavy rain in the Northeast. The government weather agency NOAA called it \"a large and very powerful winter storm\".\n\nBy Wednesday afternoon, flight-tracking site FlightAware counted about 4,700 delays and 233 cancellations. About a third of flights at Minneapolis were delayed, and around a quarter at Dallas and Kansas City. The Federal Aviation Administration warned of delays at big airports, and airlines dropped change fees so passengers could rebook.\n\nNew Jersey Governor Mikie Sherrill declared a state of emergency from Wednesday night to Friday morning, warning of flooding and winds of up to 50mph, and urged people not to travel on Christmas Eve. In Washington state, about 51,000 homes and businesses were still without power after an earlier storm. Forecasters expected clearer weather on Christmas Day. It is the second US holiday in a row hit by bad weather, after a Thanksgiving storm.",
-      "zh": "風暴打亂美國聖誕出行",
-      "zs": "強烈冬季風暴為美國中部同東部帶來大雪、雷暴同水浸，正值假期最繁忙出行日。",
-      "zd": "平安夜預計係假期最繁忙嘅出行日，約有5萬班航班。但一場向東移動嘅大型冬季風暴，為中西部北面帶來大雪，東部同墨西哥灣沿岸有強雷暴，東北部就有大雨。美國國家海洋及大氣管理局形容係「一場大型而非常強烈嘅冬季風暴」。\n\n航班追蹤網站FlightAware顯示，截至周三下午約有4,700班延誤、233班取消。明尼阿波利斯約三分一航班延誤，達拉斯同堪薩斯城約四分一。聯邦航空局警告大型機場會延誤，航空公司豁免改票費。\n\n新澤西州州長謝里爾宣布周三晚至周五早進入緊急狀態，警告會有水浸同每小時50英里強風，呼籲市民平安夜唔好出門。華盛頓州早前風暴後仍有約5.1萬戶停電。預料聖誕節天氣轉好。今次係美國連續第二個假期受惡劣天氣影響，感恩節時亦有風暴。",
-      "u": "https://www.thestandard.com.hk/world/article/352220/Bad-weather-threatens-havoc-on-US-holiday-travel",
-      "src": "The Standard"
+      "en": "Storms and floods snarl US Christmas travel",
+      "es": "Winter storms, high winds and flooding cancelled hundreds of flights, closed roads and left about 200,000 US homes and businesses without power over Christmas.",
+      "d": "More than 700 flights were cancelled and 7,600 delayed on Christmas Eve, after over 10,000 delays the day before. Strong winds, with gusts of 60mph at LaGuardia, made the aviation regulator halt arriving flights at New York's JFK, LaGuardia and Newark airports. In Minneapolis, a Delta plane with 196 people on board slid off an icy taxiway, though nobody was hurt. Iowa had blizzards with up to 14 inches of snow, and long stretches of two motorways closed.\n\nForecasters warned of \"locally catastrophic\" river flooding in New England. People along the Yantic River in Connecticut were told to leave their homes because a dam might fail. New Jersey and Georgia declared states of emergency, and parts of the Florida Panhandle had a foot of rain. A meteorologist linked the heavy rain to El Niño, a natural warming of the Pacific that changes weather patterns.\n\nTwo deaths were blamed on the storm, in Minnesota and Texas, and a tornado in Texas killed at least one person. About 121 million Americans were expected to travel. Buffalo could get two feet of snow, and another big storm may hit next week.",
+      "zh": "風暴水浸 美國聖誕出行大亂",
+      "zs": "冬季風暴、強風同水浸令美國聖誕期間數百班航班取消、道路封閉，約20萬用戶停電。",
+      "zd": "聖誕前夕全美有超過700班航班取消、7,600班延誤，前一日延誤更超過一萬班。紐約拉瓜迪亞機場陣風達每小時97公里，航空當局一度暫停航班降落甘迺迪、拉瓜迪亞同紐瓦克機場。明尼阿波利斯一架載有196人嘅達美客機喺結冰滑行道滑出，幸無人受傷。愛荷華州出現暴風雪，積雪最深36厘米，兩條州際公路長段封閉。\n\n氣象部門警告新英格蘭可能出現「局部災難性」河流氾濫。康涅狄格州揚蒂克河沿岸居民因水壩可能崩潰被下令撤離。新澤西州同佐治亞州宣布進入緊急狀態，佛羅里達州部分地區雨量達30厘米。有氣象學家指暴雨同厄爾尼諾現象有關，即太平洋海水自然變暖，影響天氣。\n\n風暴造成明尼蘇達同德州各一人死亡，德州龍捲風亦最少奪一命。預計約1.21億美國人聖誕出行。水牛城可能積雪61厘米，下星期或有另一場大風暴。",
+      "u": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+      "src": "Al Jazeera"
      },
      {
-      "en": "Congress passes tough AI chip limits on China",
-      "es": "A bill banning sales of the most advanced AI chips to China has passed both houses of Congress and now awaits President Trump's decision.",
-      "d": "The Export Controls Modernization Act started life inside the annual defence spending bill, which was voted down three times this month, so lawmakers split it out as a separate law. The Senate passed it in a weekend vote and the House approved it unanimously on Monday.\n\nIt bans exports of the most advanced AI chips to China and other \"countries of concern\", and limits them for Russia, Iran and North Korea for at least 18 months. For less powerful chips, the Commerce Department must give Congress 15 days' notice before approving sales. Chips must carry location trackers to stop smuggling, sales of advanced chip-making machines are blocked, and foreign countries may not copy (\"distil\") US AI models without permission. Fines for breaking the rules rise to $1.2 million.\n\nThe push gained new life after Nvidia's chief executive, Jensen Huang, admitted to affairs including one with a woman suspected of links to Chinese intelligence, and told Congress that some of Nvidia's top chips were being diverted to China. Senator Elizabeth Warren said Nvidia's lobbying had killed earlier bills. Trump has hinted he may veto it, reportedly warning it could spark a large trade war.",
-      "zh": "美國會通過限制對華AI晶片",
-      "zs": "禁止向中國出售最先進人工智能晶片嘅法案獲國會兩院通過，等候特朗普決定。",
-      "zd": "《出口管制現代化法》原本係年度國防撥款法案一部分，但國防法案本月三度被否決，議員於是將出口管制條文拆出另立法案。參議院周末通過，眾議院周一一致通過。\n\n法案禁止向中國及其他「關注國家」出口最先進人工智能晶片，對俄羅斯、伊朗同北韓嘅限制至少維持18個月。較低階晶片出口，商務部批出許可前要提早15日通知國會。晶片要裝位置追蹤器防走私，亦禁止出售先進晶片製造設備，外國未經許可唔可以「蒸餾」複製美國人工智能模型，違規罰款上限提高至120萬美元。\n\n英偉達行政總裁黃仁勳承認有婚外情，其中一名女子懷疑同中國情報機構有關，又向國會承認部分頂級晶片被轉運到中國，令立法再獲動力。參議員華倫指英偉達游說曾令之前嘅法案胎死腹中。特朗普暗示可能否決，據報警告會引發大規模貿易戰。",
-      "u": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
-      "src": "OPB"
+      "en": "Trump holds first talks with Israel's new PM",
+      "es": "Donald Trump met Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago; they focused on Iran and agreed to set up a joint co-ordination team.",
+      "d": "The meeting on 22 December at Trump's Florida estate was the first between the two since Eisenkot was sworn in as Israel's prime minister on 10 December, after October's election. Former prime minister Benjamin Netanyahu is now leading protests against the new government. The two leaders spent about 20 minutes getting to know each other, then held a working meeting of more than an hour. Trump mentioned Eisenkot's son Gal, who was killed fighting in Gaza.\n\nIran was the main subject. They discussed stopping Iran from getting nuclear or chemical weapons and appeared to agree no new strikes were needed right now, after this year's joint campaign that killed Iran's Supreme Leader Ali Khamenei. Eisenkot said Israel should help push Iran to reopen the Strait of Hormuz, and called regime change as a war goal a \"strategic mistake\".\n\nOn Gaza, Eisenkot said Israel would stick to the 20-point peace plan of October 2025 but keep up \"targeted operations\" until Hamas disarms, which he thinks will take at least 18 months. He also backed a stalled US plan for gradual Israeli withdrawals in Lebanon. No major decisions were announced.",
+      "zh": "特朗普首晤以色列新總理",
+      "zs": "特朗普喺海湖莊園會見以色列新總理艾森科特，主要討論伊朗，雙方同意成立聯合協調小組。",
+      "zd": "會面喺12月22日於特朗普佛羅里達莊園舉行，係艾森科特10月大選後、12月10日宣誓就任以色列總理以來，兩人首次見面。前總理內塔尼亞胡而家帶領示威反對新政府。兩人先用約20分鐘互相認識，再開咗超過一個鐘工作會議。特朗普提到艾森科特喺加沙陣亡嘅兒子加爾。\n\n伊朗係主要議題。雙方討論點樣阻止伊朗取得核武或化學武器，並似乎同意今年聯合軍事行動擊斃最高領袖哈梅內伊後，暫時唔需要再發動新攻擊。艾森科特話以色列應協助施壓，令伊朗重開荷姆茲海峽，又形容以推翻政權作為戰爭目標係「戰略錯誤」。\n\n加沙方面，艾森科特話以色列會遵守2025年10月嘅20點和平計劃，但會繼續「針對性行動」直至哈馬斯解除武裝，佢估計最少要18個月。佢亦支持美國提出、但停滯不前嘅以軍分階段撤出黎巴嫩方案。會面未有宣布重大決定。",
+      "u": "https://www.wral.com/news/ap/4e215-what-to-know-about-the-meeting-between-trump-and-israels-eisenkot/",
+      "src": "AP"
      }
     ]
    },
@@ -131,23 +121,33 @@
     "nz": "歐洲",
     "s": [
      {
-      "en": "Hungary gets €10bn of frozen EU money",
-      "es": "Prime Minister Péter Magyar says €10 billion of EU funds blocked under Viktor Orbán is now being paid to Hungary.",
-      "d": "\"Today, 10 billion euros is being transferred from the EU to Hungary,\" Magyar wrote on X on Wednesday. The money had been held back while Orbán was in power, because the EU made access depend on reforms to the rule of law, fighting corruption, independent courts and protecting the EU budget. The EU asked for 27 reforms in all.\n\nMagyar's Tisza party ended Orbán's 16 years in power at elections in April, and getting the frozen money released was one of his main campaign promises. In November, the European Commission said Hungary had met 126 of the 127 targets linked to this payment and gave provisional approval for most of it.\n\nThe money is part of Hungary's recovery and resilience plan, the EU's post-pandemic investment scheme, and about €6.5 billion of it comes as loans rather than grants. The Hungarian government says the remaining €6.4 billion of blocked funds should become available in 2027. The payment is a sign of how quickly relations between Budapest and Brussels have warmed since Orbán, who often clashed with the EU, lost power.",
-      "zh": "匈牙利獲發還100億歐元",
-      "zs": "匈牙利總理馬焦爾表示，歐盟喺歐爾班年代凍結嘅100億歐元資金正撥入匈牙利。",
-      "zd": "馬焦爾周三喺X發文：「今日，100億歐元正由歐盟轉入匈牙利。」呢筆錢喺歐爾班執政期間被扣起，因為歐盟要求匈牙利先完成法治、反貪、司法獨立同保障歐盟預算等改革，合共27項。\n\n馬焦爾領導嘅蒂薩黨喺4月大選結束歐爾班16年統治，爭取解凍資金係佢主要競選承諾之一。歐盟委員會11月表示，匈牙利已達成今筆撥款相關127個指標中嘅126個，並原則上批准大部分款項。\n\n款項屬匈牙利「復甦及抗逆力計劃」，即歐盟疫後投資計劃，其中約65億歐元係貸款而唔係撥款。匈牙利政府表示，餘下64億歐元被凍結資金預計2027年可以發放。事件反映自從經常同歐盟交惡嘅歐爾班下台後，布達佩斯同布魯塞爾關係迅速回暖。",
-      "u": "https://www.thestandard.com.hk/world/article/352200/Hungary-to-receive-10-billion-in-frozen-EU-funds-PM",
-      "src": "The Standard"
+      "en": "Spain's right takes parliament as coalition talks go on",
+      "es": "Spain's conservative People's Party won the speaker's chair with far-right Vox's votes, their first deal since last month's election, as coalition talks continue.",
+      "d": "Spain's newly elected Congress met for the first time on Wednesday. People's Party (PP) lawmaker Cayetana Álvarez de Toledo was elected speaker in the first round with 186 votes, ten more than a majority, backed by the PP, Vox and the small Navarrese People's Union. It was the first power-sharing deal between the PP and Vox since November's general election.\n\nThe PP won 132 seats and the Socialists 116. Vox, which campaigned for tougher immigration rules and deportations, won 52 seats, the biggest gain of any party, becoming the third-largest group. PP leader Alberto Núñez Feijóo needs Vox's support to become prime minister. Vox leader Santiago Abascal says he is confident that will happen, but the two parties still have no joint programme and disagree on immigration and Spain's relationship with the EU.\n\nKing Felipe VI is due to hold talks with party representatives in the last week of December and then nominate a candidate, who must win a confidence vote in parliament. If a PP–Vox government forms, it would be the first time the far right has held top posts since Franco's dictatorship ended in 1975.",
+      "zh": "西班牙右翼掌議會 組閣談判續",
+      "zs": "西班牙保守派人民黨靠極右政黨聲音黨支持奪得議長一職，係上月大選後雙方首次合作，組閣談判仍在進行。",
+      "zd": "西班牙新一屆眾議院周三首次開會。人民黨議員阿爾瓦雷斯·德托萊多喺第一輪投票以186票當選議長，比過半數多10票，獲人民黨、聲音黨同細黨納瓦拉人民聯盟支持。呢個係11月大選後，人民黨同聲音黨首次分享權力。\n\n人民黨贏得132席，社會黨116席。主張收緊移民同遣返嘅聲音黨取得52席，係增幅最大嘅政黨，成為第三大黨。人民黨領袖費霍要靠聲音黨支持先可以出任首相。聲音黨領袖阿瓦斯卡爾表示有信心費霍會上台，但兩黨仍未有共同施政綱領，對移民同西班牙與歐盟關係都有分歧。\n\n國王費利佩六世預計12月最後一週同各黨代表會面，然後提名首相人選，人選要喺國會贏得信任投票。如果人民黨同聲音黨組成政府，將會係1975年佛朗哥獨裁結束後，極右首次出任政府要職。",
+      "u": "https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition",
+      "src": "Euronews"
      },
      {
-      "en": "Europe's arms makers face rising Russian sabotage",
-      "es": "Suspected Russian attacks on European defence factories are increasing as the continent spends record sums on weapons.",
-      "d": "A study by the EU Institute for Security Studies found Russian sabotage incidents in Europe rose 16% in the year to September 2026, with arson and explosive attacks roughly doubling. The European Defence Agency expects European defence spending to reach €454 billion this year, which makes arms factories tempting targets.\n\nEstonia has been hit hard. A Tallinn site of Milrem Robotics, which makes military robots, was set on fire in August, and in November there was an attempted attack on drone maker Threod Systems near the capital; eight Latvian citizens were detained. Estonia blames Russia's military intelligence agency, the GRU, and in early December closed its 300km land border with Russia for six months. Foreign Minister Margus Tsahkna says Moscow has targeted \"most\" European defence companies. Germany has earlier accused Russia of plotting to kill the boss of arms maker Rheinmetall.\n\nEuropean Commission chief Ursula von der Leyen is preparing an \"anti-hybrid\" plan covering intelligence, naming culprits and hitting back, though the EU says defence is mainly up to member states. Experts want factories treated as critical national infrastructure, with better guards, cyber security, staff checks and help for smaller suppliers.",
-      "zh": "歐洲軍工廠遭俄破壞增加",
-      "zs": "懷疑俄羅斯針對歐洲軍工廠嘅破壞行動增加，正值歐洲大幅增加軍費。",
-      "zd": "歐盟安全研究所分析指，截至2026年9月嘅12個月內，俄羅斯喺歐洲嘅破壞事件增加16%，縱火同爆炸襲擊大約翻倍。歐洲防務局預計今年歐洲軍費達4,540億歐元，令軍工廠成為吸引嘅目標。\n\n愛沙尼亞首當其衝。軍用機械人製造商Milrem Robotics喺塔林嘅廠房8月遭縱火，無人機製造商Threod Systems嘅工廠11月險遭破壞，8名拉脫維亞人被扣留。愛沙尼亞指控俄羅斯軍事情報局（格魯烏）幕後策劃，並喺12月初關閉同俄羅斯300公里陸路邊境六個月。外長察赫克納話莫斯科已針對「大部分」歐洲軍工企業。德國早前亦指控俄羅斯密謀刺殺軍火商萊茵金屬行政總裁。\n\n歐盟委員會主席馮德萊恩正制定「反混合威脅」方案，涵蓋情報、追究責任同反擊，但歐盟強調防務主要由成員國負責。專家建議將軍工廠列為關鍵基建，加強保安、網絡安全、員工審查，並協助較細供應商。",
-      "u": "https://www.euronews.com/2026/12/24/can-europe-shield-its-defence-industry-from-russian-sabotage",
+      "en": "Pro-unity parties to govern Northern Cyprus",
+      "es": "Parties that support reuniting Cyprus agreed to form the next government in the Turkish Cypriot north, raising hopes for new peace talks.",
+      "d": "Incoming prime minister Sila Usar Incirli said on Friday that her centre-left Republican Turkish Party (CTP), which won 25 of the 50 seats in an early-December election, will be joined by three lawmakers from another party. She promised a \"long-term government\" and said the north no longer needs to move forward \"through conflict, but through consensus\".\n\nCyprus has been split since 1974, when Turkey invaded and occupied the northern third of the island after a coup in the south that aimed to unite it with Greece. The north declared independence in 1983, but only Turkey recognises it. The Greek Cypriot south, the internationally recognised Republic of Cyprus, is an EU member. The last formal reunification talks collapsed in 2017.\n\nThe CTP's Tufan Erhurman won the north's presidency in 2025, and the president leads UN-backed talks on the island's future. Now, for the first time since 2019, both the president and prime minister support a federal solution, unlike the previous nationalist government, which wanted two separate states. Turkey's vice-president has pledged to work with Incirli, and the UN recently announced new crossing points between the two sides.",
+      "zh": "北塞浦路斯親統一政黨組閣",
+      "zs": "支持塞浦路斯重新統一嘅政黨同意組成北部土族塞人新政府，為和談帶嚟新希望。",
+      "zd": "候任總理因吉爾利周五表示，佢所屬嘅中間偏左共和土耳其黨喺12月初選舉贏得50席中25席，將同另一政黨三名議員合組政府。佢承諾會係「長期政府」，又話北部唔再需要「靠衝突，而係靠共識」向前行。\n\n塞浦路斯自1974年分裂。當年南部發生政變，企圖同希臘合併，土耳其出兵佔領島嶼北部三分之一。北部1983年宣布獨立，但只有土耳其承認。南部希臘族塞人嘅塞浦路斯共和國獲國際承認，亦係歐盟成員。上一次正式統一談判2017年破裂。\n\n共和土耳其黨嘅艾爾胡爾曼2025年當選北部總統，負責主導聯合國支持嘅和談。而家總統同總理自2019年以來首次都支持聯邦方案，有別於上屆主張兩國方案嘅民族主義政府。土耳其副總統承諾同因吉爾利合作，聯合國早前亦宣布雙方會開設新過境點。",
+      "u": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+      "src": "Al Jazeera"
+     },
+     {
+      "en": "Switzerland weighs 80km/h motorway limit to save diesel",
+      "es": "Facing a diesel crunch since the Iran war, Switzerland's government may cut motorway speeds from 120 to 80km/h if the shortage drags on.",
+      "d": "Diesel prices have at times passed €2 a litre since the Iran war and the blockade of the Strait of Hormuz. Switzerland already released 45 million litres from its emergency reserve in October. Its only oil refinery broke down in September, and heavy rain in France has also hit supplies.\n\nThe Federal Council, Switzerland's government, wants to be ready to cut the motorway limit from 120km/h to 80km/h for all vehicles, electric cars included, if a long shortage happens. Economy minister Guy Parmelin called it the \"simplest and most effective measure\". The government expects fuel savings of about 11%, though some officials doubt the figure. One expert says a car uses about 6.2 litres of diesel per 100km at 120km/h, but only 3.6 litres at 80km/h. Motoring groups' estimates of the savings vary widely.\n\nOpponents say the slower limit adds about 25 minutes per 100km. Parmelin's own right-wing party, the SVP, calls it a no-go, while the Greens are considering a public vote to push for it. The government can impose the limit without parliament, but nothing has been decided yet.",
+      "zh": "瑞士擬高速公路限速80慳柴油",
+      "zs": "伊朗戰爭後柴油緊張，瑞士政府考慮如果短缺持續，將高速公路限速由120降至80公里。",
+      "zd": "伊朗戰爭同荷姆茲海峽被封鎖後，柴油價格一度超過每公升2歐元。瑞士10月已經動用4,500萬公升緊急儲備；國內唯一煉油廠9月出現故障停產，法國大雨亦影響供應。\n\n瑞士聯邦委員會（即政府）準備喺長期短缺時，將高速公路限速由每小時120公里降至80公里，適用所有車輛，包括電動車。經濟部長帕姆蘭形容係「最簡單、最有效嘅措施」。政府估計可慳約11%燃油，但有官員懷疑數字。有專家指，汽車時速120公里每100公里用約6.2公升柴油，時速80公里只用3.6公升。各汽車組織對節省幅度估計差距好大。\n\n反對者話，限速80公里每100公里要多花約25分鐘。帕姆蘭所屬嘅右翼人民黨話絕對唔接受，綠黨就考慮發起公投推動。政府毋須國會批准就可以實施，但暫時未有決定。",
+      "u": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch",
       "src": "Euronews"
      }
     ]
@@ -158,34 +158,34 @@
     "nz": "香港",
     "s": [
      {
-      "en": "Top court lets 11 jailed democrats appeal",
-      "es": "Hong Kong's Court of Final Appeal will hear appeals from 11 opposition figures convicted of subversion in the \"47 democrats\" case.",
-      "d": "The court's Appeal Committee granted leave to appeal to 11 activists, including Leung Kwok-hung (\"Long Hair\"), Lam Cheuk-ting, Helena Wong, Gwyneth Ho, Owen Chow and Raymond Chan. They are serving between six and a half years and seven years and nine months in prison. The full hearing is set for 7 April next year.\n\nThe case is about an unofficial \"35+\" primary election held by the pro-democracy camp in 2020. Prosecutors said the plan was to win a majority in the Legislative Council and then block the government's budget, which they said amounted to subversion under the National Security Law. Of the 47 people charged, 45 were found guilty and given sentences of four years and two months to ten years.\n\nThe top court agreed to look at four points of law, all about what the law means by \"other unlawful means\" in its subversion article: for example, whether it only covers force, threats or crimes, and whether planning to use the Basic Law's own rules on vetoing the budget can count as subversive intent. It refused other grounds, including Chow's and Chan's separate bids to cut their sentences. The ruling could shape how the security law is applied in future.",
-      "zh": "終審法院批11名民主派上訴",
-      "zs": "終審法院批准「47人案」中11名被判顛覆罪嘅反對派人士上訴。",
-      "zd": "終審法院上訴委員會批准11人上訴許可，包括梁國雄、林卓廷、黃碧雲、何桂藍、鄒家成同陳志全等，佢哋刑期由六年半至七年九個月不等。正式聆訊定於明年4月7日。\n\n案件涉及民主派2020年舉辦嘅非官方「35+」初選。控方指計劃係喺立法會奪取過半議席，再否決政府財政預算案，構成《國安法》下嘅顛覆罪。案中47名被告，45人罪成，判囚四年兩個月至十年。\n\n終院同意處理四個法律論點，全部圍繞顛覆罪條文中「其他不法手段」嘅意思，例如係咪只限武力、威脅或刑事行為，以及意圖運用《基本法》本身否決預算嘅機制，能否算係顛覆意圖。法院拒絕其他理由，包括鄒家成同陳志全另外申請減刑。裁決或影響日後《國安法》嘅應用。",
-      "u": "https://www.thestandard.com.hk/news/article/352240/Hong-Kong-top-court-grants-11-jailed-activists-leave-to-appeal-on-four-points-of-law",
-      "src": "The Standard"
+      "en": "48-hour data breach reporting rule debated",
+      "es": "Hong Kong plans to make organisations report personal data leaks within 48 hours; lawmakers say the deadline is a fair middle ground but worry about practicalities.",
+      "d": "The government wants to amend the Personal Data (Privacy) Ordinance, Hong Kong's main privacy law, to tighten cyber security rules. The change that has drawn most attention would require organisations to tell the privacy watchdog and the people affected within 48 hours of becoming aware of a serious data breach. A senior official told lawmakers the deadline is needed so people can be warned of AI-powered cyber attacks as fast as possible. Authorities estimate more than 7.5 million records have been compromised in a wave of attacks over the past two months.\n\nLegislator Duncan Chiu, of the technology and innovation sector, called 48 hours a sensible compromise: the EU allows 72 hours, Hong Kong's critical infrastructure law requires 12, and mainland China wants immediate reports. Retail lawmaker Shiu Ka-fai supports the change because voluntary reporting has not worked well, but said some firms using outside contractors still could not identify affected customers after a week. Labour lawmaker Lee Kwong-yu said fighting AI attacks will be a long battle and urged the government to give businesses more tools and teach the public how to protect themselves.",
+      "zh": "資料外洩須48小時通報 議員討論",
+      "zs": "政府建議機構發生個人資料外洩後須48小時內通報，議員認為時限屬「中間落墨」，但關注實際執行困難。",
+      "zd": "政府建議修訂《個人資料（私隱）條例》，加強網絡安全規管。最受關注嘅修訂，係要求機構知悉嚴重資料外洩事故後48小時內，通知私隱專員同受影響市民。有高級官員向議員表示，人工智能網絡攻擊越來越多，需要盡快通知市民。當局估計過去兩個月一連串攻擊中，有超過750萬項紀錄外洩。\n\n科技創新界議員邱達根認為48小時屬「中間落墨」，指歐盟要求72小時、香港《保護關鍵基礎設施（電腦系統）條例》要求12小時，內地則要即時通報。批發及零售界議員邵家輝支持修例，因為過往自願申報成效不理想，但指有公司經外判商處理資料，一星期後仍未搞清邊啲客戶受影響。勞工界議員李廣宇認為對抗人工智能攻擊係持久戰，促請政府提供更多工具協助企業，並教育市民防範。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882886-20261226.htm",
+      "src": "RTHK"
      },
      {
-      "en": "HK's first space payload specialist back on Earth",
-      "es": "John Lee praised Lai Ka-ying, Hong Kong's first payload specialist, after she spoke about her Shenzhou-23 mission in Beijing.",
-      "d": "Lai Ka-ying, the first Hongkonger to go into space as a payload specialist, someone who runs scientific experiments on board, spoke to Chinese and foreign reporters at a press briefing in Beijing organised by the State Council Information Office. She appeared alongside Chinese astronaut Zhang Zhiyuan and Pakistani astronaut Muhammad Zeeshan Ali, and spent about 189 days in orbit on the Shenzhou-23 mission.\n\nChief Executive John Lee said hearing her story left him and the public proud and inspired. He quoted her saying that dreams have no standard timetable and no fixed starting line, and said her achievement showed that courage and perseverance can make the impossible real. During the mission, Lai gave a \"Tiangong Classroom\" lesson from the space station for young people in Hong Kong and Macao.\n\nLee credited earlier visits by China's crewed space programme delegations with sparking pride and scientific curiosity in the city. He wished Lai a smooth recovery after her long stay in weightlessness, and said he looked forward to her sharing more stories when she returns to Hong Kong. The government said it would keep promoting innovation, technology and youth development.",
-      "zh": "香港首位載荷專家返抵地球",
-      "zs": "李家超讚揚香港首位載荷專家黎家盈，佢喺北京分享神舟二十三號任務經歷。",
-      "zd": "黎家盈係首位以載荷專家身份上太空嘅香港人，負責喺太空站進行科學實驗。佢喺國務院新聞辦公室於北京舉行嘅記者會上，同中國太空人張志遠及巴基斯坦太空人阿里一同會見中外記者。佢喺神舟二十三號任務中留軌約189日。\n\n行政長官李家超表示，聽完佢分享，自己同市民都感到自豪同鼓舞。佢引用黎家盈嘅說話：夢想冇標準時間表，亦冇固定起跑線；又話佢嘅成就證明勇氣同堅持可以令不可能變成可能。任務期間，黎家盈喺太空站為港澳青少年主持「天宮課堂」。\n\n李家超指國家載人航天代表團過去訪港，喺香港激發咗自豪感同科學好奇心。佢祝願黎家盈長時間失重後順利康復，期待佢返港後分享更多故事，並表示特區政府會繼續推動創新科技同青年發展。",
-      "u": "https://www.thestandard.com.hk/news/article/352210/Proud-of-HKs-daughter-John-Lee-hails-Lai-Ka-yings-inspiring-Shenzhou-23-journey",
-      "src": "The Standard"
+      "en": "Cold monsoon brings 10C mornings to Hong Kong",
+      "es": "A strong winter monsoon pushed Hong Kong temperatures down to 10 to 12C on Saturday morning, with warmer weather expected from Tuesday.",
+      "d": "The Hong Kong Observatory said the strong winter monsoon brought temperatures of 10 to 12C across most districts on Saturday morning. It was colder on high ground, with Tai Mo Shan, Hong Kong's highest peak, falling to 1.1C.\n\nThe forecast for Saturday was cold and dry, mostly cloudy in the afternoon and turning fine at night, with some parts of the New Territories very cold.\n\nThe monsoon is expected to ease, with temperatures rising from Tuesday and the maximum reaching about 23C by next Thursday. The Observatory also warned that astronomical high tides, combined with the monsoon, will push sea levels slightly above normal on Saturday night, so low-lying coastal areas could see minor flooding.\n\nThe cold spell comes as many Hong Kong people are travelling over the Christmas holiday. RTHK reported that Hong Kong travellers in Japan found deep snow in Otaru, in Hokkaido, though travel agencies said their Hokkaido tours had not been affected by the snowstorms.",
+      "zh": "強烈季候風 全港早上低至10度",
+      "zs": "受強烈冬季季候風影響，周六早上各區氣溫降至10至12度，下周二起回升。",
+      "zd": "天文台表示，受強烈冬季季候風影響，周六早上各區氣溫普遍降至10至12度，高地更凍，大帽山最低曾跌至1.1度。\n\n天文台預測周六寒冷乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區非常寒冷。\n\n季候風預料逐漸緩和，下周二起氣溫回升，下周四最高氣溫約23度。天文台亦提醒，受天文大潮同季候風影響，周六晚沿岸水位會比正常稍高，部分低窪地區可能出現輕微水浸。\n\n寒流適逢聖誕假期，好多港人外遊。港台報道，有身處日本嘅港人指北海道小樽積雪好厚，但有旅行社表示北海道行程未有受風雪影響。",
+      "u": "https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm",
+      "src": "RTHK"
      },
      {
-      "en": "Cathay cuts fuel surcharges from 1 January",
-      "es": "Cathay Pacific will lower its passenger fuel surcharges by about 18% on most routes from New Year's Day.",
-      "d": "From 1 January, the surcharge on long-haul flights to Europe, North America, the Southwest Pacific, the Middle East and Africa falls from HK$1,191 to HK$975 per ticket, a saving of more than HK$200. For flights to South Asia and Kazakhstan it drops from HK$441 to HK$361, and for other routes, including Japan, South Korea, Taiwan and Southeast Asia, from HK$257 to HK$210. Each cut is about 18%.\n\nFlights to and from mainland China are not affected: the surcharge stays at HK$198 from Hong Kong and HK$162 from the mainland.\n\nCathay is also cutting cargo surcharges on goods leaving Hong Kong, for example from HK$9.5 to HK$7.8 per kilogram on long-haul routes. Fuel surcharges are added on top of the basic fare to cover the cost of jet fuel, so the change makes tickets a little cheaper for families flying to London or elsewhere in the new year. The airline did not explain the reason for the cut.",
-      "zh": "國泰1月起減燃油附加費",
-      "zs": "國泰航空1月1日起將大部分航線乘客燃油附加費下調約18%。",
-      "zd": "由1月1日起，前往歐洲、北美、西南太平洋、中東同非洲嘅長途航班，每張機票燃油附加費由1,191港元減至975港元，慳超過200元。南亞同哈薩克航線由441元減至361元；其他航線包括日本、南韓、台灣同東南亞就由257元減至210元，減幅都約18%。\n\n來往內地航班不受影響，由香港出發維持198元，由內地出發維持162元。\n\n國泰亦下調由香港出發嘅貨運附加費，例如長途航線每公斤由9.5元減至7.8元。燃油附加費係喺基本票價以外收取、用嚟抵銷航空燃油成本，今次減價令新年飛倫敦或其他地方嘅家庭機票平少少。國泰冇解釋減價原因。",
-      "u": "https://www.thestandard.com.hk/news/article/352180/Cathay-cuts-fuel-surcharges-from-Jan-1-saving-long-haul-flyers-more-than-200",
-      "src": "The Standard"
+      "en": "Firms urged to innovate as shoppers stay cautious",
+      "es": "The head of the Chinese Manufacturers' Association says Hong Kong people are spending more carefully and businesses must innovate to win them back.",
+      "d": "Wingco Lo, president of the Chinese Manufacturers' Association of Hong Kong, said on a local TV programme on Saturday that the market has been lively recently, but people remain careful with money and spending per person has fallen.\n\nHe urged businesses to innovate or change how they operate, improve the quality of their products and services, and put more effort into the customer experience. Small and medium-sized firms, he said, need to upgrade, go digital, use artificial intelligence and find new markets abroad.\n\nLo called the government's Dedicated Fund on Branding, Upgrading and Domestic Sales, which helps small firms with marketing and entering emerging markets, \"very important\". He hopes the government will increase the money in the fund again once public finances are more stable and the budget deficit shrinks.\n\nThe association is gathering members' views while the government consults the public ahead of the next budget in February. Lo's term as president ends this year.",
+      "zh": "廠商會籲企業創新應對消費審慎",
+      "zs": "廠商會會長盧金榮指市民消費趨審慎，人均消費下跌，企業要創新先可以吸引顧客。",
+      "zd": "香港中華廠商聯合會會長盧金榮周六喺電視節目表示，近期市道雖然熱鬧，但市民花錢仍然小心，人均消費有所下跌。\n\n佢呼籲企業創新或改變經營模式，提升產品同服務質素，加強顧客體驗。佢認為中小企需要升級轉型、數碼化、應用人工智能，並開拓新興市場。\n\n盧金榮形容政府嘅「發展品牌、升級轉型及拓展內銷市場專項基金」（BUD專項基金）「非常重要」，可以幫中小企做市場推廣同打入新興市場。佢希望將來公共財政穩定、赤字收窄後，政府可以再增加基金撥款。\n\n廠商會正收集會員意見，配合政府為明年2月財政預算案進行嘅諮詢。盧金榮任期今年屆滿。",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1882897-20261226.htm",
+      "src": "RTHK"
      }
     ]
    },
@@ -195,34 +195,24 @@
     "nz": "日本",
     "s": [
      {
-      "en": "Japan plans record ¥151.7 trillion budget",
-      "es": "Prime Minister Sanae Takaichi's government unveiled a record draft budget for next year, nearly a quarter bigger than this year's.",
-      "d": "The draft budget for the fiscal year starting in April 2027 totals 151.7 trillion yen, about $938 billion, up nearly 24% from 122.3 trillion yen this year. Part of the jump is because the government is now combining the usual first budget and the extra \"supplementary\" budget it adds later in the year into one bigger package at the start.\n\nTakaichi has an expansionary agenda. It includes a two-year cut in the consumption tax on food, a military build-up and 370 trillion yen of long-term investment plans. Investors worried about her spending sold Japanese government bonds earlier this year, pushing up borrowing costs.\n\nTo reassure markets, the government plans to issue 39.5 trillion yen of new bonds, roughly the same as in fiscal 2025. Tax revenue is forecast at a record of nearly 100 trillion yen, helped by inflation, and a review of government funds is expected to return a record 3.5 trillion yen. \"We'll make sure that bond issuance is appropriately controlled so we can maintain the market's trust,\" Takaichi said. The Cabinet was due to approve the draft on Friday, along with a five-year growth investment plan.",
-      "zh": "日本推151.7萬億預算",
-      "zs": "首相高市早苗政府公布創紀錄嘅明年度預算草案，規模比今年大近四分一。",
-      "zd": "2027年4月開始嘅財政年度預算草案總額151.7萬億日圓，約9,380億美元，比今年嘅122.3萬億日圓增加近24%。大幅增加部分原因，係政府將以往年初嘅本預算同年中追加嘅「補充預算」合併成一個更大嘅方案，喺年頭一次過推出。\n\n高市奉行擴張政策，包括食品消費稅減免兩年、擴充軍備，以及370萬億日圓長期投資計劃。投資者擔心佢大灑金錢，今年較早時拋售日本國債，推高借貸成本。\n\n為安撫市場，政府計劃發行39.5萬億日圓新國債，同2025財年相若。稅收預計受通脹帶動，創新高接近100萬億日圓；檢討政府基金預計可收回創紀錄嘅3.5萬億日圓。高市表示：「我哋會確保國債發行受到適當控制，維持市場信任。」內閣原定周五通過草案，連同一個五年增長投資計劃。",
-      "u": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090",
-      "src": "Anadolu Agency"
+      "en": "Japan approves record budget with big defence rise",
+      "es": "Japan's Cabinet approved a record ¥151.7 trillion budget for next year, 24% bigger than this year, with defence spending up 44%.",
+      "d": "The budget for the year starting in April totals ¥151.7 trillion, about US$937 billion, a 24% jump. It pays for Prime Minister Sanae Takaichi's policy plans as well as rising social security and debt interest costs. Tax revenue is expected to hit a record ¥99.8 trillion, thanks to strong company profits, including in computer chips, plus higher wages and investment income. That lets the government keep new borrowing through bonds at ¥39.5 trillion, as Takaichi had promised, which has reassured some investors worried about Japan's huge debt.\n\nDefence spending rises 44% to about ¥12.7 trillion, for cyber and space warfare, Japan's arms industry and missile defence, including interceptors developed with the US and hypersonic missiles. Takaichi aims to raise security spending to about 3% of GDP by 2031.\n\nSeparately, Japan agreed to pay a record ¥1.66 trillion over five years from 2027 to host US troops, up from ¥1.1 trillion, after months of talks; Washington first asked for up to ¥3 trillion. The Cabinet also approved a ¥14.1 trillion extra budget for disaster relief and fuel subsidies. Parliament is expected to vote before the end of March.",
+      "zh": "日本通過創紀錄預算 國防大增",
+      "zs": "日本內閣通過明年度創紀錄151.7萬億日圓預算，比今年多24%，國防開支增加44%。",
+      "zd": "明年4月開始嘅財政年度預算總額151.7萬億日圓，約9,370億美元，增幅24%，用嚟支付首相高市早苗嘅政策，以及不斷上升嘅社會保障同債務利息開支。稅收預計創新高至99.8萬億日圓，受惠企業盈利強勁（包括半導體）、加薪同投資收入。政府因此可以按高市承諾，將新發國債控制喺39.5萬億日圓，令部分擔心日本債台高築嘅投資者安心。\n\n國防開支增加44%至約12.7萬億日圓，用於網絡同太空作戰、本土國防工業同導彈防衛，包括同美國合作研發攔截彈同高超音速導彈。高市目標喺2031年前將安全相關開支提高至國內生產總值約3%。\n\n另外，經過幾個月談判，日本同意由2027年起五年內支付創紀錄1.66萬億日圓駐日美軍經費，高過上期1.1萬億；美方最初要求最多3萬億。內閣亦通過14.1萬億日圓追加預算，用於救災同燃油補貼。國會預計3月底前表決。",
+      "u": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
+      "src": "Taipei Times"
      },
      {
-      "en": "Japan sends alleged scam-compound boss to US",
-      "es": "Japan has extradited a Chinese man accused of running crypto investment scams from forced-labour compounds in Myanmar to face trial in the US.",
-      "d": "Su Yuanmiao, also known as Su Yuanfeng, a Chinese national who also holds Turkish and Vanuatu citizenship, arrived in the US on 21 December. Tokyo police had detained him on 6 October and searched his home, saying he had been living in Japan as a fugitive. After a Tokyo High Court hearing last month, Japan approved America's request to hand him over.\n\nA US court unsealed new charges against him and other Chinese nationals on 22 December, including wire fraud, conspiracy and money laundering. Prosecutors say the group ran scam centres in Myanmar, first at the notorious KK Park near Myawaddy and later at Shunda Park, using fake websites and phone apps that copied real investment platforms to cheat victims in the US and elsewhere. Workers were held against their will and forced to commit fraud under threat of violence and torture.\n\nShunda Park ran until about November 2025, when an ethnic armed group, the Karen National Liberation Army, seized it. The FBI and Thai authorities examined thousands of phones and hard drives from the site. US Attorney Jeanine Pirro said Su helped lead an \"industrial-scale\" fraud enterprise.",
-      "zh": "日本引渡詐騙園區頭目到美",
-      "zs": "日本將一名涉嫌喺緬甸強迫勞動園區經營加密貨幣投資騙案嘅中國男子引渡到美國受審。",
-      "zd": "蘇元淼（又名蘇元峰）係中國籍，同時持有土耳其同瓦努阿圖國籍，12月21日抵達美國。東京警方10月6日拘捕佢並搜查住所，指佢以逃犯身份喺日本生活。東京高等法院上月聆訊後，日本批准美方引渡要求。\n\n美國法院12月22日公開對佢同其他中國人嘅新起訴書，控罪包括電匯欺詐、串謀同洗黑錢。檢方指集團喺緬甸經營詐騙中心，先喺妙瓦底附近臭名遠播嘅KK園區，後來轉到順達園區，用仿冒真正投資平台嘅假網站同手機程式，欺騙美國及其他地方嘅受害者。工人被禁錮，喺暴力同酷刑威脅下被迫行騙。\n\n順達園區運作至約2025年11月，之後被克倫民族解放軍攻佔。聯邦調查局同泰國當局檢查咗園區數以千計嘅手機同硬碟。美國聯邦檢察官皮羅表示，蘇元淼協助領導一個「工業規模」嘅詐騙集團。",
-      "u": "https://www.thestandard.com.hk/world/article/352224/",
-      "src": "The Standard"
-     },
-     {
-      "en": "Man robbed of ¥120 million in Nagoya street",
-      "es": "Attackers hit a man on the head, sprayed him with a substance and grabbed a bag holding about 120 million yen in cash in central Nagoya.",
-      "d": "The robbery happened at about 5:55pm on Wednesday in an office district of Nagoya, roughly 200 metres from Hisaya-odori Station. The victim, a man who appears to be in his 30s, was struck with a rod-like object and apparently sprayed with a substance. The robbers took his bag containing about 120 million yen, around HK$5.8 million, and about three suspects escaped in a white van. His injuries are not life-threatening.\n\nTwo people nearby also felt unwell and were taken to hospital with him, the city's fire department said.\n\nPolice are investigating whether the attack is linked to another robbery the day before, about 400 metres away, in which two men suffered minor injuries after being sprayed with a substance and robbed of a bag and other belongings. In both cases, police said, the victims had gone to the area to buy watches, which suggests the robbers may have known they were carrying large amounts of cash. Such street robberies are rare in Japan, and a 67-year-old woman who lives nearby said she was shocked and no longer felt safe going out alone.",
-      "zh": "名古屋男子街頭被劫1.2億日圓",
-      "zs": "名古屋市中心一名男子遭襲擊頭部及噴射不明物質，裝有約1.2億日圓現金嘅袋被搶。",
-      "zd": "劫案周三下午約5時55分喺名古屋辦公區發生，距離久屋大通站約200米。受害人看似三十多歲，被棍狀物擊頭，並似乎被噴射不明物質，劫匪搶走裝有約1.2億日圓（約582萬港元）嘅袋，約三名疑犯乘白色客貨車逃去。佢傷勢冇生命危險。\n\n消防部門表示，附近另有兩人感到不適，同受害人一齊送院。\n\n警方正調查案件係咪同前一日約400米外另一宗劫案有關：當時兩名男子被噴不明物質後被搶去手袋等財物，輕傷。警方指兩宗案受害人都係去該區買手錶，劫匪可能知道佢哋身上帶住大筆現金。日本少見呢類街頭劫案，一名住喺附近嘅67歲婦人表示好震驚，唔敢再自己一個人出街。",
-      "u": "https://www.thestandard.com.hk/world/article/352204/Man-robbed-of-120-million-yen-in-cash-on-Nagoya-street",
-      "src": "The Standard"
+      "en": "Takaichi hints she may drop education minister",
+      "es": "Prime Minister Sanae Takaichi said she might replace embattled education minister Yoshihiro Seki, who faces criticism over controversial political fundraising events.",
+      "d": "Education minister Yoshihiro Seki has come under fire over controversial political fundraising events. Asked about his future on Friday, Prime Minister Sanae Takaichi told reporters she might replace him if \"legal problems are highly likely to be found\", or if he became too physically or mentally exhausted to give his full attention to the job.\n\nTakaichi said Seki had made efforts to explain the matter in the Diet, Japan's parliament, and at press conferences. When reporters asked whether she would keep him in post for now, she did not answer directly. Later that day, she spoke briefly with him after a cabinet meeting.\n\nThe comments, reported by the Jiji Press news agency, are a shift in tone: earlier, Takaichi had said she had no plans to dismiss him.",
+      "zh": "高市暗示或撤換文部科學大臣",
+      "zs": "首相高市早苗表示，可能撤換因政治籌款活動惹爭議嘅文部科學大臣關芳弘。",
+      "zd": "文部科學大臣關芳弘因具爭議嘅政治籌款活動受到批評。首相高市早苗周五被問到佢嘅去留時表示，如果「好大機會發現有法律問題」，或者關芳弘身心疲累到無法全心投入工作，佢可能會撤換對方。\n\n高市話，關芳弘已努力喺國會同記者會上解釋事件。記者問佢會唔會暫時留任關芳弘，佢冇正面回應。當日內閣會議後，佢同關芳弘簡短交談。\n\n時事通訊社報道嘅呢番說話，語氣同之前有所不同；高市早前曾表示冇打算撤換佢。",
+      "u": "https://www.nippon.com/en/articles/-/59550",
+      "src": "Nippon.com"
      }
     ]
    },
@@ -232,24 +222,34 @@
     "nz": "台灣",
     "s": [
      {
-      "en": "Lai urges 'peace through strength' as PLA patrols",
-      "es": "President Lai Ching-te watched a live-fire drill as China's military patrolled around Taiwan for a second straight day.",
-      "d": "On Thursday, Lai observed a brigade-level live-fire exercise at a joint training base in Pingtung County, southern Taiwan, part of the Lien Yung exercises running from 14 to 25 December. The Army, Navy and Air Force took part: fighter jets dropped 500-pound bombs, a navy ship simulated fire support, F-16V jets and Super Cobra helicopters staged air strikes, and US-made M1A2T Abrams tanks fired 118 rounds and hit their targets. Lai said peace must be protected by military strength and urged troops to fix problems found in training.\n\nThe drill came as China's People's Liberation Army (PLA) ran \"joint combat readiness patrols\" around Taiwan for a second day. Taiwan's defence ministry counted 17 Chinese military aircraft and six warships in one 24-hour period, then 23 aircraft, six warships and five official ships in the next. Most of the planes crossed the median line, the unofficial boundary in the Taiwan Strait, and entered Taiwan's air defence zone.\n\nDefence Minister Wellington Koo said China's pressure shows no sign of easing. Taiwan bought 108 M1A2T tanks from the US, and all should be fully operational by mid-2027.",
-      "zh": "賴清德：以實力保和平",
-      "zs": "解放軍連續第二日喺台灣周邊巡邏，總統賴清德視察實彈演習。",
-      "zd": "賴清德周四喺屏東聯合訓練基地視察旅級實彈演習，屬12月14至25日舉行嘅「聯勇」演訓一部分。陸海空三軍參與：戰機投擲500磅炸彈、海軍艦艇模擬火力支援、F-16V戰機同超級眼鏡蛇直升機模擬空襲，美製M1A2T艾布蘭坦克發射118發炮彈全部命中目標。賴清德表示和平要靠軍事實力守護，要求官兵改善訓練中發現嘅問題。\n\n演習期間，解放軍連續第二日喺台灣周邊進行「聯合戰備警巡」。國防部指一個24小時內偵測到17架次軍機同6艘軍艦，之後24小時有23架次軍機、6艘軍艦同5艘公務船，大部分軍機越過台海中線、進入台灣防空識別區。\n\n國防部長顧立雄表示，中國軍事施壓冇放緩跡象。台灣向美國購買108輛M1A2T坦克，預計2027年年中全面形成戰力。",
-      "u": "https://focustaiwan.tw/politics/202612240013",
+      "en": "Taiwan's new mayors and county chiefs take office",
+      "es": "Mayors and county magistrates elected in Taiwan's November local elections began four-year terms on Christmas Day and set out their plans.",
+      "d": "Leaders of Taiwan's 22 cities and counties, chosen in the local elections on 28 November, were sworn in on 25 December.\n\nIn Taipei, Chiang Wan-an began his second term as mayor, promising faster urban renewal, more use of private-sector AI and other technology in city projects, and a more efficient civil service. He also pledged better communication with the central government, with Vice Premier Cheng Li-chiun watching him take his oath. New Taipei mayor Lee Shu-chuan promised to put party politics aside, repeating plans for an indoor stadium in Shulin and a high-tech industry cluster in Tamsui. Taoyuan's re-elected mayor Chang San-cheng said he wants to turn the city into a full metropolis within four years.\n\nIn the south, Tainan mayor Chen Ting-fei promised to be a \"mayor for the people\", and Kaohsiung mayor Lai Jui-lung vowed to tackle problems quickly and make the port city a \"world-class industrial hub\". Taichung mayor Ho Hsin-chun said residents' trust drives her.",
+      "zh": "台灣新任縣市長就職",
+      "zs": "台灣11月地方選舉選出嘅縣市長聖誕日宣誓就職，展開四年任期並講出施政重點。",
+      "zd": "台灣22個縣市喺11月28日地方選舉選出嘅首長，12月25日宣誓就職。\n\n台北市長蔣萬安開始第二個任期，承諾加快都市更新、將民間人工智能等科技引入市政，提升公務員效率；佢亦承諾加強同中央溝通，行政院副院長鄭麗君到場監誓。新北市長李四川承諾放低黨派政治，重申會喺樹林興建室內體育館、喺淡水發展高科技產業聚落。連任嘅桃園市長張善政話，希望四年內將桃園打造成真正大都會。\n\n南部方面，台南市長陳亭妃承諾做「人民嘅市長」，高雄市長賴瑞隆誓言盡快處理問題，將高雄發展成「世界級產業樞紐」。台中市長何欣純話市民信任係佢嘅動力。",
+      "u": "https://focustaiwan.tw/politics/202612250006",
       "src": "Focus Taiwan"
      },
      {
-      "en": "Anger as police killer's death sentence is cut",
-      "es": "A poll by the opposition KMT found 80% of people unhappy that a man who murdered two police officers had his death sentence reduced to life.",
-      "d": "In August 2022, Lin Hsin-wu failed to return to prison after being let out on leave, and killed two Tainan police officers, Tu Ming-cheng and Tsao Jui-chieh, who were answering a report about a stolen scooter. He was sentenced to death in November 2023. On 18 December, the High Court's Tainan branch reduced the sentence to life imprisonment, citing his severe alcohol use disorder. Prosecutors have appealed to the Supreme Court.\n\nA poll of 1,084 people released by the Kuomintang's legislators found 80.3% dissatisfied with the ruling and only 3.8% satisfied. 78.2% wanted Taiwan's 34 death-row inmates executed as soon as possible, and about half saw a 2024 Constitutional Court ruling as a \"de facto abolition\" of the death penalty. That ruling kept capital punishment but set strict conditions, such as requiring all judges on a panel to agree.\n\nThe KMT urged President Lai Ching-te to listen and asked the Justice Ministry to carry out executions where the law allows. The Taiwan People's Party plans to stop life prisoners being eligible for parole after 25 years. The Presidential Office said courts must stay independent while addressing concerns about fairness.",
-      "zh": "殺警犯死刑改判終身惹民憤",
-      "zs": "國民黨民調顯示，八成人不滿殺害兩名警員嘅兇手由死刑改判終身監禁。",
-      "zd": "2022年8月，林信吾外出假期後冇返監獄，喺墳場殺害到場處理偷電單車報案嘅台南警員凃明誠同曹瑞傑。佢2023年11月被判死刑。高等法院台南分院12月18日以佢有嚴重酒精使用障礙為由，改判終身監禁。檢方已上訴至最高法院。\n\n國民黨立法院黨團公布一項訪問1,084人嘅民調，80.3%不滿判決，只有3.8%滿意；78.2%贊成盡快處決34名死囚；約一半人認為憲法法庭2024年嘅判決「實質廢死」。該判決保留死刑，但設下嚴格條件，例如合議庭法官須一致同意。\n\n國民黨促請總統賴清德正視民意，要求法務部對符合法定條件嘅死囚執行死刑。民眾黨計劃修法，取消終身監禁犯服刑25年後可申請假釋。總統府表示司法須保持獨立，同時回應公眾對公平嘅關注。",
-      "u": "https://focustaiwan.tw/politics/202612240014",
-      "src": "Focus Taiwan"
+      "en": "Taiwan to bar Chinese drones from state supply chain",
+      "es": "From 2028, Taiwan will fully exclude Chinese-made drones and parts from government purchases, building a \"China-free\" drone supply chain.",
+      "d": "The Public Construction Commission, part of Taiwan's Cabinet, announced the rule. The government wants a fully China-free drone supply chain, and officials say the policy matches that of the United States. The revised rules allow no exceptions for Chinese components, require chips to be packaged and tested outside China, Hong Kong and Macau, and make suppliers list all their hardware and software parts.\n\nThe rules have been revised five times this year, and last month officials removed exemptions for special missions and for cases where no Taiwanese model existed. The original plan would have shut out all China-linked suppliers from next week, but the commission has given a one-year grace period for parts the industry cannot yet make without Chinese inputs, such as basic hardware, simple optical lenses and magnets without chips. The stricter rules apply to contracts from 1 January 2028.\n\nTaiwan's drone industry is growing fast. Exports from January to October reached NT$10.21 billion (about US$309 million), passing NT$10 billion in a year for the first time, and output this year is expected to reach NT$22.19 billion. More than 20,000 non-military drones have been bought from local makers.",
+      "zh": "台灣2028年起採購禁用中國無人機",
+      "zs": "台灣由2028年起，政府採購全面排除中國製造嘅無人機同零件，建立「非紅」無人機供應鏈。",
+      "zd": "行政院公共工程委員會宣布新規定。政府希望建立完全唔依賴中國嘅無人機供應鏈，官員指政策同美國一致。修訂後規則不容許任何中國零件例外，晶片封裝測試要喺中國大陸、香港同澳門以外進行，供應商亦要列出所有硬件同軟件組件清單。\n\n今年規則已修改五次，上月取消咗特殊任務同冇本土型號情況嘅豁免。原本方案下星期起就會排除所有同中國有關嘅供應商，但工程會俾業界一年寬限期，處理暫時仍要靠中國供應嘅零件，例如基本五金、純光學鏡頭同冇晶片嘅磁石。更嚴格要求適用於2028年1月1日起批出嘅合約。\n\n台灣無人機產業增長迅速，今年1至10月出口達102.1億新台幣（約3.09億美元），首次單年突破100億，全年產值預計達221.9億新台幣。政府已向本地廠商採購超過兩萬架非軍用無人機。",
+      "u": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111",
+      "src": "Taipei Times"
+     },
+     {
+      "en": "Cold surge brings heart risk warning in Taiwan",
+      "es": "Taiwan's health agency warned that a cold surge pushing temperatures into single digits this weekend raises the risk of heart attacks and strokes.",
+      "d": "The Central Weather Administration issued cold warnings for several areas and forecast single-digit temperatures over the weekend, with the coldest weather on 26 and 27 December. The Health Promotion Administration (HPA) warned that the cold snap could push temperatures below 10C.\n\nHeart disease and stroke are the second and fourth biggest causes of death in Taiwan, together killing about 35,000 people a year. An HPA official explained that a sudden drop in temperature makes blood vessels tighten and blood pressure rise, which increases the risk of heart attacks and strokes.\n\nThe agency advised people to dress in layers and keep their head, neck, arms and legs warm; avoid going out early in the morning and late at night; eat less fat, salt and sugar; and not drink alcohol to warm up. Older people should get out of bed slowly, and people with long-term illnesses should check their blood pressure and take their medicine. Warning signs include chest pain, palpitations, breathlessness, cold sweats and dizziness. Anyone with symptoms of a heart attack or stroke should call 119 straight away, note when the symptoms began, and not drive themselves to hospital.",
+      "zh": "寒流襲台 國健署籲防心臟病",
+      "zs": "寒流令台灣周末氣溫跌至單位數，國健署提醒氣溫驟降會增加心臟病同中風風險。",
+      "zd": "中央氣象署向多個地區發出低溫特報，預測周末氣溫跌至單位數，12月26日同27日最凍。國民健康署警告，寒流可能令氣溫跌穿10度。\n\n心臟疾病同腦血管疾病分別係台灣第二同第四大死因，每年合共奪走約35,000條人命。國健署官員解釋，氣溫突然下降會令血管收縮、血壓上升，增加心臟病發同中風風險。\n\n國健署建議市民採用洋蔥式穿衣，頭、頸、手腳要保暖；避免清晨同深夜外出；飲食少油少鹽少糖，唔好飲酒取暖。長者起床要慢，長期病患者要量血壓同按時食藥。警號包括胸痛、心悸、呼吸困難、冒冷汗同頭暈。如果出現心臟病或中風徵狀，應即刻打119，記低發病時間，唔好自己揸車去醫院。",
+      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870123",
+      "src": "Taipei Times"
      }
     ]
    }
@@ -257,84 +257,84 @@
  },
  "sources": [
   {
-   "title": "Russia–Ukraine Christmas ceasefire takes effect",
-   "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
+   "title": "Russian missiles hit Kyiv as Christmas truce ends",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
   },
   {
-   "title": "US and China extend trade truce to July",
-   "url": "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10"
+   "title": "Mines hit tankers near Hormuz as Iran war stalls",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
   },
   {
-   "title": "Trump weighs restarting Iran strikes as tankers hit",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063"
+   "title": "Finland likely shot down armed Russian cruise missile",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
   },
   {
-   "title": "Malaysia's Umno quits Anwar's government",
-   "url": "https://www.thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt"
+   "title": "Pope Leo's Christmas plea for Gaza, Sudan, Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
   },
   {
-   "title": "Guterres leaves the UN after ten years",
-   "url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+   "title": "Christmas charity stampede kills 19 in Nigeria",
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
   },
   {
-   "title": "Christmas Day could be the UK's warmest ever",
-   "url": "https://www.metoffice.gov.uk/blog/2026/deep-dive-could-christmas-2026-be-the-warmest-on-record"
+   "title": "King warns tech could do 'great harm'",
+   "url": "https://www.thepinknews.com/2026/12/25/kings-speech-2026-charles-warns-tech-could-do-great-harm-in-first-message-from-highgrove/"
   },
   {
-   "title": "UK economy grew less than first thought",
-   "url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+   "title": "Record warm Christmas night across the UK",
+   "url": "https://www.itv.com/news/2026-12-25/new-uk-record-minimum-temperature-reached-on-christmas-day"
   },
   {
-   "title": "King's Christmas message filmed at Highgrove",
-   "url": "https://www.lbc.co.uk/article/when-king-speech-christmas-2026-5Hjdpnx_2/"
+   "title": "Storms and floods snarl US Christmas travel",
+   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
   },
   {
-   "title": "Huge storm disrupts Christmas travel across US",
-   "url": "https://www.thestandard.com.hk/world/article/352220/Bad-weather-threatens-havoc-on-US-holiday-travel"
+   "title": "Trump holds first talks with Israel's new PM",
+   "url": "https://www.wral.com/news/ap/4e215-what-to-know-about-the-meeting-between-trump-and-israels-eisenkot/"
   },
   {
-   "title": "Congress passes tough AI chip limits on China",
-   "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+   "title": "Spain's right takes parliament as coalition talks go on",
+   "url": "https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition"
   },
   {
-   "title": "Hungary gets €10bn of frozen EU money",
-   "url": "https://www.thestandard.com.hk/world/article/352200/Hungary-to-receive-10-billion-in-frozen-EU-funds-PM"
+   "title": "Pro-unity parties to govern Northern Cyprus",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
   },
   {
-   "title": "Europe's arms makers face rising Russian sabotage",
-   "url": "https://www.euronews.com/2026/12/24/can-europe-shield-its-defence-industry-from-russian-sabotage"
+   "title": "Switzerland weighs 80km/h motorway limit to save diesel",
+   "url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
   },
   {
-   "title": "Top court lets 11 jailed democrats appeal",
-   "url": "https://www.thestandard.com.hk/news/article/352240/Hong-Kong-top-court-grants-11-jailed-activists-leave-to-appeal-on-four-points-of-law"
+   "title": "48-hour data breach reporting rule debated",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882886-20261226.htm"
   },
   {
-   "title": "HK's first space payload specialist back on Earth",
-   "url": "https://www.thestandard.com.hk/news/article/352210/Proud-of-HKs-daughter-John-Lee-hails-Lai-Ka-yings-inspiring-Shenzhou-23-journey"
+   "title": "Cold monsoon brings 10C mornings to Hong Kong",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm"
   },
   {
-   "title": "Cathay cuts fuel surcharges from 1 January",
-   "url": "https://www.thestandard.com.hk/news/article/352180/Cathay-cuts-fuel-surcharges-from-Jan-1-saving-long-haul-flyers-more-than-200"
+   "title": "Firms urged to innovate as shoppers stay cautious",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1882897-20261226.htm"
   },
   {
-   "title": "Japan plans record ¥151.7 trillion budget",
-   "url": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090"
+   "title": "Japan approves record budget with big defence rise",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113"
   },
   {
-   "title": "Japan sends alleged scam-compound boss to US",
-   "url": "https://www.thestandard.com.hk/world/article/352224/"
+   "title": "Takaichi hints she may drop education minister",
+   "url": "https://www.nippon.com/en/articles/-/59550"
   },
   {
-   "title": "Man robbed of ¥120 million in Nagoya street",
-   "url": "https://www.thestandard.com.hk/world/article/352204/Man-robbed-of-120-million-yen-in-cash-on-Nagoya-street"
+   "title": "Taiwan's new mayors and county chiefs take office",
+   "url": "https://focustaiwan.tw/politics/202612250006"
   },
   {
-   "title": "Lai urges 'peace through strength' as PLA patrols",
-   "url": "https://focustaiwan.tw/politics/202612240013"
+   "title": "Taiwan to bar Chinese drones from state supply chain",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111"
   },
   {
-   "title": "Anger as police killer's death sentence is cut",
-   "url": "https://focustaiwan.tw/politics/202612240014"
+   "title": "Cold surge brings heart risk warning in Taiwan",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870123"
   }
  ]
 }
