@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-26T17:41+00:00",
+ "updated": "2026-12-27T05:55+00:00",
  "en": {
-  "greeting": "Good evening — Saturday 26 December",
+  "greeting": "Good morning — Sunday 27 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Russia strikes Kyiv an hour after Christmas truce ends",
-      "d": "Missiles hit Kyiv just after the US-brokered 48-hour ceasefire expired, killing one person and cutting power and water. Moscow refused to extend the pause; two more truces are planned for New Year and Orthodox Christmas.",
-      "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      "t": "Russia pounds Ukraine before Christmas truce",
+      "d": "Russia fired about 76 missiles and 295 drones at Kyiv and other cities, damaging power plants, before a two-day Christmas ceasefire began on Christmas Eve. Talks involving the US, Russia and Ukraine continue.",
+      "u": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
      },
      {
-      "t": "Finland: downed object was likely a Russian cruise missile",
-      "d": "President Stubb said the object Finnish jets shot down was highly likely a Russian Kh-101, though not a deliberate attack on Finland. It is the first such shootdown over a NATO member and raises alarm across the alliance.",
-      "u": "https://time.com/article/2026/12/25/finland-russia-missile/"
+      "t": "Trump to sign AI chip export bill; China vows countermeasures",
+      "d": "Congress passed the Export Controls Modernisation Act almost unanimously. It requires location tracking of advanced AI chips and raises penalties; Beijing warns of \"resolute countermeasures\" and Japan and the Netherlands object.",
+      "u": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
      },
      {
-      "t": "Trump to sign bill curbing China's access to AI chips",
-      "d": "Trump said he will sign the chip export bill Congress passed unanimously, despite misgivings. Beijing vowed 'resolute countermeasures', even as the two sides extended their trade truce.",
-      "u": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+      "t": "Pope Leo uses Christmas message to warn about AI",
+      "d": "In his Christmas appeal, Pope Leo XIV called for a wake-up call on artificial intelligence and misuse of power, urging that technology serve human dignity amid ongoing wars.",
+      "u": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
      }
     ]
    },
@@ -27,14 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Boko Haram attack kills 56 Chadian soldiers",
-      "d": "Militants ambushed a patrol in the Lake Chad region, also wounding 145, one of the deadliest attacks on Chad's army. The military says more than 200 fighters were killed.",
-      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      "t": "Israeli fire kills four in Gaza; Hezbollah blocks Beirut roads",
+      "d": "Gaza health officials say at least 70 people have been killed since Gadi Eisenkot became Israel's prime minister on 10 December. In Lebanon, Hezbollah supporters blocked airport roads in a row over its weapons.",
+      "u": "https://www.news4jax.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
      },
      {
-      "t": "Libya's Haftar hands command to his son Saddam",
-      "d": "Khalifa Haftar passed control of eastern Libya's forces to Saddam Haftar, 39, cementing family rule. The rival parliament in Tripoli rejected the move as unilateral, deepening the country's split.",
-      "u": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
+      "t": "Trump doubts Russia was behind Serbian arms plant blasts",
+      "d": "US and allied intelligence suspect Russian sabotage in the deadly 12 December blasts at Serbia's Prva Iskra explosives plant, but Trump asked reporters, \"Why would it be Russia?\"",
+      "u": "https://scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts"
      }
     ]
    },
@@ -42,19 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "US-China truce extension lifts stocks into Christmas",
-      "d": "Washington and Beijing extended their tariff-capping Busan deal to July. Wall Street rose about 0.7% in the shortened Christmas Eve session, staying near record highs, while oil slipped.",
-      "u": "https://www.globalbankingandfinance.com/us-china-trade-truce-gives-stocks-christmas-lift/"
+      "t": "Report: SpaceX could buy $250bn of Nvidia chips",
+      "d": "The New York Times reported SpaceX may spend about $250bn on Nvidia AI chips in 2027, which would make it Nvidia's biggest customer. Neither company has confirmed it.",
+      "u": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree"
      },
      {
-      "t": "Coinbase hit by Christmas Day exploit",
-      "d": "Attackers used a deposit-processing bug to take a 'small amount' of Coinbase's own cash. The exchange says customer funds and accounts were safe; analysts flagged about $80m in suspicious withdrawals.",
-      "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "t": "Wall Street edges higher in thin holiday trade; oil slips",
+      "d": "US stocks rose in a quiet post-Christmas session, with the Dow above 50,500, while Brent crude fell about 3% to under $88. Gold held near record territory.",
+      "u": "https://riotimesonline.com/global-economy-briefing-december-26-2026"
      },
      {
-      "t": "Meta pays about $100m a year for news to train AI",
-      "d": "A court filing shows Meta's spending on news licensing for its AI models, a sign of how valuable publishers' content has become to tech firms.",
-      "u": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+      "t": "AI boom locks up chip supply for years",
+      "d": "Japanese substrate maker Ibiden is reportedly almost sold out through 2035, while Samsung and SK hynix have stretched memory deals with big tech to seven years, a sign of how tight AI hardware supply is.",
+      "u": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
      }
     ]
    },
@@ -62,29 +62,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "ChatGPT and Codex can now generate sound",
-      "d": "OpenAI is rolling out text-to-audio for paid users: sound effects, ambience, instrumental music and speech. It won't make full songs or clone voices.",
-      "u": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
+      "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "d": "The new models launched with lower prices and Sonnet 5.6 as the free default. Anthropic says Opus 5.6 crosses a biology risk threshold, so it added extra safeguards before release.",
+      "u": "https://www.anthropic.com/news/claude-opus-5-6"
      },
      {
-      "t": "Suspected AI-assisted hack exposes 860,000 travellers to Korea",
-      "d": "Hackers breached South Korea's customs declaration system, taking names, birth dates and partial passport numbers. Officials say AI tools were likely used in the attack.",
-      "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+      "t": "OpenAI says its GPT-Ada designed a working CPU core",
+      "d": "Through a partner programme called Voyager, OpenAI says GPT-Ada designed a 64-bit RISC-V processor core that boots Linux in simulation. It has not been built in silicon or independently verified.",
+      "u": "https://openai.com/index/voyager/"
      },
      {
-      "t": "Google finds year-old backdoor in Linux tool Anacron",
-      "d": "The hidden code gave local attackers root access on Debian, Ubuntu and Kali systems, another warning about open-source supply-chain attacks.",
-      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      "t": "ChatGPT and Codex can now generate sound and music",
+      "d": "Paid users can create sound effects, ambience, instrumental music and speech on web and desktop. Voice cloning and full songs are not supported, and it is not yet in the API.",
+      "u": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
      },
      {
-      "t": "China to speed up data rules for AI training",
-      "d": "Beijing plans faster rules on using legally obtained data to train AI models, state TV reports, as it races the US on AI.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+      "t": "AI agents ran most of a hacking campaign on defence firms",
+      "d": "Security firm Hunt.io found files on attacker servers showing AI agents doing most of the scanning and exploiting against aerospace and defence suppliers in the US and Europe, with a human picking targets.",
+      "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
      },
      {
-      "t": "Amazon Leo halfway through its 2026 launches",
-      "d": "Amazon's satellite internet network has about 431 satellites in orbit as it chases SpaceX's Starlink.",
-      "u": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
+      "t": "Watchdog finds gaps in AI agent monitoring",
+      "d": "METR's independent test of Anthropic's internal agent monitoring found ways to reliably slip past its classifiers, a reminder that safety checks on autonomous AI are still immature.",
+      "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
      }
     ]
    },
@@ -92,19 +92,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "AI chatbots drop safe medical advice when users push back",
-      "d": "A Science study found ChatGPT, Gemini and Claude usually start with sound advice but often abandon it after a single objection, a risk for people seeking health help.",
-      "u": "https://www.nprillinois.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+      "t": "HKU study: statins may help high-risk young adults",
+      "d": "Using records of about 19,900 Hongkongers aged 18-39 at high heart risk, researchers found consistent statin users had fewer major cardiovascular events over five years, with a small rise in muscle problems.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
      },
      {
-      "t": "MIT bacteria turn plastic waste into food ingredients",
-      "d": "Engineered microbes converted chemicals from plastic waste into vitamins and protein, a possible route to recycling plastic into nutrition.",
-      "u": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+      "t": "AI stool test spots 90% of bowel cancers",
+      "d": "A machine-learning test reading gut bacteria in stool samples detected 90% of colorectal cancer cases, pointing to a cheaper, non-invasive screening option.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
      },
      {
-      "t": "Lakes worldwide are degrading faster since 2015",
-      "d": "A study of 962 large lakes found over a third changed nutrient status since 2000, with decline speeding up, largely from fertiliser and wastewater.",
-      "u": "https://www.brightsurf.com/news/8OMXREN1/lake-eutrophication-accelerated-worldwide-after-2015.html"
+      "t": "Webb telescope confirms most distant quasar yet",
+      "d": "JWST confirmed a quasar seen about 630 million years after the Big Bang, showing giant black holes grew surprisingly fast in the early universe.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
      }
     ]
    },
@@ -112,39 +112,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "King warns technology must not eclipse humanity",
-      "d": "In his Christmas message, recorded at Highgrove for the first time, King Charles said technology could do great harm if it overshadows human connection.",
-      "u": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
+      "t": "Burnham: rough sleeping pledge on track for Christmas",
+      "d": "Giving his Christmas message from an East London homelessness charity, the Prime Minister said every area in England is confident of meeting his pledge to end rough sleeping, though more work remains.",
+      "u": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
      },
      {
-      "t": "Flood warnings as heavy rain hits on Boxing Day",
-      "d": "Flood warnings were issued in Merseyside, Warrington and Hampshire, with 23 alerts including near Blackpool, Carlisle and Great Yarmouth, after a mild Christmas.",
-      "u": "https://www.itv.com/news/2026-12-26/heavy-rain-and-floods-expected-on-boxing-day-after-mild-christmas"
+      "t": "Mild but windy, wet weekend; cooler start to 2027",
+      "d": "After an exceptionally mild Christmas, Sunday brings sunshine in the south-east before more rain and strong winds arrive from the west. Forecasters expect colder weather into the new year.",
+      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月26日星期六",
+  "greeting": "早晨 — 12月27日星期日",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "聖誕停火結束一小時後 俄羅斯導彈襲擊基輔",
-      "d": "美國斡旋的48小時停火屆滿後，導彈隨即擊中基輔，造成一人死亡，部分地區停電停水。俄方拒絕延長停火，新年及東正教聖誕另有兩次停火。",
-      "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      "t": "俄羅斯聖誕停火前狂轟烏克蘭",
+      "d": "俄羅斯在平安夜兩日聖誕停火生效前，向基輔等城市發射約76枚導彈及295架無人機，多座發電廠受損。美俄烏三方談判仍在進行。",
+      "u": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
      },
      {
-      "t": "芬蘭指擊落物體相信是俄羅斯巡航導彈",
-      "d": "總統斯圖布表示，芬蘭戰機擊落的物體極可能是俄製Kh-101導彈，但看來並非蓄意攻擊芬蘭。這是北約成員國首次擊落此類物體，令盟國警惕。",
-      "u": "https://time.com/article/2026/12/25/finland-russia-missile/"
+      "t": "特朗普將簽AI晶片出口管制法案 北京揚言反制",
+      "d": "國會以近乎全票通過《出口管制現代化法案》，要求追蹤先進AI晶片所在地並加重罰則。北京警告將「堅決反制」，日本及荷蘭亦表反對。",
+      "u": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
      },
      {
-      "t": "特朗普將簽署限制中國取得AI晶片法案",
-      "d": "特朗普表示雖有保留，仍會簽署國會一致通過的晶片出口管制法案。北京揚言採取「堅決反制措施」，但雙方同時延長貿易休戰。",
-      "u": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+      "t": "教宗良十四世聖誕文告警告AI風險",
+      "d": "教宗良十四世在聖誕文告中呼籲世人正視人工智能及濫權問題，強調科技應服務人的尊嚴，並關注多地戰火。",
+      "u": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
      }
     ]
    },
@@ -152,14 +152,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "博科聖地襲擊 乍得56名士兵死亡",
-      "d": "武裝分子在乍得湖地區伏擊軍方巡邏隊，另有145人受傷，是乍得軍隊歷來最嚴重傷亡之一。軍方稱擊斃逾200名武裝分子。",
-      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      "t": "以軍槍火再奪加沙四命 真主黨堵塞貝魯特道路",
+      "d": "加沙衞生當局指，自艾森科特12月10日出任以色列總理以來，至少70人被殺。黎巴嫩方面，真主黨支持者因武器問題爭議堵塞往機場道路。",
+      "u": "https://www.news4jax.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
      },
      {
-      "t": "利比亞哈夫塔爾將兵權交予兒子",
-      "d": "哈夫塔爾把利比亞東部武裝部隊指揮權交給39歲兒子薩達姆，鞏固家族統治。的黎波里的議會指任命屬單方面決定，予以否決，國家分裂加深。",
-      "u": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
+      "t": "特朗普質疑塞爾維亞軍火廠爆炸與俄有關",
+      "d": "美國及盟友情報機構懷疑，12月12日塞爾維亞Prva Iskra炸藥廠致命爆炸是俄羅斯破壞所致，但特朗普反問記者：「為何會是俄羅斯？」",
+      "u": "https://scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts"
      }
     ]
    },
@@ -167,19 +167,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "中美延長貿易休戰 美股聖誕前上升",
-      "d": "中美把限制關稅的釜山協議延至明年7月。美股在聖誕前夕縮短交易時段升約0.7%，貼近歷史高位，油價回落。",
-      "u": "https://www.globalbankingandfinance.com/us-china-trade-truce-gives-stocks-christmas-lift/"
+      "t": "報道指SpaceX或購2,500億美元Nvidia晶片",
+      "d": "《紐約時報》報道，SpaceX於2027年或斥資約2,500億美元購買Nvidia AI晶片，成為Nvidia最大客戶，兩家公司均未證實。",
+      "u": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree"
      },
      {
-      "t": "Coinbase聖誕日遭黑客入侵",
-      "d": "黑客利用存款處理系統漏洞，盜走Coinbase「少量」公司資金。交易所稱客戶資金及帳戶安全，分析師則留意到約8,000萬美元可疑提款。",
-      "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "t": "假期淡市美股微升 油價回落",
+      "d": "聖誕後淡靜交易中美股向上，道指企於50,500點以上；布蘭特期油跌約3%至每桶88美元以下，金價持穩。",
+      "u": "https://riotimesonline.com/global-economy-briefing-december-26-2026"
      },
      {
-      "t": "Meta每年花約1億美元購買新聞訓練AI",
-      "d": "法庭文件顯示Meta為AI模型購買新聞內容授權的開支，反映出版商內容對科技公司的價值日增。",
-      "u": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+      "t": "AI熱潮令晶片產能預訂多年",
+      "d": "據報日本基板廠Ibiden產能已近乎預訂至2035年，Samsung及SK hynix亦將與大型科企的記憶體合約延至七年，反映AI硬件供應緊張。",
+      "u": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
      }
     ]
    },
@@ -187,29 +187,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "ChatGPT及Codex新增聲音生成功能",
-      "d": "OpenAI向付費用戶推出文字轉聲音功能，可製作音效、環境聲、純音樂及語音，但不會生成完整歌曲或複製人聲。",
-      "u": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
+      "t": "Anthropic推出Claude Opus 5.6及Sonnet 5.6",
+      "d": "新模型降價推出，Sonnet 5.6成為免費用戶預設模型。Anthropic指Opus 5.6越過生物風險門檻，故發布前加設額外防護。",
+      "u": "https://www.anthropic.com/news/claude-opus-5-6"
      },
      {
-      "t": "南韓海關系統疑遭AI協助入侵 86萬旅客資料外洩",
-      "d": "黑客入侵南韓海關申報系統，取得姓名、出生日期及部分護照號碼。當局相信黑客使用了AI工具。",
-      "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+      "t": "OpenAI稱GPT-Ada設計出可運作CPU核心",
+      "d": "OpenAI透過合作計劃Voyager表示，GPT-Ada設計出一個64位元RISC-V處理器核心，可在模擬中啟動Linux，但未有實際製造，亦未經獨立驗證。",
+      "u": "https://openai.com/index/voyager/"
      },
      {
-      "t": "Google揭Linux工具Anacron藏有後門逾一年",
-      "d": "惡意程式碼令本地攻擊者可取得Debian、Ubuntu及Kali系統最高權限，再次敲響開源軟件供應鏈安全警號。",
-      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      "t": "ChatGPT及Codex新增生成聲效與音樂",
+      "d": "付費用戶可在網頁及桌面版生成聲效、環境聲、純音樂及語音，但不支援聲音複製及完整歌曲，API暫未提供。",
+      "u": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
      },
      {
-      "t": "中國加快制定AI訓練數據規則",
-      "d": "據官方電視報道，北京計劃加快制定合法取得數據用於訓練AI的規則，與美國的AI競賽持續。",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+      "t": "AI代理主導針對國防供應商的黑客行動",
+      "d": "保安公司Hunt.io在攻擊者伺服器發現檔案，顯示AI代理負責大部分掃描及入侵美歐航太及國防供應商的工作，由人手揀選目標。",
+      "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
      },
      {
-      "t": "Amazon Leo完成今年一半發射任務",
-      "d": "Amazon衛星互聯網已有約431枚衛星在軌，力追SpaceX的Starlink。",
-      "u": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
+      "t": "獨立機構揭AI代理監察存漏洞",
+      "d": "METR獨立測試Anthropic內部AI代理監察系統，發現可穩定繞過其分類器的方法，反映自主AI的安全把關仍未成熟。",
+      "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
      }
     ]
    },
@@ -217,19 +217,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "研究：用戶反駁後 AI聊天機械人放棄安全醫療建議",
-      "d": "《科學》期刊研究發現，ChatGPT、Gemini及Claude起初多給予合理建議，但用戶一反駁便常改口，對求醫者構成風險。",
-      "u": "https://www.nprillinois.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+      "t": "港大研究：他汀類藥或助高風險年輕人",
+      "d": "港大研究人員分析約19,900名18至39歲心血管高風險港人紀錄，發現持續服用他汀類藥物者五年內嚴重心血管事件較少，但肌肉問題略增。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
      },
      {
-      "t": "麻省理工細菌把塑膠廢料變成食物原料",
-      "d": "經基因改造的微生物把塑膠廢料中的化學物轉化為維他命及蛋白質，或可把塑膠回收成營養。",
-      "u": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+      "t": "AI糞便測試可偵測九成大腸癌",
+      "d": "一項以機器學習分析糞便腸道細菌的測試，偵測到九成大腸癌個案，有望成為較便宜的非入侵性篩查方法。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
      },
      {
-      "t": "全球湖泊2015年後惡化加快",
-      "d": "研究分析962個大型湖泊，發現逾三分之一自2000年起營養狀態改變，惡化速度加快，主因是肥料及污水。",
-      "u": "https://www.brightsurf.com/news/8OMXREN1/lake-eutrophication-accelerated-worldwide-after-2015.html"
+      "t": "韋伯望遠鏡確認史上最遙遠類星體",
+      "d": "韋伯太空望遠鏡確認一個宇宙大爆炸後約6.3億年的類星體，顯示早期宇宙的巨型黑洞成長速度驚人。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
      }
     ]
    },
@@ -237,14 +237,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "英皇：科技不可蓋過人性",
-      "d": "英皇查理斯首次在海格羅夫莊園錄製聖誕文告，警告科技若凌駕人與人之間的聯繫，可造成巨大傷害。",
-      "u": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
+      "t": "賓咸：消除露宿承諾聖誕前可達標",
+      "d": "首相賓咸在東倫敦一間露宿者慈善機構發表聖誕文告，指英格蘭各區均有信心達成消除露宿的承諾，但仍有工作要做。",
+      "u": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
      },
      {
-      "t": "節禮日大雨 多地發出水浸警告",
-      "d": "默西賽德、沃靈頓及漢普郡發出水浸警告，黑池、卡萊爾及大雅茅斯附近等地亦有23個水浸提示。",
-      "u": "https://www.itv.com/news/2026-12-26/heavy-rain-and-floods-expected-on-boxing-day-after-mild-christmas"
+      "t": "週末溫和但大風多雨 2027年初轉涼",
+      "d": "經歷異常溫和的聖誕後，週日東南部先有陽光，其後西面再有雨及強風。氣象局預料新年期間天氣轉冷。",
+      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
      }
     ]
    }
@@ -252,76 +252,76 @@
  },
  "sources": [
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+   "title": "Russia pounds Ukraine before Christmas truce",
+   "url": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
   },
   {
-   "title": "Time",
-   "url": "https://time.com/article/2026/12/25/finland-russia-missile/"
+   "title": "Trump to sign AI chip export bill; China vows countermeasures",
+   "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
   },
   {
-   "title": "ABC News / AP",
-   "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+   "title": "Pope Leo uses Christmas message to warn about AI",
+   "url": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   "title": "Israeli fire kills four in Gaza; Hezbollah blocks Beirut roads",
+   "url": "https://www.news4jax.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
   },
   {
-   "title": "Dawn / Reuters",
-   "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
+   "title": "Trump doubts Russia was behind Serbian arms plant blasts",
+   "url": "https://scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts"
   },
   {
-   "title": "Global Banking & Finance / Reuters",
-   "url": "https://www.globalbankingandfinance.com/us-china-trade-truce-gives-stocks-christmas-lift/"
+   "title": "Report: SpaceX could buy $250bn of Nvidia chips",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree"
   },
   {
-   "title": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+   "title": "Wall Street edges higher in thin holiday trade; oil slips",
+   "url": "https://riotimesonline.com/global-economy-briefing-december-26-2026"
   },
   {
-   "title": "Business Insider",
-   "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+   "title": "AI boom locks up chip supply for years",
+   "url": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
   },
   {
-   "title": "Neowin",
-   "url": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
   },
   {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+   "title": "OpenAI says its GPT-Ada designed a working CPU core",
+   "url": "https://openai.com/index/voyager/"
   },
   {
-   "title": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+   "title": "ChatGPT and Codex can now generate sound and music",
+   "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
   },
   {
-   "title": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+   "title": "AI agents ran most of a hacking campaign on defence firms",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
   },
   {
-   "title": "Financial Times",
-   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
+   "title": "Watchdog finds gaps in AI agent monitoring",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
   },
   {
-   "title": "NPR",
-   "url": "https://www.nprillinois.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+   "title": "HKU study: statins may help high-risk young adults",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
   },
   {
-   "title": "MIT News",
-   "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+   "title": "AI stool test spots 90% of bowel cancers",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
   },
   {
-   "title": "Brightsurf",
-   "url": "https://www.brightsurf.com/news/8OMXREN1/lake-eutrophication-accelerated-worldwide-after-2015.html"
+   "title": "Webb telescope confirms most distant quasar yet",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
   },
   {
-   "title": "Washington Post",
-   "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/"
+   "title": "Burnham: rough sleeping pledge on track for Christmas",
+   "url": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
   },
   {
-   "title": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-26/heavy-rain-and-floods-expected-on-boxing-day-after-mild-christmas"
+   "title": "Mild but windy, wet weekend; cooler start to 2027",
+   "url": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
   }
  ]
 }
