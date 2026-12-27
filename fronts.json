@@ -1,364 +1,210 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'The King and AI' and 'Cancer waiting time target missed'",
-  "d": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
-  "u": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
-  "when": "2026-12-26T04:52:17+00:00"
+  "t": "'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+  "d": "A first look at what is dominating Sunday's front page headlines.",
+  "u": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
+  "when": "2026-12-27T00:30:37+00:00"
  },
  "papers": [
   {
-   "k": "the_times",
-   "en": "The Times",
-   "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/67ab/live/354d84e0-00b5-11f2-b462-6bbda1ac84cb.jpg",
-   "head": "ADHD bill doubles in year",
-   "sum": "NHS spending on two private ADHD clinics has more than doubled in a year to surpass £50m, the Times reports. It writes that the NHS is outsourcing thousands of assessments to ADHD360 and Care ADHD, two private equity-owned firms that \"diagnose the condition by video call\".",
+   "k": "the_observer",
+   "en": "The Observer",
+   "zh": "觀察家報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/the_observer.jpg",
+   "head": "",
+   "sum": "",
    "top": [
     {
-     "t": "‘Our tenants haven’t paid rent for years and won’t go. It’s cost us £200k’",
-     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSDEtUDYyYUtmMVdjR1F1UVh4Y3B4WFFya19paHNSOUhURTNpVDBlaUFqR285S05rRU84OTlfaEwyX2N4ZGtOcnRRNGRoSllZXzhWSDNQbXdTQXhKUVhheFdtVzh1TTdFMWc0aHY5TXlTMUkydW9WV1N1dkhYMmgzems1N3k2Q284OTBnVFZpQm9uYVR6dHNDdVVnRFhjV28yMjJhLXBjRVhlWnQ3djBTSDZoTnNHaHpBX255LWw3dkhRZUpDb1RhUnlQWTQ?oc=5"
+     "t": "If AI is so good, why is no one using it? | Eduardo Porter",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5"
+    },
+    {
+     "t": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnExN1VmUXI5UTFDRy1QWHZudXVQaFZkalBSaHpMbEdwSXlPRHdNTDlYcnpQalhManJKYThWMUp5TGNVc0x0M0ZoRmRnZ2NpTWU1eFdJNXNISWl2V0pneTNiUm9VV2FoeFVLV2szNHRKTVB3SEpBTWd4Y0pnTnpOX0xrSV9HVFZjZDNMeWhsTWhWM0JPN0huckd1R1Q5RVNvbU9WME5pTTJzZDB3?oc=5"
+    },
+    {
+     "t": "Western public opinion towards AI defined by distrust, survey finds",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5"
+    },
+    {
+     "t": "‘Sweeping views across rugged fells and a shimmering lake’: readers’ favourite UK winter walks",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHU2OUR2aTlUUlVGYVJQLUJyQzNIUHl6c0RLOUpUSFItNy1SbFNKRXhqTVJSRHdudHlsQWFRSFJ4M2VRTVFXTjY5cE9ENEdwSDRMaUhrUFlWMjJ2SkFucXpDSmFsc2MzYzg0bU1lZGNvbXdRMVpyVE9fLVJxUGx0dHpiZmRXRFE5LVE?oc=5"
+    },
+    {
+     "t": "Year in Patriarchy: outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjVyVWJUSGw3YXFpbHBNdm84aTlmQW5EMXVtNVFtUnczV0lVRDVBZjQ3OFVpbGp2RnYydlZBOFF2bTl2M3RoQ3B5N3N0eGlkQUQyVTJXQUMtbDdaMEFwWjJwQ2JEYmdkSThIS254cDYxRWNVN3F4SjMzZ296bnZDemoxMA?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "sunday_times",
+   "en": "The Sunday Times",
+   "zh": "星期日泰晤士報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/398c/live/34813320-0184-11f2-857b-116d6e26972c.jpg",
+   "head": "Revived Labour turns tables on Reform in year",
+   "sum": "The Times leads with new polls suggesting Labour would be close to a majority if an election were held tomorrow, showing an improvement since Andy Burnham took over as prime minister.",
+   "top": [
+    {
+     "t": "Eastwood, Caine, Redford, Hackman: we won’t see their like again",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVRWQmN6cVVrNVM0TUpvWVJqZV8tejhTSThSU1FFV0NzbTNWdUxfTGJ3QnNwU1kxc2tMOTF3ZnUzMmNkTnFvdGdmT3ppVkEzOVhqQVBFeUlrSjI5MmFRbC14ZzRnMXdSLXRGTHpmQ2daeUcxUlMwc3hjempqcXNaM3VmdldWbDJDOURyOFpycEdEMGJBcnJwTE56LTY5YU84TUE3bGpGYTlWMV8yVkt3WnVn?oc=5"
+    },
+    {
+     "t": "Lieutenant Colonel Hector Gullan obituary: hero of Iran embassy siege",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczlRTXY4dUczUFdVcEVodzVjdjMxVUFsN1dacXl6dzlXSURWdGdUZDB3c2hvQnA3cE1BNlYxdGJoY1d2UE9ibFBLODhSNGgyYXNBNnNaNnhnd0ltLWd5TkIwYzg1cWx4Z3FxLXNpazE1UEt1T3U2WE1RYThUenNrNlM4WWZDSHRwSE1uVEI5VzEwTjVhQVAxbDVacnlWM3ZDNWhsczhDaWk?oc=5"
     },
     {
      "t": "China laid a trap for western car giants. Now it’s eaten the industry",
      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdV8tcWNXMGhBVDdxS2lZMHpoRHNqUHpmRlROWkZYMG9CYzdkM2s0Ylo5R0FlT3Fid2xKVW5xUm1Pa2NiVjBkOGg5ejNsNjJyZDVWNnJMb2xXZVlRUDRMT3JHUlFld1FVeGYteHprNGJzYkVQWkl2cy1va1QwaEJZcmxxUTU4ZUt4RktvcnQydw?oc=5"
     },
     {
-     "t": "Cheering for Putin made Orthodox churchmen rich, but at what cost?",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbENnY1pKYndqMTZaOTRZaU1IU09RNFFBUHFacWRFOXlPVVVHMjl0R1R6UWJTUVdzNDVQSWZuV1FiUlJzdjV6emJTcXk0bEY3cHJvMzNBQVlORm9ONkRVWl9DYXJVcU4zWTkxNHR5QmhFeGxsRTh6X3F5RGlyZkZqdWpGeGRjMTQ4dHZpdTdYZV9WVWpJeXAybHlOV1ZVMzB2?oc=5"
+     "t": "Hackers overwhelm emergency cyber-squads",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRk8wMFBNXzJvR0ROX05iUDY4LUtwZTVIUHYxckZzWW1KSE8yc0x4VlNQSlVvQnBXRERRRzlMVjc0Q3hEalBoRDhDSnQ3SDlwSXpYYk00NExxVmVENEQwM3d2YkRXcF9jdTBCenE3QmhtZ0pZWlBKQUZMUjBjdEN3UWlVVzRkVWt4RE9DZGVZcVNoSlRfWHRyaTBqTlp4UEhZS19RanRn?oc=5"
     },
     {
-     "t": "The secret Labour row over giving Scottish fishing waters to England",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbDMtNnp0Skt1SHk3bUhRaGVlRXZRZEwtZjBvd1JkTWZIYWN4SDloWEl0c0puYVIydXBrbHZuQUZSVnB2MU5GMnJ4UkFXWDBRN3RhMnBWQkhSV2dyV2gxMFU5MzlpcEoxNWR4S2I4NG5BMWctLTlRSHZaR3kzRkNIX1Zja2lVQ0RDUTg0eFRJSnYteDFxbzRyaXNMTG5ibmRQbDBpaUdqbHo1UTh6cFVTVk92NGx4Y1BvRWpETw?oc=5"
-    },
-    {
-     "t": "The 100 best TV shows of 2026 — chosen by our critics",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0p6YjM4OXA4djlfMEJsQnZOSFppY250cGxCRGNBRWZpcHBmVEFibUQxVWp1cElaYU9EUVFiQTh4MXppQk5tdWVZa3FGNlIwaWhyUXFhMXRYeTVOSlBtWlBHZW1NQlpNRi03djU5emRTRkF0S3dXRUlDbmxlYWtreGhrdG1fRTFnUF9nTklOMGJmUXNPdEk5ejFTR1Q4UQ?oc=5"
+     "t": "Our son died on a night out — young men should check on friends",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcHpjZVJIMzN5UFV5S3o2c0Uyb0dJTWJKV2J1Z1hWdnJGcUJkWEVZcXc5ekR5emtBTEpEZnFEbUt1M3VWWFhjSzd4UEN0T2QzMXZ0Tks3TXNDbGZiMHpsR2VFM3NRMWU2UFpRV1BERlhCX1Y0QmlyUlozdlpRQ0RvY21MbE9sZU02LUwweDQxMA?oc=5"
     }
    ]
   },
   {
-   "k": "the_guardian",
-   "en": "The Guardian",
-   "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/the_guardian.jpg",
-   "head": "Nine in 10 trusts miss cancer waiting time target",
-   "sum": "Nearly all hospitals in England are failing to meet key NHS waiting time targets for cancer treatment, according to a Guardian investigation. It found that just 10 NHS acute hospital trusts were reaching the target, which is for at least 85% of patients to wait no more than 62 days to start treatment after referral.",
-   "top": [
-    {
-     "t": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnExN1VmUXI5UTFDRy1QWHZudXVQaFZkalBSaHpMbEdwSXlPRHdNTDlYcnpQalhManJKYThWMUp5TGNVc0x0M0ZoRmRnZ2NpTWU1eFdJNXNISWl2V0pneTNiUm9VV2FoeFVLV2szNHRKTVB3SEpBTWd4Y0pnTnpOX0xrSV9HVFZjZDNMeWhsTWhWM0JPN0huckd1R1Q5RVNvbU9WME5pTTJzZDB3?oc=5"
-    },
-    {
-     "t": "If AI is so good, why is no one using it? | Eduardo Porter",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5"
-    },
-    {
-     "t": "Rare all-white panda in China makes ‘amazing’ survival into adulthood | Giant pandas",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1KbXMtYUVkbnd2VXMtN05nSHlhYkxOS3pROUx2VVBITTduRnBvaThvb3B2TlRCcGRGcF92SG96bFRqdF9LYkp2dlBzNTRZbnZwdmU2VXoxdHNDSk5YRE95aU5ISDF0UXhpN3M3NWtiVGcxT2dna3NqSlF3Vm42ZnkxXzJGc0o4YlpPd3RzNUJWcVphVDhkZGJHT0haQQ?oc=5"
-    },
-    {
-     "t": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5"
-    },
-    {
-     "t": "Most Britons uncomfortable over use of smart glasses, poll finds",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWpRMUoxMmstdTlBYlpWUVp4NGF5bVBtYi0ycU9EbktUSDRocHB3Tzk4OGNlN0RCbGRxYmNxU1l2UzZMTDA3Y0UzN3R4VS1FLUozdkJmM19LYnFFd0JKNHVldDV1SzF0OXE3Vk5TQk1pZk1DM2Jid0VYRl82SUdZeng2R3g0dUoteks4Zll6T0hNdkxsdGsza3dVWVJHWUhGNkY5Y21nNXZQaENiQUE?oc=5"
-    }
-   ]
-  },
-  {
-   "k": "daily_telegraph",
-   "en": "The Daily Telegraph",
-   "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/daily_telegraph.jpg",
+   "k": "mail_on_sunday",
+   "en": "The Mail on Sunday",
+   "zh": "星期日郵報",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/mail_on_sunday.jpg",
    "head": "",
    "sum": "",
    "top": [
     {
-     "t": "Robinson is undoubted leader of the pack as England take control against South Africa",
-     "u": "https://www.telegraph.co.uk/cricket/2026/12/26/south-africa-vs-england-second-test-live-score-latest-day-1/"
+     "t": "Jacky Liang's family traveling to China to tell his mother he was killed, victim's cousin says",
+     "u": "https://www.dailymail.com/news/article-16395473/jacky-liang-family-china-mother-subway-murder.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Calamitous own goal sinks Leeds as Emery reveals Garnacho wants to leave Villa",
-     "u": "https://www.telegraph.co.uk/football/2026/12/26/aston-villa-vs-leeds-united-live-score-premier-league-watch/"
+     "t": "Virginia doctor shot and beaten with sledgehammer in ambush by alleged former patient who waited nearly five hours in hospital parking lot",
+     "u": "https://www.dailymail.com/news/article-16395489/virginia-doctor-shot-beat-former-patient-hospital.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "21 readers vacuuming, 25 coffee machines grinding: A year of the Telegraph Recommended Community",
-     "u": "https://www.telegraph.co.uk/recommended/get-involved/telegraph-recommended-community-2026/"
+     "t": "Cop makes astonishing discovery that son's new partner is the kidnapped child she saved from a predator 30 years ago",
+     "u": "https://www.dailymail.com/news/article-16394951/Cop-discovery-sons-partner-kidnapped-predator.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Bunnings reveals more customers exposed in cyberattack - as credit card details of up to 18,000 Aussies are leaked in Electrolux hack",
+     "u": "https://www.dailymail.com/news/article-16395717/australia-cyberattacks-bunnings-electrolux-woolworths-coles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "t": "Steve Bannon warns Trump that MAGA has 'seen enough wars' as president ponders military action in Cuba",
+     "u": "https://www.dailymail.com/news/article-16395613/Steve-Bannon-warns-Trump-MAGA-seen-wars-president-ponders-military-action-Cuba.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
   {
-   "k": "financial_times",
-   "en": "Financial Times",
-   "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/financial_times.jpg",
+   "k": "daily_star_sunday",
+   "en": "Daily Star Sunday",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/daily_star_sunday.jpg",
    "head": "",
    "sum": "",
-   "top": [
-    {
-     "t": "Exclusive: The secret lives of MI6’s top female spies",
-     "u": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Long waits for UK travellers at German airports spark claims of treaty breach",
-     "u": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Anti-fox hunting MP attacked by fox",
-     "u": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
-     "u": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1"
-    },
-    {
-     "t": "Stop checking your phone and embrace Twixtmas",
-     "u": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3"
-    }
-   ]
+   "top": []
   },
   {
-   "k": "the_independent",
-   "en": "The Independent",
-   "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/the_independent.jpg",
-   "head": "Reverse Brexit to stay as PM, pollster warns Burnham",
-   "sum": "Andy Burnham should \"reverse Brexit\" to stay on as prime minister, according to an elections expert quoted in the Independent. Sir John Curtice says Burnham should \"ignore warnings from Red Wall MPs and embrace Labour voters' overwhelming support for rejoining EU\".",
-   "top": [
-    {
-     "t": "EastEnders star Kellie Bright addresses ‘nightmare’ secret behind Danny Dyer’s Christmas Day return",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTklDNDVjOG53MzNKVUJJUXRub2lSUGROSGhrY0I2YzhkTm5NS2tJY3ZlTDhnano3RkJmWFFTYnBFcjVGSFFCbDlKczU1WU90V1NJZ0I0TmxuTVMtTmxEdm9paWRrQi00ZndnVkFmeDJFMUpVZEZXSS1zTVVYdG10RHpJSGtSeDV3SmhBTGFHOExKYWpVX1IzVEI4THFiQQ?oc=5"
-    },
-    {
-     "t": "Trump administration accused of ‘cover-up’ over remaining Epstein files as legal experts warn of ‘doomsday scenario’",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTY4bUtkYVUtdTNvQzJ3Yk5mZVF6dGpOM2lGZ3YzaGh6RURqZmNJT0VfZ2tITWVHVFVhck9ydzk0MUQ5VVdpVFI4RGd1UG5qVktUenR0NUlfb0tsbFlhdUxhTTR4LVViVDZFSnVhM1h4bHJvYTNGZ3NLUnRVMXNKaGsySE5iM0dmOG9sYnVuVTQ2WmIzeVZIQ0RDMzQtNS1VbXJLZmMxUQ?oc=5"
-    },
-    {
-     "t": "David and Victoria Beckham lead family sing-along to son Cruz’s charity single in Christmas Day video",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGJVU3N0aElPWXJxTzk2akhVVHgtN2JTbWdYYXVndllPWGFnTkplbFBOUVFJZ0QzVEp5REZVVWlYMkF6eGswc2ZJYU1PblFiQkVJSldWYW5JdnhZSFJFUEY0UWZST2dPcjI5eWxlVTVMZ3VHLXhOZF9VeFRjc1FZbjZHRDYtVVhmNkY3aGNfZUJ6Vk0zd1VmRFhpT1ozMjNOaW9PMGNNT2ZsWGFrdjdfRkF3?oc=5"
-    },
-    {
-     "t": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUt2aTgtcUIteTRiZ1h0V3FrbFBUdl9jVE9tZXE2eV9oeG1Pb1Exc2prSjFNR2lhbUw5b19MdEtfMWF2SWpRUUZ5UmtqdUJRWGNPamh5T3FwcGxkc25HZy1zd3BLRGozR2FPbVdMbkpKSFZiNUFxWWdURHd4WkpEV29NekkxbndGZlNrbHk0MTdVWHc?oc=5"
-    },
-    {
-     "t": "Leeds players console Ilia Gruev after calamitous own goal at Aston Villa",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdnVpQWJ2RXIwMnR0SFRaejJwOWdPNHpBU21xVGNGSS13akl6cVdZdzVSQ0hXYmdCdm85U21WQTl5YkgwQUZRQXBpV1NFekNaNGx1VXFnM01QbEVmb2pMT0puV2xKajZRZlU2TXVhVVd5cEpXSDhtZnNtMGNZaURRZGZoTkZlSnpKbkRySmVqbDJ3Q1hDOUxtLXlPRmM?oc=5"
-    }
-   ]
-  },
-  {
-   "k": "i",
-   "en": "The i Paper",
-   "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/831/cpsprodpb/4632/live/c3939170-00b7-11f2-857b-116d6e26972c.jpg",
-   "head": "King's warning on AI: don't let machines eclipse our humanity",
-   "sum": "Pope Leo XIV also expressed concerns about technology in his Christmas message, the i Paper writes. He urged the world to \"recover our awareness of what it means to be human\".",
-   "top": [
-    {
-     "t": "Trump’s chip war with China leaves Burnham facing an impossible choice",
-     "u": "https://inews.co.uk/news/business/trumps-chip-war-china-leaves-burnham-impossible-choice-5010285"
-    },
-    {
-     "t": "The image that shows how Trump is lining up his next target",
-     "u": "https://inews.co.uk/news/world/image-shows-trump-lining-up-next-target-5010535"
-    },
-    {
-     "t": "The real threat of AI-enabled biowarfare – and how worried we should be",
-     "u": "https://inews.co.uk/news/politics/threat-ai-biowarfare-worried-4979485"
-    },
-    {
-     "t": "The cricket superstar who ran a concentration camp",
-     "u": "https://inews.co.uk/sport/cricket/south-africa-jimmy-sinclair-4930244"
-    },
-    {
-     "t": "England have finally fixed their problem position",
-     "u": "https://inews.co.uk/sport/cricket/england-south-africa-test-jordan-cox-5010451"
-    }
-   ]
-  },
-  {
-   "k": "daily_mail",
-   "en": "Daily Mail",
-   "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/daily_mail.jpg",
-   "head": "Charles: AI must not eclipse light of humanity",
-   "sum": "The King used his \"deeply personal\" Christmas message to warn that \"it's now Man vs Machine\", according to the Daily Mail. The front page features a photo of Prince Louis and Prince George smiling with their grandfather at Sandringham.",
-   "top": [
-    {
-     "t": "Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family",
-     "u": "https://www.dailymail.com/news/article-16390567/Harry-switches-country-origin-US-UK.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Well-rested Andy Burnham 'living his best life watching Everton' while Louise Haigh 'does the hard yards', say allies of PM's deputy in explosive claims that threaten a rift in Labour",
-     "u": "https://www.dailymail.com/news/article-16390733/Well-rested-Andy-Burnham-living-best-life-watching-Everton-Louise-Haigh-does-hard-yards-claim-allies-PMs-deputy-latest-Labour-psychodrama.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Grandmother, 79, is fined £150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper",
-     "u": "https://www.dailymail.com/news/article-16390967/Grandmother-fined-littering-tissue-pocket-change-rough-sleeper.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Fury erupts in ritzy California beach enclave as migrant smuggling boats spark fears for children's safety",
-     "u": "https://www.dailymail.com/news/article-16394727/Fury-erupts-ritzy-California-beach-enclave-migrant-smuggling-boats-spark-fears-childrens-safety.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "t": "Are 'Afghan gangs' taking over Portobello Road antiques market?",
-     "u": "https://www.dailymail.com/news/article-16303541/Are-Afghan-gangs-taking-Portobello-Road-antiques-market-Notting-Hill-traders-warn-world-famous-historic-market-overrun-cheap-tat-suspected-drugs-weapons-bundles-cash-spotted-scenes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    }
-   ]
-  },
-  {
-   "k": "daily_mirror",
-   "en": "Daily Mirror",
-   "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/daily_mirror.jpg",
-   "head": "The King and AI",
-   "sum": "Several of Saturday's papers lead with the Christmas message of King Charles III that humanity must \"never allow\" itself to be eclipsed by rapid advancements in technology. \"The King and AI\" is the splash for the Daily Mirror, which also features photos of senior royals attending church at Sandringham on Christmas Day.",
-   "top": [
-    {
-     "t": "Intruder shot dead by homeowner after breaking into house and 'battering child'",
-     "u": "https://www.mirror.co.uk/news/us-news/intruder-shot-dead-homeowner-after-38014939"
-    },
-    {
-     "t": "HMS Glasgow 'takes in water' as fire crews scramble to warship",
-     "u": "https://www.mirror.co.uk/news/uk-news/hms-glasgow-takes-water-fire-38014947"
-    },
-    {
-     "t": "UK weather flood warnings issued as cold front sweeps across nation",
-     "u": "https://www.mirror.co.uk/news/uk-news/uk-weather-flood-warnings-issued-38014927"
-    },
-    {
-     "t": "Families to skip meals and scrimp on food and socialising due to cost of living misery",
-     "u": "https://www.mirror.co.uk/news/politics/energy-bills-burnham-cost-poll-38013557"
-    },
-    {
-     "t": "'I struggle to afford visiting my wife's grave due to cost of living'",
-     "u": "https://www.mirror.co.uk/news/politics/cost-of-living-impact-poverty-38003331"
-    }
-   ]
-  },
-  {
-   "k": "the_sun",
-   "en": "The Sun",
-   "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/11d4/live/9597ad20-00b6-11f2-b462-6bbda1ac84cb.jpg",
-   "head": "The King and A.I",
-   "sum": "The King's \"stark warning\" over technology was made in his first festive address recorded at his private home in Highgrove, Gloucestershire, the Sun notes under the same headline .",
-   "top": [
-    {
-     "t": "Dad-of-four killed in horror car crash just days before Christmas – as devastated family pay touching tribute",
-     "u": "https://www.thesun.co.uk/news/41521870/dad-killed-car-crash-family-tribute/"
-    },
-    {
-     "t": "Horror moment out-of-control pickup truck smashes into supermarket’s storefront leaving seven injured in Venezuela",
-     "u": "https://www.thesun.co.uk/news/41521614/pickup-truck-smashes-venezuela-storefront-injures-seven/"
-    },
-    {
-     "t": "Flu-hit grandmother, 79, fined £150 after ‘dropping used tissue’ while giving money to homeless man in street",
-     "u": "https://www.thesun.co.uk/news/41521553/ill-grandmother-fined-dropping-tissue-homeless-man/"
-    },
-    {
-     "t": "Three men & woman arrested after man in his 30s ‘repeatedly stabbed’ in home on Boxing Day in horror early hours attack",
-     "u": "https://www.thesun.co.uk/news/41502545/four-arrested-horror-stabbing-home/"
-    },
-    {
-     "t": "From severed HEADS on owners’ doorsteps to corpses arranged on altar… map reveals sick scale of cat torture near YOU",
-     "u": "https://www.thesun.co.uk/news/41023215/cat-killer-map-reveals-attacks/"
-    }
-   ]
-  },
-  {
-   "k": "daily_express",
-   "en": "Daily Express",
-   "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/8a15/live/b191eab0-00b4-11f2-83aa-1be806eb3ef7.jpg",
-   "head": "'Disastrous' PM leading UK into slump",
-   "sum": "The UK is \"heading for a slump next year amid warnings of surging household costs and soaring unemployment\", according to a Centre for Economics and Business Research report cited by the Daily Express. The new data underscores what the paper describes as a \"disastrous\" start for the prime minister.",
-   "top": [
-    {
-     "t": "New smoking ban from January 1 with huge fines for breaking rules",
-     "u": "https://www.express.co.uk/news/uk/2277209/uk-smoking-ban-fines-rules"
-    },
-    {
-     "t": "Exact date in 2027 major bank will merge into Santander after 215 years on high street",
-     "u": "https://www.express.co.uk/news/uk/2277191/santander-tsb-date-merge"
-    },
-    {
-     "t": "UK drivers urged to put cardboard on windscreen before New Year's Eve",
-     "u": "https://www.express.co.uk/news/uk/2277188/uk-drivers-put-cardboard-windscreen"
-    },
-    {
-     "t": "Dad has Christmas passport nightmare as 'he loses £4,000'",
-     "u": "https://www.express.co.uk/news/uk/2277187/dad-christmas-passport-nightmare"
-    },
-    {
-     "t": "New rules for tips left in most UK restaurants start on January 1",
-     "u": "https://www.express.co.uk/news/uk/2277177/new-rules-tips-uk-restaurants"
-    }
-   ]
-  },
-  {
-   "k": "daily_star",
-   "en": "Daily Star",
-   "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/daily_star.jpg",
-   "head": "The King & A.I",
-   "sum": "The Daily Star also lands on the same headline. It quotes the King as saying \"selfless humanity\" must come first.",
-   "top": [
-    {
-     "t": "Gran left homeless at Christmas after her electric car 'exploded' on her driveway causing £30k damag",
-     "u": "https://www.dailystar.co.uk/news/latest-news/gran-left-homeless-christmas-after-38014964"
-    },
-    {
-     "t": "Vampire novelist arrested after book plot 'inspires' real life murder",
-     "u": "https://www.dailystar.co.uk/news/latest-news/vampire-novelist-arrested-after-book-38008799"
-    },
-    {
-     "t": "Andy Burnham told 'please f*** off' as thousands gather for controversial trail hunt",
-     "u": "https://www.dailystar.co.uk/news/latest-news/andy-burnham-told-please-f-38014919"
-    },
-    {
-     "t": "What Joey Barton’s Boxing Day looked like as he spent it behind bars after cell raid",
-     "u": "https://www.dailystar.co.uk/news/latest-news/what-joey-bartons-boxing-day-38014640"
-    },
-    {
-     "t": "Deluded Putin lags say Europe prepping for WW3 and Russians ready to 'defend' themselves",
-     "u": "https://www.dailystar.co.uk/news/world-news/deluded-putin-lags-say-europe-38014589"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261226/daily_record.jpg",
+   "k": "scotland_on_sunday",
+   "en": "Scotland On Sunday",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/scotland_on_sunday.jpg",
    "head": "",
    "sum": "",
-   "top": [
-    {
-     "t": "Several reportedly injured as Christmas event marquee collapses on Boxing Day",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/several-reportedly-injured-christmas-event-38014850"
-    },
-    {
-     "t": "Grieving mum urges struggling Scots to speak up after son takes on life on Christmas Day",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/grieving-mum-urges-struggling-scots-38014562"
-    },
-    {
-     "t": "'World's smartest man' suggests he can prove what happens after death",
-     "u": "https://www.dailyrecord.co.uk/news/weird-news/worlds-smartest-man-suggests-can-38014529"
-    },
-    {
-     "t": "State-of-the-art warship HMS Glasgow 'takes in water' as fire crews race to BAE",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/state-art-warship-hms-glasgow-38014410"
-    },
-    {
-     "t": "Body found in Cairngorms' Boxing Day search a month after Forres pensioner went missing",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/body-found-cairngorms-boxing-day-38014374"
-    }
-   ]
+   "top": []
+  },
+  {
+   "k": "sunday_express",
+   "en": "Sunday Express",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_express.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_life",
+   "en": "Sunday Life",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_life.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_mail",
+   "en": "Sunday Mail",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_mail.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_mercury",
+   "en": "Sunday Mercury",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_mercury.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_mirror",
+   "en": "Sunday Mirror",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_mirror.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_people",
+   "en": "Sunday People",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_people.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_post",
+   "en": "Sunday Post",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_post.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_sport",
+   "en": "Sunday Sport",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_sport.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "sunday_telegraph",
+   "en": "Sunday Telegraph",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_telegraph.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
+  },
+  {
+   "k": "wales_on_sunday",
+   "en": "Wales On Sunday",
+   "zh": "",
+   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/wales_on_sunday.jpg",
+   "head": "",
+   "sum": "",
+   "top": []
   }
  ]
 }
