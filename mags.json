@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:02Z",
+ "updated": "2026-12-27T18:57Z",
  "mags": [
   {
    "key": "soho",
@@ -74,6 +74,12 @@
    "drawn": true,
    "stories": [
     {
+     "t": "【Here&Now】17個巨型IP氣球躍動啟德上空！",
+     "u": "https://www.mpweekly.com/culture/movies/%e3%80%90herenow%e3%80%9117%e5%80%8b%e5%b7%a8%e5%9e%8bip%e6%b0%a3%e7%90%83%e8%ba%8d%e5%8b%95%e5%95%9f%e5%be%b7%e4%b8%8a%e7%a9%ba%ef%bc%81",
+     "d": "「Merry Balloon Parade」大型IP氣球巡遊今日（12月27日）登陸啟德體育園美食海灣！17個巨型氣球、22個人氣角色齊集海濱，除咗史諾比、Cookie Monster、大富翁等經典IP，仲有麥兜、嘉頓生命麵包、KYUBI ...",
+     "img": ""
+    },
+    {
      "t": "Dustykid 塵話過",
      "u": "https://www.mpweekly.com/culture/%e5%b0%88%e6%ac%84/%e9%99%b3%e5%a1%b5%ef%b8%b1dustykid-%e5%a1%b5%e8%a9%b1%e9%81%8e/%e5%b0%88%e6%ac%84-dusty-kid-%e5%a1%b5%e8%a9%b1%e9%81%8e-275952",
      "d": "",
@@ -114,12 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/%e6%8a%8a-nike-%e8%88%87-armani-%e6%94%be%e9%80%b2%e6%94%aa%e6%8b%8c%e6%a9%9f%ef%bc%9f%e6%94%b9%e5%af%ab%e7%94%b7%e8%a3%9d%e9%82%8a%e7%95%8c%e5%be%8c%e6%80%a5%e6%b5%81%e5%8b%87%e9%80%80",
      "d": "不少人認為來自安特衛普皇家藝術學院的設計師都是拆解衣物結構、塑造暗黑風格或用以挑釁世俗，然而Dirk Bikkembergs關注的是「穿著衣服的那具身體」。他認為服裝擁有改變人的力量，而最能承載這股力量的 ...",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-430242-afp-20231002-137173854-v2-highres-dirkbikkembergsbackstagemilanfashionweekmensw-1024x682.jpg"
-    },
-    {
-     "t": "【三分鐘後】拓寬生命半徑 導盲犬與視障人士的雙向選擇",
-     "u": "https://www.mpweekly.com/culture/movies/%e3%80%90%e4%b8%89%e5%88%86%e9%90%98%e5%be%8c%e3%80%91%e6%8b%93%e5%af%ac%e7%94%9f%e5%91%bd%e5%8d%8a%e5%be%91-%e5%b0%8e%e7%9b%b2%e7%8a%ac%e8%88%87%e8%a6%96%e9%9a%9c%e4%ba%ba%e5%a3%ab%e7%9a%84%e9%9b%99",
-     "d": "一隻小狗如何為視障者的世界打開一扇窗？ 在車水馬龍、霓虹與喧囂交織的香港，總有一些腳步走得沉穩。牠們披上導盲鞍，帶人避開石階與車流，更走進課室、見證婚禮。 香港導盲犬學苑，座落於流浮山一座小 ...",
-     "img": ""
     }
    ]
   },
@@ -196,6 +196,12 @@
    "drawn": false,
    "stories": [
     {
+     "t": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
+     "u": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+     "d": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
+     "img": ""
+    },
+    {
      "t": "Inside the troubled mind behind modern anthropology",
      "u": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
      "d": "Living among Kiriwinians in the 1910s, Bronislaw Malinowski abandoned his faith in “pure fact” while battling loneliness, anxiety and his own contradictions",
@@ -235,12 +241,6 @@
      "t": "Chimps give their friends special treatment",
      "u": "https://www.scientificamerican.com/article/chimps-give-their-friends-special-treatment/",
      "d": "Chimps don’t steal from their friends—and they get mad when friends don’t return the favor",
-     "img": ""
-    },
-    {
-     "t": "The 9 wildest animal discoveries of 2026",
-     "u": "https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/",
-     "d": "Cartwheeling snakes, eavesdropping dogs, a new cat species, and more",
      "img": ""
     }
    ]
@@ -293,14 +293,14 @@
      "img": ""
     },
     {
-     "t": "Here's What Surprised the Brightest Minds in 2026—and Their Bets for 2027",
-     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlpDTGUzeVJGSkN4Xzl3bnZfcFZERktKV2FGZVJqRmNlY21jWWZETU5kakhIYXRycm9yV3NhdzZDSTlBR1dtalotcGEya3RlVmd0cURNb2pjb2pjZ0tfNkRub3ZmQkhSRWRLcXg3ZktLcjZNX1NGajQ1dGs5dEVwM2t4SlA?oc=5",
+     "t": "Inside a Fossil Hunter's Obsessive Search for One of the Biggest Skulls Ever",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMElFSHgyZlFsbHppeWl6MGg5WTN6WUZvUWNpNVkyQ0RlZnBWUFg3Y1ZFV1VoamlVVnoydF9hM3pLRC1tQklidHp5c205dVdYMDRyUlJGQnc1MlhwbGR0aDJMVUdCSDV0RDZaNlYyU25OZnpNdVF1M3FpQjlUV0x4NkcwWk9TMlFOY2ozQjBXVnpFajFqd1hKeUtmSlgtb3Q3MEhKeU1BUVMyLXpO?oc=5",
      "d": "",
      "img": ""
     },
     {
-     "t": "Inside a Fossil Hunter's Obsessive Search for One of the Biggest Skulls Ever",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMElFSHgyZlFsbHppeWl6MGg5WTN6WUZvUWNpNVkyQ0RlZnBWUFg3Y1ZFV1VoamlVVnoydF9hM3pLRC1tQklidHp5c205dVdYMDRyUlJGQnc1MlhwbGR0aDJMVUdCSDV0RDZaNlYyU25OZnpNdVF1M3FpQjlUV0x4NkcwWk9TMlFOY2ozQjBXVnpFajFqd1hKeUtmSlgtb3Q3MEhKeU1BUVMyLXpO?oc=5",
+     "t": "National Geographic Magazine Archive",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fekx5bG1vby1PZHB6N19Tdy1RRkpCTDd2dzRwV0NjUS1NSTZCd2VCSExDYnVLdXRGZlQxREJLaTJJSkswSEVDanJ3SDlCQ1BXUnNjNTN4TmFUZw?oc=5",
      "d": "",
      "img": ""
     }
