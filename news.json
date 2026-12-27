@@ -1,14 +1,140 @@
 {
- "updated": "2026-12-27T00:15+00:00",
+ "updated": "2026-12-27T06:12+00:00",
  "items": [
   {
    "src": "香港",
    "lang": "zh",
-   "t": "霜凍警告取消",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882963-20261227.htm",
-   "d": "天文台在上午7時45分，取消霜凍警告特別報告。 編輯：羅宇光",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882963_1_M_20261227075902.jpg",
-   "at": "2026-12-26T23:58+00:00",
+   "t": "聖誕假期長周末最後一日 截至上午10時逾18萬人次出入境",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882980-20261227.htm",
+   "d": "聖誕節假期長周末最後一日，截至上午10時，有超過18萬人次出入境。出境方面，有98000多人次，入境則有82000多人次。 入境的香港居民有46000多人次，出境的香港居民有74000多人次。 最多人經機場出入境，有46000多人次。 節慶安排跨部門工作小組早前表示，聖誕節假期前後，各陸路口岸的人流及車流顯著增加，尤其今日下午至傍晚時段，預期是回港人流高峰，公共運輸服務的等候時間會較長，呼籲跨境出行人士及早妥善計劃行程，預留充裕交通時間…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882980_1_M_20261227124140.jpg",
+   "at": "2026-12-27T04:38+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+   "u": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+   "d": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+   "at": "2026-12-27T02:05+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "以色列特拉維夫再有反政府示威 逾百人受傷",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882982-20261227.htm",
+   "d": "以色列特拉維夫連續第三個周末舉行大規模反政府示威，並引發騷亂，造成至少123人受傷，包括示威者和警察。 過千名示威者響應前總理內塔尼亞胡的號召，走到街頭抗議，反對由艾森科特領導的新政府。示威者佔據市中心一條主要高速公路，並向警方投擲石塊和雜物，警方出動水炮車驅趕。 內塔尼亞胡在一場集會的視像演說中表示，新政府受以色列的阿拉伯政黨控制，抗議活動將會持續，直至新政府倒台為止。 艾森科特說，會保障民眾的示威權利，但會嚴厲打擊暴力行為。 編輯：…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882982_1_M_20261227134653.jpg",
+   "at": "2026-12-27T05:46+00:00",
+   "where": [
+    31.5,
+    34.9,
+    "以色列"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "AI效能提升組成立至今已促成首批涉13部門30個效能提升項目",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882979-20261227.htm",
+   "d": "數字政策辦公室表示，由政務司副司長帶領，去年十月成立的AI效能提升組，至今已促成首批涉及13個部門的30個效能提升項目，涵蓋運輸牌照、康體設施、食物業牌照、環境衞生、投訴處理，以及環境保護等範疇，當中接近20個項目已經推出。 今年下半年推出的效能提升項目，涵蓋運輸署的「牌照申請審批易」項目，利用大型語言模型AI技術處理網上續牌申請，發出續領通知書時間由最長10個工作天，縮短至一個工作天；公司註冊處透過應用AI，將公司交付的印本表格内容轉…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882979_1_M_20261227123303.jpg",
+   "at": "2026-12-27T04:31+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+   "u": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+   "at": "2026-12-27T03:19+00:00",
+   "where": [
+    37.57,
+    126.98,
+    "南韓"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "古巴國家主席：古巴非常清楚面臨的挑戰 強調古巴不會投降",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm",
+   "d": "古巴國家主席迪亞斯卡內爾表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直為此做準備，強調古巴不會投降。 迪亞斯卡內爾出席人民政權代表大會會議時說，古巴目前不僅面臨能源封鎖等各種經濟壓力，還面臨一場針對國家未來的心理戰和輿論攻勢，古巴將一貫以智慧和冷靜應對。他又說，古巴必須在極其艱難的環境下贏得這場經濟戰，這是當前捍衛祖國和革命的最佳途徑。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。總統特朗普日前表示，不…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882970_1_M_20261227103434.jpg",
+   "at": "2026-12-27T02:34+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "許樹昌：呼吸道樣本陽性比例仍在上升 籲家長帶子女注射流感疫苗",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882978-20261227.htm",
+   "d": "中大呼吸系統科講座教授許樹昌表示，流感爆發仍未見頂，可能較以往更長，不排除上升趨勢持續至農曆新年。 許樹昌在一個電視節目表示，本港自6月下旬進入流感季節以來，兒童流感嚴重個案達33宗，較去年的25宗多，數字上升並非因為病毒變種，而是由於流感爆發期拖長了，感染基數增加。無接種流感疫苗又或有長期病患，是兒童較容易出現嚴重併發症的原因。他說臨床上要留意連續出現3宗腦病變個案，但未有證據顯示病毒變種又或攻擊性上升。 他說，自新冠疫情後，流感季節…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882978_1_M_20261227131643.jpg",
+   "at": "2026-12-27T04:30+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+   "u": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+   "at": "2026-12-27T02:33+00:00",
+   "where": [
+    55.75,
+    37.6,
+    "俄羅斯"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "波蘭國防部長指疑似俄羅斯無人機在波蘭境內墜毀",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm",
+   "d": "波蘭國防部長科西尼亞克卡梅什表示，一架疑似俄羅斯無人機在波蘭東南部赫魯別舒夫市以南約13公里處墜毀。 科西尼亞克卡梅什在社交媒體發文說，該架無人機一進入波蘭領空即被追蹤，在飛行約20公里後墜毀，墜落地點遠離居民區。初步調查顯示，無人機可能是受烏克蘭方面電子戰干擾的影響，導致飛行路徑改變，進入波蘭領空。 有北約官員表示，北約正與波蘭當局保持聯繫，並持續監控事件。 當地傳媒報道，今次事件無造成人員傷亡。 編輯：梁政滔",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882967_1_M_20261227093205.jpg",
+   "at": "2026-12-27T01:32+00:00",
+   "where": [
+    52.1,
+    19.4,
+    "波蘭"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "強烈季候風信號取消",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882977-20261227.htm",
+   "d": "強烈季候風信號在上午11時45分取消。 編輯：梁政滔",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882977_1_M_20261227114950.jpg",
+   "at": "2026-12-27T03:49+00:00",
    "where": [
     22.32,
     114.17,
@@ -41,11 +167,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "強烈季候風信號生效",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882960-20261227.htm",
-   "d": "天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。 編輯：梁政滔",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882960_1_M_20261227072245.jpg",
-   "at": "2026-12-26T23:22+00:00",
+   "t": "政府社區藥房計劃逾600人完成配對 料明年首季可到場覆配藥物",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882973-20261227.htm",
+   "d": "政府積極推行社區藥房計劃，希望讓配藥變得更方便，協助病人做好慢性疾病管理。截至本月中，超過600名病人完成配對社區藥房，預計明年第一季會有第一批病人到社區藥房覆配藥物。 社區藥房首階段以先導形式在東區、油尖旺、沙田和元朗四區，選定共20間社區藥房試行。獲邀的醫管局家庭醫學診所病人，或基層醫療共同治理網絡參加者，可自行選擇指定藥房作配對。 任職於北角一間社區藥房的聖雅各福群會高級藥劑師盧建業，認為計劃對病人大有好處，因部分長期病患者同時患…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882973_1_M_20261227113116.jpg",
+   "at": "2026-12-27T03:28+00:00",
    "where": [
     22.32,
     114.17,
@@ -78,132 +204,11 @@
   {
    "src": "香港",
    "lang": "zh",
-   "t": "天文台截至上午6時30分錄得9度 入冬以來最低紀錄",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm",
-   "d": "天文台表示，截至上午6時30分，錄得最低氣溫9度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 編輯：羅宇光",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882959_1_M_20261227065910.jpg",
-   "at": "2026-12-26T22:55+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
-   "u": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-   "at": "2026-12-26T05:51+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "美當局據報要求往邁阿密地區及周邊機場國際航班沿指定航線飛行",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm",
-   "d": "美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有具體說明所涉及的行動，亦未明確表示暫停商業航空活動。 報道指雖然有人猜測是與軍事活動有關，但亦有消息說只是與美國總統特朗普逗留佛羅里達州海湖莊園相關的飛行限制例行建議。 美國傳媒近日披露，美國政府正加…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882952_1_M_20261227032854.jpg",
-   "at": "2026-12-26T19:28+00:00",
-   "where": [
-    55.75,
-    37.6,
-    "俄羅斯"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "截至上午5時30分天文台錄得最低9.4度 入冬以來最低紀錄",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882958-20261227.htm",
-   "d": "天文台表示，截至上午5時30分，錄得最低氣溫9.4度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 編輯：羅宇光",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882958_1_M_20261227062330.jpg",
-   "at": "2026-12-26T22:20+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-   "u": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
-   "d": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg",
-   "at": "2026-12-25T07:43+00:00",
-   "where": [
-    34.0,
-    108.0,
-    "中國"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "尼日利亞再發生人踩人最少20死 涉及聖誕食品發放活動",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882949-20261227.htm",
-   "d": "尼日利亞再發生人踩人事件，最少20人死亡。 事發在東北部包奇州。州政府在當地星期六表示，當日原本計劃舉行聖誕食品發放活動，但凌晨4時起就有大批民眾聚集在州長官邸門口，民眾試圖進入官邸時發生人踩人。 前一天，克羅斯河州一場聖誕慈善活動，在發放物資時亦發生人踩人，造成19人死亡、12人受傷。 編輯：羅宇光",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882949_1_M_20261227022754.jpg",
-   "at": "2026-12-26T17:37+00:00",
-   "where": [
-    9.1,
-    8.7,
-    "尼日利亞"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "天文台料今早市區最低氣溫於9度左右 高地氣溫接近冰點",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882957-20261227.htm",
-   "d": "天文台在凌晨3時50分發出的特別天氣提示中指出，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。 編輯：羅宇光",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882957_1_M_20261227054946.jpg",
-   "at": "2026-12-26T21:10+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
-   "u": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3f79/live/46f7a550-0082-11f2-83aa-1be806eb3ef7.jpg",
-   "at": "2026-12-25T17:09+00:00"
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "伊拉克與伊朗外長通話 阿拉格齊稱關注巴格達局勢及事態發展",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm",
-   "d": "伊拉克外交部表示，外長侯賽因星期六與伊朗外長阿拉格齊通電話，阿拉格齊對巴格達當前局勢及事態發展表示關切，強調伊朗致力於避免局勢升級，隨時準備向伊拉克方面提供幫助。 親伊朗的伊拉克什葉派民兵組織「真主旅」星期六警告，身處美國駐巴格達大使館附近的民眾應盡快撤離，又威脅伊拉克總理扎伊迪的商業夥伴。 伊拉克內政部隨後發表聲明，指內政部長馬利基已指示各安全單位，在首都巴格達全境進行部署，加強保安措施，堅決打擊任何違法行為，或破壞公共安全與秩序的企…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882947_1_M_20261226230106.jpg",
-   "at": "2026-12-26T14:58+00:00",
-   "where": [
-    32.4,
-    53.7,
-    "伊朗"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "強烈季候風信號取消",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm",
-   "d": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882953_1_M_20261227053929.jpg",
-   "at": "2026-12-26T19:57+00:00",
+   "t": "清晨5時大帽山一度錄得負0.8度未見結霜 行山者做好禦寒準備",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm",
+   "d": "本港今早天氣寒冷，高地氣溫顯著較低，天文台曾錄得最低氣溫8.8度，是入冬以來最低紀錄，寒冷天氣警告持續生效。 清晨近5時，大帽山一度錄得負0.8度低溫，陣陣大風吹到樹木搖擺，但仍有不少人專程上山感受風力及低溫，行山人士都準備羽絨、冷帽、防風外套及行山杖。 穿起厚外套的陳先生說，原計劃看日出，但雲層甚厚亦未見結霜。至於林女士亦做足禦寒措施，除了保暖帽，亦有手套。她形容今日天氣晴朗無雨，不算太凍，行山可以鍛煉身體。 政府上周日曾因寒冷天氣，…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882971_1_M_20261227105037.jpg",
+   "at": "2026-12-27T02:50+00:00",
    "where": [
     22.32,
     114.17,
@@ -227,24 +232,126 @@
   {
    "src": "世界",
    "lang": "zh",
-   "t": "沙特稱攔截也門胡塞武裝導彈 碎片墜落利雅得導致兩死逾廿傷",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm",
-   "d": "沙特阿拉伯民防部門表示，一枚也門胡塞武裝的巡航導彈被攔截後，碎片墜落沙特首都利雅得地區，造成兩名女子死亡，24人受傷。 也門胡塞武裝較早時說，組織打擊了利雅得的兩座電站，以及沙特西南部一處雷達設施，回應沙特對也門電站發動的空襲，以及沙特空襲造成的也門平民傷亡。 發言人又說，胡塞武裝將會不斷升級軍事行動，直至沙特停止空襲，並解除對胡塞武裝控制區的封鎖。 編輯：許敬軒",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882946_1_M_20261226224311.jpg",
-   "at": "2026-12-26T14:43+00:00",
+   "t": "美當局據報要求往邁阿密地區及周邊機場國際航班沿指定航線飛行",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm",
+   "d": "美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有具體說明所涉及的行動，亦未明確表示暫停商業航空活動。 報道指雖然有人猜測是與軍事活動有關，但亦有消息說只是與美國總統特朗普逗留佛羅里達州海湖莊園相關的飛行限制例行建議。 美國傳媒近日披露，美國政府正加…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882952_1_M_20261227032854.jpg",
+   "at": "2026-12-26T19:28+00:00",
    "where": [
-    24.7,
-    46.7,
-    "沙特"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
    "src": "香港",
    "lang": "zh",
-   "t": "天文台料今早市區最低氣溫在9度左右 高地氣溫近冰點",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm",
-   "d": "天文台在發出特別天氣提示，指出受強烈冬季季候風影響，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。由於初時風勢頗大，空曠地方，特別是高地的風寒效應明顯，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。 編輯：羅宇光",
-   "at": "2026-12-26T16:25+00:00",
+   "t": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
+   "d": "財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大市場，為市民創造更多事業發展空間。在積極融入和服務國家發展大局的同時，為香港發展開啟新篇章。 陳茂波在網誌表示，回望年初，外圍環境變亂交織，香港經濟面對不少挑戰；在中央的堅實支持、政府與社會各界齊心打拼下，今年的經濟表現勝於預期。首三季實質…",
+   "at": "2026-12-27T02:29+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+   "u": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "at": "2026-12-26T05:51+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "尼日利亞再發生人踩人最少20死 涉及聖誕食品發放活動",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882949-20261227.htm",
+   "d": "尼日利亞再發生人踩人事件，最少20人死亡。 事發在東北部包奇州。州政府在當地星期六表示，當日原本計劃舉行聖誕食品發放活動，但凌晨4時起就有大批民眾聚集在州長官邸門口，民眾試圖進入官邸時發生人踩人。 前一天，克羅斯河州一場聖誕慈善活動，在發放物資時亦發生人踩人，造成19人死亡、12人受傷。 編輯：羅宇光",
+   "at": "2026-12-26T17:37+00:00",
+   "where": [
+    9.1,
+    8.7,
+    "尼日利亞"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "截至早上7時半天文台錄得最低8.8度 入冬以來最低紀錄",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882965-20261227.htm",
+   "d": "寒冷天氣警告生效。 天文台表示，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右。截至早上7時半，天文台錄得最低氣溫8.8度，是入冬以來的最低紀錄。 天文台預測早上寒冷，新界嚴寒，高地氣溫顯著較低。明早仍然寒冷，隨後兩三日氣溫回升及大致多雲。 編輯：梁政滔",
+   "at": "2026-12-27T00:24+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+   "u": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+   "d": "今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3f79/live/46f7a550-0082-11f2-83aa-1be806eb3ef7.jpg",
+   "at": "2026-12-25T17:09+00:00"
+  },
+  {
+   "src": "世界",
+   "lang": "zh",
+   "t": "伊拉克與伊朗外長通話 阿拉格齊稱關注巴格達局勢及事態發展",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm",
+   "d": "伊拉克外交部表示，外長侯賽因星期六與伊朗外長阿拉格齊通電話，阿拉格齊對巴格達當前局勢及事態發展表示關切，強調伊朗致力於避免局勢升級，隨時準備向伊拉克方面提供幫助。 親伊朗的伊拉克什葉派民兵組織「真主旅」星期六警告，身處美國駐巴格達大使館附近的民眾應盡快撤離，又威脅伊拉克總理扎伊迪的商業夥伴。 伊拉克內政部隨後發表聲明，指內政部長馬利基已指示各安全單位，在首都巴格達全境進行部署，加強保安措施，堅決打擊任何違法行為，或破壞公共安全與秩序的企…",
+   "at": "2026-12-26T14:58+00:00",
+   "where": [
+    32.4,
+    53.7,
+    "伊朗"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "霜凍警告取消",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882963-20261227.htm",
+   "d": "天文台在上午7時45分，取消霜凍警告特別報告。 編輯：羅宇光",
+   "at": "2026-12-26T23:58+00:00",
+   "where": [
+    22.32,
+    114.17,
+    "香港"
+   ]
+  },
+  {
+   "src": "國際",
+   "lang": "zh",
+   "t": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+   "u": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+   "d": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
+   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg",
+   "at": "2026-12-25T07:43+00:00",
+   "where": [
+    34.0,
+    108.0,
+    "中國"
+   ]
+  },
+  {
+   "src": "香港",
+   "lang": "zh",
+   "t": "強烈季候風信號生效",
+   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882960-20261227.htm",
+   "d": "天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。 編輯：梁政滔",
+   "at": "2026-12-26T23:22+00:00",
    "where": [
     22.32,
     114.17,
@@ -266,115 +373,13 @@
    ]
   },
   {
-   "src": "世界",
-   "lang": "zh",
-   "t": "俄媒稱約20架美國軍機向佛羅里達州集結",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm",
-   "d": "美國評估是否對古巴採取軍事行動之際，據報大約20架美國空軍飛機，星期六從多座基地抵達佛羅里達州，當地與古巴的最近距離約150公里。 今日俄羅斯通訊社引述公開飛行數據報道，大約20架不同型號的美軍軍機，星期五夜間開始分別從加州、華盛頓州、緬因州、新澤西州和堪薩斯州飛往佛羅里達州，包括KC-135加油機、KC-46A加油機，以及C-17 III運輸機等。 美國傳媒報道，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊，日前亦有目擊者拍攝到一艘…",
-   "at": "2026-12-26T14:30+00:00",
-   "where": [
-    38.9,
-    -77.04,
-    "美國"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "截至晚上9時 本港逾110萬人次出入境",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm",
-   "d": "聖誕節假期長周末第二日，截至晚上9時，本港有超過110萬人次出入境，包括逾54萬人次經各口岸管制站來港；另有大約56萬2千人次離境。 出入境人次中，大約73萬9千多人為本港居民；羅湖口岸最為繁忙，出境和入境的人次最高。 編輯：陳樂謙",
-   "at": "2026-12-26T14:34+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-   "u": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-   "at": "2026-12-25T12:39+00:00",
-   "where": [
-    49.0,
-    31.4,
-    "烏克蘭"
-   ]
-  },
-  {
-   "src": "世界",
-   "lang": "zh",
-   "t": "伊拉克真主旅證實有成員被捕 要求民眾遠離美國駐巴格達大使館",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882939-20261226.htm",
-   "d": "伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部…",
-   "at": "2026-12-26T13:37+00:00",
-   "where": [
-    33.2,
-    43.7,
-    "伊拉克"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "Livi Bank流動應用程式有異常活動 轉數快功能暫停服務",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm",
-   "d": "數字銀行Livi Bank表示，昨日發現流動程式出現有限度的異常活動，目前無證據顯示有任何未經授權交易，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能，以實施額外保護措施保障客戶利益，其他銀行服務不受影響。 發言人說，客戶如有查詢或需要協助，可致電客戶服務熱線2929 2998，公司就事件帶來的不便致歉。 編輯：陳樂謙",
-   "at": "2026-12-26T13:55+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
-   "u": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg",
-   "at": "2026-12-25T02:51+00:00",
-   "where": [
-    31.23,
-    121.47,
-    "上海"
-   ]
-  },
-  {
-   "src": "香港",
-   "lang": "zh",
-   "t": "城巴座位疑藏大頭針 男乘客報稱被刺傷臀部送院治理",
-   "u": "https://news.rthk.hk/rthk/ch/component/k2/1882940-20261226.htm",
-   "d": "一名57歲男子報稱在巴士座位被大頭針刺傷臀部，送往律敦治醫院治理。 警方晚上7時許接獲一名城巴司機報案，有乘客報稱被刺傷。警員其後到停泊在黃竹坑道188號巴士站的涉事巴士上調查，檢獲一根長約一厘米的大頭針，案件列求警調查，暫時未有人被捕。 編輯：陳樂謙",
-   "at": "2026-12-26T13:40+00:00",
-   "where": [
-    22.32,
-    114.17,
-    "香港"
-   ]
-  },
-  {
-   "src": "國際",
-   "lang": "zh",
-   "t": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-   "u": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
-   "d": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
-   "img": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/31c2/live/d5cd15b0-0039-11f2-9235-edd8aa5f59ac.jpg",
-   "at": "2026-12-25T08:26+00:00"
-  },
-  {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Observatory issues frost warning",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882909-20261226.htm",
-   "d": "The observatory has issued a frost warning amid a cold snap that grips Hong Kong. The forecasters warned that ground frost is likely on Sunday morning on high ground or inland in the New Territories. Temperatures dropped…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882909_1_M_20261226170137.jpg",
-   "at": "2026-12-26T09:01+00:00",
+   "t": "Flu outbreak may last till CNY, says expert",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882981-20261227.htm",
+   "d": "Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak and might last until the Lunar New Year holiday. This came as health authorities said Hong Kong had recorded 33 ca…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882981_1_M_20261227130859.jpg",
+   "at": "2026-12-27T05:15+00:00",
    "where": [
     22.32,
     114.17,
@@ -384,11 +389,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Police investigating double murderer Simon Levy over new sexual assault reports",
-   "u": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
-   "d": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
-   "at": "2026-12-26T13:35+00:00",
+   "t": "England faces more water restrictions this summer unless heavy rain falls",
+   "u": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+   "d": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
+   "at": "2026-12-27T05:08+00:00",
    "where": [
     52.5,
     -1.5,
@@ -416,7 +421,7 @@
    "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
    "d": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-   "at": "2026-12-26T21:21+00:00",
+   "at": "2026-12-27T02:07+00:00",
    "where": [
     21.5,
     -77.8,
@@ -468,25 +473,25 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "u": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-   "d": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
-   "at": "2026-12-27T00:03+00:00",
+   "t": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "d": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "at": "2026-12-27T05:20+00:00",
    "where": [
-    9.1,
-    8.7,
-    "尼日利亞"
+    3.87,
+    11.52,
+    "喀麥隆"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Public transport to get up to speed for Sunday influx",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882908-20261226.htm",
-   "d": "Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. I…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882908_1_M_20261226155000.jpg",
-   "at": "2026-12-26T08:45+00:00",
+   "t": "Observatory logs min temperature of 8.8 degrees",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882976-20261227.htm",
+   "d": "The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday morning, the lowest so far this winter. The weather forecaster said it was cold in the morning, with temperatures over most parts of the cit…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882976_1_M_20261227113946.jpg",
+   "at": "2026-12-27T04:24+00:00",
    "where": [
     22.32,
     114.17,
@@ -496,11 +501,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Man arrested on suspicion of Christmas Day murder",
-   "u": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
-   "d": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg",
-   "at": "2026-12-26T08:08+00:00",
+   "t": "Police investigating double murderer Simon Levy over new sexual assault reports",
+   "u": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+   "d": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+   "at": "2026-12-26T13:35+00:00",
    "where": [
     52.5,
     -1.5,
@@ -575,11 +580,11 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "d": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-   "at": "2026-12-26T20:45+00:00",
+   "t": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "u": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+   "d": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+   "at": "2026-12-27T00:03+00:00",
    "where": [
     9.1,
     8.7,
@@ -589,11 +594,11 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Lawmakers set out stances on data-breach defence fix",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882903-20261226.htm",
-   "d": "Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and deter attacks. The government has proposed amendments to the Personal Data (Privacy) Ordin…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882903_1_M_20261226140330.jpg",
-   "at": "2026-12-26T08:04+00:00",
+   "t": "Bottom-line mentality to cope with uncertainties: FS",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882975-20261227.htm",
+   "d": "The government will adopt a bottom-line mindset in the coming year to manage risks as the external environment remains uncertain, according to Financial Secretary Paul Chan. Writing on his weekly blog on Sunday, which lo…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882975_1_M_20261227113520.jpg",
+   "at": "2026-12-27T04:21+00:00",
    "where": [
     22.32,
     114.17,
@@ -603,11 +608,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Boxing Day sales footfall down 11% year on year",
-   "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "d": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-   "at": "2026-12-26T18:08+00:00",
+   "t": "Man arrested on suspicion of Christmas Day murder",
+   "u": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+   "d": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg",
+   "at": "2026-12-26T08:08+00:00",
    "where": [
     52.5,
     -1.5,
@@ -701,11 +706,11 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Firms urged to innovate amid wary consumer spending",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882897-20261226.htm",
-   "d": "Hong Kong businesses must keep innovating as consumers remain cautious, a senior representative of the business sector said, calling for higher funding for small and medium-sized enterprises (SMEs) as government finances…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882897_1_M_20261226122406.jpg",
-   "at": "2026-12-26T05:08+00:00",
+   "t": "Observatory issues frost warning",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882909-20261226.htm",
+   "d": "The observatory has issued a frost warning amid a cold snap that grips Hong Kong. The forecasters warned that ground frost is likely on Sunday morning on high ground or inland in the New Territories. Temperatures dropped…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882909_1_M_20261226170137.jpg",
+   "at": "2026-12-26T09:01+00:00",
    "where": [
     22.32,
     114.17,
@@ -715,15 +720,15 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-   "u": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
-   "d": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
-   "at": "2026-12-26T16:57+00:00",
+   "t": "Boxing Day sales footfall down 11% year on year",
+   "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "d": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+   "at": "2026-12-26T18:08+00:00",
    "where": [
-    56.5,
-    -4.2,
-    "蘇格蘭"
+    52.5,
+    -1.5,
+    "英國"
    ]
   },
   {
@@ -799,43 +804,43 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Love Is Blind South Africa fuels debate over paying bride prices",
-   "u": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-   "d": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
-   "at": "2026-12-26T00:02+00:00",
+   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "d": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+   "at": "2026-12-26T20:45+00:00",
    "where": [
-    -30.6,
-    22.9,
-    "南非"
+    9.1,
+    8.7,
+    "尼日利亞"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "HK holidaymakers defy heavy snow in Japan",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882896-20261226.htm",
-   "d": "Hong Kong holidaymakers in Japan are continuing with their itineraries despite heavy snow. The Japan Meteorological Agency warns that the strongest cold wave of the winter is moving south and will bring heavy snow to nor…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882896_1_M_20261226113749.jpg",
-   "at": "2026-12-26T05:04+00:00",
+   "t": "Public transport to get up to speed for Sunday influx",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882908-20261226.htm",
+   "d": "Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. I…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882908_1_M_20261226155000.jpg",
+   "at": "2026-12-26T08:45+00:00",
    "where": [
-    35.68,
-    139.69,
-    "日本"
+    22.32,
+    114.17,
+    "香港"
    ]
   },
   {
    "src": "UK",
    "lang": "en",
-   "t": "Dad and son rescued from beach mud on Christmas Day",
-   "u": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
-   "d": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/822e/live/b4ef9960-011c-11f2-857b-116d6e26972c.jpg",
-   "at": "2026-12-26T09:29+00:00",
+   "t": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+   "u": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+   "d": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
+   "at": "2026-12-26T16:57+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
+    56.5,
+    -4.2,
+    "蘇格蘭"
    ]
   },
   {
@@ -911,25 +916,25 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "Bavuma battles before England dismiss SA for 247",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-   "d": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
-   "at": "2026-12-26T16:04+00:00",
+   "t": "Love Is Blind South Africa fuels debate over paying bride prices",
+   "u": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+   "d": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+   "at": "2026-12-26T00:02+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
+    -30.6,
+    22.9,
+    "南非"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Man dies after car hits kerb in Tsuen Wan",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882891-20261226.htm",
-   "d": "Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb in Tsuen Wan. Officers said the 52-year-old was driving the car along Tsing Long Highway towards Yuen Long at 8.22pm on…",
-   "img": "https://newsstatic.rthk.hk/images/mfile_1882891_1_M_20261226100611.jpg",
-   "at": "2026-12-26T02:48+00:00",
+   "t": "Lawmakers set out stances on data-breach defence fix",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882903-20261226.htm",
+   "d": "Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and deter attacks. The government has proposed amendments to the Personal Data (Privacy) Ordin…",
+   "img": "https://newsstatic.rthk.hk/images/mfile_1882903_1_M_20261226140330.jpg",
+   "at": "2026-12-26T08:04+00:00",
    "where": [
     22.32,
     114.17,
@@ -939,11 +944,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Heavy rain and strong winds sweep in on Boxing Day",
-   "u": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
-   "d": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
-   "at": "2026-12-26T20:38+00:00",
+   "t": "Dad and son rescued from beach mud on Christmas Day",
+   "u": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
+   "d": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/822e/live/b4ef9960-011c-11f2-857b-116d6e26972c.jpg",
+   "at": "2026-12-26T09:29+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1023,24 +1028,24 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "The Nairobi roundabout home to 50 churches",
-   "u": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-   "d": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
-   "at": "2026-12-25T00:09+00:00",
+   "t": "Bavuma battles before England dismiss SA for 247",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+   "d": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+   "at": "2026-12-26T16:04+00:00",
    "where": [
-    5.0,
-    20.0,
-    "非洲"
+    52.5,
+    -1.5,
+    "英國"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Chilly Christmas as HK sees third cold spell of year",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882843-20261225.htm",
-   "d": "The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before. People…",
-   "at": "2026-12-25T09:23+00:00",
+   "t": "Firms urged to innovate amid wary consumer spending",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882897-20261226.htm",
+   "d": "Hong Kong businesses must keep innovating as consumers remain cautious, a senior representative of the business sector said, calling for higher funding for small and medium-sized enterprises (SMEs) as government finances…",
+   "at": "2026-12-26T05:08+00:00",
    "where": [
     22.32,
     114.17,
@@ -1050,15 +1055,15 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-   "u": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-   "d": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg",
-   "at": "2026-12-26T16:34+00:00",
+   "t": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+   "u": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+   "d": "A first look at what is dominating Sunday's front page headlines.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
+   "at": "2026-12-27T00:30+00:00",
    "where": [
-    52.5,
-    -1.5,
-    "英國"
+    55.75,
+    37.6,
+    "俄羅斯"
    ]
   },
   {
@@ -1134,38 +1139,38 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "d": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
-   "at": "2026-12-25T19:26+00:00",
+   "t": "The Nairobi roundabout home to 50 churches",
+   "u": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+   "d": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
+   "at": "2026-12-25T00:09+00:00",
    "where": [
-    -30.6,
-    22.9,
-    "南非"
+    5.0,
+    20.0,
+    "非洲"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "CE pledges stronger childcare and youth support",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882834-20261225.htm",
-   "d": "To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned th…",
-   "at": "2026-12-25T08:25+00:00",
+   "t": "HK holidaymakers defy heavy snow in Japan",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882896-20261226.htm",
+   "d": "Hong Kong holidaymakers in Japan are continuing with their itineraries despite heavy snow. The Japan Meteorological Agency warns that the strongest cold wave of the winter is moving south and will bring heavy snow to nor…",
+   "at": "2026-12-26T05:04+00:00",
    "where": [
-    22.32,
-    114.17,
-    "香港"
+    35.68,
+    139.69,
+    "日本"
    ]
   },
   {
    "src": "UK",
    "lang": "en",
-   "t": "Two men die in Christmas Day house fire",
-   "u": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-   "d": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8586/live/a78dbfe0-0121-11f2-bca9-d3ab6e6ef20b.jpg",
-   "at": "2026-12-26T14:16+00:00",
+   "t": "Heavy rain and strong winds sweep in on Boxing Day",
+   "u": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+   "d": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
+   "at": "2026-12-26T20:38+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1231,24 +1236,24 @@
   {
    "src": "AFRICA",
    "lang": "en",
-   "t": "DR Congo floods kill at least 115 in Kinshasa",
-   "u": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "d": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
-   "at": "2026-12-24T23:14+00:00",
+   "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "d": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+   "at": "2026-12-25T19:26+00:00",
    "where": [
-    -4.32,
-    15.31,
-    "剛果"
+    -30.6,
+    22.9,
+    "南非"
    ]
   },
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "CityU move 'not bad sign for continuing education'",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882823-20261225.htm",
-   "d": "City University of Hong Kong’s move to close down its School of Continuing and Professional Education is not a sign that the channels for continuing education are drying up, lawmaker Lau Chi-pang said on Friday. He was s…",
-   "at": "2026-12-25T07:41+00:00",
+   "t": "Man dies after car hits kerb in Tsuen Wan",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882891-20261226.htm",
+   "d": "Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb in Tsuen Wan. Officers said the 52-year-old was driving the car along Tsing Long Highway towards Yuen Long at 8.22pm on…",
+   "at": "2026-12-26T02:48+00:00",
    "where": [
     22.32,
     114.17,
@@ -1258,11 +1263,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Man killed and second in hospital after stabbing",
-   "u": "https://www.bbc.co.uk/news/articles/c5zjjdw4yxvzo?at_medium=RSS&at_campaign=rss",
-   "d": "A man in his 40s was pronounced dead at a home in Newton Aycliffe at 20:15 GMT on Christmas Day.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b288/live/87db8490-013d-11f2-a84a-8b8cbb0ee789.jpg",
-   "at": "2026-12-26T13:44+00:00",
+   "t": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+   "u": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+   "d": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg",
+   "at": "2026-12-26T16:34+00:00",
    "where": [
     52.5,
     -1.5,
@@ -1272,10 +1277,10 @@
   {
    "src": "HONG KONG",
    "lang": "en",
-   "t": "Three men arrested in anti-drink driving operation",
-   "u": "https://news.rthk.hk/rthk/en/component/k2/1882831-20261225.htm",
-   "d": "Three men have been arrested on suspicion of drink driving in a three-day police operation in Wong Tai Sin and Sau Mau Ping that ended on Friday. More than 1,400 drivers underwent breathalyser tests during the operation …",
-   "at": "2026-12-25T07:23+00:00",
+   "t": "Chilly Christmas as HK sees third cold spell of year",
+   "u": "https://news.rthk.hk/rthk/en/component/k2/1882843-20261225.htm",
+   "d": "The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before. People…",
+   "at": "2026-12-25T09:23+00:00",
    "where": [
     22.32,
     114.17,
@@ -1285,11 +1290,11 @@
   {
    "src": "UK",
    "lang": "en",
-   "t": "Christmas tree mix-up leads to cannabis arrests",
-   "u": "https://www.bbc.co.uk/news/articles/cmjwwl8402lzo?at_medium=RSS&at_campaign=rss",
-   "d": "Concerned member of public thought Christmas trees were being stolen - but they were cannabis plants.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2555/live/2b808e50-0130-11f2-b23c-992667df8a33.png",
-   "at": "2026-12-26T13:33+00:00",
+   "t": "Two men die in Christmas Day house fire",
+   "u": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
+   "d": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8586/live/a78dbfe0-0121-11f2-bca9-d3ab6e6ef20b.jpg",
+   "at": "2026-12-26T14:16+00:00",
    "where": [
     52.5,
     -1.5,
