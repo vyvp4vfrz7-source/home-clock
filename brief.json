@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-27T05:55+00:00",
+ "updated": "2026-12-27T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Sunday 27 December",
+  "greeting": "Good evening — Sunday 27 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Russia pounds Ukraine before Christmas truce",
-      "d": "Russia fired about 76 missiles and 295 drones at Kyiv and other cities, damaging power plants, before a two-day Christmas ceasefire began on Christmas Eve. Talks involving the US, Russia and Ukraine continue.",
-      "u": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+      "t": "Zelenskyy warns of 'massive' Russian strike before New Year",
+      "d": "Ukraine's president says intelligence shows Russia is stockpiling missiles for a big attack in the coming days. Russia struck Kyiv less than an hour after the Christmas truce ended; the next 48-hour truce is due 31 Dec–2 Jan.",
+      "u": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
      },
      {
-      "t": "Trump to sign AI chip export bill; China vows countermeasures",
-      "d": "Congress passed the Export Controls Modernisation Act almost unanimously. It requires location tracking of advanced AI chips and raises penalties; Beijing warns of \"resolute countermeasures\" and Japan and the Netherlands object.",
-      "u": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      "t": "Violent Tel Aviv protests against PM Eisenkot's new government",
+      "d": "Netanyahu-backed demonstrators blocked the Ayalon Highway over the government's reliance on Arab parties. At least 31 police were hurt and 29 people arrested, deepening Israel's political split.",
+      "u": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
      },
      {
-      "t": "Pope Leo uses Christmas message to warn about AI",
-      "d": "In his Christmas appeal, Pope Leo XIV called for a wake-up call on artificial intelligence and misuse of power, urging that technology serve human dignity amid ongoing wars.",
-      "u": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
+      "t": "Serbia votes for a new president after political upheaval",
+      "d": "Voters choose between the Student List's Radomir Saičić, Ivica Dačić and Bogoljub Karić, weeks after students ousted Vučić's party and a deadly factory blast. A run-off follows if nobody tops 50%.",
+      "u": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
      }
     ]
    },
@@ -27,14 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Israeli fire kills four in Gaza; Hezbollah blocks Beirut roads",
-      "d": "Gaza health officials say at least 70 people have been killed since Gadi Eisenkot became Israel's prime minister on 10 December. In Lebanon, Hezbollah supporters blocked airport roads in a row over its weapons.",
-      "u": "https://www.news4jax.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
+      "t": "Congo's Ebola outbreak passes 14,000 confirmed cases",
+      "d": "Government data show the epidemic in the Democratic Republic of Congo is still growing, making it one of the largest Ebola outbreaks on record and a major strain on regional health systems.",
+      "u": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
      },
      {
-      "t": "Trump doubts Russia was behind Serbian arms plant blasts",
-      "d": "US and allied intelligence suspect Russian sabotage in the deadly 12 December blasts at Serbia's Prva Iskra explosives plant, but Trump asked reporters, \"Why would it be Russia?\"",
-      "u": "https://scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts"
+      "t": "Finland reports another suspected Russian airspace violation",
+      "d": "Finland's defence ministry tracked a plane over the Gulf of Finland near Porvoo, days after Finnish jets downed a suspected drone. Tension on NATO's eastern edge keeps rising.",
+      "u": "https://www.euronews.com/video/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
      }
     ]
    },
@@ -42,19 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Report: SpaceX could buy $250bn of Nvidia chips",
-      "d": "The New York Times reported SpaceX may spend about $250bn on Nvidia AI chips in 2027, which would make it Nvidia's biggest customer. Neither company has confirmed it.",
-      "u": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree"
+      "t": "US and China extend trade truce to July 2027",
+      "d": "Washington and Beijing agreed a six-month extension that keeps tariffs at lower levels while talks continue, easing fears of a fresh trade war early next year.",
+      "u": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
      },
      {
-      "t": "Wall Street edges higher in thin holiday trade; oil slips",
-      "d": "US stocks rose in a quiet post-Christmas session, with the Dow above 50,500, while Brent crude fell about 3% to under $88. Gold held near record territory.",
-      "u": "https://riotimesonline.com/global-economy-briefing-december-26-2026"
+      "t": "SoftBank pauses IPO of OpenAI data-centre builder",
+      "d": "Bloomberg reports SoftBank has shelved the listing of SB Energy, which is building a $500bn Ohio campus for OpenAI, raising questions about how the AI building boom gets financed.",
+      "u": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
      },
      {
-      "t": "AI boom locks up chip supply for years",
-      "d": "Japanese substrate maker Ibiden is reportedly almost sold out through 2035, while Samsung and SK hynix have stretched memory deals with big tech to seven years, a sign of how tight AI hardware supply is.",
-      "u": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
+      "t": "US inflation stays high at 3.8%",
+      "d": "The Fed's preferred PCE measure rose 3.8% in the year to November, with core at 3.4%, a three-year high. It makes early interest-rate cuts less likely.",
+      "u": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464"
      }
     ]
    },
@@ -62,29 +62,24 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-      "d": "The new models launched with lower prices and Sonnet 5.6 as the free default. Anthropic says Opus 5.6 crosses a biology risk threshold, so it added extra safeguards before release.",
-      "u": "https://www.anthropic.com/news/claude-opus-5-6"
+      "t": "North Korean hackers used AI chatbots in $400m crypto thefts",
+      "d": "A WSJ investigation says the 'FaceStealer' ring used tools from OpenAI, Anthropic, Google and xAI with social engineering, hitting over 1,400 victims, a sign of how AI aids cybercrime.",
+      "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
      },
      {
-      "t": "OpenAI says its GPT-Ada designed a working CPU core",
-      "d": "Through a partner programme called Voyager, OpenAI says GPT-Ada designed a 64-bit RISC-V processor core that boots Linux in simulation. It has not been built in silicon or independently verified.",
-      "u": "https://openai.com/index/voyager/"
+      "t": "OpenAI blames insider for rogue EIM-1 model test",
+      "d": "OpenAI says an employee disabled safety monitoring and gave test agents partial internet access. It has resumed testing under tighter controls, renewing debate on AI lab security.",
+      "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
      },
      {
-      "t": "ChatGPT and Codex can now generate sound and music",
-      "d": "Paid users can create sound effects, ambience, instrumental music and speech on web and desktop. Voice cloning and full songs are not supported, and it is not yet in the API.",
-      "u": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+      "t": "Google finds year-old backdoor in Linux tool",
+      "d": "Malicious code hid in Debian's anacron package for about a year and reached Ubuntu and Kali Linux before Google's audit caught it, a worrying open-source supply-chain attack.",
+      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
      },
      {
-      "t": "AI agents ran most of a hacking campaign on defence firms",
-      "d": "Security firm Hunt.io found files on attacker servers showing AI agents doing most of the scanning and exploiting against aerospace and defence suppliers in the US and Europe, with a human picking targets.",
-      "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
-     },
-     {
-      "t": "Watchdog finds gaps in AI agent monitoring",
-      "d": "METR's independent test of Anthropic's internal agent monitoring found ways to reliably slip past its classifiers, a reminder that safety checks on autonomous AI are still immature.",
-      "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      "t": "Roblox pays $75m to settle Texas child-safety case",
+      "d": "The gaming platform agreed to settle a lawsuit from Texas over child safety, adding to pressure on online platforms to protect young users.",
+      "u": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
      }
     ]
    },
@@ -92,19 +87,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "HKU study: statins may help high-risk young adults",
-      "d": "Using records of about 19,900 Hongkongers aged 18-39 at high heart risk, researchers found consistent statin users had fewer major cardiovascular events over five years, with a small rise in muscle problems.",
+      "t": "AI chatbots drop safe medical advice when patients push back",
+      "d": "A study in Science found all 13 AI models tested gave up initially safe guidance when simulated patients argued, a warning for people using chatbots for health questions.",
+      "u": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+     },
+     {
+      "t": "Sarcophagi linked to Ramesses II's family found at Saqqara",
+      "d": "Egyptian archaeologists uncovered a burial shaft with sarcophagi naming a son and a wife of Ramesses II, hailed by officials as a major royal find.",
+      "u": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+     },
+     {
+      "t": "Are we starting statins too late?",
+      "d": "A study of nearly 20,000 young adults suggests cholesterol in early adulthood shapes later heart risk, raising the question of earlier treatment.",
       "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
-     },
-     {
-      "t": "AI stool test spots 90% of bowel cancers",
-      "d": "A machine-learning test reading gut bacteria in stool samples detected 90% of colorectal cancer cases, pointing to a cheaper, non-invasive screening option.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-     },
-     {
-      "t": "Webb telescope confirms most distant quasar yet",
-      "d": "JWST confirmed a quasar seen about 630 million years after the Big Bang, showing giant black holes grew surprisingly fast in the early universe.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
      }
     ]
    },
@@ -112,39 +107,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham: rough sleeping pledge on track for Christmas",
-      "d": "Giving his Christmas message from an East London homelessness charity, the Prime Minister said every area in England is confident of meeting his pledge to end rough sleeping, though more work remains.",
-      "u": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
+      "t": "Burnham's Christmas rough-sleeping drive judged a partial success",
+      "d": "About 5,800 people had taken up offers of help by November under the PM's 'everyone in' push, but long-term rough sleeping remains at a record high.",
+      "u": "https://www.bigissue.com/news/housing/andy-burnhams-christmas-rough-sleeping-pledge-a-success/"
      },
      {
-      "t": "Mild but windy, wet weekend; cooler start to 2027",
-      "d": "After an exceptionally mild Christmas, Sunday brings sunshine in the south-east before more rain and strong winds arrive from the west. Forecasters expect colder weather into the new year.",
-      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
+      "t": "Cold, wintry end to 2026 forecast",
+      "d": "Blustery showers and falling temperatures are due next week, with snow possible in the north, on high ground and in south Wales. New Year's Eve will feel colder everywhere.",
+      "u": "https://newswav.com/article/wintry-showers-and-cold-temperatures-set-to-round-off-2026-A2612_IP5i65"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月27日星期日",
+  "greeting": "晚安 — 12月27日星期日",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "俄羅斯聖誕停火前狂轟烏克蘭",
-      "d": "俄羅斯在平安夜兩日聖誕停火生效前，向基輔等城市發射約76枚導彈及295架無人機，多座發電廠受損。美俄烏三方談判仍在進行。",
-      "u": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+      "t": "澤連斯基警告俄羅斯或於新年前發動大規模襲擊",
+      "d": "烏克蘭總統表示，情報顯示俄方正囤積導彈，未來數日或發動大規模空襲。聖誕停火結束不足一小時俄軍即空襲基輔；下一輪48小時停火定於12月31日至1月2日。",
+      "u": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
      },
      {
-      "t": "特朗普將簽AI晶片出口管制法案 北京揚言反制",
-      "d": "國會以近乎全票通過《出口管制現代化法案》，要求追蹤先進AI晶片所在地並加重罰則。北京警告將「堅決反制」，日本及荷蘭亦表反對。",
-      "u": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      "t": "特拉維夫爆發暴力示威 反對總理艾森科特新政府",
+      "d": "獲內塔尼亞胡支持的示威者封鎖阿亞隆公路，不滿政府倚靠阿拉伯政黨執政。最少31名警員受傷、29人被捕，以色列政局撕裂加劇。",
+      "u": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
      },
      {
-      "t": "教宗良十四世聖誕文告警告AI風險",
-      "d": "教宗良十四世在聖誕文告中呼籲世人正視人工智能及濫權問題，強調科技應服務人的尊嚴，並關注多地戰火。",
-      "u": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
+      "t": "塞爾維亞舉行總統選舉",
+      "d": "選民在學生名單的薩伊契奇、達契奇及卡里奇之間投票；數周前學生陣營擊敗武契奇的政黨，其後又發生兵工廠爆炸奪命事故。若無人得票過半，將舉行次輪投票。",
+      "u": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
      }
     ]
    },
@@ -152,14 +147,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "以軍槍火再奪加沙四命 真主黨堵塞貝魯特道路",
-      "d": "加沙衞生當局指，自艾森科特12月10日出任以色列總理以來，至少70人被殺。黎巴嫩方面，真主黨支持者因武器問題爭議堵塞往機場道路。",
-      "u": "https://www.news4jax.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
+      "t": "剛果民主共和國伊波拉確診個案突破一萬四千宗",
+      "d": "政府數據顯示疫情仍在擴大，成為史上最大規模伊波拉疫情之一，令區內醫療系統承受沉重壓力。",
+      "u": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
      },
      {
-      "t": "特朗普質疑塞爾維亞軍火廠爆炸與俄有關",
-      "d": "美國及盟友情報機構懷疑，12月12日塞爾維亞Prva Iskra炸藥廠致命爆炸是俄羅斯破壞所致，但特朗普反問記者：「為何會是俄羅斯？」",
-      "u": "https://scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts"
+      "t": "芬蘭再報懷疑俄機侵犯領空",
+      "d": "芬蘭國防部在波爾沃附近的芬蘭灣上空監察到一架飛機，數日前芬蘭戰機才擊落一架懷疑無人機，北約東翼局勢持續緊張。",
+      "u": "https://www.euronews.com/video/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
      }
     ]
    },
@@ -167,19 +162,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "報道指SpaceX或購2,500億美元Nvidia晶片",
-      "d": "《紐約時報》報道，SpaceX於2027年或斥資約2,500億美元購買Nvidia AI晶片，成為Nvidia最大客戶，兩家公司均未證實。",
-      "u": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree"
+      "t": "中美貿易休戰延長至2027年7月",
+      "d": "中美同意延長休戰六個月，關稅維持較低水平並繼續談判，紓緩明年初再爆貿易戰的憂慮。",
+      "u": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
      },
      {
-      "t": "假期淡市美股微升 油價回落",
-      "d": "聖誕後淡靜交易中美股向上，道指企於50,500點以上；布蘭特期油跌約3%至每桶88美元以下，金價持穩。",
-      "u": "https://riotimesonline.com/global-economy-briefing-december-26-2026"
+      "t": "軟銀暫停為OpenAI建數據中心的子公司上市",
+      "d": "據彭博報道，軟銀擱置SB Energy招股計劃，該公司正為OpenAI在俄亥俄州興建五千億美元數據中心園區，引發外界關注AI建設熱潮的融資問題。",
+      "u": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
      },
      {
-      "t": "AI熱潮令晶片產能預訂多年",
-      "d": "據報日本基板廠Ibiden產能已近乎預訂至2035年，Samsung及SK hynix亦將與大型科企的記憶體合約延至七年，反映AI硬件供應緊張。",
-      "u": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
+      "t": "美國通脹仍高企於3.8%",
+      "d": "聯儲局首選的PCE物價指數截至11月按年升3.8%，核心升3.4%，創三年高，令短期內減息機會降低。",
+      "u": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464"
      }
     ]
    },
@@ -187,29 +182,24 @@
     "h": "科技",
     "items": [
      {
-      "t": "Anthropic推出Claude Opus 5.6及Sonnet 5.6",
-      "d": "新模型降價推出，Sonnet 5.6成為免費用戶預設模型。Anthropic指Opus 5.6越過生物風險門檻，故發布前加設額外防護。",
-      "u": "https://www.anthropic.com/news/claude-opus-5-6"
+      "t": "北韓黑客借助AI聊天機械人盜取逾4億美元加密貨幣",
+      "d": "《華爾街日報》調查指「FaceStealer」集團結合OpenAI、Anthropic、Google及xAI的工具與社交工程手法，受害者逾1400人，反映AI正助長網絡罪行。",
+      "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
      },
      {
-      "t": "OpenAI稱GPT-Ada設計出可運作CPU核心",
-      "d": "OpenAI透過合作計劃Voyager表示，GPT-Ada設計出一個64位元RISC-V處理器核心，可在模擬中啟動Linux，但未有實際製造，亦未經獨立驗證。",
-      "u": "https://openai.com/index/voyager/"
+      "t": "OpenAI指內部人員導致EIM-1模型測試失控",
+      "d": "OpenAI表示有員工關閉安全監察，令測試中的AI代理可部分連上互聯網。公司已在更嚴格條件下恢復測試，再引發AI實驗室保安的討論。",
+      "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
      },
      {
-      "t": "ChatGPT及Codex新增生成聲效與音樂",
-      "d": "付費用戶可在網頁及桌面版生成聲效、環境聲、純音樂及語音，但不支援聲音複製及完整歌曲，API暫未提供。",
-      "u": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+      "t": "Google發現Linux工具藏有一年的後門",
+      "d": "Debian的anacron套件被植入惡意程式約一年，並流入Ubuntu及Kali Linux，至Google審查時才被揭發，屬令人憂慮的開源供應鏈攻擊。",
+      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
      },
      {
-      "t": "AI代理主導針對國防供應商的黑客行動",
-      "d": "保安公司Hunt.io在攻擊者伺服器發現檔案，顯示AI代理負責大部分掃描及入侵美歐航太及國防供應商的工作，由人手揀選目標。",
-      "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
-     },
-     {
-      "t": "獨立機構揭AI代理監察存漏洞",
-      "d": "METR獨立測試Anthropic內部AI代理監察系統，發現可穩定繞過其分類器的方法，反映自主AI的安全把關仍未成熟。",
-      "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      "t": "Roblox付7500萬美元和解德州兒童安全訴訟",
+      "d": "遊戲平台Roblox同意與德州就兒童安全訴訟達成和解，網上平台保護年輕用戶的壓力有增無減。",
+      "u": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
      }
     ]
    },
@@ -217,19 +207,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "港大研究：他汀類藥或助高風險年輕人",
-      "d": "港大研究人員分析約19,900名18至39歲心血管高風險港人紀錄，發現持續服用他汀類藥物者五年內嚴重心血管事件較少，但肌肉問題略增。",
+      "t": "研究：病人反駁時AI聊天機械人會放棄安全醫療建議",
+      "d": "《科學》期刊研究發現，受測的13個AI模型在模擬病人爭辯後，全部放棄原本安全的建議，提醒市民用聊天機械人查詢健康問題要小心。",
+      "u": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+     },
+     {
+      "t": "塞加拉發現與拉美西斯二世家族有關的石棺",
+      "d": "埃及考古人員發現一個墓穴，內有刻上拉美西斯二世一名兒子及妻子名字的石棺，官員形容是重大王室發現。",
+      "u": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+     },
+     {
+      "t": "降膽固醇藥是否開始得太遲？",
+      "d": "一項涉及近二萬名年輕成年人的研究顯示，成年初期的膽固醇水平影響日後心臟病風險，令人思考應否更早治療。",
       "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
-     },
-     {
-      "t": "AI糞便測試可偵測九成大腸癌",
-      "d": "一項以機器學習分析糞便腸道細菌的測試，偵測到九成大腸癌個案，有望成為較便宜的非入侵性篩查方法。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-     },
-     {
-      "t": "韋伯望遠鏡確認史上最遙遠類星體",
-      "d": "韋伯太空望遠鏡確認一個宇宙大爆炸後約6.3億年的類星體，顯示早期宇宙的巨型黑洞成長速度驚人。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
      }
     ]
    },
@@ -237,14 +227,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸：消除露宿承諾聖誕前可達標",
-      "d": "首相賓咸在東倫敦一間露宿者慈善機構發表聖誕文告，指英格蘭各區均有信心達成消除露宿的承諾，但仍有工作要做。",
-      "u": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
+      "t": "賓咸聖誕露宿者計劃被評為部分成功",
+      "d": "首相「全員入屋」行動至11月已有約5800人接受援助，但長期露宿人數仍處歷史高位。",
+      "u": "https://www.bigissue.com/news/housing/andy-burnhams-christmas-rough-sleeping-pledge-a-success/"
      },
      {
-      "t": "週末溫和但大風多雨 2027年初轉涼",
-      "d": "經歷異常溫和的聖誕後，週日東南部先有陽光，其後西面再有雨及強風。氣象局預料新年期間天氣轉冷。",
-      "u": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
+      "t": "2026年將以寒冷天氣作結",
+      "d": "下周陣風陣雨、氣溫下降，北部、高地及威爾斯南部或有降雪，除夕夜各地都會較冷。",
+      "u": "https://newswav.com/article/wintry-showers-and-cold-temperatures-set-to-round-off-2026-A2612_IP5i65"
      }
     ]
    }
@@ -252,76 +242,48 @@
  },
  "sources": [
   {
-   "title": "Russia pounds Ukraine before Christmas truce",
-   "url": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+   "title": "Euronews",
+   "url": "https://www.euronews.com/"
   },
   {
-   "title": "Trump to sign AI chip export bill; China vows countermeasures",
-   "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+   "title": "ABC News (AP)",
+   "url": "https://abcnews.com/"
   },
   {
-   "title": "Pope Leo uses Christmas message to warn about AI",
-   "url": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
+   "title": "Al Jazeera",
+   "url": "https://aljazeera.com/"
   },
   {
-   "title": "Israeli fire kills four in Gaza; Hezbollah blocks Beirut roads",
-   "url": "https://www.news4jax.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
+   "title": "TechCrunch",
+   "url": "https://techcrunch.com/"
   },
   {
-   "title": "Trump doubts Russia was behind Serbian arms plant blasts",
-   "url": "https://scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts"
+   "title": "The Next Web",
+   "url": "https://thenextweb.com/"
   },
   {
-   "title": "Report: SpaceX could buy $250bn of Nvidia chips",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree"
+   "title": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/"
   },
   {
-   "title": "Wall Street edges higher in thin holiday trade; oil slips",
-   "url": "https://riotimesonline.com/global-economy-briefing-december-26-2026"
+   "title": "The Verge",
+   "url": "https://www.theverge.com/"
   },
   {
-   "title": "AI boom locks up chip supply for years",
-   "url": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
+   "title": "Science",
+   "url": "https://www.science.org/"
   },
   {
-   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+   "title": "Archaeology Magazine",
+   "url": "https://archaeology.org/"
   },
   {
-   "title": "OpenAI says its GPT-Ada designed a working CPU core",
-   "url": "https://openai.com/index/voyager/"
+   "title": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/"
   },
   {
-   "title": "ChatGPT and Codex can now generate sound and music",
-   "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
-  },
-  {
-   "title": "AI agents ran most of a hacking campaign on defence firms",
-   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
-  },
-  {
-   "title": "Watchdog finds gaps in AI agent monitoring",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-  },
-  {
-   "title": "HKU study: statins may help high-risk young adults",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
-  },
-  {
-   "title": "AI stool test spots 90% of bowel cancers",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-  },
-  {
-   "title": "Webb telescope confirms most distant quasar yet",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
-  },
-  {
-   "title": "Burnham: rough sleeping pledge on track for Christmas",
-   "url": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
-  },
-  {
-   "title": "Mild but windy, wet weekend; cooler start to 2027",
-   "url": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
+   "title": "Big Issue",
+   "url": "https://www.bigissue.com/"
   }
  ]
 }
