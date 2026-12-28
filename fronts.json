@@ -1,40 +1,130 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-  "d": "A first look at what is dominating Sunday's front page headlines.",
-  "u": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
-  "when": "2026-12-27T07:13:09+00:00"
+  "t": "'Mothers at risk' overnight and 'Guards cut at military bases'",
+  "d": "A first look at what is dominating Monday's front page headlines.",
+  "u": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo",
+  "when": "2026-12-28T00:53:17+00:00"
  },
  "papers": [
+  {
+   "k": "the_times",
+   "en": "The Times",
+   "zh": "泰晤士報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/1fff/live/9f82f830-024b-11f2-857b-116d6e26972c.jpg",
+   "head": "Millenials and Gen Z risk poverty in pensions crisis",
+   "sum": "A government pensions advisers warns millions of people could face poverty in old age unless they start saving now, according to the Times. Professor Nick Pearce tells the paper that the country is \"facing a slow-burn pensions crisis\". Analysis by the Pensions Commission suggests someone earning £40,000 would have to work for 60 years before having enough income for their retirement.",
+   "top": [
+    {
+     "t": "Vodafone hit by cyberattack before Christmas",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZmJ5Nk4wQUVtTE5xUlpnaEdPM2VXS1VMSFJwTjlTaHg5cGpUX05pdTItN0xoNlNVSFE0bFhLemw3LUxQa2YtSTJzdWRrXy1aN1hTTDFGLWx2UnkwZGFmdTFWNktKeFh6UkNJSlpCTTFzN0JNaTFpdkVQdG96dVdNVW13V2k0ai14N1o2aU45VEU2M2dPMWplV1N6YTlrME12WVExVFNDWmhPMkYyNmktVHpXRk1oR1dzeHZfa2J3?oc=5"
+    },
+    {
+     "t": "Beau Greaves makes history as first woman into World Championship last 16",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2IyemotaE1XUVlIbERfcXRrd0xkUkx2cXJKUHREVUt2cXIzUXVUZFBsZ0pGVzlfaTAzQXZvTVRHMVgxeG9uckdjRFdqcFpTRG1OR1JrTHFsbHU4dU9GNWZQbEJRN1VNMkNka3dtOXR4R0VmeHlTQUZlMDRuRmkycEl5UjBWdlJxSWFsX3ppaDkwSEhSakRzYUdlNm81enhYT2JjMHdQb2pkUGltSzlKaVlEc3Ftbzd2eGY0WlNxRXZIa25oejVKUmd3?oc=5"
+    },
+    {
+     "t": "Rapist who was ‘too depressed’ to be deported enjoying life in UK",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjhGWU5COVFZOTl0aGZQU01MRTRpdTduUk12NzB3YllpSl9POWVMb0F6Vm9rYjZzSVNnbWt0azhpZVJHeWh0SGVBbTJSM1RDZk10OW1nWjNFT201eENCUFVoSzFJRVgtUkF1bm5IcW95d1Y0YndhbUc0aUxRaUw4a191YlhuVTAwOE5DbkN5RVJtUQ?oc=5"
+    },
+    {
+     "t": "Endometriosis diagnosis waits reach almost ten years in the UK",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWtPblVJdXl0UF82R2xQNkVKYjdaeEZFUXNyRUg0T0pCXzdKcWx4d3AyclhQMENKMTRISDBUTFRmZVVzRUVnTHF0WnRBYl9qbkp6SU1yOWNPSml5TU9yUGVVOFJsSUxacVQzV2h1ZGNNWk1MbThBUmVFQ1dmSFVKbkxmMFZubFFaU1ZmU202dDFoYmQwWEt0RmNHMmtUU0pVQ2EzNmVXcm0?oc=5"
+    },
+    {
+     "t": "Aiden Markram accidentally hits fan after throwing bat against England",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNenJVRDZHcmNlb1M0d2JfQ1NWMGE3T3hqdDFOTzJZTDJpdGo1bjRjZDA1U1JKLUlYSmhYN0gwY1kyY045QlhZb1ZGUVd6ZVFjTlRtUXpleXRTMF90NG9sLUdqX1VFNWV5T3JwZmVaMDFiNzh1SDdOU2trYlYzalNfTlZEOWt1dHVfSEh4Mkx3Nm5ET3FWbFg0NVhadkI3b0ZkWGNUSkMzMlZtbEd6MzUyeQ?oc=5"
+    }
+   ]
+  },
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/the_guardian.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/d00a/live/54eff2b0-024f-11f2-857b-116d6e26972c.jpg",
+   "head": "Police chiefs call for drug-drivers to face immediate roadside bans",
+   "sum": "Police chiefs are calling for more powers to temporarily seize the licences of those caught drug-driving, which far outweighs the number of people in the UK caught drink-driving. Police data highlighted by the Guardian shows 2,976 drug-drivers were arrested between 1 December and Christmas Eve, compared to just 983 drink-drivers over the same period.",
    "top": [
+    {
+     "t": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5"
+    },
     {
      "t": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1pZdVp4dHNZczJGWE50TVRFZldLcnRtSlNKNXc3LXE1d3A0cng4dFIzd01KWFN0azJzc2t2TDRXWmlGOEcwSkVEZWZHLVpBeXpjMmlxdnVHODZ3dnZpc3RvV3ZKeVNhQnd1NmFFWFd0Vk9qWVZkMzZDMUF0ZVhaaEE2QjVYZmpTMENudThiaDhLcXJHQ015SDh2Wk1vV1g2OVZUTDN2TkJrd0ZoaFFv?oc=5"
-    },
-    {
-     "t": "Pig farrowing crates to be phased out in EU after outcry over animals in cages | Animal welfare",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOelpoNDZXRUZramFIRWM3NlF0ZzhqRGM0TXJQanJHOXhtZXNWME9rNmRRXzk2QmROZERmME1PWElHUHhqNVB4bzZXUUc0b0NBcXRuQ0VUc291OG5QZHA3TmQ3aWRSWDA1SEExZE9xSGwxeEluSHVWcDZ1c25nTUlOOExReU8yX2pHUU05NjV5aHhXTm1WWm9pd1Z3WlVTUjlxWVBGRkd2T0EwMl8wVjVxQQ?oc=5"
     },
     {
      "t": "Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor",
      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUN1VDU2cU1sM1ZidVdUU05VbzFHazh1U1gwWHlMTENYTWw5cnVrVnNwNlY1eFJWY3FGOFp6Ml8yZ2RWVkRUcDEwaEhXVUtHTTMxcmlHRWRZZndXVXRHb014TFltTWZZVjZJSkpGd1dNOXA3dkhWMjZVYVJ5aXNWd2FWRFVHZUk1NDc1RDVjTGk5YW5jNEEzZG92T1dPN1QwTk8zTEl0WDRZUQ?oc=5"
     },
     {
-     "t": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajJJUVRsQ3Fmc1c2bGF4VW84Sml3WkxYQmZJZjEzSFFVXzZ6Z2w3bHlfU0RxbVhBakVjLVBZYTNYWmpsZ3pIcGRseVJRSF9pVV9Yd0cxMDdCdEpwUUlSUDRMWFdiRkxsbVZkcU5WY3NSd0dhSXd0Skh6ZVc2TFdoU3pOOGgxWkE?oc=5"
+     "t": "Fast track: Eurostar gears up for new future with rival Virgin",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmNINl9CSlJ5T0lBMi1ib3VyYXN1RWZPQmo5YjFTUG5yZDU2SE5VLUhNY2ZHOGNkUjZQRm1MLVJDdm9kclFtZF92U0YzNHh2NVh3alhsZW1URHJjOHJZdXN1M2RQQm5CMDAwdXNXT2YxV3pVS0tTRFJDOWlEWnRHWmJHemJaT2U1THBn?oc=5"
     },
     {
-     "t": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbUhaaFVJVTVtZS1CVVBqLXkxeWdHSV9MLS05OFZGNWxwRTdzY3dHQkZOWjlUTThJdWVHQS0wTW9JM2pvSDljNk80ZnRnNDJ1QjBvVFNFd0RSRmx5NGkzUk5MUFJ6R1NmSGo2ZlMyUE91NnU2LWRubG81YzlIeHU4Q294ZEt4ZUtidmtOeWRZU1czeG5ISnl4MnJfZGtYVnItcldkUjdzSDVUekZTSGNOd1o4TldaMHJ6bGdOM3VyNHdUTGpJUUpV?oc=5"
+     "t": "Pig farrowing crates to be phased out in EU after outcry over animals in cages | Animal welfare",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOelpoNDZXRUZramFIRWM3NlF0ZzhqRGM0TXJQanJHOXhtZXNWME9rNmRRXzk2QmROZERmME1PWElHUHhqNVB4bzZXUUc0b0NBcXRuQ0VUc291OG5QZHA3TmQ3aWRSWDA1SEExZE9xSGwxeEluSHVWcDZ1c25nTUlOOExReU8yX2pHUU05NjV5aHhXTm1WWm9pd1Z3WlVTUjlxWVBGRkd2T0EwMl8wVjVxQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "k": "daily_telegraph",
+   "en": "The Daily Telegraph",
+   "zh": "每日電訊報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1248/cpsprodpb/eb97/live/7aaa8e20-024a-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "Mothers at risk from lack of NHS night staff",
+   "sum": "A range of stories lead Monday's papers. Under the headline \"Mothers at risk from lack of NHS night staff\", the Daily Telegraph reports that nine in 10 NHS trusts do not require a single maternity consultant to be on site overnight. It says that is despite warnings that delays to accessing an experienced consultant \"can cost the lives of mothers and babies\".",
+   "top": [
+    {
+     "t": "Arsenal look anything but champions in stodgy draw with Crystal Palace",
+     "u": "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/"
+    },
+    {
+     "t": "Marcus Rashford shows why Man Utd would be mad to let him go",
+     "u": "https://www.telegraph.co.uk/football/2026/12/27/man-utd-vs-nottingham-forest-live-score-premier-league/"
+    },
+    {
+     "t": "Hat-trick hero Joao Pedro injured again after Coventry return",
+     "u": "https://www.telegraph.co.uk/football/2026/12/27/coventry-city-vs-chelsea-live-score-latest-premier-league/"
+    },
+    {
+     "t": "All-action Atkinson papers over England cracks",
+     "u": "https://www.telegraph.co.uk/cricket/2026/12/27/south-africa-vs-england-second-test-day-two-updates-live/"
+    },
+    {
+     "t": "Man City cannot keep surviving Donnarumma’s acts of self-sabotage",
+     "u": "https://www.telegraph.co.uk/football/2026/12/26/newcastle-vs-man-city-live-score-latest-premier-league/"
+    }
+   ]
+  },
+  {
+   "k": "financial_times",
+   "en": "Financial Times",
+   "zh": "金融時報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/b423/live/40397d70-0252-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "Value stocks outpace growth shares by most in years as tech jitters grip Wall St",
+   "sum": "And finally, the Financial Times leads on value stocks recording their best year since 2000 compared to growth stocks, which the paper says is due to \"fears of an AI slowdown and higher interest rates\". A value stock refers to a share in a company that appears to be trading at a lower price than what it is really worth.",
+   "top": [
+    {
+     "t": "Voters will not wait another decade for change, union chief warns Burnham",
+     "u": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Planning for united Ireland to be stepped up, says deputy Irish PM",
+     "u": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1"
+    },
+    {
+     "t": "How many manifesto pledges has Labour met?",
+     "u": "https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Could the NHS pension be its secret weapon to retain staff?",
+     "u": "https://www.ft.com/content/e40c20cb-d90e-4afa-b65b-59095921dbea?syn-25a6b1a6=1"
+    },
+    {
+     "t": "Year in a word: Manchesterism",
+     "u": "https://www.ft.com/content/fa232988-6f91-4066-ad72-3cf591770239?syn-25a6b1a6=1"
     }
    ]
   },
@@ -42,229 +132,181 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/the_independent.jpg",
-   "head": "",
-   "sum": "",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/6804/live/c23ef570-024d-11f2-857b-116d6e26972c.jpg",
+   "head": "Burnham urged to stand up to tech moguls over AI",
+   "sum": "Prime Minister Andy Burnham must confront the risks posed by AI in 2027 or the UK will be \"at the whims of a handful of tech billionaires\", according to trade unionist Paul Nowak. The general secretary of the TUC tells the Independent that next year will be \"pivotal\" in taking control of the artificial intelligence agenda.",
    "top": [
     {
-     "t": "More quality in the final third, you say? Arteta’s Arsenal come unstuck at Crystal Palace",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2ZpQVZvTlExQXdKUGxRaDFWcWFxbXZ0UFdZeUtkLUpicTQweGZWR1BPaTQ2ZGtTZmV1U3NBOEZBX1RIQXM4b1ktS2ZHc3lMQllUQVpGUVBFSEJiN1FqMXlibU5ZeVh2V2dSM29CenZKRG9DQllmOHJKTnlBeVJYU2VBY2FjMGRYMzdpYlhlVDFaLTVxdUNuVk1XQ1lVZE9YaU56N3ZRcDhpWTZrNTdSRXRSZldnT3c?oc=5"
-    },
-    {
-     "t": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5"
+     "t": "Former Rep. Lauren Boebert reveals what else she has planned in her free time besides Cameos — and it’s a doozy",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHJQbFlhQU51alFNY0FSNlZzV1RtSHpyQ21ZQkRCa1VDdlQ5bWlmb0tGSnhZemZTUEdtb2FTQjlNeHZmRXN0bUg3TmwwQWMzaVdGejB5SkVKUi01R25zUFRhWERJSUgtR1B2d2xaNlpIbExGV0FVY0xBT1lOeWJrVFp4NG1fd2N4RGZzQ0lCOHBGWGlKNXVoeFhLLS1SVExaUnlNNTRwTU5TZHdsNl9aaDZxSQ?oc=5"
     },
     {
      "t": "Mauricio Pochettino gives verdict on Marcus Rashford’s Man United future",
      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMXBQUGZRc3NVclhSMFkyVDRydDYwWDFCYXMzUlhvV2tkSHlZWmFJc3RhcUk1MVZkTThIWXZpd2tNM29uUGpQM0hlWUlUd2VkVlljY3pKazdEVEUtS0UwakhqaFJ0NmUwMm11S1R1SVRJMzVSM3MwVmp5TjNRYlo3WElDZUp3MXRzM1FUeERvYnl6WW9YVEFfWFhYU0hZVjBVV29MdEp6Q2I1bGZJQkJUSExJbDVnUHYwUGw0OTFkdWFncmZlNldmdUFWYUtpSWZi?oc=5"
     },
     {
-     "t": "Two police officers seriously injured in motorway crash",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk1NclBlTld6bUt1dXNQdjd0eXkxV0xOVHF3LTI2UV96YXFRWldSbHkzcmhJMHN1TVhXVXlBb1V4OF9SOHZFcHQ2NmdEbWoxdVFhemJCNEVLSzhJaGdNRU1WVjlyTy05c1ZqM21oUDZ0NVRHSmVVRWlNZERTLUdNUXRjSE1rMjh2UERLMlUxdVhYYk5GVW1KTURfT0ZobEFxei04?oc=5"
+     "t": "More quality in the final third, you say? Arteta’s Arsenal come unstuck at Crystal Palace",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2ZpQVZvTlExQXdKUGxRaDFWcWFxbXZ0UFdZeUtkLUpicTQweGZWR1BPaTQ2ZGtTZmV1U3NBOEZBX1RIQXM4b1ktS2ZHc3lMQllUQVpGUVBFSEJiN1FqMXlibU5ZeVh2V2dSM29CenZKRG9DQllmOHJKTnlBeVJYU2VBY2FjMGRYMzdpYlhlVDFaLTVxdUNuVk1XQ1lVZE9YaU56N3ZRcDhpWTZrNTdSRXRSZldnT3c?oc=5"
     },
     {
-     "t": "Joao Pedro suffers injury scare but issues two word reaction on hat-trick return",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczBkbE1MLU03alNUZm5mcGZqUGhVLXBBbW05UExCeGViZlYwdWhTU1prdl9Fejc5dExqZXJTTzMxRWdpWm1NMWZ5czA4ZnFjSVd5aVR4c0swelVEaGlGSzlMcndlQmtSWUpBeWJzaGdFTjNPem1aSGh6RUw5X19HYTNVVGhuVDhMNGctdmx0bHdxb2NRUWlYbnA0V082TkhGaXdEV2w5V25FUUE?oc=5"
+     "t": "Full House actor says his ‘character became a punchline’",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXdfZ0Y1Rk1EZUtKRE5ieDdiaDBOWkxiTWFLQVZXcUM0RDRsNHhFelMwbmR3dmF3T1FlUzVkTVdyb3ZyVkFleDE0NGRVSjczS0FUV01hbUM0U19EOUhVMWE4dGdVcGFVU2VQUTJIY2EyU1o2eGwtV0YyNzlSVlVMUDNtcjVXanlaSGY4S3RZVVpLUU01d3FVekVPOUxwX1Bkd2c?oc=5"
+    },
+    {
+     "t": "Man falsely accused of heinous crime released from jail. Tragedy struck before he got home",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEV5dHRUbnhzS1g5WWVZaV9CMmIzYXgyQ0NkTlN5ZVJ1bjFCRTBXOU5SRFltMXhQOVpkNm1oMGRNZUNaRnlOWWhMMmR2cjNmQU5hZFVicHFlMFo3dHlkQTRhanptNjVnOEF0a29EM2pDeWVNRXBSSXhmZEJSYkZUU3dEMU50cm1SUTdvTGtVMWxaRFJkT3FHTjAtUE9pN183LWwtcEdUWk5KWEJEQmoxdWt2RE5NQ2dCRm95NFBJWQ?oc=5"
     }
    ]
   },
   {
-   "k": "the_observer",
-   "en": "The Observer",
-   "zh": "觀察家報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/the_observer.jpg",
-   "head": "",
-   "sum": "",
+   "k": "i",
+   "en": "The i Paper",
+   "zh": "i 報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1104/cpsprodpb/5a88/live/2b90f670-024b-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "Armed guards cut at military bases despite growing Putin drone threat",
+   "sum": "A different staffing issue provides the i Paper with its lead. It carries an analysis of staffing at sensitive UK military bases, which it reports has been cut by a third since 2010. A former senior officer in the Ministry of Defence police tells the paper that the force \"lacks crucial technology and kit\" to defend naval bases, airfields and nuclear sites.",
    "top": [
     {
-     "t": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1pZdVp4dHNZczJGWE50TVRFZldLcnRtSlNKNXc3LXE1d3A0cng4dFIzd01KWFN0azJzc2t2TDRXWmlGOEcwSkVEZWZHLVpBeXpjMmlxdnVHODZ3dnZpc3RvV3ZKeVNhQnd1NmFFWFd0Vk9qWVZkMzZDMUF0ZVhaaEE2QjVYZmpTMENudThiaDhLcXJHQ015SDh2Wk1vV1g2OVZUTDN2TkJrd0ZoaFFv?oc=5"
+     "t": "Man Utd in a state of delirious joy… after moving up to 17th",
+     "u": "https://inews.co.uk/sport/football/man-utd-pochettino-relegation-forest-4989178"
     },
     {
-     "t": "Pig farrowing crates to be phased out in EU after outcry over animals in cages | Animal welfare",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOelpoNDZXRUZramFIRWM3NlF0ZzhqRGM0TXJQanJHOXhtZXNWME9rNmRRXzk2QmROZERmME1PWElHUHhqNVB4bzZXUUc0b0NBcXRuQ0VUc291OG5QZHA3TmQ3aWRSWDA1SEExZE9xSGwxeEluSHVWcDZ1c25nTUlOOExReU8yX2pHUU05NjV5aHhXTm1WWm9pd1Z3WlVTUjlxWVBGRkd2T0EwMl8wVjVxQQ?oc=5"
+     "t": "Israeli assassinations are a dangerous gamble for ‘fragile’ new government",
+     "u": "https://inews.co.uk/news/world/israeli-assassinations-dangerous-gamble-fragile-new-government-5010961"
     },
     {
-     "t": "Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUN1VDU2cU1sM1ZidVdUU05VbzFHazh1U1gwWHlMTENYTWw5cnVrVnNwNlY1eFJWY3FGOFp6Ml8yZ2RWVkRUcDEwaEhXVUtHTTMxcmlHRWRZZndXVXRHb014TFltTWZZVjZJSkpGd1dNOXA3dkhWMjZVYVJ5aXNWd2FWRFVHZUk1NDc1RDVjTGk5YW5jNEEzZG92T1dPN1QwTk8zTEl0WDRZUQ?oc=5"
+     "t": "How likely is a 2027 election as mega poll puts Labour on verge of majority",
+     "u": "https://inews.co.uk/news/politics/how-likely-2027-election-poll-labour-majority-5010959"
     },
     {
-     "t": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajJJUVRsQ3Fmc1c2bGF4VW84Sml3WkxYQmZJZjEzSFFVXzZ6Z2w3bHlfU0RxbVhBakVjLVBZYTNYWmpsZ3pIcGRseVJRSF9pVV9Yd0cxMDdCdEpwUUlSUDRMWFdiRkxsbVZkcU5WY3NSd0dhSXd0Skh6ZVc2TFdoU3pOOGgxWkE?oc=5"
+     "t": "The world heritage site where sewage was dumped for over 200 hours on Boxing Day",
+     "u": "https://inews.co.uk/news/world-heritage-sewage-dumped-200-hours-boxing-day-5011168"
     },
     {
-     "t": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbUhaaFVJVTVtZS1CVVBqLXkxeWdHSV9MLS05OFZGNWxwRTdzY3dHQkZOWjlUTThJdWVHQS0wTW9JM2pvSDljNk80ZnRnNDJ1QjBvVFNFd0RSRmx5NGkzUk5MUFJ6R1NmSGo2ZlMyUE91NnU2LWRubG81YzlIeHU4Q294ZEt4ZUtidmtOeWRZU1czeG5ISnl4MnJfZGtYVnItcldkUjdzSDVUekZTSGNOd1o4TldaMHJ6bGdOM3VyNHdUTGpJUUpV?oc=5"
+     "t": "England fan hit by flying cricket bat",
+     "u": "https://inews.co.uk/sport/cricket/aiden-markram-bat-england-fan-south-africa-5011763"
     }
    ]
   },
   {
-   "k": "sunday_times",
-   "en": "The Sunday Times",
-   "zh": "星期日泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/398c/live/34813320-0184-11f2-857b-116d6e26972c.jpg",
-   "head": "Revived Labour turns tables on Reform in year",
-   "sum": "The Times leads with new polls suggesting Labour would be close to a majority if an election were held tomorrow, showing an improvement since Andy Burnham took over as prime minister.",
+   "k": "daily_mirror",
+   "en": "Daily Mirror",
+   "zh": "每日鏡報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/52bf/live/f7bd58c0-024f-11f2-857b-116d6e26972c.jpg",
+   "head": "Inspired by kindness",
+   "sum": "The Daily Mirror leads with a \"moving NHS tribute\". Harry Johnson, whose younger brother Max had a heart transplant 10 years ago, is set to train to be a doctor on the same ward that saved his brother's life. Harry, who was at his brother's side as he waited for the heart, says he remembers that \"everyone was kind\" during his brother's operation.",
    "top": [
     {
-     "t": "Vodafone hit by cyberattack before Christmas",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZmJ5Nk4wQUVtTE5xUlpnaEdPM2VXS1VMSFJwTjlTaHg5cGpUX05pdTItN0xoNlNVSFE0bFhLemw3LUxQa2YtSTJzdWRrXy1aN1hTTDFGLWx2UnkwZGFmdTFWNktKeFh6UkNJSlpCTTFzN0JNaTFpdkVQdG96dVdNVW13V2k0ai14N1o2aU45VEU2M2dPMWplV1N6YTlrME12WVExVFNDWmhPMkYyNmktVHpXRk1oR1dzeHZfa2J3?oc=5"
+     "t": "Water warning as restrictions across England likely next summer",
+     "u": "https://www.mirror.co.uk/news/uk-news/water-warning-restrictions-across-england-38016693"
     },
     {
-     "t": "Endometriosis diagnosis waits reach almost ten years in the UK",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWtPblVJdXl0UF82R2xQNkVKYjdaeEZFUXNyRUg0T0pCXzdKcWx4d3AyclhQMENKMTRISDBUTFRmZVVzRUVnTHF0WnRBYl9qbkp6SU1yOWNPSml5TU9yUGVVOFJsSUxacVQzV2h1ZGNNWk1MbThBUmVFQ1dmSFVKbkxmMFZubFFaU1ZmU202dDFoYmQwWEt0RmNHMmtUU0pVQ2EzNmVXcm0?oc=5"
+     "t": "Beau Greaves issues immediate complaint while fighting back tears at World Championship",
+     "u": "https://www.mirror.co.uk/sport/other-sports/darts/beau-greaves-world-darts-championship-38016722"
     },
     {
-     "t": "Russian drone crashes in Poland hours after aircraft intercepted",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVJZMDJUSkxhbVRYTWtsSXhudTBlbm0xRGVNMmlnTjN3cHAxTjVRUHFzWXBJVk1sN29lcnM1Nld2VG9TV19mMXhZUktmOHgtOGxfV2lHWWhVcWNycEJwbll6RHpRampKcDRNYi0zTUYzZ1JTc3Zobl8zX0dlWktEcklMdExtLTdrNjRhZ19XVGVldlQ0TWlVZHVn?oc=5"
+     "t": "Girl, 6, dies after she fell off fairground ride at busy Christmas market in front of horrified families",
+     "u": "https://www.mirror.co.uk/news/world-news/girl-6-dies-after-fell-38016685"
     },
     {
-     "t": "Enzo Maresca to ‘rest’ Gianluigi Donnarumma after latest blunder",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVgzMFdmQ1JFajZHT1R2RGswWndnbXpwUEdLWms3VTg5cE83Zkd2MWhBdXNoeUZlaDRFaVFYM2FxQzlmS0hKNVJ0OG1XZ0JxdmNiWGE2ekN5UjRqZnJtRm9mNjE0TmlSS1ItOVRRUHlEYkJMTW1tY3I5UzFNbTdkOEtaWGhaak5aWjFtaFhTZVJJRy1ROU1OUzJ5WEtZREFLaUdXdWRvcw?oc=5"
+     "t": "Astronomical events to look out for in 2027 - from meteor showers to eclipse",
+     "u": "https://www.mirror.co.uk/news/uk-news/astronomical-events-look-out-2027-37952898"
     },
     {
-     "t": "Rapist who was ‘too depressed’ to be deported enjoying life in UK",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjhGWU5COVFZOTl0aGZQU01MRTRpdTduUk12NzB3YllpSl9POWVMb0F6Vm9rYjZzSVNnbWt0azhpZVJHeWh0SGVBbTJSM1RDZk10OW1nWjNFT201eENCUFVoSzFJRVgtUkF1bm5IcW95d1Y0YndhbUc0aUxRaUw4a191YlhuVTAwOE5DbkN5RVJtUQ?oc=5"
+     "t": "Beau Greaves' sports star girlfriend, vile abuse and health problem that's getting worse",
+     "u": "https://www.mirror.co.uk/sport/other-sports/darts/beau-greaves-sports-star-girlfriend-38016676"
     }
    ]
   },
   {
-   "k": "mail_on_sunday",
-   "en": "The Mail on Sunday",
-   "zh": "星期日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/mail_on_sunday.jpg",
-   "head": "",
-   "sum": "",
+   "k": "the_sun",
+   "en": "The Sun",
+   "zh": "太陽報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/806/cpsprodpb/98ce/live/b202a460-0255-11f2-857b-116d6e26972c.jpg",
+   "head": "Markle caught on screen",
+   "sum": "The Sun leads with a photo of Thomas Markle, father of the Duchess of Sussex, next to a computer, which the paper says \"blows apart\" his defence against allegations of of possessing child sexual abuse images. The paper writes that the photo of Markle was taken 15 months ago and therefore contravenes his claim that, for two years, he had no access to a computer seized in the Philippines. Markle strongly denies the allegations of possessing images of child sexual abuse.",
    "top": [
     {
-     "t": "Burnham is urged to halt China visits until sanction row is over",
-     "u": "https://www.dailymail.com/news/article-16396623/Burnham-urged-halt-China-visits-sanction-row-over.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Pregnant teen, 17, has emergency C-section after hundreds of fireworks explode in car at funeral… as she fights for life",
+     "u": "https://www.thesun.co.uk/news/41530699/pregnant-teen-fights-for-life-after-fireworks-car-blast/"
     },
     {
-     "t": "Firefighters pump water out of Royal Navy warship after it started to flood",
-     "u": "https://www.dailymail.com/news/article-16394965/Firefighters-pump-water-Royal-Navy-warship-started-flood.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Blow to Burnham as new poll suggests he’d need Lib Dem boss Ed Davey to keep him in No10 if an election were held today",
+     "u": "https://www.thesun.co.uk/news/41530577/burnham-needs-ed-davey-power/"
     },
     {
-     "t": "1.6 million fewer people have an NHS dentist since Labour came to power, leaving many in agony or with soaring bills",
-     "u": "https://www.dailymail.com/news/article-16395965/1-6-million-fewer-people-NHS-dentist-Labour-came-power-leaving-agony-soaring-bills.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Seal pup found at doorstep by stunned postie & pony trapped in tyre among RSPCA’s most bizarre animal rescues of 2026",
+     "u": "https://www.thesun.co.uk/news/41528597/stunned-postie-finds-seal-pup/"
     },
     {
-     "t": "It's beneath you! Parents blasted for doom-scrolling at panto and leaving early",
-     "u": "https://www.dailymail.com/news/article-16373939/Costume-designer-says-parents-etiquette-reaches-time-low.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Fury as prisoners helped to claim benefits before they are released ‘in conveyor belt onto welfare’",
+     "u": "https://www.thesun.co.uk/news/41530482/prisoners-claim-benefits-before-release-welfare/"
     },
     {
-     "t": "Frail Mitch McConnell's wife poses for Christmas photo without him... then bans people from commenting on it, as speculation mounts over 84-year-old senator's health",
-     "u": "https://www.dailymail.com/news/article-16395977/mitch-mcconnell-wife-christmas-photo-senators-health.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "A1M closed in both directions after lorry smashes into barrier and overturns – sparking huge delays",
+     "u": "https://www.thesun.co.uk/news/41529574/a1m-motorway-closed-both-directions-collision/"
     }
    ]
   },
   {
-   "k": "daily_star_sunday",
-   "en": "Daily Star Sunday",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/daily_star_sunday.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
+   "k": "daily_express",
+   "en": "Daily Express",
+   "zh": "每日快報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/21b5/live/9ebbf750-024e-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "£670 new year cost of living triple whammy",
+   "sum": "The Conservative Party predicts poorer households could be up to £670 worse off in the new year due to higher taxes, food prices and energy prices. The Daily Express writes that the \"triple whammy\" is leading to accusations the prime minister is failing in his pledge to cut household bills.",
+   "top": [
+    {
+     "t": "Urgent Covid warning as 12 die on holiday island loved by Brits",
+     "u": "https://www.express.co.uk/news/uk/2277368/urgent-covid-warning-12-die"
+    },
+    {
+     "t": "UK’s rape and sexual assault capitals revealed – 200 a day",
+     "u": "https://www.express.co.uk/news/uk/2277345/uks-rape-sexual-assault-capitals"
+    },
+    {
+     "t": "Fury as Sadiq Khan bags £40k of freebies in 2026 – Wimbledon tickets to Singapore flights",
+     "u": "https://www.express.co.uk/news/uk/2277331/fury-sadiq-khan-bags-40k"
+    },
+    {
+     "t": "Log burner Christmas tree rule confirmed – ‘not in the first 12 months’",
+     "u": "https://www.express.co.uk/news/uk/2277326/christmas-tree-log-burner-fire-festive"
+    },
+    {
+     "t": "Major update after boy found stabbed to death inside car which crashed by McDonald's",
+     "u": "https://www.express.co.uk/news/uk/2277318/major-update-boy-found-stabbed"
+    }
+   ]
   },
   {
-   "k": "scotland_on_sunday",
-   "en": "Scotland On Sunday",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/scotland_on_sunday.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_express",
-   "en": "Sunday Express",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_express.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_life",
-   "en": "Sunday Life",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_life.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_mail",
-   "en": "Sunday Mail",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_mail.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_mercury",
-   "en": "Sunday Mercury",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_mercury.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_mirror",
-   "en": "Sunday Mirror",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_mirror.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_people",
-   "en": "Sunday People",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_people.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_post",
-   "en": "Sunday Post",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_post.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_sport",
-   "en": "Sunday Sport",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_sport.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "sunday_telegraph",
-   "en": "Sunday Telegraph",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/sunday_telegraph.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
-  },
-  {
-   "k": "wales_on_sunday",
-   "en": "Wales On Sunday",
-   "zh": "",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261227/wales_on_sunday.jpg",
-   "head": "",
-   "sum": "",
-   "top": []
+   "k": "daily_star",
+   "en": "Daily Star",
+   "zh": "每日星報",
+   "img": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/3caf/live/07e150c0-0251-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "First past the Pope!",
+   "sum": "Pope Leo is set to celebrate Masses at racecourses during a historic state visit to the UK next year, according to the Daily Star. An image of the pontiff on horseback features on the paper's front page, alongside the headline: \"First past the Pope!\"",
+   "top": [
+    {
+     "t": "Bloke drinks 'raw goat's milk to deliberately catch' deadly disease - to get out of Kim Jong-un's army",
+     "u": "https://www.dailystar.co.uk/news/world-news/bloke-drinks-raw-goats-milk-38016691"
+    },
+    {
+     "t": "Russia threatens to 'prosecute' Andy Burnham and 'bring him to trial' over use of frozen assets",
+     "u": "https://www.dailystar.co.uk/news/latest-news/russia-threatens-prosecute-andy-burnham-38016636"
+    },
+    {
+     "t": "UK could officially split up after leader declares 'growing momentum' in one part",
+     "u": "https://www.dailystar.co.uk/news/latest-news/uk-could-officially-split-up-38016598"
+    },
+    {
+     "t": "Prince Harry and Meghan Markle's future 'in doubt' as they're on 'different paths'",
+     "u": "https://www.dailystar.co.uk/news/latest-news/prince-harry-meghan-markles-future-38016512"
+    },
+    {
+     "t": "Pregnant teen has emergency C-section after fireworks explode in car at funeral",
+     "u": "https://www.dailystar.co.uk/news/world-news/pregnant-teen-emergency-c-section-38016297"
+    }
+   ]
   }
  ]
 }
