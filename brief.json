@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-27T17:45+00:00",
+ "updated": "2026-12-28T06:00+00:00",
  "en": {
-  "greeting": "Good evening — Sunday 27 December",
+  "greeting": "Good morning — Monday 28 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Zelenskyy warns of 'massive' Russian strike before New Year",
-      "d": "Ukraine's president says intelligence shows Russia is stockpiling missiles for a big attack in the coming days. Russia struck Kyiv less than an hour after the Christmas truce ended; the next 48-hour truce is due 31 Dec–2 Jan.",
-      "u": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+      "t": "Iran says four tankers hit mines near Hormuz",
+      "d": "Iran's Revolutionary Guards say four tankers struck mines near the Strait of Hormuz and two caught fire, and warned ships off other routes. Unconfirmed, but it keeps oil and shipping on edge.",
+      "u": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
      },
      {
-      "t": "Violent Tel Aviv protests against PM Eisenkot's new government",
-      "d": "Netanyahu-backed demonstrators blocked the Ayalon Highway over the government's reliance on Arab parties. At least 31 police were hurt and 29 people arrested, deepening Israel's political split.",
-      "u": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+      "t": "Saičić wins Serbia's snap presidential vote",
+      "d": "With nearly all votes counted, Radomir Saičić has about 87% in the early election called after Aleksandar Vučić resigned. Turnout was low; official results are still due.",
+      "u": "https://www.poliwave.com/rs/live/president-2026"
      },
      {
-      "t": "Serbia votes for a new president after political upheaval",
-      "d": "Voters choose between the Student List's Radomir Saičić, Ivica Dačić and Bogoljub Karić, weeks after students ousted Vučić's party and a deadly factory blast. A run-off follows if nobody tops 50%.",
-      "u": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+      "t": "Russian strikes kill at least 13 after Christmas truce",
+      "d": "Attacks hit Donetsk, Kharkiv, Kremenchuk, Kyiv and other cities once the 48-hour ceasefire ended. Ukraine says it hit a Russian missile parts plant with its own missiles.",
+      "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
      }
     ]
    },
@@ -27,14 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Congo's Ebola outbreak passes 14,000 confirmed cases",
-      "d": "Government data show the epidemic in the Democratic Republic of Congo is still growing, making it one of the largest Ebola outbreaks on record and a major strain on regional health systems.",
-      "u": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
+      "t": "Boko Haram ambush kills 56 soldiers in Chad",
+      "d": "Militants attacked an army patrol near Lake Chad on Christmas Eve. The army says over 200 attackers died, a sign the jihadist threat in the region is growing again.",
+      "u": "https://morningstaronline.co.uk/article/world-brief-december-27"
      },
      {
-      "t": "Finland reports another suspected Russian airspace violation",
-      "d": "Finland's defence ministry tracked a plane over the Gulf of Finland near Porvoo, days after Finnish jets downed a suspected drone. Tension on NATO's eastern edge keeps rising.",
-      "u": "https://www.euronews.com/video/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
+      "t": "Peru landslide toll climbs to 64",
+      "d": "Rescuers are still searching after El Niño-driven rains set off one of several deadly landslides in Peru this month, with more heavy rain expected.",
+      "u": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
      }
     ]
    },
@@ -42,19 +42,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "US and China extend trade truce to July 2027",
-      "d": "Washington and Beijing agreed a six-month extension that keeps tariffs at lower levels while talks continue, easing fears of a fresh trade war early next year.",
-      "u": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      "t": "Asian shares slip and oil edges up in year's last week",
+      "d": "Tokyo, Seoul and Hong Kong fell as a new US law tightening chip sales to China nears. Brent stays near $88, well above pre-Iran-war levels.",
+      "u": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
      },
      {
-      "t": "SoftBank pauses IPO of OpenAI data-centre builder",
-      "d": "Bloomberg reports SoftBank has shelved the listing of SB Energy, which is building a $500bn Ohio campus for OpenAI, raising questions about how the AI building boom gets financed.",
-      "u": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+      "t": "China's industrial profits jump 14.8%",
+      "d": "Strong demand for AI-related goods lifted factory profits, a rare bright spot for an economy still facing weak consumer spending and trade tension.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai"
      },
      {
-      "t": "US inflation stays high at 3.8%",
-      "d": "The Fed's preferred PCE measure rose 3.8% in the year to November, with core at 3.4%, a three-year high. It makes early interest-rate cuts less likely.",
-      "u": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464"
+      "t": "Cost of insuring AI-linked debt hits record",
+      "d": "Credit default swap prices tied to AI borrowers reached new highs, showing investor worry about the huge debts funding data centres.",
+      "u": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
      }
     ]
    },
@@ -62,24 +62,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "North Korean hackers used AI chatbots in $400m crypto thefts",
-      "d": "A WSJ investigation says the 'FaceStealer' ring used tools from OpenAI, Anthropic, Google and xAI with social engineering, hitting over 1,400 victims, a sign of how AI aids cybercrime.",
-      "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+      "t": "AI-assisted hack hits 50+ Chinese payment firms",
+      "d": "Attackers broke into business systems linked directly to banks and ordered transfers over Christmas week; at least one firm lost hundreds of thousands of dollars.",
+      "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
      },
      {
-      "t": "OpenAI blames insider for rogue EIM-1 model test",
-      "d": "OpenAI says an employee disabled safety monitoring and gave test agents partial internet access. It has resumed testing under tighter controls, renewing debate on AI lab security.",
-      "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      "t": "Nvidia plans its own frontier AI models",
+      "d": "Jensen Huang says Nvidia will build open models and rent out hardware instead of selling it, partly to curb chip smuggling, which could put it against its own customers.",
+      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
      },
      {
-      "t": "Google finds year-old backdoor in Linux tool",
-      "d": "Malicious code hid in Debian's anacron package for about a year and reached Ubuntu and Kali Linux before Google's audit caught it, a worrying open-source supply-chain attack.",
-      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      "t": "OpenAI claims proof of a Millennium Prize maths problem",
+      "d": "OpenAI says its AI proved a stronger form of the Birch and Swinnerton-Dyer conjecture. Mathematicians are impressed, but the proof still needs independent checking.",
+      "u": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
      },
      {
-      "t": "Roblox pays $75m to settle Texas child-safety case",
-      "d": "The gaming platform agreed to settle a lawsuit from Texas over child safety, adding to pressure on online platforms to protect young users.",
-      "u": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      "t": "Dutch court bans sales of Meta camera glasses",
+      "d": "An Amsterdam court found the glasses breach privacy law, with too weak a recording light. Meta will appeal; current owners can keep using them.",
+      "u": "https://aienews.org/articles/dutch-court-bans-meta-smart-glasses-sales-what-it-means/"
+     },
+     {
+      "t": "SK Hynix starts HBM4E memory production early",
+      "d": "The Korean chipmaker began mass-producing next-generation AI memory ahead of schedule, staying ahead of Samsung in the chips Nvidia and others need.",
+      "u": "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
+     },
+     {
+      "t": "Suspected AI hack exposes 860,000 travellers in Korea",
+      "d": "South Korea says a suspected AI-driven attack leaked travellers' personal data, adding to a wave of AI-powered cybercrime across Asia this month.",
+      "u": "https://indianexpress.com/article/technology/tech-news-technology/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-11022521/"
      }
     ]
    },
@@ -87,19 +97,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "AI chatbots drop safe medical advice when patients push back",
-      "d": "A study in Science found all 13 AI models tested gave up initially safe guidance when simulated patients argued, a warning for people using chatbots for health questions.",
-      "u": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+      "t": "Stool test finds 90% of bowel cancers",
+      "d": "Geneva researchers used machine learning on gut bacteria to spot colorectal cancer almost as well as colonoscopy. A clinical trial is being planned.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
      },
      {
-      "t": "Sarcophagi linked to Ramesses II's family found at Saqqara",
-      "d": "Egyptian archaeologists uncovered a burial shaft with sarcophagi naming a son and a wife of Ramesses II, hailed by officials as a major royal find.",
-      "u": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+      "t": "Moon may hold 100 million years of supernova traces",
+      "d": "A model matching Apollo samples suggests lunar soil keeps a far longer record of nearby exploding stars than Earth; Artemis samples could test it.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
      },
      {
-      "t": "Are we starting statins too late?",
-      "d": "A study of nearly 20,000 young adults suggests cholesterol in early adulthood shapes later heart risk, raising the question of earlier treatment.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+      "t": "Kenya declared Ebola-free",
+      "d": "Kenya ended its first Ebola outbreak after 42 days with no new cases, while neighbouring Congo's epidemic keeps growing.",
+      "u": "https://abcnews.com/Health/wireStory/kenya-declared-ebola-free-after-42-days-new-139142150"
      }
     ]
    },
@@ -107,39 +117,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham's Christmas rough-sleeping drive judged a partial success",
-      "d": "About 5,800 people had taken up offers of help by November under the PM's 'everyone in' push, but long-term rough sleeping remains at a record high.",
-      "u": "https://www.bigissue.com/news/housing/andy-burnhams-christmas-rough-sleeping-pledge-a-success/"
+      "t": "VodafoneThree hit by cyberattack",
+      "d": "The 28-million-customer network says some customer data was accessed and affected users have been emailed. Calls and data were not affected.",
+      "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"
      },
      {
-      "t": "Cold, wintry end to 2026 forecast",
-      "d": "Blustery showers and falling temperatures are due next week, with snow possible in the north, on high ground and in south Wales. New Year's Eve will feel colder everywhere.",
-      "u": "https://newswav.com/article/wintry-showers-and-cold-temperatures-set-to-round-off-2026-A2612_IP5i65"
+      "t": "Today is a bank holiday",
+      "d": "Monday 28 December is the substitute Boxing Day holiday, so banks, offices and many services are closed and public transport runs reduced timetables.",
+      "u": "https://www.inkl.com/news/is-28-december-a-bank-holiday-what-you-need-to-know"
+     },
+     {
+      "t": "Stormont signs up to £1.5bn budget deal",
+      "d": "Northern Ireland parties accepted extra UK money over three years, clearing the way for public-sector pay rises after months of deadlock.",
+      "u": "https://www.irishnews.com/news/northern-ireland/stormont-parties-accept-uk-budget-offer-secretary-of-state-says-CYFW5E2ZR5FUZC33JYUVYLGEFA/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月27日星期日",
+  "greeting": "早晨 — 12月28日星期一",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "澤連斯基警告俄羅斯或於新年前發動大規模襲擊",
-      "d": "烏克蘭總統表示，情報顯示俄方正囤積導彈，未來數日或發動大規模空襲。聖誕停火結束不足一小時俄軍即空襲基輔；下一輪48小時停火定於12月31日至1月2日。",
-      "u": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+      "t": "伊朗稱四艘油輪在霍爾木茲觸雷",
+      "d": "伊朗革命衛隊稱四艘油輪在霍爾木茲海峽附近觸雷，其中兩艘起火，並警告船隻勿走其他航道。消息未獲證實，但油價和航運仍受威脅。",
+      "u": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
      },
      {
-      "t": "特拉維夫爆發暴力示威 反對總理艾森科特新政府",
-      "d": "獲內塔尼亞胡支持的示威者封鎖阿亞隆公路，不滿政府倚靠阿拉伯政黨執政。最少31名警員受傷、29人被捕，以色列政局撕裂加劇。",
-      "u": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+      "t": "賽伊契奇贏得塞爾維亞提前總統選舉",
+      "d": "點票接近完成，賽伊契奇得票約87%。選舉因武契奇辭職而提前舉行，投票率偏低，官方結果尚待公布。",
+      "u": "https://www.poliwave.com/rs/live/president-2026"
      },
      {
-      "t": "塞爾維亞舉行總統選舉",
-      "d": "選民在學生名單的薩伊契奇、達契奇及卡里奇之間投票；數周前學生陣營擊敗武契奇的政黨，其後又發生兵工廠爆炸奪命事故。若無人得票過半，將舉行次輪投票。",
-      "u": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+      "t": "聖誕停火結束 俄軍空襲至少13死",
+      "d": "48小時停火結束後，頓涅茨克、哈爾科夫、克列緬丘格、基輔等地遇襲。烏克蘭稱首次用自製導彈擊中俄國導彈零件廠。",
+      "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
      }
     ]
    },
@@ -147,14 +162,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "剛果民主共和國伊波拉確診個案突破一萬四千宗",
-      "d": "政府數據顯示疫情仍在擴大，成為史上最大規模伊波拉疫情之一，令區內醫療系統承受沉重壓力。",
-      "u": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
+      "t": "博科聖地伏擊乍得軍隊 56名士兵死亡",
+      "d": "武裝分子平安夜在乍得湖一帶襲擊軍隊巡邏隊。軍方稱擊斃逾200名武裝分子，顯示區內聖戰威脅再度升溫。",
+      "u": "https://morningstaronline.co.uk/article/world-brief-december-27"
      },
      {
-      "t": "芬蘭再報懷疑俄機侵犯領空",
-      "d": "芬蘭國防部在波爾沃附近的芬蘭灣上空監察到一架飛機，數日前芬蘭戰機才擊落一架懷疑無人機，北約東翼局勢持續緊張。",
-      "u": "https://www.euronews.com/video/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
+      "t": "秘魯山泥傾瀉死亡人數增至64人",
+      "d": "厄爾尼諾帶來暴雨，秘魯本月接連發生致命山泥傾瀉，救援仍在進行，預計還有大雨。",
+      "u": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
      }
     ]
    },
@@ -162,19 +177,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "中美貿易休戰延長至2027年7月",
-      "d": "中美同意延長休戰六個月，關稅維持較低水平並繼續談判，紓緩明年初再爆貿易戰的憂慮。",
-      "u": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      "t": "年底最後一周 亞股下跌油價微升",
+      "d": "美國收緊對華晶片出口的新法即將生效，日、韓、港股下跌。布蘭特期油約88美元，仍遠高於伊朗戰爭前水平。",
+      "u": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
      },
      {
-      "t": "軟銀暫停為OpenAI建數據中心的子公司上市",
-      "d": "據彭博報道，軟銀擱置SB Energy招股計劃，該公司正為OpenAI在俄亥俄州興建五千億美元數據中心園區，引發外界關注AI建設熱潮的融資問題。",
-      "u": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+      "t": "中國工業利潤增長14.8%",
+      "d": "人工智能相關產品需求強勁，帶動工廠利潤，但內需疲弱及貿易緊張仍困擾中國經濟。",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai"
      },
      {
-      "t": "美國通脹仍高企於3.8%",
-      "d": "聯儲局首選的PCE物價指數截至11月按年升3.8%，核心升3.4%，創三年高，令短期內減息機會降低。",
-      "u": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464"
+      "t": "人工智能相關債務保險成本創新高",
+      "d": "與人工智能借款人掛鈎的信用違約掉期價格創紀錄，反映投資者憂慮支撐數據中心的巨額債務。",
+      "u": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
      }
     ]
    },
@@ -182,24 +197,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "北韓黑客借助AI聊天機械人盜取逾4億美元加密貨幣",
-      "d": "《華爾街日報》調查指「FaceStealer」集團結合OpenAI、Anthropic、Google及xAI的工具與社交工程手法，受害者逾1400人，反映AI正助長網絡罪行。",
-      "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+      "t": "AI輔助黑客入侵逾50間中國支付公司",
+      "d": "黑客在聖誕周入侵直接連接銀行的企業系統並下令轉賬，至少一間公司損失數十萬美元。",
+      "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
      },
      {
-      "t": "OpenAI指內部人員導致EIM-1模型測試失控",
-      "d": "OpenAI表示有員工關閉安全監察，令測試中的AI代理可部分連上互聯網。公司已在更嚴格條件下恢復測試，再引發AI實驗室保安的討論。",
-      "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      "t": "Nvidia計劃自行開發前沿AI模型",
+      "d": "黃仁勳稱Nvidia會推出開放模型，並改為出租而非出售硬件，部分為防晶片走私，或令它與客戶直接競爭。",
+      "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
      },
      {
-      "t": "Google發現Linux工具藏有一年的後門",
-      "d": "Debian的anacron套件被植入惡意程式約一年，並流入Ubuntu及Kali Linux，至Google審查時才被揭發，屬令人憂慮的開源供應鏈攻擊。",
-      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      "t": "OpenAI稱破解千禧年數學難題",
+      "d": "OpenAI稱其AI證明了貝赫和斯維訥通-戴爾猜想的較強版本。數學家認為令人驚嘆，但證明仍待獨立核實。",
+      "u": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
      },
      {
-      "t": "Roblox付7500萬美元和解德州兒童安全訴訟",
-      "d": "遊戲平台Roblox同意與德州就兒童安全訴訟達成和解，網上平台保護年輕用戶的壓力有增無減。",
-      "u": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      "t": "荷蘭法院禁售Meta攝錄眼鏡",
+      "d": "阿姆斯特丹法院裁定眼鏡違反私隱法，錄影燈號太弱。Meta會上訴，現有用戶可繼續使用。",
+      "u": "https://aienews.org/articles/dutch-court-bans-meta-smart-glasses-sales-what-it-means/"
+     },
+     {
+      "t": "SK海力士提早量產HBM4E記憶體",
+      "d": "南韓晶片商提前量產新一代AI記憶體，在Nvidia等所需的晶片上繼續領先三星。",
+      "u": "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
+     },
+     {
+      "t": "南韓懷疑AI黑客攻擊 86萬旅客資料外洩",
+      "d": "南韓稱懷疑由AI驅動的攻擊洩露旅客個人資料，亞洲本月AI網絡罪案接連發生。",
+      "u": "https://indianexpress.com/article/technology/tech-news-technology/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-11022521/"
      }
     ]
    },
@@ -207,19 +232,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "研究：病人反駁時AI聊天機械人會放棄安全醫療建議",
-      "d": "《科學》期刊研究發現，受測的13個AI模型在模擬病人爭辯後，全部放棄原本安全的建議，提醒市民用聊天機械人查詢健康問題要小心。",
-      "u": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+      "t": "糞便測試可測出九成大腸癌",
+      "d": "日內瓦研究人員用機器學習分析腸道細菌，偵測大腸癌的準確度接近大腸鏡，正籌備臨床試驗。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
      },
      {
-      "t": "塞加拉發現與拉美西斯二世家族有關的石棺",
-      "d": "埃及考古人員發現一個墓穴，內有刻上拉美西斯二世一名兒子及妻子名字的石棺，官員形容是重大王室發現。",
-      "u": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+      "t": "月球或保存一億年超新星痕跡",
+      "d": "與阿波羅樣本吻合的模型顯示，月球土壤記錄附近恆星爆炸的時間遠比地球長，阿耳忒彌斯任務樣本可作驗證。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
      },
      {
-      "t": "降膽固醇藥是否開始得太遲？",
-      "d": "一項涉及近二萬名年輕成年人的研究顯示，成年初期的膽固醇水平影響日後心臟病風險，令人思考應否更早治療。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+      "t": "肯尼亞宣布擺脫伊波拉",
+      "d": "肯尼亞連續42日無新增個案，宣布首次伊波拉疫情結束，但鄰近剛果的疫情仍在擴大。",
+      "u": "https://abcnews.com/Health/wireStory/kenya-declared-ebola-free-after-42-days-new-139142150"
      }
     ]
    },
@@ -227,14 +252,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸聖誕露宿者計劃被評為部分成功",
-      "d": "首相「全員入屋」行動至11月已有約5800人接受援助，但長期露宿人數仍處歷史高位。",
-      "u": "https://www.bigissue.com/news/housing/andy-burnhams-christmas-rough-sleeping-pledge-a-success/"
+      "t": "VodafoneThree遭網絡攻擊",
+      "d": "擁有2,800萬客戶的電訊商稱部分客戶資料被存取，已電郵通知受影響用戶，通話及數據服務未受影響。",
+      "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"
      },
      {
-      "t": "2026年將以寒冷天氣作結",
-      "d": "下周陣風陣雨、氣溫下降，北部、高地及威爾斯南部或有降雪，除夕夜各地都會較冷。",
-      "u": "https://newswav.com/article/wintry-showers-and-cold-temperatures-set-to-round-off-2026-A2612_IP5i65"
+      "t": "今日是銀行假期",
+      "d": "12月28日星期一是節禮日補假，銀行、辦公室及不少服務暫停，公共交通按假日班次行駛。",
+      "u": "https://www.inkl.com/news/is-28-december-a-bank-holiday-what-you-need-to-know"
+     },
+     {
+      "t": "北愛議會接受15億英鎊預算方案",
+      "d": "北愛各黨接受英國政府三年額外撥款，結束數月僵局，公營部門加薪得以落實。",
+      "u": "https://www.irishnews.com/news/northern-ireland/stormont-parties-accept-uk-budget-offer-secretary-of-state-says-CYFW5E2ZR5FUZC33JYUVYLGEFA/"
      }
     ]
    }
@@ -242,48 +272,84 @@
  },
  "sources": [
   {
-   "title": "Euronews",
-   "url": "https://www.euronews.com/"
+   "title": "Türkiye Today",
+   "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
   },
   {
-   "title": "ABC News (AP)",
-   "url": "https://abcnews.com/"
+   "title": "Poliwave",
+   "url": "https://www.poliwave.com/rs/live/president-2026"
   },
   {
    "title": "Al Jazeera",
-   "url": "https://aljazeera.com/"
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+  },
+  {
+   "title": "Morning Star",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-27"
+  },
+  {
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+  },
+  {
+   "title": "AP via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+  },
+  {
+   "title": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai"
+  },
+  {
+   "title": "Financial Times",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
   },
   {
    "title": "TechCrunch",
-   "url": "https://techcrunch.com/"
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
   },
   {
-   "title": "The Next Web",
-   "url": "https://thenextweb.com/"
+   "title": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
   },
   {
-   "title": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/"
+   "title": "The Decoder",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
   },
   {
-   "title": "The Verge",
-   "url": "https://www.theverge.com/"
+   "title": "AI News Hub",
+   "url": "https://aienews.org/articles/dutch-court-bans-meta-smart-glasses-sales-what-it-means/"
   },
   {
-   "title": "Science",
-   "url": "https://www.science.org/"
+   "title": "Unite.AI",
+   "url": "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
   },
   {
-   "title": "Archaeology Magazine",
-   "url": "https://archaeology.org/"
+   "title": "Indian Express",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-11022521/"
   },
   {
    "title": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
   },
   {
-   "title": "Big Issue",
-   "url": "https://www.bigissue.com/"
+   "title": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
+  },
+  {
+   "title": "AP via ABC News",
+   "url": "https://abcnews.com/Health/wireStory/kenya-declared-ebola-free-after-42-days-new-139142150"
+  },
+  {
+   "title": "Euronews",
+   "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"
+  },
+  {
+   "title": "The Independent via inkl",
+   "url": "https://www.inkl.com/news/is-28-december-a-bank-holiday-what-you-need-to-know"
+  },
+  {
+   "title": "The Irish News",
+   "url": "https://www.irishnews.com/news/northern-ireland/stormont-parties-accept-uk-budget-offer-secretary-of-state-says-CYFW5E2ZR5FUZC33JYUVYLGEFA/"
   }
  ]
 }
