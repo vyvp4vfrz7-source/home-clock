@@ -1,70 +1,60 @@
 {
-  "date": "2026-12-27",
-  "updated": "2026-12-27T05:13:05+00:00",
-  "id": "secrets-of-our-dna-turi-king",
-  "t": "The Secrets of Our DNA: How Genetics Has Changed the World",
-  "tz": "我們DNA的秘密：遺傳學如何改變世界",
+  "date": "2026-12-28",
+  "updated": "2026-12-28T05:12:46+00:00",
+  "id": "ambrosia-lee-drops-the-mic-patricia-park",
+  "t": "Ambrosia Lee Drops the Mic",
+  "tz": "Ambrosia Lee 開咪講棟篤笑",
   "tz_note": "暫譯",
-  "a": "Turi King",
-  "published": "28 May 2026",
-  "publisher": "Doubleday (Transworld, UK); US edition Nov 2026",
-  "pages": 480,
+  "a": "Patricia Park",
+  "published": "28 Apr 2026",
+  "publisher": "Crown Books for Young Readers (US; available in the UK as an import)",
+  "pages": 304,
+  "age": "14+",
   "isbn": [
-    "9780857529107",
-    "9798897102402"
+    "9798217029761"
   ],
-  "cover_url": "https://cdn.penguin.co.uk/dam-assets/books/9781529194593/9781529194593-jacket-large.jpg",
-  "tag": "科學",
-  "en": "Turi King is the geneticist who confirmed that a skeleton found under a Leicester car park was King Richard III. In this lively book she tells the true stories behind DNA science: how genetic fingerprinting was first used to reunite a family, how it now catches criminals and frees the innocent, and how one baffling 'phantom' suspect turned out to be a factory worker who packed the swabs. She also covers Dolly the sheep, fake dinosaur DNA, ancestry tests and gene editing, and explains clearly what DNA can and cannot tell us. Great for curious teens interested in forensics, history or biology.",
-  "zh": "Turi King 係幫手確認萊斯特停車場下面嗰副骸骨就係英王理查三世嘅遺傳學家。呢本書用一個個真實故事講DNA科學：DNA指紋第一次用嚟幫一家人團聚；點樣捉到犯人、還無辜者清白；仲有一個橫跨歐洲嘅「幽靈疑犯」，原來只係包裝棉棒嘅工廠工人。書入面亦講到複製羊Dolly、假恐龍DNA、祖源測試同基因編輯，清楚話你知DNA可以同唔可以話到你知啲乜。啱晒鍾意鑑證、歷史或者生物嘅年輕讀者。",
+  "cover_url": "https://images3.penguinrandomhouse.com/smedia/9798217029761",
+  "tag": "小說",
+  "en": "Ambrosia \"Brosh\" Lee was a Korean American child star until a TV network dropped her at 13 for gaining weight. Now 16, the auditions have dried up, her ex Liam is famous, and her dad is getting remarried. After a chance meeting outside a comedy club, stand-up comic Teddy Yoon pushes her to try an open mic. Brosh learns to write jokes out of her own life, from body-shaming to Korean stereotypes, and starts to find her own voice, until a big role that demands weight loss tests everything. Told in scripts, texts, diary entries and comedy sets, it is a sharp, funny read for teens who love performing.",
+  "zh": "Brosh Lee 係韓裔美國童星，13歲因為發育肥咗俾電視台炒咗。而家佢16歲，試鏡次次落空，前度 Liam 越嚟越紅，爸爸仲要再婚。佢喺喜劇場外撞到棟篤笑演員 Teddy Yoon，俾佢鼓勵上台試 open mic。Brosh 將身材被取笑、韓國人刻板印象等經歷寫成笑話，慢慢搵返自己把聲，但一個要佢減肥嘅大角色又令佢左右為難。全書夾雜劇本、短訊同日記，輕鬆好笑，啱鍾意表演嘅青少年。",
   "reviews": [
     {
-      "src": "New Scientist (via LoveReading)",
-      "d": "Picked as one of its best new science books of May 2026 and called an insider's must-read.",
-      "dz": "獲選為2026年5月最佳新科學書之一，稱為內行人必讀之作。",
-      "url": "https://www.lovereading.co.uk/book/9780857529107/isbn/The-Secrets-of-Our-DNA-by-Turi-King.html"
+      "src": "Kirkus Reviews",
+      "d": "Starred review: an inspiring, funny and charming story, full of grit and a heroine who takes charge of her own life.",
+      "dz": "星級書評：勵志、好笑又迷人，女主角有膽識、自己話事。",
+      "url": "https://www.kirkusreviews.com/book-reviews/patricia-park/ambrosia-lee-drops-the-mic/print/"
     },
     {
-      "src": "Blackwell's",
-      "d": "A case-by-case tour from the O. J. Simpson trial to fake dinosaur DNA, arguing that your genes are not your destiny.",
-      "dz": "由辛普森案講到假恐龍DNA，逐個案例拆解，強調基因唔等於命運。",
-      "url": "https://blackwells.co.uk/bookshop/product/9780857529107"
+      "src": "Publishers Weekly",
+      "d": "Starred review: a searing yet funny and empowering novel about fame, body image and finding your voice.",
+      "dz": "星級書評：辛辣又好笑，講成名、身形同搵返自己把聲，令人振奮。",
+      "url": "https://www.publishersweekly.com/9798217029761"
     },
     {
-      "src": "The Scientist",
-      "d": "Shows both the power and the limits of DNA, using gripping cases like the 'Phantom of Heilbronn' to bust common myths.",
-      "dz": "用「海爾布隆幽靈」等案例，講清DNA嘅威力同局限，破解常見誤解。",
-      "url": "https://www.the-scientist.com/a-geneticist-tells-the-secrets-of-dna-through-stories-75238"
-    },
-    {
-      "src": "Next Big Idea Club",
-      "d": "Named among the 10 best science books of 2026.",
-      "dz": "入選2026年十大最佳科學書。",
-      "url": "https://nextbigideaclub.com/magazine/10-best-science-books-2026/62212/"
+      "src": "School Library Journal (via publisher)",
+      "d": "Smart and funny, and quietly very hard to put down.",
+      "dz": "聰明又搞笑，唔知不覺就放唔低。",
+      "url": "https://www.penguinrandomhouse.com/books/781048/ambrosia-lee-drops-the-mic-by-patricia-park"
     }
   ],
-  "ken": "Real crime-lab stories and a lost king: science that reads like a detective series.",
-  "kzh": "真實鑑證案件加失落嘅國王，讀科學好似睇偵探劇咁過癮。",
+  "ken": "A laugh-out-loud story about turning the things people mock you for into your best material.",
+  "kzh": "將人哋笑你嘅嘢變成你最好嘅笑料，睇到笑出聲。",
   "sources": [
     {
-      "title": "Penguin UK: The Secrets of our DNA",
-      "url": "https://www.penguin.co.uk/books/451852/the-secrets-of-our-dna-by-king-professor-turi/9780857529107"
+      "title": "Kirkus Reviews: Ambrosia Lee Drops the Mic",
+      "url": "https://www.kirkusreviews.com/book-reviews/patricia-park/ambrosia-lee-drops-the-mic/print/"
     },
     {
-      "title": "Blackwell's: The Secrets of Our DNA",
-      "url": "https://blackwells.co.uk/bookshop/product/9780857529107"
+      "title": "Publishers Weekly review",
+      "url": "https://www.publishersweekly.com/9798217029761"
     },
     {
-      "title": "The Scientist: A geneticist tells the secrets of DNA through stories",
-      "url": "https://www.the-scientist.com/a-geneticist-tells-the-secrets-of-dna-through-stories-75238"
+      "title": "Penguin Random House book page",
+      "url": "https://www.penguinrandomhouse.com/books/781048/ambrosia-lee-drops-the-mic-by-patricia-park"
     },
     {
-      "title": "LoveReading: The Secrets of Our DNA",
-      "url": "https://www.lovereading.co.uk/book/9780857529107/isbn/The-Secrets-of-Our-DNA-by-Turi-King.html"
-    },
-    {
-      "title": "Next Big Idea Club: The 10 Best Science Books of 2026",
-      "url": "https://nextbigideaclub.com/magazine/10-best-science-books-2026/62212/"
+      "title": "Book Riot: The best YA books of 2026",
+      "url": "https://bookriot.com/the-best-ya-books-of-2026/"
     }
   ]
 }
