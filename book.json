@@ -1,60 +1,65 @@
 {
- "date": "2026-12-28",
- "updated": "2026-12-28T05:12:46+00:00",
- "id": "ambrosia-lee-drops-the-mic-patricia-park",
- "t": "Ambrosia Lee Drops the Mic",
- "tz": "Ambrosia Lee 開咪講棟篤笑",
+ "date": "2026-12-29",
+ "updated": "2026-12-29T05:24:00+00:00",
+ "id": "scorpion-deep-cg-drews",
+ "t": "Scorpion Deep",
+ "tz": "天蠍深淵",
  "tz_note": "暫譯",
- "a": "Patricia Park",
- "published": "28 Apr 2026",
- "publisher": "Crown Books for Young Readers (US; available in the UK as an import)",
- "pages": 304,
- "age": "14+",
+ "a": "CG Drews",
+ "published": "29 Oct 2026",
+ "publisher": "Hachette Children's Group (UK); Feiwel & Friends (US)",
+ "pages": 352,
+ "age": "15+",
  "isbn": [
-  "9798217029761"
+  "9781444983999",
+  "9781250376312"
  ],
- "cover_url": "https://images3.penguinrandomhouse.com/smedia/9798217029761",
+ "cover_url": "https://cdn.waterstones.com/bookjackets/large/9781/4449/9781444983999.jpg",
  "tag": "小說",
- "en": "Ambrosia \"Brosh\" Lee was a Korean American child star until a TV network dropped her at 13 for gaining weight. Now 16, the auditions have dried up, her ex Liam is famous, and her dad is getting remarried. After a chance meeting outside a comedy club, stand-up comic Teddy Yoon pushes her to try an open mic. Brosh learns to write jokes out of her own life, from body-shaming to Korean stereotypes, and starts to find her own voice, until a big role that demands weight loss tests everything. Told in scripts, texts, diary entries and comedy sets, it is a sharp, funny read for teens who love performing.",
- "zh": "Brosh Lee 係韓裔美國童星，13歲因為發育肥咗俾電視台炒咗。而家佢16歲，試鏡次次落空，前度 Liam 越嚟越紅，爸爸仲要再婚。佢喺喜劇場外撞到棟篤笑演員 Teddy Yoon，俾佢鼓勵上台試 open mic。Brosh 將身材被取笑、韓國人刻板印象等經歷寫成笑話，慢慢搵返自己把聲，但一個要佢減肥嘅大角色又令佢左右為難。全書夾雜劇本、短訊同日記，輕鬆好笑，啱鍾意表演嘅青少年。",
+ "en": "On Kelcarrow, a damp, half-forgotten island off the coast of Maine, Jonathan Covey is left behind when his friends head off to college. Lonely and struggling at home, he follows an old local custom and pays a tithe to Scorpion Deep, a sea god most islanders treat as a fairy tale. The god wakes up, and becomes fixated on him. What starts as a strange, thrilling bond turns into something far more dangerous as Jonathan himself begins to change. A dark, lyrical queer horror story about loneliness, family damage and mental health, from the author of Don't Let the Forest In. Best for older teens who like their stories eerie.",
+ "zh": "Kelcarrow 係美國緬因州對開一個又濕又荒涼嘅小島。朋友全部離島讀大學，Jonathan Covey 就俾人留低，屋企又唔好過。佢跟住島上嘅老習俗，向傳說中嘅海神 Scorpion Deep 獻上祭品，點知海神真係醒咗，仲對佢著晒迷。一段又詭異又令人心跳嘅關係，慢慢變得愈嚟愈危險，Jonathan 自己都開始變得唔似人。呢本係一個黑暗而詩意嘅酷兒恐怖故事，講寂寞、家庭創傷同精神健康，作者之前寫過《Don't Let the Forest In》。內容有血腥同沉重題材，啱鍾意驚嚇故事嘅大啲嘅青少年。",
  "reviews": [
   {
-   "src": "Kirkus Reviews",
-   "d": "Starred review: an inspiring, funny and charming story, full of grit and a heroine who takes charge of her own life.",
-   "dz": "星級書評：勵志、好笑又迷人，女主角有膽識、自己話事。",
-   "url": "https://www.kirkusreviews.com/book-reviews/patricia-park/ambrosia-lee-drops-the-mic/print/"
+   "src": "FanFiAddict",
+   "d": "Gloomy island atmosphere and gruesome, gritty prose; Drews's bloodiest book yet. Wished it were longer, but you'll want to devour it in one sitting.",
+   "dz": "小島氣氛陰沉、文字血腥有力；嫌篇幅短咗啲，但會想一口氣睇完。",
+   "url": "https://fanfiaddict.com/review-scorpion-deep-by-cg-drews/"
   },
   {
-   "src": "Publishers Weekly",
-   "d": "Starred review: a searing yet funny and empowering novel about fame, body image and finding your voice.",
-   "dz": "星級書評：辛辣又好笑，講成名、身形同搵返自己把聲，令人振奮。",
-   "url": "https://www.publishersweekly.com/9798217029761"
+   "src": "Joyfully Jay",
+   "d": "4.75 stars: dark, lyrical and heartbreaking, with real humour, a frenetic climax and an ambiguous ending; heavy on despair, so take care.",
+   "dz": "4.75 星：黑暗、詩意又令人心碎，結局耐人尋味；情緒沉重。",
+   "url": "https://joyfullyjay.com/2026/11/review-scorpion-deep-by-c-g-drews/"
   },
   {
-   "src": "School Library Journal (via publisher)",
-   "d": "Smart and funny, and quietly very hard to put down.",
-   "dz": "聰明又搞笑，唔知不覺就放唔低。",
-   "url": "https://www.penguinrandomhouse.com/books/781048/ambrosia-lee-drops-the-mic-by-patricia-park"
+   "src": "School Reading List (on Waterstones)",
+   "d": "A startling, dark but rewarding YA horror mixing sea myths, obsession and queer romance.",
+   "dz": "驚人又黑暗，但好值得一讀；混合海洋神話、迷戀同酷兒愛情。",
+   "url": "https://www.waterstones.com/book/9781444983999"
   }
  ],
- "ken": "A laugh-out-loud story about turning the things people mock you for into your best material.",
- "kzh": "將人哋笑你嘅嘢變成你最好嘅笑料，睇到笑出聲。",
+ "ken": "A creepy sea-god horror with gorgeous writing, and a 2026 Goodreads Choice finalist.",
+ "kzh": "文字靚、氣氛陰森嘅海神恐怖小說，入圍 2026 Goodreads Choice 獎。",
  "sources": [
   {
-   "title": "Kirkus Reviews: Ambrosia Lee Drops the Mic",
-   "url": "https://www.kirkusreviews.com/book-reviews/patricia-park/ambrosia-lee-drops-the-mic/print/"
+   "title": "CG Drews: Scorpion Deep",
+   "url": "https://www.cgdrews.com/scorpion-deep"
   },
   {
-   "title": "Publishers Weekly review",
-   "url": "https://www.publishersweekly.com/9798217029761"
+   "title": "Hachette UK: Scorpion Deep",
+   "url": "https://www.hachette.co.uk/titles/cg-drews/scorpion-deep/9781444983999/"
   },
   {
-   "title": "Penguin Random House book page",
-   "url": "https://www.penguinrandomhouse.com/books/781048/ambrosia-lee-drops-the-mic-by-patricia-park"
+   "title": "Kirkus: 30 most anticipated YA books, fall 2026",
+   "url": "https://www.kirkusreviews.com/book-lists/30-most-anticipated-young-adult-books-fall-2026/"
   },
   {
-   "title": "Book Riot: The best YA books of 2026",
-   "url": "https://bookriot.com/the-best-ya-books-of-2026/"
+   "title": "FanFiAddict review",
+   "url": "https://fanfiaddict.com/review-scorpion-deep-by-cg-drews/"
+  },
+  {
+   "title": "Joyfully Jay review",
+   "url": "https://joyfullyjay.com/2026/11/review-scorpion-deep-by-c-g-drews/"
   }
  ]
 }
