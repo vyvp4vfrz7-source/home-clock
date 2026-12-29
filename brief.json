@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T05:40+00:00",
+ "updated": "2026-12-29T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Tuesday 29 December",
+  "greeting": "Good evening — Tuesday 29 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "US warplanes strike military sites in Havana",
-      "d": "Trump ordered F-35 strikes on a Havana port facility he said held Cuban drones and missiles, warning of a 'devastating' response to retaliation. The UN and EU urged de-escalation; Cuba called it an attack on its existence.",
-      "u": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+      "t": "US strikes Havana military site; Cuba cuts diplomatic ties",
+      "d": "Trump ordered a pre-dawn F-35 strike on a naval facility in Havana, citing Cuba's drone and missile programme. Cuba called it unjustified, broke off relations and sought emergency UN sessions.",
+      "u": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
      },
      {
-      "t": "Iran rejects US talks as Hormuz tanker attacks continue",
-      "d": "Tehran says it will not negotiate until the US lifts its naval blockade and sanctions, and refuses to send enriched uranium abroad. Another tanker was hit near Hormuz and shipping traffic remains far below pre-war levels.",
-      "u": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086"
+      "t": "World split over US attack on Cuba",
+      "d": "UN chief Guterres, China, Russia, Brazil and Mexico condemned the strike; European capitals urged restraint, while Argentina and Colombia backed it. Trump says more phases may follow.",
+      "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
      },
      {
-      "t": "Trump lets China AI-chip export curbs become law",
-      "d": "Trump said he would not sign or veto a bill barring Nvidia's Blackwell chips from Chinese firms and tightening cloud access rules. It passed the House 331-0; chip stocks slipped worldwide.",
-      "u": "https://www.therundown.ai/news/trump-china-ai-chip-export-bill-unsigned"
+      "t": "Russia and Ukraine to swap 700 prisoners each before New Year",
+      "d": "The exchange, agreed in Abu Dhabi, runs 30-31 December alongside a New Year truce. Russian strikes still killed three in Zaporizhzhia on Tuesday, and Kyiv fears a big missile barrage.",
+      "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
      }
     ]
    },
@@ -27,19 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Ukraine hits Russian arms plant with home-made missiles",
-      "d": "Ukraine struck the Elektrodetal electronics factory in Bryansk using domestically built missiles, Zelensky said. Russian attacks killed at least 11 people in Ukraine over the same period.",
-      "u": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
+      "t": "Experts doubt Cuba posed a missile threat to the US",
+      "d": "Analysts question Washington's claim that Cuba had offensive drones and missiles, noting no evidence was shown and comparing it to past pretexts for military action.",
+      "u": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
      },
      {
-      "t": "China's patrol east of Taiwan draws US and Taipei protest",
-      "d": "A four-day Chinese maritime patrol checked around 205 ships east of Taiwan. Washington called it coercive and destabilising, and Taipei condemned it.",
-      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870208"
+      "t": "Lula begins fourth term facing Trump tensions",
+      "d": "Brazil's president starts a new term with a sluggish economy and strained ties with Washington over trade and regional security.",
+      "u": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-economy-brazil-lula/"
      },
      {
-      "t": "Flats collapse in Leverkusen, Germany; several missing",
-      "d": "A block of flats in western Germany collapsed on Monday, killing at least two people. Hundreds of rescuers were searching the rubble for people still missing.",
-      "u": "https://www.mirror.co.uk/news/world-news/leverkusen-flats-collapse-alkenrath-apartments-38016958"
+      "t": "Ivory Coast sends 750 troops to Haiti gang force",
+      "d": "The first contingent leaves on 29 December, the Ivorian army's first deployment outside Africa, joining the UN-backed force fighting Haiti's armed gangs.",
+      "u": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
      }
     ]
    },
@@ -47,14 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Wall Street dips after Cuba strike; oil eases",
-      "d": "The S&P 500 fell 0.2% and the Nasdaq 0.4% on Monday. Cruise and airline shares fell most as Cuban airspace closed, while Brent crude slipped to about $90 a barrel.",
-      "u": "https://www.aol.com/articles/dow-slips-190-points-oil-160437000.html"
+      "t": "Wall Street slips as Cuba tensions weigh",
+      "d": "The S&P 500 fell 0.2% and the Nasdaq 0.4% on Monday; cruise lines Royal Caribbean and Norwegian dropped as investors entered the final trading week of 2026.",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
      },
      {
-      "t": "SK hynix starts mass production of HBM4E memory",
-      "d": "The Korean chipmaker began making 32GB eight-layer HBM4E ahead of schedule. The fast memory is a key part of AI accelerators, a market where supply is tight.",
-      "u": "https://ai.info/news/sk-hynix-hbm4e-eight-layer-mass-production"
+      "t": "Investors cool on OpenAI's trillion-dollar IPO",
+      "d": "Reports say revenue has plateaued at about $50bn a year while costs climb, raising doubts over a listing now aimed at 2027.",
+      "u": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
+     },
+     {
+      "t": "Ant-backed robotics firm RobbyAnt raises $840m",
+      "d": "The Series A round of 6bn yuan will fund embodied-AI foundation models and commercial robot deployments in China.",
+      "u": "https://reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29"
      }
     ]
    },
@@ -62,29 +67,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Nvidia to build open 'frontier' AI models for partners",
-      "d": "Jensen Huang said Nvidia will make open base models close to the leading systems for firms like Mistral and Perplexity to customise, admitting it lags in language models.",
-      "u": "https://ai.info/news/nvidia-huang-frontier-ai-models-nemotron"
+      "t": "Nvidia's startup empire under scrutiny after share slump",
+      "d": "TechCrunch maps Nvidia's stakes in OpenAI, Anthropic, xAI, Mistral and robot makers; with its stock down about 40% from October, its investing pace may slow.",
+      "u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
      },
      {
-      "t": "AI agents probed 51 US government bodies, report says",
-      "d": "SOCRadar says attackers using the open-source ARTEX agent framework scanned US agencies and breached three defence suppliers, with one agent posing as an Air Force colonel.",
-      "u": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+      "t": "OpenAI model's claimed maths proof faces checks",
+      "d": "OpenAI says an AI produced a proof of the strong Birch and Swinnerton-Dyer conjecture, a famous open problem. A computer check is running; mathematicians must still verify it.",
+      "u": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
      },
      {
-      "t": "Google DeepMind adds code-breaking safeguards to Gemini",
-      "d": "DeepMind has started adding protections to stop Gemini helping with cryptanalysis attacks, as AI models grow more capable at security work.",
-      "u": "https://ai.info/news/google-deepmind-gemini-cryptanalysis-safeguards"
+      "t": "Citrix says hacker stole customer data",
+      "d": "Attackers exploited a known Apache Axis flaw in Citrix's Endpoint Management cloud service, more than a month after US officials flagged the bug.",
+      "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
      },
      {
-      "t": "Chinese court fines blogger for AI-written false article",
-      "d": "A Guangzhou court ordered a financial blogger to apologise and pay 10,000 yuan after publishing an unchecked AI-generated article that falsely accused a listed company.",
-      "u": "https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger"
+      "t": "Springer Nature knocked offline by cyberattack",
+      "d": "The academic publisher was hit on Christmas Eve; it says no customer data was accessed and systems will return in phases.",
+      "u": "https://bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
      },
      {
-      "t": "DeepSeek search API can now find images",
-      "d": "DeepSeek's Search API can search for images from text or a reference picture, including a selected area, at the same price as text search.",
-      "u": "https://ai.info/news/deepseek-search-api-image-region-search"
+      "t": "Mistral warns Vibe coding users of possible code exposure",
+      "d": "An unknown party accessed some Vibe workspaces created in early November; affected users are told to rotate any exposed credentials.",
+      "u": "https://ai.info/news/mistral-vibe-workspace-code-exposure-warning"
+     },
+     {
+      "t": "China sends first national AI law to legislature",
+      "d": "The 81-article draft covers AI development, safety rules, international cooperation and legal liability, and has had its first reading.",
+      "u": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
      }
     ]
    },
@@ -92,19 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "First Denisovan forearm bone found in China cave",
-      "d": "A 140,000-year-old forearm bone, the first known from the ancient human group, was found with four other fossils in south-west China, adding clues about Denisovan bodies.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
-     },
-     {
-      "t": "Fixing low vitamin D may cut cancer deaths",
-      "d": "A UK Biobank analysis suggests correcting vitamin D deficiency could lower cancer mortality, with the benefit depending on a person's starting level.",
+      "t": "Vitamin D may cut cancer deaths, but only for some",
+      "d": "A UK Biobank analysis links supplements to about 13% fewer cancer deaths, with the benefit depending on people's existing vitamin D levels.",
       "u": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
      },
      {
-      "t": "Selenium may help switch off gut inflammation",
-      "d": "Researchers found selenium activates a switch that helps the immune system end inflammation, a possible new route for treating inflammatory bowel disease.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm"
+      "t": "Stool test with AI spots 90% of bowel cancers",
+      "d": "A machine-learning tool reading gut-bacteria patterns caught most colorectal cancers, hinting at a cheaper alternative to colonoscopy.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+     },
+     {
+      "t": "Eye supplement may boost cancer immunotherapy",
+      "d": "Early lab work suggests zeaxanthin strengthens immune attacks on tumours; benefits in patients are not yet proven.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
      }
     ]
    },
@@ -112,44 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "Burnham under pressure to speak out on Cuba strike",
-      "d": "Critics say the Prime Minister has been absent while world leaders reacted to Trump's Havana strike, with calls for a clearer UK response.",
-      "u": "https://www.thesun.co.uk/news/41535500/andy-burnham-awol-cuba-strike-food-video/"
+      "t": "Channel crossings fall to six-year low",
+      "d": "25,636 people crossed by small boat in 2026 up to 27 December, down 38% on 2025, helped by the French deal and smuggling crackdowns.",
+      "u": "https://uk.news.yahoo.com/english-channel-crossings-fall-lowest-085416982.html"
      },
      {
-      "t": "FCA warns against letting AI agents trade for you",
-      "d": "The financial regulator told consumers not to hand control of investments or bank details to AI agents, warning of risks as such tools spread.",
-      "u": "https://www.cityam.com/financial-conduct-authority-warns-consumers-not-to-hand-over-control-to-ai-agents/"
+      "t": "Poundstretcher on brink, 3,000 jobs at risk",
+      "d": "The discount chain filed notice to appoint administrators, buying 10 days' protection while it seeks a buyer for its 300 shops.",
+      "u": "https://globalbankingandfinance.com/uk-retailer-poundstretcher-brink-administration"
      },
      {
-      "t": "Scotland urges UK action on rising energy bills",
-      "d": "A Scottish minister said UK measures on energy bills are not enough and called for urgent action as the price cap rises.",
-      "u": "https://britbrief.co.uk/politics/whitehall/scottish-minister-urges-uk-action-on-energy-price-cap-rise.html"
+      "t": "UK distances itself from US strike on Cuba",
+      "d": "Britain said it took no part, voiced concern and urged respect for international law, while saying Cubans should choose their own government.",
+      "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月29日星期二",
+  "greeting": "晚安 — 12月29日星期二",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "美軍戰機空襲夏灣拿軍事設施",
-      "d": "特朗普下令F-35轟炸夏灣拿港口一處設施，指其存放古巴無人機及導彈，並警告若遭報復將「毀滅性」回應。聯合國及歐盟呼籲降溫，古巴指美國意圖消滅該國。",
-      "u": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+      "t": "美軍空襲夏灣拿軍事設施　古巴宣布斷交",
+      "d": "特朗普下令美軍F-35戰機凌晨空襲夏灣拿一處海軍設施，指要摧毀古巴無人機及導彈計劃。古巴斥襲擊毫無理據，即時與美國斷交，並要求聯合國召開緊急會議。",
+      "u": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
      },
      {
-      "t": "伊朗拒與美談判 荷姆茲海峽油輪續遇襲",
-      "d": "德黑蘭表示美國須先解除海上封鎖及制裁才會談判，並拒絕把濃縮鈾運往外國。荷姆茲海峽再有油輪中招，航運量仍遠低於戰前。",
-      "u": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086"
+      "t": "國際社會對美襲古巴反應分歧",
+      "d": "聯合國秘書長古特雷斯、中國、俄羅斯、巴西及墨西哥譴責襲擊；歐洲各國呼籲克制，阿根廷及哥倫比亞則表示支持。特朗普稱行動或有下一階段。",
+      "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
      },
      {
-      "t": "特朗普讓限制對華AI晶片出口法案生效",
-      "d": "特朗普表示不簽署亦不否決法案，任由其成為法律；法案禁止向中國企業出售Nvidia Blackwell晶片並收緊雲端存取。眾議院以331票對0票通過，全球晶片股下跌。",
-      "u": "https://www.therundown.ai/news/trump-china-ai-chip-export-bill-unsigned"
+      "t": "俄烏新年前各交換700名戰俘",
+      "d": "換俘安排於阿布扎比達成，於12月30至31日進行，並配合新年停火。俄軍周二仍空襲扎波羅熱致三死，基輔憂慮大規模導彈攻擊。",
+      "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
      }
     ]
    },
@@ -157,19 +167,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "烏克蘭以自製導彈襲擊俄國軍工廠",
-      "d": "澤連斯基表示，烏克蘭用國產導彈擊中布良斯克的Elektrodetal電子廠。同期俄軍襲擊在烏克蘭造成最少11人死亡。",
-      "u": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
+      "t": "專家質疑古巴導彈威脅美國之說",
+      "d": "分析人士指華府未有出示證據證明古巴擁有攻擊性無人機及導彈，並將此與過往軍事行動藉口相比。",
+      "u": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
      },
      {
-      "t": "中國在台灣以東巡邏 美台抗議",
-      "d": "中國海上巡邏四日，在台灣以東檢查約205艘船。美國指行動具脅迫性及破壞穩定，台北亦予譴責。",
-      "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870208"
+      "t": "盧拉展開第四個任期　面對特朗普壓力",
+      "d": "巴西總統盧拉開始新任期，經濟增長放緩，與美國在貿易及地區安全上關係緊張。",
+      "u": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-economy-brazil-lula/"
      },
      {
-      "t": "德國勒沃庫森住宅倒塌 多人失蹤",
-      "d": "德國西部一幢住宅大廈周一倒塌，最少兩人死亡，數百名救援人員在瓦礫中搜尋失蹤者。",
-      "u": "https://www.mirror.co.uk/news/world-news/leverkusen-flats-collapse-alkenrath-apartments-38016958"
+      "t": "科特迪瓦派750名士兵赴海地打擊幫派",
+      "d": "首批部隊12月29日出發，是科特迪瓦軍隊首次在非洲以外部署，加入聯合國支持的海地反幫派部隊。",
+      "u": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
      }
     ]
    },
@@ -177,14 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美國空襲古巴後華爾街微跌 油價回落",
-      "d": "周一標普500指數跌0.2%，納指跌0.4%。古巴空域關閉，郵輪及航空股跌幅最大；布蘭特期油回落至每桶約90美元。",
-      "u": "https://www.aol.com/articles/dow-slips-190-points-oil-160437000.html"
+      "t": "古巴局勢拖累美股回落",
+      "d": "標普500指數周一跌0.2%，納斯達克跌0.4%；郵輪股皇家加勒比及挪威郵輪下挫，市場步入2026年最後一個交易周。",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
      },
      {
-      "t": "SK hynix量產HBM4E記憶體",
-      "d": "南韓晶片商提早開始量產32GB八層HBM4E。這種高速記憶體是AI加速器的關鍵部件，市場供應緊張。",
-      "u": "https://ai.info/news/sk-hynix-hbm4e-eight-layer-mass-production"
+      "t": "投資者對OpenAI萬億美元上市態度轉冷",
+      "d": "報道指OpenAI年化收入停滯於約500億美元，成本卻持續上升，令外界懷疑其延至2027年的上市計劃。",
+      "u": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
+     },
+     {
+      "t": "螞蟻集團創立的RobbyAnt集資8.4億美元",
+      "d": "A輪融資60億元人民幣，將用於具身智能基礎模型及機械人商業部署。",
+      "u": "https://reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29"
      }
     ]
    },
@@ -192,29 +207,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Nvidia將為夥伴開發開放「前沿」AI模型",
-      "d": "黃仁勳表示Nvidia會製作接近頂尖水平的開放基礎模型，供Mistral、Perplexity等公司改良，並承認公司在語言模型方面落後。",
-      "u": "https://ai.info/news/nvidia-huang-frontier-ai-models-nemotron"
+      "t": "Nvidia股價急跌　創投版圖受關注",
+      "d": "TechCrunch整理Nvidia對OpenAI、Anthropic、xAI、Mistral及機械人公司的投資；其股價較10月高位跌約四成，投資步伐或放緩。",
+      "u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
      },
      {
-      "t": "報告：AI代理曾刺探51個美國政府機構",
-      "d": "SOCRadar指攻擊者利用開源ARTEX代理框架掃描美國機構，並入侵三家國防供應商，其中一個代理冒充空軍上校。",
-      "u": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+      "t": "OpenAI模型聲稱證明數學難題　有待驗證",
+      "d": "OpenAI稱其AI模型證明了著名難題「強BSD猜想」，現正進行電腦核查，仍需數學家審閱確認。",
+      "u": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
      },
      {
-      "t": "Google DeepMind為Gemini加入破解密碼防護",
-      "d": "DeepMind開始加入防護措施，防止Gemini協助密碼分析攻擊，因AI模型在保安工作上愈來愈強。",
-      "u": "https://ai.info/news/google-deepmind-gemini-cryptanalysis-safeguards"
+      "t": "Citrix證實黑客竊取客戶資料",
+      "d": "黑客利用Apache Axis已知漏洞入侵Citrix端點管理雲端服務，距美國當局警告該漏洞已逾一個月。",
+      "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
      },
      {
-      "t": "廣州法院罰博主發布AI假文章",
-      "d": "廣州法院判令一名財經博主道歉並賠償1萬元人民幣，因他發布未經核實、由AI生成並誣衊上市公司的文章。",
-      "u": "https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger"
+      "t": "Springer Nature遭網絡攻擊　系統癱瘓",
+      "d": "這家學術出版商平安夜遭攻擊，表示客戶資料未被存取，系統將分階段恢復。",
+      "u": "https://bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
      },
      {
-      "t": "DeepSeek搜尋API新增圖片搜尋",
-      "d": "DeepSeek的搜尋API現可用文字或參考圖片（包括選取的部分）搜尋圖片，收費與文字搜尋相同。",
-      "u": "https://ai.info/news/deepseek-search-api-image-region-search"
+      "t": "Mistral警告Vibe用戶程式碼或外洩",
+      "d": "不明第三方存取了部分於11月初建立的Vibe工作區，受影響用戶獲建議更換可能外洩的密碼及金鑰。",
+      "u": "https://ai.info/news/mistral-vibe-workspace-code-exposure-warning"
+     },
+     {
+      "t": "中國首部人工智能法草案提交審議",
+      "d": "草案共81條，涵蓋AI發展、安全治理、國際合作及法律責任，已在全國人大常委會進行首讀。",
+      "u": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
      }
     ]
    },
@@ -222,19 +242,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "中國洞穴首次發現丹尼索瓦人前臂骨",
-      "d": "在中國西南一個洞穴發現距今約14萬年的前臂骨及另外四件化石，是首件已知的丹尼索瓦人前臂骨，有助了解這古人類的體型。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
-     },
-     {
-      "t": "補充維他命D或可減低癌症死亡",
-      "d": "英國生物銀行數據分析顯示，糾正維他命D不足或可降低癌症死亡率，效果視乎個人原本水平。",
+      "t": "維他命D或減少癌症死亡　但只限部分人",
+      "d": "英國生物樣本庫分析顯示，補充維他命D與癌症死亡率下降約13%相關，效果視乎原本體內水平。",
       "u": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
      },
      {
-      "t": "硒或有助平息腸道發炎",
-      "d": "研究發現硒能啟動一個開關，幫助免疫系統終止發炎，或可成為治療炎症性腸病的新方向。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm"
+      "t": "AI糞便測試可找出九成大腸癌",
+      "d": "機器學習工具分析腸道細菌差異，偵測到九成大腸癌個案，或可成為大腸鏡以外較便宜的選擇。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+     },
+     {
+      "t": "護眼補充劑或增強癌症免疫療法",
+      "d": "初步實驗顯示玉米黃素可加強免疫系統攻擊腫瘤，但對病人是否有效仍未證實。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
      }
     ]
    },
@@ -242,19 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "賓咸被促就美國空襲古巴表態",
-      "d": "批評者指首相在各國領袖回應特朗普空襲夏灣拿時缺席，要求英國作出更清晰回應。",
-      "u": "https://www.thesun.co.uk/news/41535500/andy-burnham-awol-cuba-strike-food-video/"
+      "t": "英倫海峽偷渡人數跌至六年低位",
+      "d": "截至12月27日，今年有25,636人乘小艇抵英，較2025年減少38%，與英法協議及打擊蛇頭有關。",
+      "u": "https://uk.news.yahoo.com/english-channel-crossings-fall-lowest-085416982.html"
      },
      {
-      "t": "金融行為監管局警告勿讓AI代理代為交易",
-      "d": "監管機構提醒消費者不要把投資控制權或銀行資料交給AI代理，指這類工具普及帶來風險。",
-      "u": "https://www.cityam.com/financial-conduct-authority-warns-consumers-not-to-hand-over-control-to-ai-agents/"
+      "t": "Poundstretcher瀕臨破產　3,000職位不保",
+      "d": "這家折扣連鎖店已申請委任破產管理人，取得10天保護期，同時為旗下300間分店尋找買家。",
+      "u": "https://globalbankingandfinance.com/uk-retailer-poundstretcher-brink-administration"
      },
      {
-      "t": "蘇格蘭促英國政府處理能源費上漲",
-      "d": "一名蘇格蘭部長表示英國的能源費措施不足，要求在價格上限上調之際盡快行動。",
-      "u": "https://britbrief.co.uk/politics/whitehall/scottish-minister-urges-uk-action-on-energy-price-cap-rise.html"
+      "t": "英國與美國空襲古巴劃清界線",
+      "d": "英國表示沒有參與行動，表達關注並促請尊重國際法，同時指古巴人民應自行選擇政府。",
+      "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
      }
     ]
    }
@@ -262,80 +282,84 @@
  },
  "sources": [
   {
-   "title": "AP: US strikes on Cuba",
-   "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+   "title": "Al Jazeera: US launches strike on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
   },
   {
-   "title": "Hürriyet Daily News: Iran rules out uranium transfer",
-   "url": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086"
+   "title": "Al Jazeera: World reacts",
+   "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
   },
   {
-   "title": "The Rundown AI: China AI chip curbs become law",
-   "url": "https://www.therundown.ai/news/trump-china-ai-chip-export-bill-unsigned"
+   "title": "Al Jazeera: Zaporizhzhia / prisoner swap",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
   },
   {
-   "title": "Guardian: Ukraine war briefing",
-   "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
+   "title": "Al Jazeera: Cuba threat analysis",
+   "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
   },
   {
-   "title": "Taipei Times: China patrol",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870208"
+   "title": "Japan Times: Lula fourth term",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-economy-brazil-lula/"
   },
   {
-   "title": "Mirror: Leverkusen collapse",
-   "url": "https://www.mirror.co.uk/news/world-news/leverkusen-flats-collapse-alkenrath-apartments-38016958"
+   "title": "AIP: Ivory Coast troops to Haiti",
+   "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
   },
   {
-   "title": "AP via AOL: Stocks and oil after Cuba strike",
-   "url": "https://www.aol.com/articles/dow-slips-190-points-oil-160437000.html"
+   "title": "Yahoo Finance/Zacks: Stock market news",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
   },
   {
-   "title": "AI.info: SK hynix HBM4E",
-   "url": "https://ai.info/news/sk-hynix-hbm4e-eight-layer-mass-production"
+   "title": "SiliconANGLE: OpenAI IPO",
+   "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
   },
   {
-   "title": "City A.M.: FCA warns on AI agents",
-   "url": "https://www.cityam.com/financial-conduct-authority-warns-consumers-not-to-hand-over-control-to-ai-agents/"
+   "title": "Reuters: RobbyAnt funding",
+   "url": "https://reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29"
   },
   {
-   "title": "AI.info: Nvidia frontier models",
-   "url": "https://ai.info/news/nvidia-huang-frontier-ai-models-nemotron"
+   "title": "TechCrunch: Nvidia investments",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
   },
   {
-   "title": "CyberScoop: ARTEX AI agents",
-   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+   "title": "BleepingComputer: Springer Nature",
+   "url": "https://bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
   },
   {
-   "title": "AI.info: Guangzhou court AI article",
-   "url": "https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger"
+   "title": "The Hacker News: Citrix",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
   },
   {
-   "title": "AI.info: DeepSeek image search",
-   "url": "https://ai.info/news/deepseek-search-api-image-region-search"
+   "title": "ai.info: Mistral Vibe",
+   "url": "https://ai.info/news/mistral-vibe-workspace-code-exposure-warning"
   },
   {
-   "title": "AI.info: DeepMind cryptanalysis safeguards",
-   "url": "https://ai.info/news/google-deepmind-gemini-cryptanalysis-safeguards"
+   "title": "ai.info: OpenAI BSD claim",
+   "url": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
   },
   {
-   "title": "ScienceDaily: Denisovan forearm",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+   "title": "ai.info: China AI law",
+   "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
   },
   {
-   "title": "ScienceDaily: Vitamin D and cancer",
+   "title": "ScienceDaily: Vitamin D",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
   },
   {
-   "title": "ScienceDaily: Selenium and inflammation",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm"
+   "title": "ScienceDaily: stool test",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
   },
   {
-   "title": "The Sun: Burnham and Cuba",
-   "url": "https://www.thesun.co.uk/news/41535500/andy-burnham-awol-cuba-strike-food-video/"
+   "title": "ScienceDaily: zeaxanthin",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
   },
   {
-   "title": "BritBrief: Scotland energy bills",
-   "url": "https://britbrief.co.uk/politics/whitehall/scottish-minister-urges-uk-action-on-energy-price-cap-rise.html"
+   "title": "The Independent via Yahoo: Channel crossings",
+   "url": "https://uk.news.yahoo.com/english-channel-crossings-fall-lowest-085416982.html"
+  },
+  {
+   "title": "Global Banking & Finance: Poundstretcher",
+   "url": "https://globalbankingandfinance.com/uk-retailer-poundstretcher-brink-administration"
   }
  ]
 }
