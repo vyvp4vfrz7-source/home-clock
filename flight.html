@@ -245,7 +245,8 @@ function drawEstMap() {
     LEST.seen.setLatLng(EST.from); LEST.seenTip.setLatLng(EST.from);
     LEST.plane.setLatLng(here).setIcon(L.divIcon({ className: 'estp', iconSize: [54, 54], iconAnchor: [27, 27],
       html: '<div class="estp-i" style="transform:rotate(' + Math.round(EST.brg) + 'deg)">' + PLANE_SVG + '</div><div class="estp-t">' + (EST.arrived ? 'landed? 已到達?' : 'estimated 估計') + '</div>' }));
-    if (!first && !LMAP.getBounds().contains(here)) LMAP.panTo(here);
+    if (first) LMAP.fitBounds(L.latLngBounds(EST.track.concat([EST.from, here])), { padding: [60, 60], maxZoom: 6 });   // real path + estimate in view
+    else if (!LMAP.getBounds().contains(here)) LMAP.panTo(here);
   });
 }
 function drawEst() {
