@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>✈️ 航班追蹤 Flight tracker</title>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0b1016; color: #eef2f7; font-family: -apple-system, "PingFang HK", "Helvetica Neue", sans-serif; overflow: hidden; }
+#wrap { position: absolute; inset: 0; display: flex; flex-direction: column; }
+#top { flex: none; padding: 16px 22px 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px;
+  background: linear-gradient(90deg, #13233b, #1d1630); border-bottom: 1px solid rgba(255,255,255,.08); }
+h1 { margin: 0; font-size: 30px; font-weight: 700; white-space: nowrap; }
+h1 small { font-size: 18px; opacity: .65; font-weight: 500; margin-left: 6px; }
+form { display: flex; gap: 10px; }
+#q { width: 210px; font-size: 28px; padding: 8px 14px; border-radius: 14px; border: 2px solid #3d5a86; background: #0b1424; color: #fff;
+  text-transform: uppercase; letter-spacing: 1px; font-weight: 700; -webkit-appearance: none; }
+#q::placeholder { color: #5f7393; font-weight: 500; text-transform: none; letter-spacing: 0; }
+button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
+#go { font-size: 24px; font-weight: 700; padding: 8px 20px; border-radius: 14px; background: #ffb547; color: #2a1800; }
+#chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-size: 19px; padding: 7px 14px; border-radius: 999px; background: rgba(255,255,255,.1); color: #dfe7f2; font-weight: 600; }
+.chip.on { background: #ffb547; color: #2a1800; }
+.chip .x { margin-left: 8px; opacity: .5; }
+#card { flex: none; display: none; align-items: center; gap: 18px; padding: 12px 22px; background: #101a29; border-bottom: 1px solid rgba(255,255,255,.06); flex-wrap: wrap; }
+#card.on { display: flex; }
+#fno { font-size: 34px; font-weight: 800; color: #ffb547; }
+#air { font-size: 20px; opacity: .85; }
+#route { display: flex; align-items: center; gap: 14px; font-size: 22px; }
+.ap b { font-size: 34px; font-weight: 800; display: block; line-height: 1; }
+.ap span { font-size: 16px; opacity: .7; }
+.arrow { font-size: 30px; opacity: .8; }
+#dist { font-size: 17px; opacity: .65; }
+#stop { margin-left: auto; font-size: 18px; padding: 8px 16px; border-radius: 12px; background: rgba(255,255,255,.1); color: #fff; }
+#map { flex: 1; position: relative; background: #1b2330; }
+#map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+#hint { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px; gap: 14px; }
+#hint .big { font-size: 90px; }
+#hint p { margin: 0; font-size: 24px; line-height: 1.45; max-width: 760px; opacity: .85; }
+#hint p.small { font-size: 18px; opacity: .6; }
+#msg { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); background: rgba(10,14,22,.88); color: #fff; padding: 10px 18px;
+  border-radius: 14px; font-size: 18px; display: none; max-width: 90%; text-align: center; pointer-events: none; }
+#msg.on { display: block; }
+@media (max-width: 700px) {
+  #top { padding: 10px 12px; } h1 { font-size: 22px; } h1 small { display: none; } #q { width: 150px; font-size: 22px; } #go { font-size: 20px; }
+  .chip { font-size: 16px; } #fno { font-size: 26px; } .ap b { font-size: 26px; } #hint p { font-size: 19px; }
+}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="top">
+    <h1>✈️ 航班追蹤<small>Flight tracker</small></h1>
+    <form id="f" autocomplete="off">
+      <input id="q" placeholder="航班 e.g. CX251" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <button id="go" type="submit">搵 Find</button>
+    </form>
+    <div id="chips"></div>
+  </div>
+  <div id="card">
+    <div><div id="fno"></div><div id="air"></div></div>
+    <div id="route"></div>
+    <div id="dist"></div>
+    <button id="stop" type="button">✕ 停 Stop</button>
+  </div>
+  <div id="map">
+    <div id="hint">
+      <div class="big">🛫</div>
+      <p>輸入航班編號，例如 <b>CX251</b>、<b>BA27</b>，就會喺地圖見到架飛機而家喺邊。<br>Type a flight number to see where the plane is right now.</p>
+      <p class="small">Live positions from adsb.lol (volunteer ADS-B receivers). Over the sea far from land the plane may not show until it is near the coast again.</p>
+    </div>
+    <div id="msg"></div>
+  </div>
+</div>
+<script>
+/* Flight tracker: route + airline from adsbdb.com (CORS ok), live map = adsb.lol's own map in an iframe,
+   filtered to that one callsign and zoomed to the route. (Live position APIs block browser calls, the map page does not.) */
+var EMB = location.search.indexOf('embed') >= 0;
+var DEF = ['CX251', 'CX250', 'BA27', 'BA28', 'CX255', 'CX238'];   // Hong Kong <-> London flights as quick buttons
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
+// while you watch a flight the dashboard stays on this page (max 3 hours), instead of going back to the turning pages
+function busy(b) { try { if (parent !== window) parent.GAME_BUSY = b; } catch (e) {} clearTimeout(busy.t); if (b) busy.t = setTimeout(function () { busy(false); }, 3 * 3600e3); }
+var ON = !EMB, lastSrc = '';   // in the dashboard the live map only runs while its page is showing
+window.pageOn = function (on) {
+  if (on === ON) return; ON = on;
+  var f = $('map').querySelector('iframe'); if (f) f.src = on ? lastSrc : 'about:blank';
+  if (!on) busy(false);
+};
+var recent = store('flightRecent') || [];
+var cur = null;
+
+function chips() {
+  var list = recent.concat(DEF.filter(function (d) { return recent.indexOf(d) < 0; })).slice(0, 8);
+  $('chips').innerHTML = list.map(function (c) {
+    return '<button type="button" class="chip' + (cur === c ? ' on' : '') + '" data-c="' + esc(c) + '">' + esc(c) +
+      (recent.indexOf(c) >= 0 ? '<span class="x" data-x="' + esc(c) + '">✕</span>' : '') + '</button>';
+  }).join('');
+}
+$('chips').addEventListener('click', function (e) {
+  var x = e.target.getAttribute('data-x');
+  if (x) { recent = recent.filter(function (r) { return r !== x; }); store('flightRecent', recent); chips(); return; }
+  var b = e.target.closest('.chip'); if (b) track(b.getAttribute('data-c'));
+});
+$('f').addEventListener('submit', function (e) { e.preventDefault(); $('q').blur(); track($('q').value); });
+$('stop').addEventListener('click', stop);
+
+function msg(t, secs) { var m = $('msg'); m.textContent = t; m.className = t ? 'on' : ''; clearTimeout(msg.t); if (secs) msg.t = setTimeout(function () { m.className = ''; }, secs * 1000); }
+function rad(d) { return d * Math.PI / 180; }
+function deg(r) { return r * 180 / Math.PI; }
+// great-circle distance (km) and midpoint between two airports
+function gc(a, b) {
+  var p1 = rad(a.latitude), p2 = rad(b.latitude), l1 = rad(a.longitude), dl = rad(b.longitude - a.longitude);
+  var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((p2 - p1) / 2), 2) + Math.cos(p1) * Math.cos(p2) * Math.pow(Math.sin(dl / 2), 2)));
+  var bx = Math.cos(p2) * Math.cos(dl), by = Math.cos(p2) * Math.sin(dl);
+  var lat = Math.atan2(Math.sin(p1) + Math.sin(p2), Math.sqrt((Math.cos(p1) + bx) * (Math.cos(p1) + bx) + by * by));
+  var lon = l1 + Math.atan2(by, Math.cos(p1) + bx);
+  return { km: d * 6371, lat: deg(lat), lon: ((deg(lon) + 540) % 360) - 180, deg: deg(d) };
+}
+function zoomFor(spanDeg) {
+  var w = Math.min($('map').clientWidth, $('map').clientHeight * 1.6) || 900;
+  var z = Math.log(w * 360 / (256 * Math.max(spanDeg * 1.25, 1))) / Math.LN2;   // Web Mercator: 256 px tiles
+  return Math.max(2, Math.min(9, Math.floor(z * 2) / 2));
+}
+function mapUrl(cs, view) {
+  var u = 'https://adsb.lol/?filterCallSign=' + encodeURIComponent('^' + cs + '\\s*$') + '&autoselect&enableLabels&extendedLabels=1&mapDim=0.2';
+  if (EMB || innerWidth < 900) u += '&hideSideBar';
+  else u += '&sidebarWidth=330';
+  if (view) u += '&lat=' + view.lat.toFixed(2) + '&lon=' + view.lon.toFixed(2) + '&zoom=' + view.zoom;
+  else u += '&lat=35&lon=40&zoom=2';
+  return u;
+}
+function airport(a) {
+  return '<div class="ap"><b>' + esc(a.iata_code || a.icao_code) + '</b><span>' + esc(a.municipality || a.name) + '</span></div>';
+}
+function show(cs, label, airline, route) {
+  var view = null;
+  $('fno').textContent = label;
+  $('air').textContent = airline ? airline.name + (cs !== label ? ' · ' + cs : '') : cs;
+  if (route) {
+    var g = gc(route.origin, route.destination);
+    view = { lat: g.lat, lon: g.lon, zoom: zoomFor(g.deg) };
+    $('route').innerHTML = airport(route.origin) + '<span class="arrow">✈︎</span>' + airport(route.destination);
+    $('dist').textContent = Math.round(g.km).toLocaleString() + ' km · 大約 about ' + (g.km / 830 + 0.5).toFixed(1) + ' h';
+  } else { $('route').innerHTML = ''; $('dist').textContent = '搵唔到航線 Route not known'; }
+  $('card').className = 'on';
+  var m = $('map'), f = m.querySelector('iframe');
+  $('hint').style.display = 'none';
+  if (!f) { f = document.createElement('iframe'); f.title = 'Live flight map'; f.allow = 'fullscreen'; m.insertBefore(f, $('msg')); }
+  lastSrc = mapUrl(cs, view); if (ON) f.src = lastSrc;
+  msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
+}
+function track(raw, auto) {
+  var q = String(raw || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  if (!q) return;
+  cur = q; $('q').value = q;
+  recent = [q].concat(recent.filter(function (r) { return r !== q; })).slice(0, 5); store('flightRecent', recent); store('flightLast', q);
+  chips(); if (!auto) busy(true); msg('搵緊 ' + q + '… Looking up');
+  fetch('https://api.adsbdb.com/v0/callsign/' + encodeURIComponent(q)).then(function (r) { return r.json(); }).then(function (j) {
+    if (cur !== q) return;
+    var fr = j && j.response && j.response.flightroute;
+    if (fr) show(fr.callsign_icao || q, fr.callsign_iata || q, fr.airline, fr.origin && fr.destination ? fr : null);
+    else show(q, q, null, null);   // unknown route: maybe the user typed the radio callsign (e.g. BAW12AB) - still try it
+  }).catch(function () { if (cur === q) show(q, q, null, null); });
+}
+function stop() {
+  cur = null; lastSrc = ''; store('flightLast', null); busy(false);
+  var f = $('map').querySelector('iframe'); if (f) f.parentNode.removeChild(f);
+  $('card').className = ''; $('hint').style.display = ''; $('q').value = ''; msg(''); chips();
+}
+/* dashboard: swipe on the top bar or card turns the page (the map itself keeps its touches for panning) */
+if (EMB) {
+  var sx = null, sy = 0;
+  ['top', 'card', 'hint'].forEach(function (id) {
+    $(id).addEventListener('touchstart', function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; }, { passive: true });
+  });
+  document.addEventListener('touchend', function (e) {
+    if (sx === null) return; var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+    if (Math.abs(dx) > innerWidth / 5 && Math.abs(dx) > Math.abs(dy) * 1.5) try { parent.goPage(parent.PAGE + (dx < 0 ? 1 : -1)); } catch (er) {}
+  });
+}
+chips();
+var start = (location.search.match(/[?&]f=([A-Za-z0-9]+)/) || [])[1] || store('flightLast');
+if (start) track(start, true);
+</script>
+</body>
+</html>
