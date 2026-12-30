@@ -141,13 +141,33 @@ function zoomFor(spanDeg) {
   var z = Math.log(w * 360 / (256 * Math.max(spanDeg * 1.25, 1))) / Math.LN2;   // Web Mercator: 256 px tiles
   return Math.max(2, Math.min(9, Math.floor(z * 2) / 2));
 }
+// flight.json (GitHub looks it up every 5 min) knows which plane flies each planned flight: then the map locks onto
+// that plane and follows it, zoomed in. Otherwise the map shows the whole route with only that flight on it.
+var PLANES = {};
+function loadPlanes() {
+  return fetch('flight.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); })
+    .then(function (j) { PLANES = (j && j.planes) || {}; }).catch(function () {});
+}
+function pickHex(list) {   // newest plane of the journey (the leg flying now)
+  var best = null;
+  list.forEach(function (cs) { var p = PLANES[cs]; if (p && p.hex && Date.now() - Date.parse(p.first.replace(/Z$/, ':00Z')) < 20 * 3600e3 && (!best || p.first > best.first)) best = p; });
+  return best && best.hex;
+}
 function mapUrl(list, view) {
-  var u = 'https://adsb.lol/?filterCallSign=' + encodeURIComponent('^(' + list.join('|') + ')\\s*$') + '&autoselect&enableLabels&extendedLabels=1&mapDim=0.2';
+  var hex = pickHex(list), u = 'https://adsb.lol/?';
+  if (hex) return u + 'icao=' + hex + '&zoom=' + FOLLOW_ZOOM + '&hideSideBar&enableLabels&extendedLabels=1&mapDim=0.2';
+  u += 'filterCallSign=' + encodeURIComponent('^(' + list.join('|') + ')\\s*$') + '&autoselect&enableLabels&extendedLabels=1&mapDim=0.2';
   u += '&hideSideBar';   // the plane's own info box (height, speed, photo) still shows on the left
   if (view) u += '&lat=' + view.lat.toFixed(2) + '&lon=' + view.lon.toFixed(2) + '&zoom=' + view.zoom;
   else u += '&lat=35&lon=40&zoom=2';
   return u;
 }
+var FOLLOW_ZOOM = 8;   // 8 = about 20 nautical miles on the scale bar
+var lastLegs = null;
+setInterval(function () {   // a new plane found (e.g. the next leg took off): move the map onto it
+  if (!lastLegs) return;
+  loadPlanes().then(function () { if (lastLegs) { var u = mapUrl(lastLegs.cs, lastLegs.view); if (u !== lastSrc) { lastSrc = u; var f = $('map').querySelector('iframe'); if (f && ON) f.src = u; } } });
+}, 5 * 60e3);
 function airport(a) {
   return '<div class="ap"><b>' + esc(a.iata_code || a.icao_code) + '</b><span>' + esc(a.municipality || a.name) + '</span></div>';
 }
@@ -183,7 +203,8 @@ function show(legs) {
   var m = $('map'), f = m.querySelector('iframe');
   $('hint').style.display = 'none';
   if (!f) { f = document.createElement('iframe'); f.title = 'Live flight map'; f.allow = 'fullscreen'; m.insertBefore(f, $('msg')); }
-  lastSrc = mapUrl(legs.map(function (l) { return l.cs; }), view); if (ON) f.src = lastSrc;
+  lastLegs = { cs: legs.map(function (l) { return l.cs; }), view: view };
+  lastSrc = mapUrl(lastLegs.cs, view); if (ON) f.src = lastSrc;
   msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
 }
 // one flight ("CX251") or a journey with a change of plane ("AF185+AF1704"): all its planes show on one map
@@ -194,10 +215,10 @@ function track(raw, auto) {
   cur = q; $('q').value = q;
   recent = [q].concat(recent.filter(function (r) { return r !== q; })).slice(0, 5); store('flightRecent', recent); store('flightLast', q);
   chips(); if (!auto) busy(true); msg('搵緊 ' + q + '… Looking up');
-  Promise.all(parts.map(lookup)).then(function (legs) { if (cur === q) show(legs); });
+  Promise.all(parts.map(lookup).concat([loadPlanes()])).then(function (legs) { if (cur === q) show(legs.slice(0, parts.length)); });
 }
 function stop() {
-  cur = null; lastSrc = ''; store('flightLast', null); busy(false);
+  cur = null; lastSrc = ''; lastLegs = null; store('flightLast', null); busy(false);
   var f = $('map').querySelector('iframe'); if (f) f.parentNode.removeChild(f);
   $('card').className = ''; $('hint').style.display = ''; $('q').value = ''; msg(''); chips();
 }
