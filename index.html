@@ -1602,6 +1602,7 @@ body.phone #etips .wide { grid-column: 1; }
 <div class="page" id="pgfruit"><iframe class="gameFrame" data-game src="games/?g=fruit&amp;embed" title="接生果" scrolling="no"></iframe></div>
 <div class="page" id="pgstack"><iframe class="gameFrame" data-game src="games/?g=stack&amp;embed" title="糖果疊疊" scrolling="no"></iframe></div>
 <div class="page" id="pgbird"><iframe class="gameFrame" data-game src="games/?g=bird&amp;embed" title="嚇嚇鳥" scrolling="no"></iframe></div>
+<div class="page" id="pgskate"><iframe class="gameFrame" data-game src="games/?g=skate&amp;embed" title="滑板街" scrolling="no"></iframe></div>
 <div class="page" id="pgrun"><iframe class="gameFrame" data-game src="games/?g=run&amp;embed" title="波波跑跑" scrolling="no"></iframe></div>
 <!-- GCSE revision: one subject per page (gcse/) -->
 <div class="page" id="pgmath"><iframe class="gameFrame" data-game src="gcse/?s=maths&amp;embed" title="GCSE Maths"></iframe></div>
@@ -1662,7 +1663,7 @@ var CONFIG = {
     { n: '🗞️ 報刊 Press', pages: ['pmag', 'pfront', 'psun'] },
     { n: '🚀 太空 Space', pages: ['pspace', 'psolar', 'psky'] },
     { n: '⚽ 波 · 生日 League & birthdays', pages: ['p3', 'pbday'] },
-    { n: '🎮 遊戲 Games', pages: ['pgpom', 'pgmem', 'pgfruit', 'pgstack', 'pgrun', 'pgbird'] },
+    { n: '🎮 遊戲 Games', pages: ['pgpom', 'pgmem', 'pgfruit', 'pgstack', 'pgrun', 'pgbird', 'pgskate'] },
     { n: '🎓 GCSE 溫習', pages: ['pgmath', 'pgphy', 'pgbio', 'pgchem', 'pggeo', 'pgeng'] },
     { n: '🇬🇧 英語 Phrases', pages: ['pphr'] }
   ],
@@ -1795,7 +1796,7 @@ var PAGE = 0, CAL_PAGE = 1, CLOCK_PAGE = -1, BDAY_PAGE = -1, pageAt = Date.now()
     dots.appendChild(b);
   }
   // Top bar tabs, one per page.
-  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', puk: '🇬🇧 UK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑', pgbird: '🦉 嚇嚇鳥' };
+  var NAMES = { pmorn: '🌅 早晨簡報', pbook: '📖 今日好書', p1: '🏠 Home', ptfl: '🚆 Trains', ptfw: '🗺️ Works', pcal: '📅 Week', pnews: '📰 News', pyt: '▶️ YouTube', pytw: '🌍 World TV', phk: '🇭🇰 HK', puk: '🇬🇧 UK', pcity: '⛅ UK · HK', pprize: '🏆 Prizes', pbest: '📈 Top 10', pspace: '🚀 Space', psolar: '🪐 Planets', psky: '🔭 Sun live', p3: '⚽ League', pbday: '🎂 Birthdays', p2: '🕰️ Clock', penergy: '⚡ Energy', preview: '📊 Review', ptips: '💡 Tips', pmag: '📔 Magazines', pfront: '🗞️ Front pages', psun: '☀️ 星期日生活', pgpom: '👨‍👩‍👧 捉家人', pgmath: '📐 GCSE', pgmem: '🃏 配對', pgfruit: '🍎 接生果', pgstack: '🍬 糖果疊疊', pgrun: '🐕 波波跑跑', pgbird: '🦉 嚇嚇鳥', pgskate: '🛹 滑板街' };
   Object.assign(NAMES, { pgmath: '📐 Maths', pgphy: '⚛️ Physics', pgbio: '🧬 Biology', pgchem: '🧪 Chemistry', pggeo: '🌍 Geography', pgeng: '📝 English' });   // GCSE group
   NAMES.pphr = '🇬🇧 英國日常用語';
   NAMES.ptile = '🖼️ 今日相框';
