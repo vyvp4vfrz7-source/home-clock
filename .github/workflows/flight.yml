@@ -1,0 +1,21 @@
+name: Find flight planes
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: site-data
+jobs:
+  flight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build_flight.py flight.json   # plane hex for the flights in flight.html PLAN
+      - name: Commit
+        run: |
+          [ -f flight.json ] || exit 0
+          git config user.name "weather-bot"
+          git config user.email "weather-bot@users.noreply.github.com"
+          git add flight.json
+          git diff --cached --quiet || (git commit -m "Update flight planes" && git pull --rebase && git push)
