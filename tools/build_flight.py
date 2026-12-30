@@ -53,6 +53,11 @@ for f in flights:
     a = ac[0]   # last place seen, so the page can estimate where the plane is when it flies out of receiver range
     planes[cs]['last'] = {'lat': round(a['lat'], 3), 'lon': round(a['lon'], 3), 't': int(time.time() - (a.get('seen_pos') or 0)),
                           'gs': round(a.get('gs') or 0), 'alt': a.get('alt_baro') if a.get('alt_baro') != 'ground' else 0}
+    tr = planes[cs].setdefault('track', [])   # the real path seen so far (drawn as a solid line)
+    pt = [round(a['lat'], 3), round(a['lon'], 3)]
+    if not tr or tr[-1] != pt:
+        tr.append(pt)
+    del tr[:-600]
     print(cs, hx)
     time.sleep(1)
 

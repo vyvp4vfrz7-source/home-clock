@@ -1611,7 +1611,7 @@ body.phone #etips .wide { grid-column: 1; }
 <div class="page" id="pgeng"><iframe class="gameFrame" data-game src="gcse/?s=english&amp;embed" title="GCSE English"></iframe></div>
 <!-- 英國日常生活用語: British everyday phrases (phrases/) -->
 <div class="page" id="pphr"><iframe class="gameFrame" data-game src="phrases/?embed" title="英國日常用語"></iframe></div>
-<div class="page" id="pflight"><iframe class="gameFrame" src="flight.html?embed" title="Flight tracker" scrolling="no"></iframe></div>
+<div class="page" id="pflight"><iframe class="gameFrame" src="flight.html?embed&amp;v=4" title="Flight tracker" scrolling="no"></iframe></div>
 </div></div>
 <div id="dots"></div>
 <div id="tabs" role="tablist"></div>
@@ -4381,16 +4381,21 @@ function freshURL() {   // same address and settings, plus a new ?v= so no cache
   var q = new URLSearchParams(location.search); q.set('v', Date.now().toString(36)); if (q.get('page')) q.set('page', PAGE + 1);
   return location.pathname + '?' + q.toString();
 }
+// also watch the pages shown inside frames here, so a change to any of them reloads the whole dashboard
+var WATCH = [location.pathname, 'flight.html', 'cities.html', 'solar.html', 'skylive.html', 'games/index.html', 'phrases/index.html', 'gcse/index.html',
+  'frames.js', 'sound.js', 'cute.js', 'party.js', 'tiles.js', 'mags.js'], SIGS = {};
 function checkUpdate() {
-  fetch(location.pathname + '?check=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw 0; return r.text(); })
-    .then(function (t) {
-      for (var i = 0, h = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
-      var sig = t.length + ':' + h;
-      if (PAGE_SIG === null) { PAGE_SIG = sig; return; }
-      if (sig !== PAGE_SIG && !(window.speechSynthesis && speechSynthesis.speaking) && !(window.Party && Party.musicTime && Party.musicTime())) location.replace(freshURL());
-    })
-    .catch(function () {});
+  WATCH.forEach(function (u) {
+    fetch(u + '?check=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (t) {
+        for (var i = 0, h = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+        var sig = t.length + ':' + h;
+        if (SIGS[u] === undefined) { SIGS[u] = sig; return; }
+        if (sig !== SIGS[u] && !(window.speechSynthesis && speechSynthesis.speaking) && !(window.Party && Party.musicTime && Party.musicTime())) location.replace(freshURL());
+      })
+      .catch(function () {});
+  });
 }
 checkUpdate(); setInterval(checkUpdate, 5 * 60 * 1000);
 

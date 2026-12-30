@@ -185,7 +185,7 @@ function estimate(p, dest) {
   var lo = l1 + Math.atan2(Math.sin(brg) * Math.sin(dr) * Math.cos(p1), Math.cos(dr) - Math.sin(p1) * Math.sin(la));
   var y2 = Math.sin(l2 - lo) * Math.cos(p2), x2 = Math.cos(la) * Math.sin(p2) - Math.sin(la) * Math.cos(p2) * Math.cos(l2 - lo);
   return { lat: deg(la), lon: ((deg(lo) + 540) % 360) - 180, brg: (deg(Math.atan2(y2, x2)) + 360) % 360, mins: mins, left: total - d,
-    arrived: d >= total, seen: new Date(L.t * 1000), from: [L.lat, L.lon], to: [dest.latitude, dest.longitude] };
+    arrived: d >= total, seen: new Date(L.t * 1000), from: [L.lat, L.lon], to: [dest.latitude, dest.longitude], track: p.track || [] };
 }
 var EST = null;
 function mapUrl(list, view) {
@@ -232,17 +232,21 @@ function drawEstMap() {
     if (first) {
       LMAP = L.map('lmap', { worldCopyJump: true }).setView(here, 6);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 12, attribution: '&copy; OpenStreetMap contributors' }).addTo(LMAP);
+      LEST.real = L.polyline([], { color: '#1a9c1a', weight: 4 }).addTo(LMAP);   // real path while it had a signal
       LEST.done = L.polyline([], { color: '#ff9f1a', weight: 3, dashArray: '6 8' }).addTo(LMAP);
       LEST.todo = L.polyline([], { color: '#555', weight: 2, dashArray: '2 8', opacity: .7 }).addTo(LMAP);
       LEST.seen = L.circleMarker(EST.from, { radius: 6, color: '#fff', weight: 2, fillColor: '#ff9f1a', fillOpacity: 1 }).addTo(LMAP);
       LEST.plane = L.marker(here, { interactive: false }).addTo(LMAP);
+      LEST.seenTip = L.tooltip({ permanent: true, direction: 'right', offset: [8, 0] }).setLatLng(EST.from).setContent('最後訊號 last signal').addTo(LMAP);
     } else LMAP.invalidateSize();
+    LEST.real.setLatLngs(EST.track.concat([EST.from]));
     LEST.done.setLatLngs(gcLine(EST.from, here, 40));
     LEST.todo.setLatLngs(gcLine(here, EST.to, 60));
-    LEST.seen.setLatLng(EST.from);
+    LEST.seen.setLatLng(EST.from); LEST.seenTip.setLatLng(EST.from);
     LEST.plane.setLatLng(here).setIcon(L.divIcon({ className: 'estp', iconSize: [54, 54], iconAnchor: [27, 27],
       html: '<div class="estp-i" style="transform:rotate(' + Math.round(EST.brg) + 'deg)">' + PLANE_SVG + '</div><div class="estp-t">' + (EST.arrived ? 'landed? 已到達?' : 'estimated 估計') + '</div>' }));
-    if (!first && !LMAP.getBounds().contains(here)) LMAP.panTo(here);
+    if (first) LMAP.fitBounds(L.latLngBounds(EST.track.concat([EST.from, here])), { padding: [60, 60], maxZoom: 6 });   // real path + estimate in view
+    else if (!LMAP.getBounds().contains(here)) LMAP.panTo(here);
   });
 }
 function drawEst() {
@@ -310,7 +314,7 @@ function show(legs) {
   var dest = {}; legs.forEach(function (l) { if (l.route) dest[l.cs] = l.route.destination; });
   lastLegs = { cs: legs.map(function (l) { return l.cs; }), view: view, dest: dest };
   lastSrc = mapUrl(lastLegs.cs, view); drawEst(); applyMap(f);
-  if (!EST) msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
+  if (EST) msg(''); else msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
 }
 // one flight ("CX251") or a journey with a change of plane ("AF185+AF1704"): all its planes show on one map
 function track(raw, auto) {
@@ -346,7 +350,7 @@ if (EMB) {
       if (!tx) return;
       for (var i = 0, h = 0; i < tx.length; i++) h = (h * 31 + tx.charCodeAt(i)) | 0;
       var sig = tx.length + ':' + h;
-      if (SIG === null) SIG = sig; else if (sig !== SIG) location.reload();
+      if (SIG === null) SIG = sig; else if (sig !== SIG) location.replace(location.pathname + location.search.replace(/[?&]v=[^&]*/, '') + (location.search ? '&' : '?') + 'v=' + Date.now().toString(36));
     }).catch(function () {});
   }, 5 * 60e3);
 })();
