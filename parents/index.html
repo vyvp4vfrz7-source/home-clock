@@ -282,7 +282,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
 </div>
 
 <script src="../sound.js?v=3"></script>
-<script src="../frames.js?v=1"></script>
+<script src="../frames.js?v=2"></script>
 <script>
 /* ES5, so it runs on any iPad.  Address options (put them in the address before "Add to Home Screen"):
      &frame            the real screen (no sample photos)
@@ -481,15 +481,22 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     getJSON('../notes.json' + t(), function (n) { NOTES = n || {}; capPhoto(); });
   }
   var idx = -1, deck = [];
-  /* Random order: each round shows every photo once, shuffled, and never the same one twice in a row. */
+  /* Random order: each round shows every photo once, shuffled, and never the same one twice in a row.
+     Photos already shown this round are remembered on the iPad, so a reload carries on the round
+     instead of starting again with the same few photos. */
   function shuffleNext(deck, cur, n) {
+    var seen = [], i, j, x, key = function (k) { return (PHOTOS[k] || {}).src || ''; };
+    try { seen = JSON.parse(localStorage.getItem('pPhotoSeen') || '[]'); } catch (e) {}
     if (deck.n !== n) { deck.length = 0; deck.n = n; }
     if (!deck.length) {
-      for (var i = 0; i < n; i++) deck.push(i);
-      for (i = n - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = deck[i]; deck[i] = deck[j]; deck[j] = x; }
-      if (n > 1 && deck[n - 1] === cur) { x = deck[n - 1]; deck[n - 1] = deck[0]; deck[0] = x; }
+      for (i = 0; i < n; i++) if (seen.indexOf(key(i)) < 0) deck.push(i);
+      if (!deck.length) { seen = []; for (i = 0; i < n; i++) deck.push(i); }   // all shown: new round
+      for (i = deck.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); x = deck[i]; deck[i] = deck[j]; deck[j] = x; }
+      if (deck.length > 1 && deck[deck.length - 1] === cur) { x = deck[deck.length - 1]; deck[deck.length - 1] = deck[0]; deck[0] = x; }
     }
-    return deck.pop();
+    var pick = deck.pop();
+    seen.push(key(pick)); try { localStorage.setItem('pPhotoSeen', JSON.stringify(seen.slice(-500))); } catch (e) {}
+    return pick;
   }
   var hsBox = HomeSound.mount($('pPage'), 'big');   // 🔊 video volume + 🎵 music, top-right of the photo page
   hsBox.style.top = 'calc(env(safe-area-inset-top, 0px) + 3.4vmin)'; hsBox.style.right = 'max(16px, calc(env(safe-area-inset-right, 0px) + 4vmin))';
