@@ -77,7 +77,7 @@ button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
 /* Flight tracker: route + airline from adsbdb.com (CORS ok), live map = adsb.lol's own map in an iframe,
    filtered to that one callsign and zoomed to the route. (Live position APIs block browser calls, the map page does not.) */
 var EMB = location.search.indexOf('embed') >= 0;
-var DEF = ['CX251', 'CX250', 'BA27', 'BA28', 'CX255', 'CX238'];   // Hong Kong <-> London flights as quick buttons
+var DEF = ['CX251', 'CX250', 'CX253', 'CX238', 'BA27', 'BA32'];   // Hong Kong <-> London flights as quick buttons
 function $(id) { return document.getElementById(id); }
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
 function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
@@ -126,8 +126,7 @@ function zoomFor(spanDeg) {
 }
 function mapUrl(cs, view) {
   var u = 'https://adsb.lol/?filterCallSign=' + encodeURIComponent('^' + cs + '\\s*$') + '&autoselect&enableLabels&extendedLabels=1&mapDim=0.2';
-  if (EMB || innerWidth < 900) u += '&hideSideBar';
-  else u += '&sidebarWidth=330';
+  u += '&hideSideBar';   // the plane's own info box (height, speed, photo) still shows on the left
   if (view) u += '&lat=' + view.lat.toFixed(2) + '&lon=' + view.lon.toFixed(2) + '&zoom=' + view.zoom;
   else u += '&lat=35&lon=40&zoom=2';
   return u;
