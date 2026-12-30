@@ -89,11 +89,28 @@ window.pageOn = function (on) {
   var f = $('map').querySelector('iframe'); if (f) f.src = on ? lastSrc : 'about:blank';
   if (!on) busy(false);
 };
+// Flights the page shows by itself: from = UK time it switches on, until = when it stops. A flight you pick by hand stays
+// until the next one here starts.
+var PLAN = [
+  { f: 'AF185', from: '2026-12-30T14:00:00Z', until: '2026-12-31T07:00:00Z' },
+  { f: 'AF1704', from: '2026-12-31T07:00:00Z', until: '2027-01-01T00:00:00Z' }
+];
+function planNow() {
+  var t = Date.now(), hit = null;
+  PLAN.forEach(function (p, i) { if (t >= Date.parse(p.from) && t < Date.parse(p.until)) hit = { f: p.f, k: i + p.f }; });
+  return hit;
+}
+function checkPlan() {
+  var p = planNow();
+  if (p && store('flightSlot') !== p.k) { store('flightSlot', p.k); track(p.f, true); return true; }
+  return false;
+}
 var recent = store('flightRecent') || [];
 var cur = null;
 
 function chips() {
-  var list = recent.concat(DEF.filter(function (d) { return recent.indexOf(d) < 0; })).slice(0, 8);
+  var plan = PLAN.map(function (p) { return p.f; }).filter(function (f) { return recent.indexOf(f) < 0; });
+  var list = recent.concat(plan.concat(DEF).filter(function (d) { return recent.indexOf(d) < 0; })).slice(0, 8);
   $('chips').innerHTML = list.map(function (c) {
     return '<button type="button" class="chip' + (cur === c ? ' on' : '') + '" data-c="' + esc(c) + '">' + esc(c) +
       (recent.indexOf(c) >= 0 ? '<span class="x" data-x="' + esc(c) + '">✕</span>' : '') + '</button>';
@@ -181,8 +198,10 @@ if (EMB) {
   });
 }
 chips();
-var start = (location.search.match(/[?&]f=([A-Za-z0-9]+)/) || [])[1] || store('flightLast');
+var start = (location.search.match(/[?&]f=([A-Za-z0-9]+)/) || [])[1];
 if (start) track(start, true);
+else if (!checkPlan()) { start = store('flightLast') || (planNow() || {}).f; if (start) track(start, true); }
+setInterval(checkPlan, 60e3);
 </script>
 </body>
 </html>
