@@ -32,6 +32,8 @@ button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
 .ap span { font-size: 16px; opacity: .7; }
 .arrow { font-size: 30px; opacity: .8; }
 #dist { font-size: 17px; opacity: .65; }
+#fr24 { display: flex; gap: 8px; }
+#fr24 a { font-size: 17px; padding: 8px 14px; border-radius: 12px; background: #1f6feb; color: #fff; text-decoration: none; font-weight: 600; }
 #stop { margin-left: auto; font-size: 18px; padding: 8px 16px; border-radius: 12px; background: rgba(255,255,255,.1); color: #fff; }
 #map { flex: 1; position: relative; background: #1b2330; }
 #map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
@@ -71,6 +73,7 @@ button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
     <div><div id="fno"></div><div id="air"></div></div>
     <div id="route"></div>
     <div id="dist"></div>
+    <div id="fr24"></div>
     <button id="stop" type="button">✕ 停 Stop</button>
   </div>
   <div id="map">
@@ -245,6 +248,8 @@ function show(legs) {
   } else { $('route').innerHTML = ''; $('dist').textContent = '搵唔到航線 Route not known'; }
   var w = null; PLAN.forEach(function (p) { if (p.who && p.f === cur) w = p.who; });
   $('who').textContent = w ? '✈️ ' + w : ''; $('who').className = w ? 'on' : '';
+  // Flightradar24 has more receivers (paid network, incl. China): a button opens the flight there (it can't be shown inside this page)
+  $('fr24').innerHTML = legs.map(function (l) { return '<a href="https://www.flightradar24.com/data/flights/' + encodeURIComponent(l.label.toLowerCase()) + '" target="_blank" rel="noopener">Flightradar24 ' + esc(l.label) + ' ↗</a>'; }).join('');
   $('card').className = 'on';
   var m = $('map'), f = m.querySelector('iframe');
   $('hint').style.display = 'none';
