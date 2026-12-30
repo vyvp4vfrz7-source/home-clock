@@ -194,7 +194,8 @@ function estimate(p, dest, cs) {
   var L = null; [p && p.last].concat((p && p.fixes) || []).forEach(function (f) { if (f && (!L || f.t > L.t)) L = f; });
   if (!L || !dest) return null;
   var mins = (Date.now() / 1000 - L.t) / 60;
-  if (mins < 12) return null;   // still being seen: the live map is right
+  var feed = p.last && (Date.now() / 1000 - p.last.t) / 60 < 12;
+  if (feed && !L.src) return null;   // still being seen by the free feed: the live map is right
   var kt = L.gs > 380 ? L.gs : 480, from = [L.lat, L.lon], to = [dest.latitude, dest.longitude];
   var left0 = kmBetween(from, to);
   var path = [from].concat((VIA[cs] || []).filter(function (w) { return kmBetween(w, to) < left0 - 50; })).concat([to]);
