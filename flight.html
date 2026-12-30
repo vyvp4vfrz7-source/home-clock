@@ -349,7 +349,7 @@ if (EMB) {
       if (!tx) return;
       for (var i = 0, h = 0; i < tx.length; i++) h = (h * 31 + tx.charCodeAt(i)) | 0;
       var sig = tx.length + ':' + h;
-      if (SIG === null) SIG = sig; else if (sig !== SIG) location.reload();
+      if (SIG === null) SIG = sig; else if (sig !== SIG) location.replace(location.pathname + location.search.replace(/[?&]v=[^&]*/, '') + (location.search ? '&' : '?') + 'v=' + Date.now().toString(36));
     }).catch(function () {});
   }, 5 * 60e3);
 })();
