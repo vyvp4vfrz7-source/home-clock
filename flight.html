@@ -264,7 +264,7 @@ function drawEstMap() {
       LEST.fixes = L.layerGroup().addTo(LMAP);   // positions typed in by hand (e.g. from Flightradar24)
       LEST.seenTip = L.tooltip({ permanent: true, direction: 'right', offset: [8, 0] }).setLatLng(EST.from).setContent('最後訊號 last signal').addTo(LMAP);
     } else LMAP.invalidateSize();
-    LEST.real.setLatLngs(EST.track.concat([EST.from]));
+    LEST.real.setLatLngs(EST.track);   // only the path the feed really saw
     LEST.done.setLatLngs(gcPath(EST.done));
     LEST.todo.setLatLngs(gcPath(EST.rest));
     LEST.seen.setLatLng(EST.from); LEST.seenTip.setLatLng(EST.from).setContent(EST.src ? '已知位置 known position · ' + EST.src : '最後訊號 last signal');
