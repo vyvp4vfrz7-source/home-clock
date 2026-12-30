@@ -14,7 +14,7 @@ html, body { margin: 0; height: 100%; background: #0b1016; color: #eef2f7; font-
 h1 { margin: 0; font-size: 30px; font-weight: 700; white-space: nowrap; }
 h1 small { font-size: 18px; opacity: .65; font-weight: 500; margin-left: 6px; }
 form { display: flex; gap: 10px; }
-#q { width: 210px; font-size: 28px; padding: 8px 14px; border-radius: 14px; border: 2px solid #3d5a86; background: #0b1424; color: #fff;
+#q { width: 270px; font-size: 28px; padding: 8px 14px; border-radius: 14px; border: 2px solid #3d5a86; background: #0b1424; color: #fff;
   text-transform: uppercase; letter-spacing: 1px; font-weight: 700; -webkit-appearance: none; }
 #q::placeholder { color: #5f7393; font-weight: 500; text-transform: none; letter-spacing: 0; }
 button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
@@ -86,14 +86,14 @@ function busy(b) { try { if (parent !== window) parent.GAME_BUSY = b; } catch (e
 var ON = !EMB, lastSrc = '';   // in the dashboard the live map only runs while its page is showing
 window.pageOn = function (on) {
   if (on === ON) return; ON = on;
-  var f = $('map').querySelector('iframe'); if (f) f.src = on ? lastSrc : 'about:blank';
-  if (!on) busy(false);
+  var f = $('map').querySelector('iframe'); clearTimeout(pageOn.t);
+  if (on) { if (f && f.src !== lastSrc) f.src = lastSrc; }
+  else { busy(false); pageOn.t = setTimeout(function () { var g = $('map').querySelector('iframe'); if (g) g.src = 'about:blank'; }, 10 * 60e3); }   // map stops 10 min after you leave
 };
 // Flights the page shows by itself: from = UK time it switches on, until = when it stops. A flight you pick by hand stays
 // until the next one here starts.
 var PLAN = [
-  { f: 'AF185', from: '2026-12-30T14:00:00Z', until: '2026-12-31T07:00:00Z' },
-  { f: 'AF1704', from: '2026-12-31T07:00:00Z', until: '2027-01-01T00:00:00Z' }
+  { f: 'AF185+AF1704', from: '2026-12-30T14:00:00Z', until: '2027-01-01T00:00:00Z' }   // Hong Kong -> Paris -> London
 ];
 function planNow() {
   var t = Date.now(), hit = null;
@@ -141,8 +141,8 @@ function zoomFor(spanDeg) {
   var z = Math.log(w * 360 / (256 * Math.max(spanDeg * 1.25, 1))) / Math.LN2;   // Web Mercator: 256 px tiles
   return Math.max(2, Math.min(9, Math.floor(z * 2) / 2));
 }
-function mapUrl(cs, view) {
-  var u = 'https://adsb.lol/?filterCallSign=' + encodeURIComponent('^' + cs + '\\s*$') + '&autoselect&enableLabels&extendedLabels=1&mapDim=0.2';
+function mapUrl(list, view) {
+  var u = 'https://adsb.lol/?filterCallSign=' + encodeURIComponent('^(' + list.join('|') + ')\\s*$') + '&autoselect&enableLabels&extendedLabels=1&mapDim=0.2';
   u += '&hideSideBar';   // the plane's own info box (height, speed, photo) still shows on the left
   if (view) u += '&lat=' + view.lat.toFixed(2) + '&lon=' + view.lon.toFixed(2) + '&zoom=' + view.zoom;
   else u += '&lat=35&lon=40&zoom=2';
@@ -151,35 +151,50 @@ function mapUrl(cs, view) {
 function airport(a) {
   return '<div class="ap"><b>' + esc(a.iata_code || a.icao_code) + '</b><span>' + esc(a.municipality || a.name) + '</span></div>';
 }
-function show(cs, label, airline, route) {
-  var view = null;
-  $('fno').textContent = label;
-  $('air').textContent = airline ? airline.name + (cs !== label ? ' · ' + cs : '') : cs;
-  if (route) {
-    var g = gc(route.origin, route.destination);
-    view = { lat: g.lat, lon: g.lon, zoom: zoomFor(g.deg) };
-    $('route').innerHTML = airport(route.origin) + '<span class="arrow">✈︎</span>' + airport(route.destination);
-    $('dist').textContent = Math.round(g.km).toLocaleString() + ' km · 大約 about ' + (g.km / 830 + 0.5).toFixed(1) + ' h';
+// the route database is wrong for a few flights: fix them here (airport codes from -> to)
+var FIX = { AF1704: ['CDG', 'LHR'] };
+var AP = {
+  HKG: { iata_code: 'HKG', municipality: 'Hong Kong', latitude: 22.3089, longitude: 113.915 },
+  CDG: { iata_code: 'CDG', municipality: 'Paris', latitude: 49.0097, longitude: 2.5479 },
+  LHR: { iata_code: 'LHR', municipality: 'London', latitude: 51.4706, longitude: -0.46194 }
+};
+function lookup(q) {   // one flight -> { cs, label, airline, route }
+  return fetch('https://api.adsbdb.com/v0/callsign/' + encodeURIComponent(q)).then(function (r) { return r.json(); }).catch(function () { return null; }).then(function (j) {
+    var fr = j && j.response && j.response.flightroute, leg = { cs: q, label: q, airline: null, route: null };
+    if (fr) { leg.cs = fr.callsign_icao || q; leg.label = fr.callsign_iata || q; leg.airline = fr.airline; if (fr.origin && fr.destination) leg.route = { origin: fr.origin, destination: fr.destination }; }
+    if (FIX[q] && AP[FIX[q][0]] && AP[FIX[q][1]]) leg.route = { origin: AP[FIX[q][0]], destination: AP[FIX[q][1]] };
+    return leg;
+  });
+}
+function show(legs) {
+  var view = null, stops = [], km = 0;
+  legs.forEach(function (l) { if (l.route) { if (!stops.length) stops.push(l.route.origin); stops.push(l.route.destination); km += gc(l.route.origin, l.route.destination).km; } });
+  $('fno').textContent = legs.map(function (l) { return l.label; }).join(' + ');
+  var a = legs[0].airline;
+  $('air').textContent = (a ? a.name + ' · ' : '') + legs.map(function (l) { return l.cs; }).join(' + ');
+  if (stops.length) {
+    var g = gc(stops[0], stops[stops.length - 1]), far = 0;
+    stops.forEach(function (s) { far = Math.max(far, gc(stops[0], s).deg); });
+    view = { lat: g.lat, lon: g.lon, zoom: zoomFor(Math.max(far, g.deg)) };
+    $('route').innerHTML = stops.map(airport).join('<span class="arrow">✈︎</span>');
+    $('dist').textContent = Math.round(km).toLocaleString() + ' km · 飛行大約 about ' + (km / 830 + 0.5 * legs.length).toFixed(1) + ' h';
   } else { $('route').innerHTML = ''; $('dist').textContent = '搵唔到航線 Route not known'; }
   $('card').className = 'on';
   var m = $('map'), f = m.querySelector('iframe');
   $('hint').style.display = 'none';
   if (!f) { f = document.createElement('iframe'); f.title = 'Live flight map'; f.allow = 'fullscreen'; m.insertBefore(f, $('msg')); }
-  lastSrc = mapUrl(cs, view); if (ON) f.src = lastSrc;
+  lastSrc = mapUrl(legs.map(function (l) { return l.cs; }), view); if (ON) f.src = lastSrc;
   msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
 }
+// one flight ("CX251") or a journey with a change of plane ("AF185+AF1704"): all its planes show on one map
 function track(raw, auto) {
-  var q = String(raw || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
-  if (!q) return;
+  var parts = String(raw || '').toUpperCase().split(/[+,&\/]/).map(function (x) { return x.replace(/[^A-Z0-9]/g, ''); }).filter(Boolean);
+  if (!parts.length) return;
+  var q = parts.join('+');
   cur = q; $('q').value = q;
   recent = [q].concat(recent.filter(function (r) { return r !== q; })).slice(0, 5); store('flightRecent', recent); store('flightLast', q);
   chips(); if (!auto) busy(true); msg('搵緊 ' + q + '… Looking up');
-  fetch('https://api.adsbdb.com/v0/callsign/' + encodeURIComponent(q)).then(function (r) { return r.json(); }).then(function (j) {
-    if (cur !== q) return;
-    var fr = j && j.response && j.response.flightroute;
-    if (fr) show(fr.callsign_icao || q, fr.callsign_iata || q, fr.airline, fr.origin && fr.destination ? fr : null);
-    else show(q, q, null, null);   // unknown route: maybe the user typed the radio callsign (e.g. BAW12AB) - still try it
-  }).catch(function () { if (cur === q) show(q, q, null, null); });
+  Promise.all(parts.map(lookup)).then(function (legs) { if (cur === q) show(legs); });
 }
 function stop() {
   cur = null; lastSrc = ''; store('flightLast', null); busy(false);
