@@ -806,13 +806,17 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   setInterval(function () { var was = !$('night').hidden; drawNight(); if (was && $('night').hidden && !isNight()) boardPop(); }, 15000);
 
   /* ---------- update by itself when the page's code changes on GitHub ---------- */
-  var SIG = null;
+  // watches this page and every page and script shown inside it, so a change to any of them reloads the whole screen
+  var WATCH = [location.pathname, '../index.html', '../flight.html', '../cities.html', '../games/index.html', '../frames.js', '../sound.js', '../cute.js', '../party.js', '../tiles.js'];
+  var SIGS = {};
   function checkUpdate() {
-    getText(location.pathname + '?check=' + Date.now(), function (tx) {
-      for (var i = 0, h = 0; i < tx.length; i++) h = (h * 31 + tx.charCodeAt(i)) | 0;
-      var sig = tx.length + ':' + h;
-      if (SIG === null) { SIG = sig; return; }
-      if (sig !== SIG && !busy()) location.reload();
+    WATCH.forEach(function (u) {
+      getText(u + '?check=' + Date.now(), function (tx) {
+        for (var i = 0, h = 0; i < tx.length; i++) h = (h * 31 + tx.charCodeAt(i)) | 0;
+        var sig = tx.length + ':' + h;
+        if (SIGS[u] === undefined) { SIGS[u] = sig; return; }
+        if (sig !== SIGS[u] && !busy()) location.reload();
+      });
     });
   }
   function getText(u, ok) { try { var x = new XMLHttpRequest(); x.open('GET', u); x.onload = function () { if (x.status === 200) ok(x.responseText); }; x.send(); } catch (e) {} }
