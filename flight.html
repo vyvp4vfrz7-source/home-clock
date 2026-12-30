@@ -233,6 +233,18 @@ if (EMB) {
     if (Math.abs(dx) > innerWidth / 5 && Math.abs(dx) > Math.abs(dy) * 1.5) try { parent.goPage(parent.PAGE + (dx < 0 ? 1 : -1)); } catch (er) {}
   });
 }
+/* update by itself when this page changes on GitHub (the screens around it only watch their own file) */
+(function () {
+  var SIG = null;
+  setInterval(function () {
+    fetch(location.pathname + '?check=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (tx) {
+      if (!tx) return;
+      for (var i = 0, h = 0; i < tx.length; i++) h = (h * 31 + tx.charCodeAt(i)) | 0;
+      var sig = tx.length + ':' + h;
+      if (SIG === null) SIG = sig; else if (sig !== SIG) location.reload();
+    }).catch(function () {});
+  }, 5 * 60e3);
+})();
 chips();
 var start = (location.search.match(/[?&]f=([A-Za-z0-9]+)/) || [])[1];
 if (start) track(start, true);
