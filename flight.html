@@ -173,9 +173,9 @@ function pickHex(list) {   // newest plane of the journey (the leg flying now)
 }
 // where the plane should be now: from the last place seen, along the great circle to its airport at cruising speed
 // Usual route of a flight where the free feed can't see it (no receivers over China / Central Asia). Air France avoids
-// Russia: China -> Kazakhstan -> Caspian -> Caucasus -> Black Sea -> Europe. Points are [lat, lon], in flying order.
+// Russia: China (Qinghai, Tarim basin, Kashgar) -> Uzbekistan/Turkmenistan -> Caspian -> Caucasus -> Black Sea -> Europe. Points are [lat, lon], in flying order.
 var VIA = {
-  AFR185: [[30.6, 104.1], [36.1, 103.8], [40.1, 94.7], [43.8, 87.6], [43.3, 76.9], [42.3, 69.6], [41.3, 60.0], [40.4, 49.9],
+  AFR185: [[30.6, 104.1], [36.1, 103.8], [37.35, 94.86], [40.0, 88.0], [39.5, 76.0], [40.5, 68.0], [40.0, 53.0], [40.4, 49.9],
     [41.7, 44.8], [42.3, 36.0], [43.2, 28.0], [45.8, 21.2], [48.2, 16.4], [48.8, 9.2]]
 };
 function kmBetween(a, b) { return gc({ latitude: a[0], longitude: a[1] }, { latitude: b[0], longitude: b[1] }).km; }
@@ -189,7 +189,10 @@ function stepAlong(a, b, km) {   // point km along the great circle a -> b, and 
 }
 // where the plane should be now: from the last place seen, along its usual route (or straight) to its airport at cruising speed
 function estimate(p, dest, cs) {
-  var L = p && p.last; if (!L || !dest) return null;
+  // newest known position: the last one the free feed saw, or a position typed in by hand (planes[cs].fixes in flight.json,
+  // e.g. read off Flightradar24: {"lat": .., "lon": .., "t": unix seconds, "gs": knots, "src": "Flightradar24"})
+  var L = null; [p && p.last].concat((p && p.fixes) || []).forEach(function (f) { if (f && (!L || f.t > L.t)) L = f; });
+  if (!L || !dest) return null;
   var mins = (Date.now() / 1000 - L.t) / 60;
   if (mins < 12) return null;   // still being seen: the live map is right
   var kt = L.gs > 380 ? L.gs : 480, from = [L.lat, L.lon], to = [dest.latitude, dest.longitude];
@@ -204,7 +207,7 @@ function estimate(p, dest, cs) {
   }
   if (!rest.length) { st = { pt: to, brg: stepAlong(path[path.length - 2], to, 0).brg }; rest = [to]; }
   return { lat: st.pt[0], lon: st.pt[1], brg: st.brg, mins: mins, left: total - d, arrived: d >= total, seen: new Date(L.t * 1000),
-    from: from, to: to, done: done, rest: rest, track: p.track || [] };
+    from: from, to: to, done: done, rest: rest, track: p.track || [], src: L.src || '', fixes: p.fixes || [] };
 }
 function gcPath(pts) { var out = []; for (var i = 1; i < pts.length; i++) out = out.concat(gcLine(pts[i - 1], pts[i], 12)); return out.length ? out : pts; }
 var EST = null;
@@ -257,12 +260,18 @@ function drawEstMap() {
       LEST.todo = L.polyline([], { color: '#555', weight: 2, dashArray: '2 8', opacity: .7 }).addTo(LMAP);
       LEST.seen = L.circleMarker(EST.from, { radius: 6, color: '#fff', weight: 2, fillColor: '#ff9f1a', fillOpacity: 1 }).addTo(LMAP);
       LEST.plane = L.marker(here, { interactive: false }).addTo(LMAP);
+      LEST.fixes = L.layerGroup().addTo(LMAP);   // positions typed in by hand (e.g. from Flightradar24)
       LEST.seenTip = L.tooltip({ permanent: true, direction: 'right', offset: [8, 0] }).setLatLng(EST.from).setContent('最後訊號 last signal').addTo(LMAP);
     } else LMAP.invalidateSize();
     LEST.real.setLatLngs(EST.track.concat([EST.from]));
     LEST.done.setLatLngs(gcPath(EST.done));
     LEST.todo.setLatLngs(gcPath(EST.rest));
-    LEST.seen.setLatLng(EST.from); LEST.seenTip.setLatLng(EST.from);
+    LEST.seen.setLatLng(EST.from); LEST.seenTip.setLatLng(EST.from).setContent(EST.src ? '已知位置 known position · ' + EST.src : '最後訊號 last signal');
+    LEST.fixes.clearLayers();
+    EST.fixes.forEach(function (f) {
+      var tm = new Date(f.t * 1000).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' });
+      L.circleMarker([f.lat, f.lon], { radius: 7, color: '#fff', weight: 2, fillColor: '#1f6feb', fillOpacity: 1 }).bindTooltip((f.src || '') + ' ' + tm + ' UK', { direction: 'left' }).addTo(LEST.fixes);
+    });
     LEST.plane.setLatLng(here).setIcon(L.divIcon({ className: 'estp', iconSize: [54, 54], iconAnchor: [27, 27],
       html: '<div class="estp-i" style="transform:rotate(' + Math.round(EST.brg) + 'deg)">' + PLANE_SVG + '</div><div class="estp-t">' + (EST.arrived ? 'landed? 已到達?' : 'estimated 估計') + '</div>' }));
     if (first) LMAP.setView(here, 5); else LMAP.panTo(here);   // the plane stays in the middle of the map
@@ -275,7 +284,7 @@ function drawEst() {
   var hk = function (d) { return d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Hong_Kong' }); };
   var uk = function (d) { return d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' }); };
   e.innerHTML = EST.arrived ? '應該已經到達 Should have landed' :
-    '冇訊號，估計位置 No signal, estimated · 最後訊號 last signal ' + hk(EST.seen) + ' HK / ' + uk(EST.seen) + ' UK<br>仲有大約 about ' + Math.round(EST.left).toLocaleString() + ' km · ' + (EST.left / 880).toFixed(1) + ' h';
+    '冇訊號，估計位置 No signal, estimated · ' + (EST.src ? '已知位置 known position (' + EST.src + ') ' : '最後訊號 last signal ') + hk(EST.seen) + ' HK / ' + uk(EST.seen) + ' UK<br>仲有大約 about ' + Math.round(EST.left).toLocaleString() + ' km · ' + (EST.left / 880).toFixed(1) + ' h';
   e.className = 'on';
 }
 // the live map (adsb.lol) or our own estimate map
