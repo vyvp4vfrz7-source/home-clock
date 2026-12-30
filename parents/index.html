@@ -290,7 +290,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
      &ft=<Apple ID or phone>   who the big call button FaceTimes (kept out of the code: the repo is public)
      &key=<passcode>   the family calendar passcode: unlocks the 留言板 and the birthday list
      &voice=1          speak aloud again (hourly time, 講俾我聽 button, messages); off by default
-     &night=22-7       night clock hours (Hong Kong time), &night=0 never
+     &night=23-6       night clock hours (Hong Kong time), &night=0 never
      &album=2          photos from the second iCloud album (photos2.yml) instead of the family album
      &photo=15  seconds per photo;  &every=4  photos between the 今日 / 新聞 pages
    Preview only: &page=today|news|weather|photo stops the rotation, &demo=warn|board|night|call shows that screen. */
@@ -300,10 +300,10 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
   if (q.key) store('calKey', q.key);
   if (q.ft) store('ft', q.ft);
-  var nightHrs = (q.night || '22-7').split('-');
+  var nightHrs = (q.night || '23-6').split('-');
   var S = {
     tz: 'Asia/Hong_Kong', ft: q.ft || store('ft') || '', key: q.key || store('calKey') || '', voice: q.voice === '1',
-    photoSec: +q.photo || 15, every: +q.every || 4, infoSec: 40, nightFrom: +nightHrs[0], nightTo: +(nightHrs[1] || 7), noNight: q.night === '0',
+    photoSec: +q.photo || 15, every: +q.every || 4, infoSec: 40, nightFrom: +nightHrs[0], nightTo: +(nightHrs[1] || 6), noNight: q.night === '0',
     me: { name: 'Billy', place: '倫敦', tz: 'Europe/London' }, demo: q.demo || '', fixed: q.page || ''
   };
   var REPO = 'vyvp4vfrz7-source/home-clock';
