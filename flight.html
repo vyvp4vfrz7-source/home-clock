@@ -310,7 +310,7 @@ function show(legs) {
   var dest = {}; legs.forEach(function (l) { if (l.route) dest[l.cs] = l.route.destination; });
   lastLegs = { cs: legs.map(function (l) { return l.cs; }), view: view, dest: dest };
   lastSrc = mapUrl(lastLegs.cs, view); drawEst(); applyMap(f);
-  msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
+  if (!EST) msg('如果見唔到飛機：可能未起飛、已降落，或者喺海上冇訊號。 Not shown? Not airborne yet, landed, or out of receiver range.', 14);
 }
 // one flight ("CX251") or a journey with a change of plane ("AF185+AF1704"): all its planes show on one map
 function track(raw, auto) {
