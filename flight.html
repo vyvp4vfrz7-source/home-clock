@@ -224,8 +224,8 @@ function gcLine(a, b, n) {   // points along the great circle a -> b, for a curv
 }
 function drawEstMap() {
   var box = $('lmap');
-  if (!EST || !cur) { box.className = ''; return; }
-  box.className = 'on';
+  if (!EST || !cur) { box.classList.remove('on'); return; }
+  box.classList.add('on');
   needLeaflet(function () {
     if (!EST) return;
     var here = [EST.lat, EST.lon], first = !LMAP;
@@ -325,7 +325,7 @@ function track(raw, auto) {
 function stop() {
   cur = null; lastSrc = ''; lastLegs = null; store('flightLast', null); busy(false);
   var f = $('map').querySelector('iframe'); if (f) f.parentNode.removeChild(f);
-  $('card').className = ''; $('who').className = ''; $('est').className = ''; $('lmap').className = ''; $('hint').style.display = ''; $('q').value = ''; msg(''); chips();
+  $('card').className = ''; $('who').className = ''; $('est').className = ''; $('lmap').classList.remove('on'); $('hint').style.display = ''; $('q').value = ''; msg(''); chips();
 }
 /* dashboard: swipe on the top bar or card turns the page (the map itself keeps its touches for panning) */
 if (EMB) {
