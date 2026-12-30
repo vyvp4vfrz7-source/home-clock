@@ -130,9 +130,7 @@ def cloudkit_photos():
                 caption = v.strip()
                 break
         # when it was ADDED to the album (newest uploads must win, even if taken long ago)
-        added = ck_val(a, "addedDate") or ck_val(a, "assetBatchDate") or ck_val(a, "batchDateCreated") or (m and ck_val(m, "importDate")) or ms
-        if not out:
-            print("asset fields:", sorted((a.get("fields") or {}).keys()))
+        added = ck_val(a, "addedDate") or ck_val(a, "mostRecentAddedDate") or ms
         out.append({"id": a["recordName"], "url": url, "video": video, "date": date, "taken": taken, "caption": caption, "latlon": latlon, "added": added if isinstance(added, (int, float)) else ms})
     out.sort(key=lambda x: x["added"], reverse=True)
     if out:
