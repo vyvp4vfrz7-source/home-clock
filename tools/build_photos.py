@@ -8,7 +8,7 @@ TOKEN = os.environ.get("ALBUM_TOKEN", "").strip()
 # A second album (photos2.yml) uses its own folder and list: ALBUM_DIR=photos2, ALBUM_JSON=photos2.json
 OUT_DIR = os.environ.get("ALBUM_DIR", "").strip() or "photos"
 OUT_JSON = os.environ.get("ALBUM_JSON", "").strip() or "photos.json"
-MAX_PHOTOS = 100
+MAX_PHOTOS = 200
 HDR = {"Content-Type": "text/plain", "Origin": "https://www.icloud.com",
        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 B62 = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"

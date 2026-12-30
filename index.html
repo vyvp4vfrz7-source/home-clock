@@ -2332,7 +2332,7 @@ var SCENES = [
       for (var yy = h - bh + 20; yy < h - 20; yy += 34) for (var xx = x + 12; xx < x + 100; xx += 24) if (Math.random() > .55) { g.fillStyle = Math.random() > .3 ? '#f7cf7a' : '#9fd0ff'; g.fillRect(xx, yy, 12, 16); } }
   } }
 ];
-var PHOTOS = [], pIdx = -1, pTimer = null, pDeck = [], pForce = -1;
+var PHOTOS = [], pIdx = -1, pTimer = null, pDeck = [], pForce = -1, pNext = -1;
 /* Random order: each round shows every photo once, shuffled, never the same one twice in a row, and the next photo
    is from a different day when possible (an album often has several near-identical shots of one day). The photos
    already shown this round are remembered on the iPad, so a page reload carries on the round instead of restarting it. */
@@ -2353,19 +2353,43 @@ function shuffleNext(deck, cur, n) {
   seen.push(photoKey(pick, n)); try { localStorage.setItem('photoSeen', JSON.stringify(seen.slice(-500))); } catch (e) {}
   return pick;
 }
+/* New album photos show up by themselves: every 10 minutes look at photos.json again, and if the
+   album has changed, rebuild the slideshow (the round of shown photos carries on). */
+function refreshPhotos() {
+  fetch('photos.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (list) {
+    if (!list || !list.length || noteOpen) return;
+    var sig = function (l) { return l.map(function (p) { return p.src + '|' + (p.video || ''); }).join(','); };
+    if (sig(list) === sig(PHOTOS)) return;
+    var els = $('photo').querySelectorAll('.ph');
+    if (pIdx >= 0 && els[pIdx]) stopVideo(els[pIdx]);
+    for (var i = 0; i < els.length; i++) els[i].parentNode.removeChild(els[i]);
+    clearTimeout(pTimer); pIdx = -1; pNext = -1; pDeck.length = 0; pDeck.n = 0;
+    startPhotos(list);
+  }).catch(function () {});
+}
 var PHOTO_SECS = 20;   // how long each photo stays; a video stays until it has played to the end
 function startPhotos(list) {
   PHOTOS = list; var box = $('photo');
   PHOTOS.some(function (p) { return p.video && (HomeSound.setFirst(p.video), true); });
-  PHOTOS.forEach(function (p) { var d = document.createElement('div'); d.className = 'ph'; if (p.src) d.style.backgroundImage = 'url("' + p.src + '")'; box.insertBefore(d, box.firstChild); });
+  PHOTOS.forEach(function (p) { var d = document.createElement('div'); d.className = 'ph'; d._src = p.src || ''; box.insertBefore(d, box.firstChild); });
   nextPhoto();
 }
 function photoAfter(secs) { clearTimeout(pTimer); pTimer = setTimeout(nextPhoto, secs * 1000); }
 function nextPhoto() {
   var els = $('photo').querySelectorAll('.ph'); if (!els.length) return;
   if (noteOpen) { photoAfter(5); return; }   // wait while a note is being written
+  var prev = pIdx;
   if (pIdx >= 0) { els[pIdx].classList.remove('on'); stopVideo(els[pIdx]); }
-  pIdx = pForce >= 0 && pForce < els.length ? pForce : shuffleNext(pDeck, pIdx, els.length); pForce = -1; els[pIdx].classList.add('on');
+  pIdx = pForce >= 0 && pForce < els.length ? pForce : (pNext >= 0 && pNext < els.length && pNext !== prev ? pNext : shuffleNext(pDeck, pIdx, els.length)); pForce = -1;
+  pNext = els.length > 1 ? shuffleNext(pDeck, pIdx, els.length) : -1;
+  /* Only 3 photos hold an image at a time (the one fading out, this one, the next one), so a big album
+     doesn't use up the old iPad's memory. */
+  for (var q = 0; q < els.length; q++) {
+    var keep = q === pIdx || q === pNext || q === prev, has = !!els[q].style.backgroundImage;
+    if (keep && !has && els[q]._src) els[q].style.backgroundImage = 'url("' + els[q]._src + '")';
+    else if (!keep && has) els[q].style.backgroundImage = '';
+  }
+  els[pIdx].classList.add('on');
   var p = PHOTOS[els.length - 1 - pIdx] || {};
   showCaption(p);
   PhotoFrames.show(pFrame, p.src);   // frames.js: polaroid, wood, film…
@@ -2477,7 +2501,7 @@ $('nSave').addEventListener('click', function () {
 });
 
 fetch('photos.json?t=' + Date.now()).then(function (r) { return r.json(); })
-  .then(function (list) { if (list && list.length) startPhotos(list); else throw 0; })
+  .then(function (list) { if (list && list.length) { startPhotos(list); setInterval(refreshPhotos, 10 * 60000); } else throw 0; })
   .catch(function () { $('ptag').hidden = false; startPhotos(SCENES.map(function (sc) { return { src: paint(sc.draw), text: sc.text, when: sc.when, place: sc.place, comments: sc.comments }; })); });
 
 /* ---------- calendar ----------
