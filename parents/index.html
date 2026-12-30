@@ -676,7 +676,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
     timer = setTimeout(function () {
       if (busy() || (page === 0 && HomeSound.playing())) { loop(); return; }   // a video plays to its end
       step(); loop();
-    }, (page === 0 ? S.photoSec : page === 4 ? S.infoSec * 2 : page >= 8 ? 60 : page >= 5 ? 120 : S.infoSec) * 1000);
+    }, (page === 0 ? S.photoSec : page === 4 ? S.infoSec * 2 : page === 10 && Date.now() < Date.parse('2026-12-31T15:30:00Z') ? 300 : page >= 8 ? 60 : page >= 5 ? 120 : S.infoSec) * 1000);
   }
   function step() {
     var els = $('photos').children; if (idx >= 0 && els[idx]) HomeSound.stop(els[idx]);

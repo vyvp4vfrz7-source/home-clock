@@ -39,6 +39,9 @@ button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
 #hint .big { font-size: 90px; }
 #hint p { margin: 0; font-size: 24px; line-height: 1.45; max-width: 760px; opacity: .85; }
 #hint p.small { font-size: 18px; opacity: .6; }
+#who { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); z-index: 3; background: #fff6e0; color: #3a2500; font-size: 26px; font-weight: 800;
+  padding: 10px 22px; border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,.4); border: 3px solid #ffb547; display: none; pointer-events: none; white-space: nowrap; }
+#who.on { display: block; }
 #msg { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); background: rgba(10,14,22,.88); color: #fff; padding: 10px 18px;
   border-radius: 14px; font-size: 18px; display: none; max-width: 90%; text-align: center; pointer-events: none; }
 #msg.on { display: block; }
@@ -70,6 +73,7 @@ button { font: inherit; cursor: pointer; border: 0; -webkit-appearance: none; }
       <p>輸入航班編號，例如 <b>CX251</b>、<b>BA27</b>，就會喺地圖見到架飛機而家喺邊。<br>Type a flight number to see where the plane is right now.</p>
       <p class="small">Live positions from adsb.lol (volunteer ADS-B receivers). Over the sea far from land the plane may not show until it is near the coast again.</p>
     </div>
+    <div id="who"></div>
     <div id="msg"></div>
   </div>
 </div>
@@ -93,7 +97,7 @@ window.pageOn = function (on) {
 // Flights the page shows by itself: from = UK time it switches on, until = when it stops. A flight you pick by hand stays
 // until the next one here starts.
 var PLAN = [
-  { f: 'AF185+AF1704', from: '2026-12-30T14:00:00Z', until: '2027-01-01T00:00:00Z' }   // Hong Kong -> Paris -> London
+  { f: 'AF185+AF1704', from: '2026-12-30T14:00:00Z', until: '2027-01-01T00:00:00Z', who: 'Carmen and Zoe' }   // Hong Kong -> Paris -> London; who = box on the map
 ];
 function planNow() {
   var t = Date.now(), hit = null;
@@ -199,6 +203,8 @@ function show(legs) {
     $('route').innerHTML = stops.map(airport).join('<span class="arrow">✈︎</span>');
     $('dist').textContent = Math.round(km).toLocaleString() + ' km · 飛行大約 about ' + (km / 830 + 0.5 * legs.length).toFixed(1) + ' h';
   } else { $('route').innerHTML = ''; $('dist').textContent = '搵唔到航線 Route not known'; }
+  var w = null; PLAN.forEach(function (p) { if (p.who && p.f === cur) w = p.who; });
+  $('who').textContent = w ? '✈️ ' + w : ''; $('who').className = w ? 'on' : '';
   $('card').className = 'on';
   var m = $('map'), f = m.querySelector('iframe');
   $('hint').style.display = 'none';
@@ -220,7 +226,7 @@ function track(raw, auto) {
 function stop() {
   cur = null; lastSrc = ''; lastLegs = null; store('flightLast', null); busy(false);
   var f = $('map').querySelector('iframe'); if (f) f.parentNode.removeChild(f);
-  $('card').className = ''; $('hint').style.display = ''; $('q').value = ''; msg(''); chips();
+  $('card').className = ''; $('who').className = ''; $('hint').style.display = ''; $('q').value = ''; msg(''); chips();
 }
 /* dashboard: swipe on the top bar or card turns the page (the map itself keeps its touches for panning) */
 if (EMB) {
