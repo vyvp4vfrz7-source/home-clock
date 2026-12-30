@@ -1,6 +1,6 @@
 """Find the aircraft (ICAO hex) flying each flight in flight.html's PLAN, so the page can lock the live map onto it.
 Writes flight.json: {"planes": {"AFR185": {"hex": "39bd24", "first": "2026-12-30T15:10Z", "from": "HKG", "to": "CDG"}}}.
-Only the hex is kept (not the moving position), so the file changes only when a new plane takes off."""
+Also keeps where each plane was last seen ("last"), so the page can estimate the position over places with no receivers."""
 import json, re, sys, time, urllib.request, datetime as dt
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'flight.json'
@@ -50,6 +50,9 @@ for f in flights:
         planes[cs] = {'hex': hx, 'first': now.strftime('%Y-%m-%dT%H:%MZ')}
         if fr and fr.get('origin'):
             planes[cs].update({'from': fr['origin']['iata_code'], 'to': fr['destination']['iata_code']})
+    a = ac[0]   # last place seen, so the page can estimate where the plane is when it flies out of receiver range
+    planes[cs]['last'] = {'lat': round(a['lat'], 3), 'lon': round(a['lon'], 3), 't': int(time.time() - (a.get('seen_pos') or 0)),
+                          'gs': round(a.get('gs') or 0), 'alt': a.get('alt_baro') if a.get('alt_baro') != 'ground' else 0}
     print(cs, hx)
     time.sleep(1)
 
