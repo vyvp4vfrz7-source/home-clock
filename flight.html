@@ -217,6 +217,14 @@ var start = (location.search.match(/[?&]f=([A-Za-z0-9]+)/) || [])[1];
 if (start) track(start, true);
 else if (!checkPlan()) { start = store('flightLast') || (planNow() || {}).f; if (start) track(start, true); }
 setInterval(checkPlan, 60e3);
+/* embedded: also check by itself whether its page is on screen (the screen's own call can come before this page has loaded) */
+if (EMB) setInterval(function () {
+  try {
+    var el = window.frameElement; if (!el) { pageOn(true); return; }
+    var pg = el.closest('.page') || el, r = el.getBoundingClientRect(), W = parent.innerWidth;
+    pageOn(r.width > 0 && r.left < W - 5 && r.right > 5 && +parent.getComputedStyle(pg).opacity > 0.1);
+  } catch (e) { pageOn(true); }
+}, 2000);
 </script>
 </body>
 </html>
