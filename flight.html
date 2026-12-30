@@ -207,8 +207,8 @@ function mapUrl(list, view) {
 var PLANE_SVG = '<svg viewBox="0 0 64 64" width="54" height="54"><path fill="#3fd13f" stroke="#123" stroke-width="1.5" d="M32 3c2.2 0 3.6 2.6 3.6 6v15l21 12.5v5L35.6 35v13l6.4 4.8V57L32 54l-10 3v-4.2l6.4-4.8V35L7.4 41.5v-5l21-12.5V9c0-3.4 1.4-6 3.6-6z"/></svg>';
 var LMAP = null, LEST = {};
 function needLeaflet(cb) {
+  if (!$('lfcss')) { var c = document.createElement('link'); c.id = 'lfcss'; c.rel = 'stylesheet'; c.href = 'lib/leaflet/leaflet.css'; document.head.appendChild(c); }
   if (window.L) return cb();
-  var c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'lib/leaflet/leaflet.css'; document.head.appendChild(c);
   var j = document.createElement('script'); j.src = 'lib/leaflet/leaflet.js'; j.onload = cb; document.head.appendChild(j);
 }
 function gcLine(a, b, n) {   // points along the great circle a -> b, for a curved route line
