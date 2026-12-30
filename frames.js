@@ -3,7 +3,7 @@
    Each photo always gets the same frame (picked from its file name), so the slideshow
    mixes polaroid, wood, film, gold, washi tape and plain. In December some photos get a
    candy-cane frame, around Chinese New Year a red-and-gold 福 frame.
-   Turn off on one iPad with ?frames=0 in the address (remembered). */
+   OFF by default (Billy, 2026-12-30). Turn on with ?frames=1 in the address (remembered). */
 (function () {
   var css =
     '.frm{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;box-sizing:border-box;border:0 solid transparent;opacity:0;transition:opacity 1.2s ease;font-size:16px}' +
@@ -30,11 +30,11 @@
     '.frm.f-cny:before{content:"福";top:-.6em;right:-.6em;width:2.4em;height:2.4em;line-height:2.4em;text-align:center;font-size:1.1em;font-weight:700;color:#b3121b;background:#f2cd5c;transform:rotate(45deg);border-radius:.3em;box-shadow:0 2px 6px rgba(0,0,0,.35)}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
-  var off = false;
+  var off = true;
   try {
     var m = /[?&]frames=(\d)/.exec(location.search);
     if (m) localStorage.setItem('frames', m[1]);
-    off = localStorage.getItem('frames') === '0';
+    off = localStorage.getItem('frames') !== '1';
   } catch (e) {}
 
   var BASE = ['polaroid', 'wood', 'film', 'gold', 'tape', 'plain'];

@@ -8,7 +8,7 @@ TOKEN = os.environ.get("ALBUM_TOKEN", "").strip()
 # A second album (photos2.yml) uses its own folder and list: ALBUM_DIR=photos2, ALBUM_JSON=photos2.json
 OUT_DIR = os.environ.get("ALBUM_DIR", "").strip() or "photos"
 OUT_JSON = os.environ.get("ALBUM_JSON", "").strip() or "photos.json"
-MAX_PHOTOS = 60
+MAX_PHOTOS = 100
 HDR = {"Content-Type": "text/plain", "Origin": "https://www.icloud.com",
        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 B62 = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
@@ -129,8 +129,12 @@ def cloudkit_photos():
             if isinstance(v, str) and v.strip() and not caption:
                 caption = v.strip()
                 break
-        out.append({"id": a["recordName"], "url": url, "video": video, "date": date, "taken": taken, "caption": caption, "latlon": latlon})
-    out.sort(key=lambda x: x["date"], reverse=True)
+        # when it was ADDED to the album (newest uploads must win, even if taken long ago)
+        added = ck_val(a, "addedDate") or ck_val(a, "mostRecentAddedDate") or ms
+        out.append({"id": a["recordName"], "url": url, "video": video, "date": date, "taken": taken, "caption": caption, "latlon": latlon, "added": added if isinstance(added, (int, float)) else ms})
+    out.sort(key=lambda x: x["added"], reverse=True)
+    if out:
+        print("newest added:", out[0]["taken"], "oldest kept:", out[min(len(out), MAX_PHOTOS) - 1]["taken"])
     print("photos:", len(out))
     return out[:MAX_PHOTOS]
 
@@ -191,7 +195,7 @@ def sharedstreams_photos():
     host, stream = post(first_host(TOKEN), "webstream", {"streamCtag": None})
     photos = [p for p in stream.get("photos", []) if p.get("mediaAssetType") != "video"]
     print("album:", stream.get("streamName"), "photos:", len(photos))
-    photos.sort(key=lambda p: p.get("dateCreated", ""), reverse=True)
+    photos.sort(key=lambda p: p.get("batchDateCreated") or p.get("dateCreated", ""), reverse=True)
     photos = photos[:MAX_PHOTOS]
     want = {}
     for p in photos:
@@ -397,7 +401,7 @@ def main():
         if os.path.exists(path):
             keep.add(name)
         d = p["date"]
-        when = f"{int(d[5:7])}月{int(d[8:10])}日" if len(d) == 10 else ""
+        when = f"{d[:4]}年{int(d[5:7])}月{int(d[8:10])}日" if len(d) == 10 else ""
         item = {"src": f"{OUT_DIR}/{name}" if os.path.exists(path) else "", "text": p["caption"], "when": when}
         if p.get("taken"):
             item["taken"] = p["taken"]  # full date + time (UTC); pages show it in local time
