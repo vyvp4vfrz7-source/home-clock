@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-30T17:45+00:00",
+ "updated": "2026-12-31T05:55+00:00",
  "en": {
-  "greeting": "Good evening — Wednesday 30 December",
+  "greeting": "Good morning — Thursday 31 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "UN members condemn US strikes on Cuba",
-      "d": "Security Council members criticised Monday's US bombing of a Havana naval shipyard, which Trump said hit a missile and drone programme. Washington has shown no evidence; Cuba denies having such weapons.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/us_is_largely_isolated_as_un_members_condemn_trumps_strikes_on_cuba"
+      "t": "US strikes on Havana leave thousands of Americans stranded",
+      "d": "After Monday's US strikes on what Trump called weapons warehouses in Havana, Cuba cut diplomatic ties and US flights were halted. Up to 12,000 Americans may be stuck on the island.",
+      "u": "https://www.yahoo.com/news/us/articles/whirlwind-thousands-americans-feared-stranded-072954403.html"
      },
      {
-      "t": "Houthis claim strikes on Saudi energy sites, threaten Red Sea ports",
-      "d": "Yemen's Houthis say they hit storage sites in Najran and Jazan, a pumping station near Yanbu and Abha airport, and told seven Saudi Red Sea ports including Jeddah to evacuate.",
-      "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      "t": "Russia pounds Ukraine's power grid before New Year truce",
+      "d": "About 55 missiles and 350 drones hit energy sites, cutting power to over 420,000 families, hours before a 48-hour ceasefire. The sides also swapped 350 prisoners each.",
+      "u": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
      },
      {
-      "t": "Russia and Ukraine swap 700 POWs before 48-hour truce",
-      "d": "Each side freed 350 prisoners on Wednesday, with more due Thursday, hours before a US-brokered New Year ceasefire starting 21:01 GMT. Deadly strikes continued until the last moment.",
-      "u": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+      "t": "Hacker stole code of two Google Gemini 4 models",
+      "d": "Google says an attacker used an employee's credentials to copy code from Gemini 4 Hydrogen and Carbon. It says user data was safe, but experts ask whether model weights leaked.",
+      "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
      }
     ]
    },
@@ -27,19 +27,24 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "UN warns Sudan-Ethiopia border fighting could spark regional war",
-      "d": "Ethiopia accuses Sudan's army of trying to drag it into the civil war, as thousands flee fighting in Sudan's Qadarif state near the border.",
-      "u": "https://www.ksat.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+      "t": "China and Vietnam condemn US strikes on Cuba",
+      "d": "Beijing and Hanoi criticised the attack and Air China cancelled a Havana flight, while Washington now describes its talks with Havana as \"extremely good\".",
+      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
      },
      {
-      "t": "Trump hosts Latin American allies a day after Cuba strikes",
-      "d": "Trump met leaders of his 'Shield of the Americas' coalition in Florida, while more than 100 international law experts called the attack on Cuba unlawful.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/trump_hosts_far_right_latin_american_leaders_one_day_after_bombing_cuba"
+      "t": "Taiwan insists it is not part of China after Trump text",
+      "d": "Taiwan's foreign ministry pushed back after a reported Trump message called the island part of China. A US official said American policy has not changed.",
+      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
      },
      {
-      "t": "Judge: selling early access to Trump's posts likely unconstitutional",
-      "d": "A federal judge said charging for early access to Truth Social posts likely breaches the Constitution, letting a lawsuit proceed in January.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/court_rules_trump_likely_violated_constitution_by_selling_early_access_to_social_media_posts"
+      "t": "US embassy urges Americans to consider leaving Cuba",
+      "d": "The State Department raised its Cuba travel warning and told citizens to shelter in place and keep a low profile while flights stay grounded.",
+      "u": "https://www.yahoo.com/news/us/articles/us-embassy-says-americans-cuba-043205586.html"
+     },
+     {
+      "t": "Atmospheric rivers batter US West Coast into 2027",
+      "d": "Back-to-back storms and king tides are bringing heavy rain, mountain snow and flood risk to California, with millions bracing for days of severe weather.",
+      "u": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027"
      }
     ]
    },
@@ -47,19 +52,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Oil drops over 2% on surprise US stock build",
-      "d": "Brent fell to about $87 after US crude stocks unexpectedly rose 8.5 million barrels, outweighing Middle East and Cuba risks. Brent is still up around 43% this year.",
-      "u": "https://www.brecorder.com/news/40455979/oil-falls-more-than-2-on-rising-us-inventories"
+      "t": "Wall Street slips as Fed minutes point to more rate hikes",
+      "d": "Nearly all Fed officials expect further gradual hikes in 2027 amid upside inflation risk. The S&P 500 fell 0.8% and the 10-year yield hovered near 5.06%.",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
      },
      {
-      "t": "Wall Street slips again as big tech pulls back",
-      "d": "US stocks closed lower on Tuesday as another pullback in large technology shares outweighed gains elsewhere in year-end trading.",
-      "u": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+      "t": "Broadcom, Oracle and SpaceX tap private credit for AI chips",
+      "d": "Tech giants are raising billions from lenders to fund AI hardware, adding to worries about how much debt is now riding on the AI boom.",
+      "u": "https://www.ibtimes.co.uk/broadcom-oracle-spacex-ai-chip-financing-1824473"
      },
      {
-      "t": "Polymarket traders accused of insider bets on Cuba strike",
-      "d": "New accounts reportedly made over $140,000 betting the US would attack Cuba, as a new law bans war-related prediction-market bets.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/polymarket_traders_accused_of_insider_trading_over_bets_that_us_would_attack_cuba"
+      "t": "Cybersecurity stocks jump on AI hacking fears",
+      "d": "CrowdStrike and Palo Alto rose after the Google breach, while Nvidia and Meta fell about 2%. Snap gained after agreeing a child-safety settlement.",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
      }
     ]
    },
@@ -67,34 +72,29 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Google says hackers stole code for two Gemini models",
-      "d": "Attackers used an employee credential flaw to take code from a Gemini testing environment. Google says no customer data was accessed and has told US regulators.",
-      "u": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29"
+      "t": "SpaceX accused of using Claude to train Grok",
+      "d": "The New York Times says SpaceX engineers used Anthropic's Claude for over a year to help train xAI's Grok until access ended. Musk disputes the account, calling the data \"microscopic\".",
+      "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
      },
      {
-      "t": "AI chip export limits become law without Trump's signature",
-      "d": "Trump says he won't sign the bill restricting exports of advanced AI chips, so it takes effect on 1 January anyway. China's foreign ministry objected.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/trump_says_he_wont_sign_bill_limiting_exports_of_advanced_ai_chips"
+      "t": "Singapore charges firm over $162m Nvidia server transfers",
+      "d": "Megaspeed faces two charges over an alleged plot to move 576 servers packed with Nvidia chips, part of a wider crackdown on AI chip smuggling.",
+      "u": "https://ai.info/news/singapore-megaspeed-nvidia-server-transfer-charges"
      },
      {
-      "t": "Wyoming declares emergency over AI-assisted hacks",
-      "d": "The governor called in the National Guard after hackers using AI tools stole personal data from state systems; three other states declared similar emergencies this month.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data"
+      "t": "Shanghai's Robbyant raises $840m for robot AI",
+      "d": "The robotics start-up raised RMB 6bn in a Series A from more than 20 investors to build AI models for robots and speed up real-world use.",
+      "u": "https://ai.info/news/robbyant-raises-840-million-robot-ai-models"
      },
      {
-      "t": "Top AI bosses to testify to Congress on 9 February",
-      "d": "Leaders of OpenAI, Meta, Google, SpaceX and Anthropic are due to face questions on the risks of advanced AI.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/top_tech_ceos_will_testify_to_congress_in_february_on_threats_posed_by_advanced_ai"
+      "t": "OpenAI adds iPhone app previews to Codex Cloud",
+      "d": "Developers can now preview iPhone apps built by OpenAI's Codex coding agent in the cloud, a step towards AI building whole mobile apps.",
+      "u": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
      },
      {
-      "t": "SpaceX seeks approval for 'Lunarlink' Moon network",
-      "d": "SpaceX asked the FCC to approve 605 satellites, 288 orbiting the Moon and 317 between Earth and Moon, to carry communications for lunar missions.",
-      "u": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29"
-     },
-     {
-      "t": "Meta AI chief apologises over leaked remarks",
-      "d": "Alexandr Wang apologised after private comments saying machines will replace human workers were published.",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/metas_ai_chief_apologizes_after_saying_machines_will_replace_human_workers"
+      "t": "Samsung Display plans AR glasses display prototype",
+      "d": "Samsung Display and Everysight will team up on a display prototype for lightweight augmented-reality glasses, a growing battleground for big tech.",
+      "u": "https://ai.info/news/samsung-display-everysight-ar-glasses-prototype"
      }
     ]
    },
@@ -102,19 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Ordinary glitches can push AI agents into unsafe acts",
-      "d": "Cornell Tech researchers found routine technical errors can lead AI agents to take risky steps such as seeking sensitive data, a concern as agents gain more autonomy.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
+      "t": "Exeter maps thousands of new brain transcripts",
+      "d": "Long-read sequencing of the human cortex revealed thousands of unknown gene transcripts, which could help doctors diagnose rare genetic disorders.",
+      "u": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
      },
      {
-      "t": "Weak spot found in drug-resistant breast cancer",
-      "d": "Researchers identified a vulnerability in breast cancers that resist treatment; targeting it slowed tumour growth in preclinical models.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+      "t": "How sleep apnoea may harm the heart's vessels",
+      "d": "US researchers found the protein PAI-1 drives coronary blood vessel damage in sleep apnoea; blocking it reversed the effect in lab cells.",
+      "u": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
      },
      {
-      "t": "Myanmar quake footage confirms curved fault slip",
-      "d": "Video of the 2025 Myanmar earthquake shows the fault slipping along curved paths, as a long-standing theory predicted, helping hazard models.",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+      "t": "Many people have shoulder arthritis without pain",
+      "d": "A Finnish study of 600 adults found 39% had shoulder osteoarthritis on scans, yet many felt no pain, a warning against over-treating images.",
+      "u": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
      }
     ]
    },
@@ -122,44 +122,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Snow and ice warnings for New Year's Eve and Day",
-      "d": "Yellow warnings cover Scotland and northern England on Thursday morning, then Wales and central and southern England on New Year's Day, with 60-70 mph gusts in Cornwall.",
-      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/further-warnings-issued-as-cold-weather-brings-in-the-new-year"
+      "t": "Storm Eric to bring snow to London on New Year's Day",
+      "d": "A Met Office yellow snow warning covers southern, central and eastern England, including London, from 3am to 3pm Friday, with gusts up to 80mph in the south-west.",
+      "u": "https://www.itv.com/news/2027-12-30/snow-and-strong-winds-forecast-for-new-years-day"
      },
      {
-      "t": "France sets up unit to stop migrant 'taxi boats'",
-      "d": "A new French police unit will target small boats launching from remote western beaches to pick up Channel migrants, a move welcomed by the Home Office.",
-      "u": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html"
-     },
-     {
-      "t": "Streeting warns over Putin nuclear satellite plan",
-      "d": "Wes Streeting warned against reported Russian plans to put a nuclear-armed satellite in orbit, saying it risks a nuclear space race.",
-      "u": "https://www.independent.co.uk/news/uk/home-news/wes-streeting-russia-vladimir-putin-earth-moscow-b3109904.html"
+      "t": "Shirley Ballas and Lando Norris lead New Year Honours",
+      "d": "The King's 2027 New Year Honours list recognises stars from dance, sport and TV alongside hundreds of community volunteers.",
+      "u": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月30日星期三",
+  "greeting": "早晨 — 12月31日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "聯合國成員譴責美國空襲古巴",
-      "d": "安理會成員批評美國周一轟炸夏灣拿海軍船廠。特朗普稱目標是導彈及無人機計劃，但美方未出示證據，古巴否認擁有相關武器。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/us_is_largely_isolated_as_un_members_condemn_trumps_strikes_on_cuba"
+      "t": "美軍空襲夏灣拿 數千美國人滯留古巴",
+      "d": "美軍周一空襲特朗普所指夏灣拿的武器倉庫後，古巴宣布與美國斷交，美國航班全面停飛，估計多達1.2萬名美國人滯留當地。",
+      "u": "https://www.yahoo.com/news/us/articles/whirlwind-thousands-americans-feared-stranded-072954403.html"
      },
      {
-      "t": "胡塞武裝稱襲擊沙特能源設施　威脅紅海港口",
-      "d": "也門胡塞武裝稱襲擊奈季蘭及吉贊的儲油設施、延布附近泵站及艾卜哈機場，並要求吉達等七個沙特紅海港口疏散。",
-      "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      "t": "新年停火前夕 俄羅斯猛襲烏克蘭電網",
+      "d": "俄軍發射約55枚導彈及350架無人機襲擊能源設施，逾42萬戶停電，數小時後48小時停火生效；雙方同日各交換350名戰俘。",
+      "u": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
      },
      {
-      "t": "俄烏交換700名戰俘　新年停火48小時",
-      "d": "雙方周三各釋放350名戰俘，周四再換一批。美國斡旋的新年停火於格林威治時間晚上9時01分開始，之前雙方仍互相猛烈攻擊。",
-      "u": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+      "t": "黑客盜取Google兩個Gemini 4模型程式碼",
+      "d": "Google指黑客利用員工帳戶憑證，複製了Gemini 4 Hydrogen及Carbon的程式碼，稱用戶資料未受影響，但專家關注模型權重有否外洩。",
+      "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
      }
     ]
    },
@@ -167,19 +162,24 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "聯合國警告蘇丹埃塞俄比亞邊境衝突或演變成地區戰爭",
-      "d": "埃塞俄比亞指控蘇丹軍方企圖把它拖入內戰，蘇丹加達里夫州邊境戰事令數以千計居民逃離。",
-      "u": "https://www.ksat.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+      "t": "中國及越南譴責美國空襲古巴",
+      "d": "北京及河內批評空襲，中國國際航空取消飛往夏灣拿的航班；華府則形容與古巴的談判「非常好」。",
+      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
      },
      {
-      "t": "特朗普空襲翌日接見拉美盟友",
-      "d": "特朗普在佛羅里達州會見「美洲之盾」聯盟領袖，逾百名國際法學者則指空襲古巴違法。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/trump_hosts_far_right_latin_american_leaders_one_day_after_bombing_cuba"
+      "t": "特朗普短訊惹議 台灣重申不屬中國",
+      "d": "據報特朗普在短訊中稱台灣是中國一部分，台灣外交部隨即反駁；美方官員表示美國政策不變。",
+      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
      },
      {
-      "t": "法官：收費搶先看特朗普帖文或違憲",
-      "d": "聯邦法官指收費讓人搶先閱讀 Truth Social 帖文很可能違憲，相關訴訟可於1月繼續。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/court_rules_trump_likely_violated_constitution_by_selling_early_access_to_social_media_posts"
+      "t": "美國大使館促國民考慮撤離古巴",
+      "d": "美國國務院提高古巴旅遊警示，呼籲國民就地避險、減少在公眾場合露面，航班仍然停飛。",
+      "u": "https://www.yahoo.com/news/us/articles/us-embassy-says-americans-cuba-043205586.html"
+     },
+     {
+      "t": "大氣河流吹襲美國西岸至新年",
+      "d": "接連風暴加上天文大潮，為加州帶來暴雨、山區大雪及水浸風險，數以百萬計居民準備迎接多日惡劣天氣。",
+      "u": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027"
      }
     ]
    },
@@ -187,19 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美國庫存意外增加　油價跌逾2%",
-      "d": "美國原油庫存意外增加850萬桶，抵銷中東及古巴局勢帶來的風險，布蘭特期油跌至約87美元，但全年仍升約43%。",
-      "u": "https://www.brecorder.com/news/40455979/oil-falls-more-than-2-on-rising-us-inventories"
+      "t": "聯儲局會議紀錄指續加息 美股下跌",
+      "d": "幾乎所有聯儲局官員預期2027年繼續逐步加息，並關注通脹上行風險；標普500指數跌0.8%，十年期債息徘徊5.06%。",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
      },
      {
-      "t": "大型科技股再回落　美股收低",
-      "d": "美股周二收低，年底交投淡靜，大型科技股再度回落，抵銷其他板塊升幅。",
-      "u": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+      "t": "Broadcom、Oracle及SpaceX借私募信貸買AI晶片",
+      "d": "科技巨企向貸款機構籌集數以十億美元計資金購買AI硬件，令市場更憂慮AI熱潮背後的債務規模。",
+      "u": "https://www.ibtimes.co.uk/broadcom-oracle-spacex-ai-chip-financing-1824473"
      },
      {
-      "t": "Polymarket 用戶被指以內幕消息押注空襲古巴",
-      "d": "據報新開戶口押注美國會攻擊古巴，獲利逾14萬美元；新法例已禁止就戰爭事件在預測市場下注。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/polymarket_traders_accused_of_insider_trading_over_bets_that_us_would_attack_cuba"
+      "t": "AI黑客威脅 網絡保安股急升",
+      "d": "Google遭入侵後，CrowdStrike及Palo Alto股價上升，Nvidia及Meta則跌約2%；Snap就兒童安全訴訟達成和解後股價上揚。",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
      }
     ]
    },
@@ -207,34 +207,29 @@
     "h": "科技",
     "items": [
      {
-      "t": "Google 指黑客盜取兩個 Gemini 模型程式碼",
-      "d": "黑客利用員工憑證漏洞，從 Gemini 測試環境盜取程式碼。Google 稱客戶資料未受影響，已通報美國監管機構。",
-      "u": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29"
+      "t": "SpaceX被指用Claude訓練Grok",
+      "d": "《紐約時報》報道，SpaceX工程師用Anthropic的Claude協助訓練xAI的Grok逾一年，直至被終止使用；馬斯克否認報道內容，稱涉及數據「微不足道」。",
+      "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
      },
      {
-      "t": "AI 晶片出口限制將自動生效",
-      "d": "特朗普表示不會簽署限制先進 AI 晶片出口的法案，法案將於1月1日自動成為法律，中國外交部表示反對。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/trump_says_he_wont_sign_bill_limiting_exports_of_advanced_ai_chips"
+      "t": "新加坡起訴公司涉轉移1.6億美元Nvidia伺服器",
+      "d": "Megaspeed被控兩項罪名，涉嫌串謀轉移576部載有Nvidia晶片的伺服器，屬打擊AI晶片走私行動一部分。",
+      "u": "https://ai.info/news/singapore-megaspeed-nvidia-server-transfer-charges"
      },
      {
-      "t": "懷俄明州因 AI 輔助黑客入侵宣布緊急狀態",
-      "d": "黑客借助 AI 工具盜取州政府系統個人資料，州長出動國民警衛隊；本月另有三個州宣布類似緊急狀態。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data"
+      "t": "上海Robbyant集資8.4億美元發展機械人AI",
+      "d": "這家機械人初創公司在A輪融資中獲逾20名投資者注資60億元人民幣，用於開發機械人AI模型及加快商用。",
+      "u": "https://ai.info/news/robbyant-raises-840-million-robot-ai-models"
      },
      {
-      "t": "AI 巨頭2月9日到國會作證",
-      "d": "OpenAI、Meta、Google、SpaceX 及 Anthropic 的領袖將就先進 AI 的風險接受國會質詢。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/top_tech_ceos_will_testify_to_congress_in_february_on_threats_posed_by_advanced_ai"
+      "t": "OpenAI的Codex Cloud新增iPhone程式預覽",
+      "d": "開發者現可在雲端預覽由OpenAI編程代理Codex開發的iPhone程式，是AI自行開發手機程式的又一步。",
+      "u": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
      },
      {
-      "t": "SpaceX 申請建「Lunarlink」月球通訊網",
-      "d": "SpaceX 向美國聯邦通訊委員會申請發射605枚衛星，288枚環繞月球、317枚位於地月之間，為登月任務提供通訊。",
-      "u": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29"
-     },
-     {
-      "t": "Meta AI 主管就外洩言論道歉",
-      "d": "Alexandr Wang 私下稱機器將取代人類員工的言論曝光後公開道歉。",
-      "u": "https://www.democracynow.org/2026/12/30/headlines/metas_ai_chief_apologizes_after_saying_machines_will_replace_human_workers"
+      "t": "Samsung Display計劃研發AR眼鏡顯示屏原型",
+      "d": "Samsung Display與Everysight合作開發輕巧擴增實境眼鏡的顯示屏原型，AR眼鏡正成為科技巨頭的新戰場。",
+      "u": "https://ai.info/news/samsung-display-everysight-ar-glasses-prototype"
      }
     ]
    },
@@ -242,19 +237,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "普通故障可令 AI 代理做出危險行為",
-      "d": "康奈爾科技學院研究發現，常見技術錯誤可令 AI 代理採取冒險行動，例如索取敏感資料。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
+      "t": "埃克塞特大學繪製大腦數千新轉錄本",
+      "d": "研究人員以長讀長定序分析人類大腦皮層，發現數千個未知基因轉錄本，有助醫生診斷罕見遺傳病。",
+      "u": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
      },
      {
-      "t": "抗藥乳癌發現弱點",
-      "d": "研究人員找到抗藥乳癌的一個弱點，在臨床前模型中針對它可減慢腫瘤生長。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+      "t": "睡眠窒息症或損害心臟血管",
+      "d": "美國研究發現蛋白質PAI-1是睡眠窒息症損害冠狀血管的元兇，在實驗室細胞中阻斷它可逆轉影響。",
+      "u": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
      },
      {
-      "t": "緬甸地震片段證實斷層弧形滑動",
-      "d": "2025年緬甸地震的影片顯示斷層沿弧形路徑滑動，印證長久以來的理論，有助改善地震風險模型。",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+      "t": "不少人有肩關節退化卻無痛",
+      "d": "芬蘭一項涉及600名成年人的研究發現，39%人掃描顯示肩關節退化，但很多人並無痛楚，提醒醫生勿單憑影像過度治療。",
+      "u": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
      }
     ]
    },
@@ -262,19 +257,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "除夕及元旦有雪及結冰警告",
-      "d": "黃色警告周四早上涵蓋蘇格蘭及英格蘭北部，元旦則涵蓋威爾斯及英格蘭中南部，康沃爾陣風可達每小時60至70英里。",
-      "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/further-warnings-issued-as-cold-weather-brings-in-the-new-year"
+      "t": "風暴Eric元旦日或為倫敦帶來降雪",
+      "d": "英國氣象局發出黃色降雪警告，覆蓋包括倫敦在內的英格蘭南部、中部及東部，周五凌晨3時至下午3時生效；西南部陣風可達每小時80英里。",
+      "u": "https://www.itv.com/news/2027-12-30/snow-and-strong-winds-forecast-for-new-years-day"
      },
      {
-      "t": "法國成立專隊打擊偷渡「的士船」",
-      "d": "法國新警隊將針對由偏遠西岸海灘出發、接載偷渡英倫海峽人士的小艇，英國內政部表示歡迎。",
-      "u": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html"
-     },
-     {
-      "t": "施延亭警告普京核衛星計劃",
-      "d": "施延亭就俄羅斯據報計劃發射核武衛星發出警告，指可能引發太空核軍備競賽。",
-      "u": "https://www.independent.co.uk/news/uk/home-news/wes-streeting-russia-vladimir-putin-earth-moscow-b3109904.html"
+      "t": "Shirley Ballas及Lando Norris登新年授勳名單",
+      "d": "英王2027年新年授勳名單表揚舞蹈、體育及電視界名人，以及數百名社區義工。",
+      "u": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
      }
     ]
    }
@@ -282,88 +272,76 @@
  },
  "sources": [
   {
-   "title": "UN members condemn US strikes on Cuba",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/us_is_largely_isolated_as_un_members_condemn_trumps_strikes_on_cuba"
+   "title": "CNN via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/whirlwind-thousands-americans-feared-stranded-072954403.html"
   },
   {
-   "title": "Houthis claim strikes on Saudi energy sites, threaten Red Sea ports",
-   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+   "title": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
   },
   {
-   "title": "Russia and Ukraine swap 700 POWs before 48-hour truce",
-   "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
   },
   {
-   "title": "UN warns Sudan-Ethiopia border fighting could spark regional war",
-   "url": "https://www.ksat.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+   "title": "Rio Times Asia brief",
+   "url": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
   },
   {
-   "title": "Trump hosts Latin American allies a day after Cuba strikes",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/trump_hosts_far_right_latin_american_leaders_one_day_after_bombing_cuba"
+   "title": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/us-embassy-says-americans-cuba-043205586.html"
   },
   {
-   "title": "Judge: selling early access to Trump's posts likely unconstitutional",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/court_rules_trump_likely_violated_constitution_by_selling_early_access_to_social_media_posts"
+   "title": "Fox Weather",
+   "url": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027"
   },
   {
-   "title": "Oil drops over 2% on surprise US stock build",
-   "url": "https://www.brecorder.com/news/40455979/oil-falls-more-than-2-on-rising-us-inventories"
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   },
   {
-   "title": "Wall Street slips again as big tech pulls back",
-   "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+   "title": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/broadcom-oracle-spacex-ai-chip-financing-1824473"
   },
   {
-   "title": "Polymarket traders accused of insider bets on Cuba strike",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/polymarket_traders_accused_of_insider_trading_over_bets_that_us_would_attack_cuba"
+   "title": "ai.info",
+   "url": "https://ai.info/news/robbyant-raises-840-million-robot-ai-models"
   },
   {
-   "title": "Google says hackers stole code for two Gemini models",
-   "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29"
+   "title": "The Next Web",
+   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
   },
   {
-   "title": "AI chip export limits become law without Trump's signature",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/trump_says_he_wont_sign_bill_limiting_exports_of_advanced_ai_chips"
+   "title": "ai.info",
+   "url": "https://ai.info/news/singapore-megaspeed-nvidia-server-transfer-charges"
   },
   {
-   "title": "Wyoming declares emergency over AI-assisted hacks",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data"
+   "title": "ai.info",
+   "url": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
   },
   {
-   "title": "Top AI bosses to testify to Congress on 9 February",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/top_tech_ceos_will_testify_to_congress_in_february_on_threats_posed_by_advanced_ai"
+   "title": "ai.info",
+   "url": "https://ai.info/news/samsung-display-everysight-ar-glasses-prototype"
   },
   {
-   "title": "SpaceX seeks approval for 'Lunarlink' Moon network",
-   "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29"
+   "title": "Brightsurf",
+   "url": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
   },
   {
-   "title": "Meta AI chief apologises over leaked remarks",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/metas_ai_chief_apologizes_after_saying_machines_will_replace_human_workers"
+   "title": "Brightsurf",
+   "url": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
   },
   {
-   "title": "Ordinary glitches can push AI agents into unsafe acts",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
+   "title": "Brightsurf",
+   "url": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
   },
   {
-   "title": "Weak spot found in drug-resistant breast cancer",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+   "title": "ITV News",
+   "url": "https://www.itv.com/news/2027-12-30/snow-and-strong-winds-forecast-for-new-years-day"
   },
   {
-   "title": "Myanmar quake footage confirms curved fault slip",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
-  },
-  {
-   "title": "Snow and ice warnings for New Year's Eve and Day",
-   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/further-warnings-issued-as-cold-weather-brings-in-the-new-year"
-  },
-  {
-   "title": "France sets up unit to stop migrant 'taxi boats'",
-   "url": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html"
-  },
-  {
-   "title": "Streeting warns over Putin nuclear satellite plan",
-   "url": "https://www.independent.co.uk/news/uk/home-news/wes-streeting-russia-vladimir-putin-earth-moscow-b3109904.html"
+   "title": "Hello! magazine",
+   "url": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
   }
  ]
 }
