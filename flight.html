@@ -308,11 +308,12 @@ function airport(a) {
   return '<div class="ap"><b>' + esc(a.iata_code || a.icao_code) + '</b><span>' + esc(a.municipality || a.name) + '</span></div>';
 }
 // the route database is wrong for a few flights: fix them here (airport codes from -> to)
-var FIX = { AF1704: ['CDG', 'LHR'] };
+var FIX = { AF1704: ['CDG', 'LGW'] };
 var AP = {
   HKG: { iata_code: 'HKG', municipality: 'Hong Kong', latitude: 22.3089, longitude: 113.915 },
   CDG: { iata_code: 'CDG', municipality: 'Paris', latitude: 49.0097, longitude: 2.5479 },
-  LHR: { iata_code: 'LHR', municipality: 'London', latitude: 51.4706, longitude: -0.46194 }
+  LHR: { iata_code: 'LHR', municipality: 'London', latitude: 51.4706, longitude: -0.46194 },
+  LGW: { iata_code: 'LGW', municipality: 'London Gatwick', latitude: 51.1481, longitude: -0.1903 }
 };
 function lookup(q) {   // one flight -> { cs, label, airline, route }
   return fetch('https://api.adsbdb.com/v0/callsign/' + encodeURIComponent(q)).then(function (r) { return r.json(); }).catch(function () { return null; }).then(function (j) {
