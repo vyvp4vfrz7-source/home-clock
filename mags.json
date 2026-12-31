@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:54Z",
+ "updated": "2026-12-31T15:30Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,28 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/screenshot-2026-12-29-at-11.44.29-20261229064858-226x320.png",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/chess01-20261231112857.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "【人類專屬領域】圍棋傳奇李世乭：AI時代 人類需要追求專屬自己的「勝負手」 不要問AI可以做甚麼 問人類應該做甚麼",
+     "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e6%9d%8e%e4%b8%96%e4%b9%ad-%e6%9d%8e%e4%b8%96%e7%9f%b3-%e5%9c%8d%e6%a3%8b-276201",
+     "d": "一九九七年，國際象棋棋王卡斯帕羅夫敗給IBM的電腦「深藍」。 所謂人類「最高智力堡壘」終於失守。 「電腦擊敗人類智力元年」從此誕生。 天才卡斯帕羅夫崩潰的一刻，被攝影機鏡頭緊緊抓住，成為人類在智 ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/chess01-20261231112857.jpg"
+    },
+    {
+     "t": "「養龍蝦」、攻破黎曼猜想、資本兩度破IPO紀錄 業界學界同震蕩 二〇二六AI大事回顧",
+     "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/ai-ai%e6%99%ba%e8%83%bd%e9%ab%94-ai%e7%99%bc%e5%b1%95-276170",
+     "d": "如果要為二〇二六年的AI找一個字，大概是「快」。模型接踵而至，更迭速度讓人應接不暇，一個模型推出不過一個月，已經成了舊版。從業界、學界、政府到普通人，多半尚未做好準備，便要被迫接招。",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/-74-20261231081737.png"
+    },
+    {
+     "t": "時裝界園丁深耕多年 一封情書華麗告別 —— Dries Van Noten",
+     "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/%e6%99%82%e8%a3%9d%e7%95%8c%e5%9c%92%e4%b8%81%e6%b7%b1%e8%80%95%e5%a4%9a%e5%b9%b4-%e4%b8%80%e5%b0%81%e6%83%85%e6%9b%b8%e8%8f%af%e9%ba%97%e5%91%8a%e5%88%a5-dries-van-noten",
+     "d": "如果現今時裝行業是一場追求即時流量的爆破表演，Dries Van Noten 卻偏偏選擇做一個靜靜種花的人。二○二四年六月的巴黎男裝秀，Dries 用一封印上”LOVE”的邀請函，邀請來賓來到一座廢棄工業 ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-304239-dries-van-noten-1024x683.jpg"
+    },
     {
      "t": "不止於下廚，更是一課自我增值：報讀煤氣烹飪中心國際廚藝證書班，跟名廚進修日、西、法料理",
      "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/%e4%b8%8d%e6%ad%a2%e6%96%bc%e4%b8%8b%e5%bb%9a%ef%bc%8c%e6%9b%b4%e6%98%af%e4%b8%80%e8%aa%b2%e8%87%aa%e6%88%91%e5%a2%9e%e5%80%bc%ef%bc%9a%e5%a0%b1%e8%ae%80%e7%85%a4%e6%b0%a3%e7%83%b9%e9%a3%aa%e4%b8%ad",
@@ -102,24 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e6%b3%95%e6%96%b0%e7%a4%be%e5%b9%b4%e5%ba%a6%e7%85%a7%e7%89%87-2026%e5%b9%b4-2026%e5%b9%b4%e5%8d%81%e4%ba%8c%e5%a4%a7%e7%85%a7%e7%89%87-276065",
      "d": "法新社選出2026年一百張年度照片，涵蓋戰爭、衝突、氣候變化、天災和科技探索。以下為其中十二張精彩照片，約略展示了今年我們世界經歷過的各種衝擊。",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/106-20261228095607.png"
-    },
-    {
-     "t": "【香港Raclette推介】由阿爾卑斯山牧羊人的營火到中環小酒館 看清瑞士烤芝士由來與正宗食法",
-     "u": "https://www.mpweekly.com/culture/%e9%a3%b2%e9%a3%9f/%e3%80%90%e9%a6%99%e6%b8%afraclette%e6%8e%a8%e4%bb%8b%e3%80%91%e7%94%b1%e9%98%bf%e7%88%be%e5%8d%91%e6%96%af%e5%b1%b1%e7%89%a7%e7%be%8a%e4%ba%ba%e7%9a%84%e7%87%9f%e7%81%ab%e5%88%b0%e4%b8%ad%e7%92%b0",
-     "d": "在歐洲阿爾卑斯山一帶，真正能撫慰人心的冬日靈魂美食，莫過於Raclette（烤芝士）。",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/gemini-generated-image-35d7853723fbb8c9-1-20261223061650.jpeg"
-    },
-    {
-     "t": "【Here&Now】17個巨型IP氣球躍動啟德上空！",
-     "u": "https://www.mpweekly.com/culture/movies/%e3%80%90herenow%e3%80%9117%e5%80%8b%e5%b7%a8%e5%9e%8bip%e6%b0%a3%e7%90%83%e8%ba%8d%e5%8b%95%e5%95%9f%e5%be%b7%e4%b8%8a%e7%a9%ba%ef%bc%81",
-     "d": "「Merry Balloon Parade」大型IP氣球巡遊今日（12月27日）登陸啟德體育園美食海灣！17個巨型氣球、22個人氣角色齊集海濱，除咗史諾比、Cookie Monster、大富翁等經典IP，仲有麥兜、嘉頓生命麵包、KYUBI ...",
-     "img": ""
-    },
-    {
-     "t": "Dustykid 塵話過",
-     "u": "https://www.mpweekly.com/culture/%e5%b0%88%e6%ac%84/%e9%99%b3%e5%a1%b5%ef%b8%b1dustykid-%e5%a1%b5%e8%a9%b1%e9%81%8e/%e5%b0%88%e6%ac%84-dusty-kid-%e5%a1%b5%e8%a9%b1%e9%81%8e-275952",
-     "d": "",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/whatsapp-image-2026-12-22-at-5.23.59-pm-20261223084342.jpeg"
     }
    ]
   },
@@ -196,6 +196,18 @@
    "drawn": false,
    "stories": [
     {
+     "t": "Brain waves could be the key to understanding consciousness",
+     "u": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+     "d": "A new theory argues that brain waves are more important than we thought—and could explain a fundamental mystery of consciousness",
+     "img": ""
+    },
+    {
+     "t": "See how U.S. glaciers are shrinking",
+     "u": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+     "d": "The country’s glaciers are disappearing at an astounding rate",
+     "img": ""
+    },
+    {
      "t": "Massive New Year’s storm brings highest possible flood risk to Los Angeles",
      "u": "https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/",
      "d": "Only 4 percent of days have a “high” flood risk, but they cause 80 percent of flood-related damage",
@@ -229,18 +241,6 @@
      "t": "This algorithm can detect underground nuclear testing",
      "u": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
      "d": "The fast Fourier transform, developed to detect nuclear testing in the 1960s, is used today for image and sound compression. You’re using it right now",
-     "img": ""
-    },
-    {
-     "t": "Was math’s ‘grand unified theory’ just solved by AI?",
-     "u": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-     "d": "An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program",
-     "img": ""
-    },
-    {
-     "t": "Book Club: Read The Disordered Cosmos, by Chanda Prescod-Weinstein, with Scientific American",
-     "u": "https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/",
-     "d": "In January join our SciAm staff Book Club and participate in the discussion",
      "img": ""
     }
    ]
@@ -313,10 +313,16 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61398/k-lauea-s-episode-59-eruption-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61270/ancient-stone-tools-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "3.3-Million-Year-Old Stone Tools Suggest Our Ancient Ancestors Made Tools Before the First Humans Appeared",
+     "u": "https://www.discovermagazine.com/3-3-million-year-old-stone-tools-suggest-our-ancient-ancestors-made-tools-before-the-first-humans-appeared-50130",
+     "d": "Learn what reseachers can tell about our ancient ancestors based on the stone tools they may have used.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61270/ancient-stone-tools-t.jpg"
+    },
     {
      "t": "Kīlauea Hurled Lava About 650 Feet High in Its Shortest Fountaining Episode Yet",
      "u": "https://www.discovermagazine.com/k-lauea-hurled-lava-about-650-feet-high-in-its-shortest-fountaining-episode-yet-50207",
@@ -358,12 +364,6 @@
      "u": "https://www.discovermagazine.com/1-200-year-old-viking-grave-held-a-pregnant-sheep-and-possible-beadmaker-s-materials-50199",
      "d": "Learn how overlooked bits of glass and amber are changing what archaeologists know about craftwork in northern Scandinavia.",
      "img": "https://cdn.discovermagazine.com/assets/image/61383/tessare-t.jpg"
-    },
-    {
-     "t": "Squishy Toys May Look Harmless, but They Can Burst and Cause Severe Burns Even Without a Microwave",
-     "u": "https://www.discovermagazine.com/squishy-toys-may-look-harmless-but-they-can-burst-and-cause-severe-burns-even-without-a-microwave-50196",
-     "d": "Learn how a squishy toy's gel filling can get hot enough to injure skin, and what warning signs mean it's time to stop using one.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61380/squishie-toy-t.jpg"
     }
    ]
   }
