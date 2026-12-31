@@ -125,7 +125,7 @@
    "en": "New York Times, fiction",
    "flag": "🇺🇸",
    "c": "#9cc7ff",
-   "asof": "December 27, 2026 · Hardcover fiction Top 10",
+   "asof": "January 3, 2027 · Hardcover fiction Top 10",
    "books": [
     {
      "id": "nyt-the-calamity-club",
@@ -168,28 +168,8 @@
      "isbn": "9798217192199"
     },
     {
-     "id": "nyt-the-french-illusion",
-     "rank": 5,
-     "t": "The French Illusion",
-     "a": "John Grisham",
-     "tag": "小說",
-     "en": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
-     "zh": "一對新婚夫婦喺法國鄉郊度蜜月時被綁架，一個年輕律師被捲入中情局嘅營救行動。",
-     "isbn": "9780385550543"
-    },
-    {
-     "id": "nyt-the-fires-of-december",
-     "rank": 6,
-     "t": "The Fires of December",
-     "a": "Brandon Sanderson",
-     "tag": "小說",
-     "en": "An orphaned foundling named December learns of an oncoming plague and embarks on a difficult journey to warn the king’s court.",
-     "zh": "",
-     "isbn": "9781250462657"
-    },
-    {
      "id": "nyt-mad-mabel",
-     "rank": 7,
+     "rank": 5,
      "t": "Mad Mabel",
      "a": "Sally Hepworth",
      "tag": "小說",
@@ -198,18 +178,28 @@
      "isbn": "9781250479150"
     },
     {
-     "id": "nyt-project-hail-mary",
-     "rank": 8,
-     "t": "Project Hail Mary",
-     "a": "Andy Weir",
+     "id": "nyt-the-french-illusion",
+     "rank": 6,
+     "t": "The French Illusion",
+     "a": "John Grisham",
      "tag": "小說",
-     "en": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
+     "en": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
+     "zh": "一對新婚夫婦喺法國鄉郊度蜜月時被綁架，一個年輕律師被捲入中情局嘅營救行動。",
+     "isbn": "9780385550543"
+    },
+    {
+     "id": "nyt-theo-of-golden",
+     "rank": 7,
+     "t": "Theo of Golden",
+     "a": "Allen Levi",
+     "tag": "小說",
+     "en": "A man travels to a small Southern town, where he purchases pencil drawings of local residents and exchanges them for stories.",
      "zh": "",
-     "isbn": "9798217374274"
+     "isbn": "9781420536768"
     },
     {
      "id": "nyt-the-pirate-queen",
-     "rank": 9,
+     "rank": 8,
      "t": "The Pirate Queen",
      "a": "Ariel Lawhon",
      "tag": "小說",
@@ -219,13 +209,23 @@
     },
     {
      "id": "nyt-whistler",
-     "rank": 10,
+     "rank": 9,
      "t": "Whistler",
      "a": "Ann Patchett",
      "tag": "小說",
      "en": "Decades after their time together, a woman reconnects with her stepfather and they look back at the directions their lives have taken.",
      "zh": "",
      "isbn": "9781037206177"
+    },
+    {
+     "id": "nyt-project-hail-mary",
+     "rank": 10,
+     "t": "Project Hail Mary",
+     "a": "Andy Weir",
+     "tag": "小說",
+     "en": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
+     "zh": "",
+     "isbn": "9798217374274"
     }
    ]
   },
@@ -235,7 +235,7 @@
    "en": "US indie bookshops (ABA)",
    "flag": "📚",
    "c": "#f3a6c0",
-   "asof": "December 23, 2026 · Hardcover fiction Top 10",
+   "asof": "December 30, 2026 · Hardcover fiction Top 10",
    "books": [
     {
      "id": "ib-9781954118812",
@@ -248,24 +248,24 @@
      "isbn": "9781954118812"
     },
     {
-     "id": "ib-9780385550345",
-     "rank": 2,
-     "t": "The Pirate Queen",
-     "a": "Ariel Lawhon",
-     "tag": "小說",
-     "en": "A sweeping historical adventure inspired by the life of Grace O’Malley, the legendary Irish folk heroine who risked everything to defend her people. A September 2026 Indie Next Pick.",
-     "zh": "歷史小說，寫十六世紀愛爾蘭真實人物 Grace O'Malley：一位敢同英國王室對抗嘅女族長兼船長。",
-     "isbn": "9780385550345"
-    },
-    {
      "id": "ib-9780063511637",
-     "rank": 3,
+     "rank": 2,
      "t": "Whistler",
      "a": "Ann Patchett",
      "tag": "小說",
      "en": "The acclaimed, prize-winning #1 New York Times bestselling writer returns with a moving, luminous novel that reminds us of the sweetness and impermanence of life and the power of connection to defy time. The #1 Indie Next Pick for June 2026.",
      "zh": "",
      "isbn": "9780063511637"
+    },
+    {
+     "id": "ib-9780385550345",
+     "rank": 3,
+     "t": "The Pirate Queen",
+     "a": "Ariel Lawhon",
+     "tag": "小說",
+     "en": "A sweeping historical adventure inspired by the life of Grace O’Malley, the legendary Irish folk heroine who risked everything to defend her people. A September 2026 Indie Next Pick.",
+     "zh": "歷史小說，寫十六世紀愛爾蘭真實人物 Grace O'Malley：一位敢同英國王室對抗嘅女族長兼船長。",
+     "isbn": "9780385550345"
     },
     {
      "id": "ib-9780063577541",
@@ -308,18 +308,8 @@
      "isbn": "9780593804216"
     },
     {
-     "id": "ib-9780525659181",
-     "rank": 8,
-     "t": "Kin",
-     "a": "Tayari Jones",
-     "tag": "小說",
-     "en": "A magnificent new novel from the bestselling, award-winning author of An American Marriage . Tayari Jones has written an unforgettable novel that sparkles with wit and intelligence and deep feeling about two lifelong friends whose worlds converge after many years apart in the face of a devastating tragedy. A March 2026 Indie Next Pick.",
-     "zh": "",
-     "isbn": "9780525659181"
-    },
-    {
      "id": "ib-9780593798430",
-     "rank": 9,
+     "rank": 8,
      "t": "The Correspondent",
      "a": "Virginia Evans",
      "tag": "小說",
@@ -328,14 +318,24 @@
      "isbn": "9780593798430"
     },
     {
-     "id": "ib-9780593321461",
-     "rank": 10,
-     "t": "Exit Party",
-     "a": "Emily St. John Mandel",
+     "id": "ib-9780525659181",
+     "rank": 9,
+     "t": "Kin",
+     "a": "Tayari Jones",
      "tag": "小說",
-     "en": "The award-winning, bestselling author returns with a breathtaking novel of doubles, shadow worlds, and fractured timelines as a man disappears from a glittering Los Angeles party, and a woman searches for answers. The #1 Indie Next Pick for September 2026.",
+     "en": "A magnificent new novel from the bestselling, award-winning author of An American Marriage . Tayari Jones has written an unforgettable novel that sparkles with wit and intelligence and deep feeling about two lifelong friends whose worlds converge after many years apart in the face of a devastating tragedy. A March 2026 Indie Next Pick.",
      "zh": "",
-     "isbn": "9780593321461"
+     "isbn": "9780525659181"
+    },
+    {
+     "id": "ib-9798217438655",
+     "rank": 10,
+     "t": "The End of Everything",
+     "a": "M. John Harrison",
+     "tag": "小說",
+     "en": "Phillip has fished out of the water an object he can't keep. A creature that keeps changing. An artifact he must take inland, before it destroys everything he thinks he knows.",
+     "zh": "",
+     "isbn": "9798217438655"
     }
    ]
   }
