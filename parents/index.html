@@ -250,7 +250,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   <section class="page" id="fPage" aria-label="航班"><iframe class="dash play" id="flightFrame" data-src="../flight.html?embed&amp;v=4" title="航班追蹤" scrolling="no"></iframe></section>
 
   <div id="warnbar" hidden></div>
-  <div id="nav"><button id="prevB" type="button">‹ 上一頁</button><div id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button id="nextB" type="button">下一頁 ›</button></div>
+  <div id="nav"><button id="prevB" type="button">‹ 上一頁</button><div id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="display:none"></i></div><button id="nextB" type="button">下一頁 ›</button></div>
 
   <div id="dock">
     <button id="say" type="button" aria-label="講俾我聽"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.3 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>講俾我聽</span></button>
@@ -664,7 +664,7 @@ iframe.dash { position: absolute; top: 0; left: 0; width: 100%; height: 100%; bo
   /* 0 photos, 1 今日, 2 news, 3 weather, 4 home (same as the family dashboard), 5 morning brief, 6 book, 7 photo match game, 8 HK corner, 9 UK corner, 10 flight map.
      Turn order: home -> photos -> one of the others -> home -> photos -> the next one ... A tap goes along ORDER. */
   var PAGES = ['pPage', 'tPage', 'nPage', 'cPage', 'hPage', 'mPage', 'bPage', 'gPage', 'hkPage', 'ukPage', 'fPage'], page = 0, shown = 0, info = 0, timer, touchAt = 0;
-  var INFO = [10, 1, 5, 10, 8, 2, 10, 6, 9, 10, 7], ORDER = [4, 3, 0, 1, 5, 6, 8, 9, 10, 2, 7];   // 10 flight map   // weather page (3) right after home   // 8 HK corner, 9 UK corner
+  var INFO = [1, 5, 8, 2, 6, 9, 7], ORDER = [4, 3, 0, 1, 5, 6, 8, 9, 2, 7];   // 10 flight map HIDDEN 2026-12-31 (to bring back: add 10 to INFO/ORDER, unhide its dot)   // weather page (3) right after home   // 8 HK corner, 9 UK corner
   function frameOn(i) {   // a frame loads the first time its page shows
     var f = $(PAGES[i]).querySelector('iframe.dash'); if (f && !f.src) f.src = f.getAttribute('data-src');
     try { $('gameFrame').contentWindow.pageOn(i === 7); } catch (e) {}   // the game stops when its page goes
