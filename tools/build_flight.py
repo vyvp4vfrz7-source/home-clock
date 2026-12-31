@@ -32,6 +32,46 @@ for k, v in (old.get('planes') or {}).items():   # keep planes seen in the last 
     except Exception:
         pass
 
+# Air France short flights fly under made-up radio callsigns (AF1704 = e.g. "AFR27GJ"), so "AFR1704" is never seen.
+# For flights in flight.html's FIX table, look at Air France planes near the two airports and pick the one whose
+# route (adsbdb) is the same leg.
+FIX = {}
+m = re.search(r'var FIX = \{(.*?)\};', html, re.S)
+for k, a, b in re.findall(r"(\w+): \['(\w+)', '(\w+)'\]", m.group(1) if m else ''):
+    FIX[k] = (a, b)
+AP = {k: (float(la), float(lo)) for k, la, lo in re.findall(r"(\w{3}): \{ iata_code: '\w+', municipality: '[^']*', latitude: ([-\d.]+), longitude: ([-\d.]+)", html)}
+routes = {}
+def route_of(cs):
+    if cs not in routes:
+        try:
+            fr = get('https://api.adsbdb.com/v0/callsign/' + cs)['response']['flightroute']
+            routes[cs] = (fr['origin']['iata_code'], fr['destination']['iata_code'])
+        except Exception:
+            routes[cs] = None
+    return routes[cs]
+def by_route(f, cs):
+    a, b = FIX[f]
+    found, seen = [], set()
+    for ap in (a, b):
+        if ap not in AP:
+            continue
+        try:
+            near = get('https://api.adsb.lol/v2/point/%s/%s/120' % AP[ap]).get('ac', [])
+        except Exception as e:
+            print(f, 'area lookup failed', e); near = []
+        time.sleep(2)
+        for x in near:
+            c = (x.get('flight') or '').strip()
+            if c[:3] == (cs[:3] if cs[:3].isalpha() else 'AFR') and c not in seen and x.get('lat') is not None:
+                seen.add(c)
+                if route_of(c) == (a, b):
+                    found.append(x)
+    old_hex = planes.get(cs, {}).get('hex')
+    found.sort(key=lambda x: (x['hex'] != old_hex, x.get('alt_baro') == 'ground'))   # same plane as before, then airborne
+    if found:
+        print(f, 'flies as', (found[0].get('flight') or '').strip())
+    return found[:1]
+
 for f in flights:
     try:
         fr = get('https://api.adsbdb.com/v0/callsign/' + f)['response']['flightroute']
@@ -42,6 +82,10 @@ for f in flights:
         ac = [a for a in get('https://api.adsb.lol/v2/callsign/' + cs).get('ac', []) if a.get('lat') is not None]
     except Exception as e:
         print(cs, 'lookup failed', e); continue
+    if not ac and f in FIX:
+        ac = by_route(f, cs)
+        if fr is not None:
+            fr = dict(fr, origin={'iata_code': FIX[f][0]}, destination={'iata_code': FIX[f][1]})
     ac = [a for a in ac if a.get('alt_baro') != 'ground'] or ac
     if not ac:
         print(cs, 'not seen'); continue
