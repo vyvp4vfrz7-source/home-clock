@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:30Z",
+ "updated": "2026-12-31T21:58Z",
  "mags": [
   {
    "key": "soho",
@@ -293,14 +293,14 @@
      "img": ""
     },
     {
-     "t": "Why Your Dog Doesn't Understand the Word 'No'",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjZuMl9HOU5pMmpKWTdxOWZoNU5kY0JmWlRYbkVqWlJhQzFxQ0dYWlFMNUE1MUVvNXhIdDFpcWUtWWhWNWNQaUZLT3BCNlJTTnFnQjA4bnpzVTJTR1d2alcxcU1qdk5MX3QxSHJsaFNudnozc0Vra3V5VURrX0FyaDVHVk9MRU1Zd000cG5QYw?oc=5",
+     "t": "Scientists Reconstruct What Athena's Statue in the Parthenon Really Looked Like",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR01nTnZtUFI0cG5xM0hTSFUwT054bExsVmF1ZlY3dURQSllJYVJweE52RTFuR0JpcW45ZjY2bEhGLUFDTkhjeW55bHM2UGp4SlNkSEZSNGFTZlZVZnl3aXNmaHppME9lR0gxSU44T09zVmJ3TjcwaW5WOVZIeWtqNG1VLWRKMzNP?oc=5",
      "d": "",
      "img": ""
     },
     {
-     "t": "Inside a Fossil Hunter's Obsessive Search for One of the Biggest Skulls Ever",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMElFSHgyZlFsbHppeWl6MGg5WTN6WUZvUWNpNVkyQ0RlZnBWUFg3Y1ZFV1VoamlVVnoydF9hM3pLRC1tQklidHp5c205dVdYMDRyUlJGQnc1MlhwbGR0aDJMVUdCSDV0RDZaNlYyU25OZnpNdVF1M3FpQjlUV0x4NkcwWk9TMlFOY2ozQjBXVnpFajFqd1hKeUtmSlgtb3Q3MEhKeU1BUVMyLXpO?oc=5",
+     "t": "Nigeria’s Flamboyant Funerals are Joyous—and Hotly Debated",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2tPOW10by0wZ280X1FEalNwT1RPZndfbFFTT1M4QUZ0VUc1ZmhZZlFNVFVZWjY2Tm1TeTMyVG1LWGpDSzlrbmw2NEd5UzFmejBwZXU3YXFaSTBFTnUzdVF4X3kzUmQ1b05wdTF3dTlDSHVSWGRqV1FkZVQ0YUhmZXpR?oc=5",
      "d": "",
      "img": ""
     }
@@ -313,10 +313,34 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61270/ancient-stone-tools-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61387/snow-leopard-cub-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "8 of the Rarest Animal Births in 2026, From a Baby Snow Leopard to Rock Hyrax Pups Nicknamed \"Chaos Potatoes\"",
+     "u": "https://www.discovermagazine.com/8-of-the-rarest-animal-births-in-2026-from-a-baby-snow-leopard-to-rock-hyrax-pups-nicknamed-chaos-potatoes-50204",
+     "d": "From snow leopards to pygmy hippos, rediscover some of the baby animals we got to say hello to in 2026.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61387/snow-leopard-cub-t.jpg"
+    },
+    {
+     "t": "King Tut's Only Surviving Ostrich-Feather Fan With Intact Feathers Is Now on Display",
+     "u": "https://www.discovermagazine.com/king-tut-s-only-surviving-ostrich-feather-fan-with-intact-feathers-is-now-on-display-50203",
+     "d": "Learn more about the ruler's ostrich-feather fan decorated with jewels and gold.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61386/king-tut-t.jpg"
+    },
+    {
+     "t": "Historic First as a Rescued Lab Chimpanzee Named Roger Receives a Pacemaker",
+     "u": "https://www.discovermagazine.com/historic-first-as-a-rescued-lab-chimpanzee-named-roger-receives-a-pacemaker-50202",
+     "d": "Learn how the 35-year-old alpha chimpanzee has bounced back strong after receiving a pacemaker.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61385/chimpanzee-t.jpg"
+    },
+    {
+     "t": "The Future of Cancer Detection Could Be in Hiding in Our Blood",
+     "u": "https://www.discovermagazine.com/the-future-of-cancer-detection-could-be-in-hiding-in-our-blood-50200",
+     "d": "Learn more about biomarkers and how health professionals may use them to detect cancer early.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61382/biomarker-test-t.jpg"
+    },
     {
      "t": "3.3-Million-Year-Old Stone Tools Suggest Our Ancient Ancestors Made Tools Before the First Humans Appeared",
      "u": "https://www.discovermagazine.com/3-3-million-year-old-stone-tools-suggest-our-ancient-ancestors-made-tools-before-the-first-humans-appeared-50130",
@@ -340,30 +364,6 @@
      "u": "https://www.discovermagazine.com/space-station-cooling-is-fully-restored-after-a-failed-pump-took-three-spacewalks-to-replace-50206",
      "d": "Learn how NASA and Canadian astronauts restored the International Space Station's cooling system during three spacewalks after a pump failed.",
      "img": "https://cdn.discovermagazine.com/assets/image/61389/international-space-station-t.jpg"
-    },
-    {
-     "t": "Bacteria Acquired in Childhood Could Lead to Stomach Cancer, but an Experimental Vaccine May Prevent It",
-     "u": "https://www.discovermagazine.com/bacteria-acquired-in-childhood-could-lead-to-stomach-cancer-but-an-experimental-vaccine-may-prevent-it-50205",
-     "d": "Learn more about a common childhood infection that can develop into cancer years later and how an experimental vaccine prevented its development in animal trials.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61388/helicobacter-pylori-t.jpg"
-    },
-    {
-     "t": "The U.S. Has Eliminated Several Infectious Diseases, but That Doesn't Mean They Can't Return",
-     "u": "https://www.discovermagazine.com/the-u-s-has-eliminated-several-infectious-diseases-but-that-doesn-t-mean-they-can-t-return-50198",
-     "d": "Learn how the U.S. eliminated several infectious diseases, but we must stay vigilant to ensure they don’t return.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61381/variola-virus-t.jpg"
-    },
-    {
-     "t": "Pheromones Exist in the Animal Kingdom, but Scientists Still Debate Whether Humans Have Them",
-     "u": "https://www.discovermagazine.com/pheromones-exist-in-the-animal-kingdom-but-scientists-still-debate-whether-humans-have-them-50139",
-     "d": "Learn more about the debate over whether humans have pheromones and why it's so difficult to determine.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61291/do-human-pheromones-exist-t.jpg"
-    },
-    {
-     "t": "1,200-Year-Old Viking Grave Held a Pregnant Sheep and Possible Beadmaker’s Materials",
-     "u": "https://www.discovermagazine.com/1-200-year-old-viking-grave-held-a-pregnant-sheep-and-possible-beadmaker-s-materials-50199",
-     "d": "Learn how overlooked bits of glass and amber are changing what archaeologists know about craftwork in northern Scandinavia.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61383/tessare-t.jpg"
     }
    ]
   }
