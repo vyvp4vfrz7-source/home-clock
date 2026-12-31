@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31T05:55+00:00",
+ "updated": "2026-12-31T17:45+00:00",
  "en": {
-  "greeting": "Good morning — Thursday 31 December",
+  "greeting": "Good evening — Thursday 31 December",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "US strikes on Havana leave thousands of Americans stranded",
-      "d": "After Monday's US strikes on what Trump called weapons warehouses in Havana, Cuba cut diplomatic ties and US flights were halted. Up to 12,000 Americans may be stuck on the island.",
-      "u": "https://www.yahoo.com/news/us/articles/whirlwind-thousands-americans-feared-stranded-072954403.html"
+      "t": "Iran says it is 'ready for war' as Trump weighs new strikes",
+      "d": "Tehran's foreign minister warned of a wider conflict after Trump met security chiefs on resuming strikes. The ten-month war is stalemated, with ports blockaded and a June ceasefire long collapsed.",
+      "u": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
      },
      {
-      "t": "Russia pounds Ukraine's power grid before New Year truce",
-      "d": "About 55 missiles and 350 drones hit energy sites, cutting power to over 420,000 families, hours before a 48-hour ceasefire. The sides also swapped 350 prisoners each.",
-      "u": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+      "t": "US tells Americans to consider leaving Cuba after Havana strike",
+      "d": "Days after US jets bombed Havana's port, the embassy urged citizens to keep a low profile or leave, but offered no evacuation. Thousands of Americans are reportedly stuck on the island.",
+      "u": "https://www.yahoo.com/news/us/articles/us-embassy-urges-americans-consider-143623778.html"
      },
      {
-      "t": "Hacker stole code of two Google Gemini 4 models",
-      "d": "Google says an attacker used an employee's credentials to copy code from Gemini 4 Hydrogen and Carbon. It says user data was safe, but experts ask whether model weights leaked.",
-      "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      "t": "Russia and Ukraine begin two-day New Year truce",
+      "d": "The pause runs through 1 January and came with a final 350-for-350 prisoner swap. It began a day after a Ukrainian strike killed 23 people in Lgov, in Russia's Kursk region.",
+      "u": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
      }
     ]
    },
@@ -27,24 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "China and Vietnam condemn US strikes on Cuba",
-      "d": "Beijing and Hanoi criticised the attack and Air China cancelled a Havana flight, while Washington now describes its talks with Havana as \"extremely good\".",
-      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
+      "t": "US intelligence: Cuba's government still firmly entrenched",
+      "d": "A US assessment says a year of pressure from Trump has not loosened the Cuban leadership's grip, raising questions about where the military campaign is heading.",
+      "u": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
      },
      {
-      "t": "Taiwan insists it is not part of China after Trump text",
-      "d": "Taiwan's foreign ministry pushed back after a reported Trump message called the island part of China. A US official said American policy has not changed.",
-      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
-     },
-     {
-      "t": "US embassy urges Americans to consider leaving Cuba",
-      "d": "The State Department raised its Cuba travel warning and told citizens to shelter in place and keep a low profile while flights stay grounded.",
-      "u": "https://www.yahoo.com/news/us/articles/us-embassy-says-americans-cuba-043205586.html"
-     },
-     {
-      "t": "Atmospheric rivers batter US West Coast into 2027",
-      "d": "Back-to-back storms and king tides are bringing heavy rain, mountain snow and flood risk to California, with millions bracing for days of severe weather.",
-      "u": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027"
+      "t": "Medicaid work requirements about to start in the US",
+      "d": "Adults aged 19-64 on Medicaid must soon show work, study or volunteering to keep cover. Analysts warn many could lose insurance over paperwork.",
+      "u": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
      }
     ]
    },
@@ -52,19 +42,14 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Wall Street slips as Fed minutes point to more rate hikes",
-      "d": "Nearly all Fed officials expect further gradual hikes in 2027 amid upside inflation risk. The S&P 500 fell 0.8% and the 10-year yield hovered near 5.06%.",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      "t": "Wall Street slides on 2026's last trading day as oil jumps",
+      "d": "US indexes fell over 1% and crude rose about 6% on reports of possible new strikes on Iran. The S&P 500 still looks set for a single-digit gain for the year.",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
      },
      {
-      "t": "Broadcom, Oracle and SpaceX tap private credit for AI chips",
-      "d": "Tech giants are raising billions from lenders to fund AI hardware, adding to worries about how much debt is now riding on the AI boom.",
-      "u": "https://www.ibtimes.co.uk/broadcom-oracle-spacex-ai-chip-financing-1824473"
-     },
-     {
-      "t": "Cybersecurity stocks jump on AI hacking fears",
-      "d": "CrowdStrike and Palo Alto rose after the Google breach, while Nvidia and Meta fell about 2%. Snap gained after agreeing a child-safety settlement.",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      "t": "Fed minutes point to more rate rises in 2027",
+      "d": "Almost all officials see further hikes needed to tame stubborn inflation, and some are open to bigger moves. Higher borrowing costs would weigh on markets and mortgages.",
+      "u": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
      }
     ]
    },
@@ -72,29 +57,24 @@
     "h": "Technology",
     "items": [
      {
-      "t": "SpaceX accused of using Claude to train Grok",
-      "d": "The New York Times says SpaceX engineers used Anthropic's Claude for over a year to help train xAI's Grok until access ended. Musk disputes the account, calling the data \"microscopic\".",
-      "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+      "t": "Google says code for two Gemini 4 models was stolen",
+      "d": "Attackers used an employee credential flaw to take code from Gemini 4 Hydrogen and Carbon over Christmas. Anthropic says it blocked a similar attack with no data or model weights taken.",
+      "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
      },
      {
-      "t": "Singapore charges firm over $162m Nvidia server transfers",
-      "d": "Megaspeed faces two charges over an alleged plot to move 576 servers packed with Nvidia chips, part of a wider crackdown on AI chip smuggling.",
-      "u": "https://ai.info/news/singapore-megaspeed-nvidia-server-transfer-charges"
+      "t": "Snap settles with 39 US states over teen safety",
+      "d": "The deal, worth up to $500m, brings default time limits, night-time restrictions, more parental controls and automatic blurring of nude images for users aged 13-17.",
+      "u": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200"
      },
      {
-      "t": "Shanghai's Robbyant raises $840m for robot AI",
-      "d": "The robotics start-up raised RMB 6bn in a Series A from more than 20 investors to build AI models for robots and speed up real-world use.",
-      "u": "https://ai.info/news/robbyant-raises-840-million-robot-ai-models"
+      "t": "Tougher US curbs on AI chips for China set to become law",
+      "d": "Trump will let a bill become law without his signature. It makes chipmakers track advanced AI chips and pushes allies to limit chip-tool sales to China; Nvidia shares fell.",
+      "u": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
      },
      {
-      "t": "OpenAI adds iPhone app previews to Codex Cloud",
-      "d": "Developers can now preview iPhone apps built by OpenAI's Codex coding agent in the cloud, a step towards AI building whole mobile apps.",
-      "u": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
-     },
-     {
-      "t": "Samsung Display plans AR glasses display prototype",
-      "d": "Samsung Display and Everysight will team up on a display prototype for lightweight augmented-reality glasses, a growing battleground for big tech.",
-      "u": "https://ai.info/news/samsung-display-everysight-ar-glasses-prototype"
+      "t": "OpenAI's chip financing troubles rattle AI boom",
+      "d": "Lenders are tightening terms on billions in loans for OpenAI's custom chips, with Broadcom and Oracle stepping in. It shows how debt-heavy the AI building spree has become.",
+      "u": "https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html"
      }
     ]
    },
@@ -102,18 +82,18 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "Exeter maps thousands of new brain transcripts",
-      "d": "Long-read sequencing of the human cortex revealed thousands of unknown gene transcripts, which could help doctors diagnose rare genetic disorders.",
+      "t": "New brain atlas could help diagnose genetic disorders",
+      "d": "Exeter scientists used long-read sequencing to map thousands of unknown RNA transcripts in the human cortex, giving doctors new clues to developmental conditions.",
       "u": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
      },
      {
-      "t": "How sleep apnoea may harm the heart's vessels",
-      "d": "US researchers found the protein PAI-1 drives coronary blood vessel damage in sleep apnoea; blocking it reversed the effect in lab cells.",
+      "t": "Protein link between sleep apnoea and heart damage found",
+      "d": "Researchers found a protein called PAI-1 drives blood-vessel damage in sleep apnoea; blocking it reversed the problem in the study, hinting at a drug target.",
       "u": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
      },
      {
-      "t": "Many people have shoulder arthritis without pain",
-      "d": "A Finnish study of 600 adults found 39% had shoulder osteoarthritis on scans, yet many felt no pain, a warning against over-treating images.",
+      "t": "Shoulder arthritis is common but often painless",
+      "d": "A Finnish study of 600 adults found 39% had shoulder osteoarthritis on X-ray, yet many felt no pain, so scans alone can mislead diagnosis.",
       "u": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
      }
     ]
@@ -122,39 +102,39 @@
     "h": "UK",
     "items": [
      {
-      "t": "Storm Eric to bring snow to London on New Year's Day",
-      "d": "A Met Office yellow snow warning covers southern, central and eastern England, including London, from 3am to 3pm Friday, with gusts up to 80mph in the south-west.",
-      "u": "https://www.itv.com/news/2027-12-30/snow-and-strong-winds-forecast-for-new-years-day"
+      "t": "New Year Honours: Nick Park knighted, Lando Norris gets MBE",
+      "d": "Over 1,100 people are honoured, including a damehood for Paralympian Sarah Storey and Turner Prize winner Nnena Kalu, and an OBE for cricketer Jonny Bairstow.",
+      "u": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
      },
      {
-      "t": "Shirley Ballas and Lando Norris lead New Year Honours",
-      "d": "The King's 2027 New Year Honours list recognises stars from dance, sport and TV alongside hundreds of community volunteers.",
-      "u": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
+      "t": "Small boat crossings fall to six-year low",
+      "d": "The Home Office says arrivals in 2026 were 38% lower than in 2025, crediting more UK-France patrols and tougher action against smuggling gangs.",
+      "u": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 12月31日星期四",
+  "greeting": "晚安 — 12月31日星期四",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "美軍空襲夏灣拿 數千美國人滯留古巴",
-      "d": "美軍周一空襲特朗普所指夏灣拿的武器倉庫後，古巴宣布與美國斷交，美國航班全面停飛，估計多達1.2萬名美國人滯留當地。",
-      "u": "https://www.yahoo.com/news/us/articles/whirlwind-thousands-americans-feared-stranded-072954403.html"
+      "t": "伊朗稱「準備開戰」 特朗普考慮再空襲",
+      "d": "伊朗外長警告衝突或擴大，此前特朗普與國安官員商討恢復空襲。戰事已持續十個月陷僵局，港口遭封鎖，六月停火早已破裂。",
+      "u": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
      },
      {
-      "t": "新年停火前夕 俄羅斯猛襲烏克蘭電網",
-      "d": "俄軍發射約55枚導彈及350架無人機襲擊能源設施，逾42萬戶停電，數小時後48小時停火生效；雙方同日各交換350名戰俘。",
-      "u": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+      "t": "美國促國民考慮撤離古巴",
+      "d": "美軍轟炸夏灣拿港口數日後，美國大使館呼籲國民保持低調或離境，但無安排撤僑，據報數以千計美國人滯留當地。",
+      "u": "https://www.yahoo.com/news/us/articles/us-embassy-urges-americans-consider-143623778.html"
      },
      {
-      "t": "黑客盜取Google兩個Gemini 4模型程式碼",
-      "d": "Google指黑客利用員工帳戶憑證，複製了Gemini 4 Hydrogen及Carbon的程式碼，稱用戶資料未受影響，但專家關注模型權重有否外洩。",
-      "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      "t": "俄烏展開兩日新年停火",
+      "d": "停火至1月1日，雙方完成最後一輪各350人的換俘。停火前一日，烏克蘭空襲俄羅斯庫爾斯克州利戈夫，造成23人死亡。",
+      "u": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
      }
     ]
    },
@@ -162,24 +142,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "中國及越南譴責美國空襲古巴",
-      "d": "北京及河內批評空襲，中國國際航空取消飛往夏灣拿的航班；華府則形容與古巴的談判「非常好」。",
-      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
+      "t": "美情報：古巴政權仍然穩固",
+      "d": "美國評估指，特朗普施壓一年未能動搖古巴領導層，令外界質疑美軍行動的最終方向。",
+      "u": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
      },
      {
-      "t": "特朗普短訊惹議 台灣重申不屬中國",
-      "d": "據報特朗普在短訊中稱台灣是中國一部分，台灣外交部隨即反駁；美方官員表示美國政策不變。",
-      "u": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
-     },
-     {
-      "t": "美國大使館促國民考慮撤離古巴",
-      "d": "美國國務院提高古巴旅遊警示，呼籲國民就地避險、減少在公眾場合露面，航班仍然停飛。",
-      "u": "https://www.yahoo.com/news/us/articles/us-embassy-says-americans-cuba-043205586.html"
-     },
-     {
-      "t": "大氣河流吹襲美國西岸至新年",
-      "d": "接連風暴加上天文大潮，為加州帶來暴雨、山區大雪及水浸風險，數以百萬計居民準備迎接多日惡劣天氣。",
-      "u": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027"
+      "t": "美國醫療補助工作規定即將生效",
+      "d": "19至64歲的Medicaid受助人須證明有工作、讀書或做義工才可保留保障，分析警告不少人或因文件問題失去保險。",
+      "u": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
      }
     ]
    },
@@ -187,19 +157,14 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "聯儲局會議紀錄指續加息 美股下跌",
-      "d": "幾乎所有聯儲局官員預期2027年繼續逐步加息，並關注通脹上行風險；標普500指數跌0.8%，十年期債息徘徊5.06%。",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      "t": "美股年終最後交易日下跌 油價急升",
+      "d": "美國三大指數跌逾1%，原油因美國或再空襲伊朗的報道急升約6%。標普500全年仍料錄得單位數升幅。",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
      },
      {
-      "t": "Broadcom、Oracle及SpaceX借私募信貸買AI晶片",
-      "d": "科技巨企向貸款機構籌集數以十億美元計資金購買AI硬件，令市場更憂慮AI熱潮背後的債務規模。",
-      "u": "https://www.ibtimes.co.uk/broadcom-oracle-spacex-ai-chip-financing-1824473"
-     },
-     {
-      "t": "AI黑客威脅 網絡保安股急升",
-      "d": "Google遭入侵後，CrowdStrike及Palo Alto股價上升，Nvidia及Meta則跌約2%；Snap就兒童安全訴訟達成和解後股價上揚。",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      "t": "聯儲局會議紀錄：2027年或再加息",
+      "d": "幾乎所有官員認為需進一步加息以壓抑頑固通脹，部分更願意大幅加息，借貸成本上升將拖累股市及按揭。",
+      "u": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
      }
     ]
    },
@@ -207,29 +172,24 @@
     "h": "科技",
     "items": [
      {
-      "t": "SpaceX被指用Claude訓練Grok",
-      "d": "《紐約時報》報道，SpaceX工程師用Anthropic的Claude協助訓練xAI的Grok逾一年，直至被終止使用；馬斯克否認報道內容，稱涉及數據「微不足道」。",
-      "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+      "t": "Google兩款Gemini 4模型源碼被盜",
+      "d": "黑客利用員工帳戶漏洞，於聖誕期間盜取Gemini 4 Hydrogen及Carbon的源碼。Anthropic表示攔截了類似攻擊，無數據或模型權重外洩。",
+      "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
      },
      {
-      "t": "新加坡起訴公司涉轉移1.6億美元Nvidia伺服器",
-      "d": "Megaspeed被控兩項罪名，涉嫌串謀轉移576部載有Nvidia晶片的伺服器，屬打擊AI晶片走私行動一部分。",
-      "u": "https://ai.info/news/singapore-megaspeed-nvidia-server-transfer-charges"
+      "t": "Snap與39州就青少年安全達和解",
+      "d": "和解金額最多5億美元，13至17歲用戶將預設使用時限、夜間限制、加強家長監控，並自動模糊裸露圖片。",
+      "u": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200"
      },
      {
-      "t": "上海Robbyant集資8.4億美元發展機械人AI",
-      "d": "這家機械人初創公司在A輪融資中獲逾20名投資者注資60億元人民幣，用於開發機械人AI模型及加快商用。",
-      "u": "https://ai.info/news/robbyant-raises-840-million-robot-ai-models"
+      "t": "美國收緊對華AI晶片出口將成法例",
+      "d": "特朗普將讓法案不經簽署生效，要求晶片商追蹤先進AI晶片去向，並促盟友限制向中國出售製晶片設備，Nvidia股價下跌。",
+      "u": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
      },
      {
-      "t": "OpenAI的Codex Cloud新增iPhone程式預覽",
-      "d": "開發者現可在雲端預覽由OpenAI編程代理Codex開發的iPhone程式，是AI自行開發手機程式的又一步。",
-      "u": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
-     },
-     {
-      "t": "Samsung Display計劃研發AR眼鏡顯示屏原型",
-      "d": "Samsung Display與Everysight合作開發輕巧擴增實境眼鏡的顯示屏原型，AR眼鏡正成為科技巨頭的新戰場。",
-      "u": "https://ai.info/news/samsung-display-everysight-ar-glasses-prototype"
+      "t": "OpenAI晶片融資受阻 震動AI熱潮",
+      "d": "貸款機構收緊OpenAI自研晶片的數十億美元貸款條款，Broadcom及Oracle介入，反映AI基建熱潮高度依賴借貸。",
+      "u": "https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html"
      }
     ]
    },
@@ -237,18 +197,18 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "埃克塞特大學繪製大腦數千新轉錄本",
-      "d": "研究人員以長讀長定序分析人類大腦皮層，發現數千個未知基因轉錄本，有助醫生診斷罕見遺傳病。",
+      "t": "大腦新圖譜助診斷遺傳病",
+      "d": "艾克斯特大學以長讀長測序繪製人類大腦皮層數以千計前所未知的轉錄本，為診斷發展障礙提供新線索。",
       "u": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
      },
      {
-      "t": "睡眠窒息症或損害心臟血管",
-      "d": "美國研究發現蛋白質PAI-1是睡眠窒息症損害冠狀血管的元兇，在實驗室細胞中阻斷它可逆轉影響。",
+      "t": "研究揭睡眠窒息與心血管損害關聯",
+      "d": "研究發現PAI-1蛋白導致睡眠窒息患者血管受損，阻斷後情況逆轉，或成新藥目標。",
       "u": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
      },
      {
-      "t": "不少人有肩關節退化卻無痛",
-      "d": "芬蘭一項涉及600名成年人的研究發現，39%人掃描顯示肩關節退化，但很多人並無痛楚，提醒醫生勿單憑影像過度治療。",
+      "t": "肩關節炎常見但未必痛",
+      "d": "芬蘭研究600名成人，39%的X光顯示有肩關節退化，但不少人並無痛楚，單靠影像診斷或有誤導。",
       "u": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
      }
     ]
@@ -257,14 +217,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "風暴Eric元旦日或為倫敦帶來降雪",
-      "d": "英國氣象局發出黃色降雪警告，覆蓋包括倫敦在內的英格蘭南部、中部及東部，周五凌晨3時至下午3時生效；西南部陣風可達每小時80英里。",
-      "u": "https://www.itv.com/news/2027-12-30/snow-and-strong-winds-forecast-for-new-years-day"
+      "t": "新年授勳名單：Nick Park封爵士",
+      "d": "逾1,100人獲授勳，殘奧選手Sarah Storey及特納獎得主Nnena Kalu獲封女爵士，車手Lando Norris獲MBE，板球手Bairstow獲OBE。",
+      "u": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
      },
      {
-      "t": "Shirley Ballas及Lando Norris登新年授勳名單",
-      "d": "英王2027年新年授勳名單表揚舞蹈、體育及電視界名人，以及數百名社區義工。",
-      "u": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
+      "t": "小艇偷渡人數跌至六年低位",
+      "d": "內政部指2026年經海峽偷渡抵英人數較2025年減少38%，歸功於英法加強巡邏及打擊蛇頭集團。",
+      "u": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
      }
     ]
    }
@@ -272,76 +232,68 @@
  },
  "sources": [
   {
-   "title": "CNN via Yahoo News",
-   "url": "https://www.yahoo.com/news/us/articles/whirlwind-thousands-americans-feared-stranded-072954403.html"
-  },
-  {
-   "title": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
-  },
-  {
-   "title": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
-  },
-  {
-   "title": "Rio Times Asia brief",
-   "url": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-30-2026/"
+   "title": "Al-Monitor",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
   },
   {
    "title": "Yahoo News",
-   "url": "https://www.yahoo.com/news/us/articles/us-embassy-says-americans-cuba-043205586.html"
+   "url": "https://www.yahoo.com/news/us/articles/us-embassy-urges-americans-consider-143623778.html"
   },
   {
-   "title": "Fox Weather",
-   "url": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027"
+   "title": "Meduza",
+   "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+  },
+  {
+   "title": "CNN",
+   "url": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
+  },
+  {
+   "title": "FactCheck.org",
+   "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+  },
+  {
+   "title": "Yahoo Finance live",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   },
   {
    "title": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+   "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
   },
   {
-   "title": "IBTimes UK",
-   "url": "https://www.ibtimes.co.uk/broadcom-oracle-spacex-ai-chip-financing-1824473"
+   "title": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
   },
   {
-   "title": "ai.info",
-   "url": "https://ai.info/news/robbyant-raises-840-million-robot-ai-models"
+   "title": "ABC News",
+   "url": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200"
   },
   {
-   "title": "The Next Web",
-   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   "title": "AJOT",
+   "url": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
   },
   {
-   "title": "ai.info",
-   "url": "https://ai.info/news/singapore-megaspeed-nvidia-server-transfer-charges"
+   "title": "Yahoo Finance tech",
+   "url": "https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html"
   },
   {
-   "title": "ai.info",
-   "url": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
-  },
-  {
-   "title": "ai.info",
-   "url": "https://ai.info/news/samsung-display-everysight-ar-glasses-prototype"
-  },
-  {
-   "title": "Brightsurf",
+   "title": "Brightsurf / Univ. of Exeter",
    "url": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
   },
   {
-   "title": "Brightsurf",
+   "title": "Brightsurf / Marshall Univ.",
    "url": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
   },
   {
-   "title": "Brightsurf",
+   "title": "Brightsurf / Univ. of Helsinki",
    "url": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
   },
   {
-   "title": "ITV News",
-   "url": "https://www.itv.com/news/2027-12-30/snow-and-strong-winds-forecast-for-new-years-day"
+   "title": "GOV.UK honours",
+   "url": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
   },
   {
-   "title": "Hello! magazine",
-   "url": "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
+   "title": "GOV.UK small boats",
+   "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
   }
  ]
 }
