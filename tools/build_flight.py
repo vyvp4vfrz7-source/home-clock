@@ -59,11 +59,13 @@ def by_route(f, cs):
             near = get('https://api.adsb.lol/v2/point/%s/%s/120' % AP[ap]).get('ac', [])
         except Exception as e:
             print(f, 'area lookup failed', e); near = []
+        print(f, ap, len(near), 'planes near')
         time.sleep(2)
         for x in near:
             c = (x.get('flight') or '').strip()
             if c[:3] == (cs[:3] if cs[:3].isalpha() else 'AFR') and c not in seen and x.get('lat') is not None:
                 seen.add(c)
+                print('  ', c, route_of(c))
                 if route_of(c) == (a, b):
                     found.append(x)
     old_hex = planes.get(cs, {}).get('hex')
