@@ -1,67 +1,92 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "src": "Paperboy · BBC News",
  "lead": {
-  "t": "'Risk of winter blackout' and 'Cracking news, Gromit'",
-  "d": "The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.",
-  "u": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo",
-  "when": "2026-12-31T03:00:20+00:00"
+  "t": "'Eric the Dread' and '£1,100 rise in living costs'",
+  "d": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+  "u": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do",
+  "when": "2026-12-31T23:12:11+00:00"
  },
  "papers": [
   {
    "k": "the_times",
    "en": "The Times",
    "zh": "泰晤士報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/789e/live/2b0f9040-04a2-11f2-b462-6bbda1ac84cb.jpg",
-   "head": "Risk of winter blackout to Burnham's ten-year plan",
-   "sum": "Prime Minister Andy Burnham has been warned that the threat of power cuts risks a \"Black Wednesday\" moment this winter, according to the Times, which reports that it would \"kiss goodbye to any ten-year plan\". Engineers at the UK's grid operator are reported to have privately warned that households could lose power this winter, which would have catastrophic political consequences, according to Labour's most influential union allies. Sharon Graham, general secretary of Unite, and Gary Smith, leader of the GMB, are longstanding critics of the government's net-zero policy.",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/a550/live/538da9b0-0567-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "£1,100 rise in living costs for households this year",
+   "sum": "The Times also leads on rising living costs, saying housholds face an increase of £1,100 this year. It says this is down to soaring energy bills and rising food prices, adding that it could have a \"catasrophic\" impact on poorer families. Like many papers, it carries a picture of fireworks bringing in the New Year - in this case in Sydney.",
+   "top": [
+    {
+     "t": "I was born privileged. Now I’m not rich enough to be middle class",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLTd1b1RVektDRW94MkE3ZHVWRnpZdkQteTRIWnF0YnktcncwaGRic0NMMnZOdnBrU3hkRTdIZ2dIZWh6SktFQUhGeHJoSl9LNmpUbmt2LW5HTjJUdHhYZVV6UjhOSnppb09FOHBiV0taS3lPVGE3XzVGemVZellWS1k4VTdmLTlYdnFmNlkwNUVTaXlBbV8tUkd5Q0tVVFA0Q1VMeDhR?oc=5"
+    },
+    {
+     "t": "Ageing Putin recreates Brezhnev’s stagnant era — with Stalin’s iron grip",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXRxeWgzZ1VsQU1PcTN1YXpDUkZpWUFfcGdYYTNZRkNyUXpCOUJwemdQSE45N2VXajR5N0x4WXJjdW5oUU5DdjFEZXRQaVRFSjNSZW5hYjh1cnhiYUpBRHM1YTR0Z2lGazV4LTFLbHB0NlIxcHNmWXFnSDdfUEY3VTZNNkxoSl9PdGwxOE1yaEVqbldIZm1B?oc=5"
+    },
+    {
+     "t": "Cost of turning off wind turbines to keep energy bills high despite gas price fall",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXVHQk5wVm9DSDJPdzJsVkQwdGg2LWpySUVvT1lBWG1TazhlT1NHR0Itc0t2c2dCUUZOdFVONDZYRThaaGdiNHRjSmZYR1AwMGQxTlBSVVhsSEpmRTllaUpsbFVWaGVMMnVDVFYwWWkybjJyUlJhTDlJamhXQzhoQlNlaGVzVGZEeVJhUHZzS1ZFUGlUUWRPZXprYnY?oc=5"
+    },
+    {
+     "t": "Turkey bus crash: at least 23 dead after coach plunges off cliff",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN1JjanU5Q1luV2QyYV92bE93RHIwR21LLTZNbkJIOFEzM19CMldnQmV6QmoxOTBhSF83c1REWWxFUGVuUTl3bzRiWHhHSFVEaElPczhYc1QzZ0JweGtvNmdBWEN5cDVCVFlLdXJGSU1NcHdiYlY2Ni1QUmZEc21JUHdseTVuQVV6dmFCQ1A4YThmbHBHYWx2VnhWRHVyX3M?oc=5"
+    },
+    {
+     "t": "It’s farewell to the country for a new London life",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0cyc2M1clkxR0NnbzBPdzlRTUs2SHVIMlhuYWl2RDc3UVJKVy1RbTBfUVBoTFlrZXdlWXZ5UWd6RWYyU3lyek1zMTJfeDZ3VDk1RUpmTjh5amFJdWNFM0JvUTNWN19OY3ZCY0U3VGlTTTl4UUJTQUtEQ0g3ZU9qOWZUZFYyR25KR2ROWEVwSUhyLWc?oc=5"
+    }
+   ]
   },
   {
    "k": "the_guardian",
    "en": "The Guardian",
    "zh": "衞報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/the_guardian.jpg",
-   "head": "Revealed: NHS hires private crews to respond to millions of 999 calls",
-   "sum": "The Guardian says its investigation has found that overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of emergency calls. The organisation that represents NHS ambulance services told the paper that their \"finite resources\" meant they needed help from private firms to reach patients requiring urgent attention.",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/fe63/live/7056e520-0567-11f2-857b-116d6e26972c.jpg",
+   "head": "Mahmood \"putting police at risk by letting two-tier claims spread",
+   "sum": "The Guardian leads on a warning from a former assistant police commissioner that Home Secretary Shabana Mahmood is putting police at risk by \"letting two-tier claims spread\". Neil Basu says police chiefs have been given a \"blank cheque to do nothing\" about discrimination.",
+   "top": [
+    {
+     "t": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5"
+    },
+    {
+     "t": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzN4NnVyQVl2bmJwUTNOYWpnOEdUY1ZNUlpQcW16VEJERS1PTFMxeHJsRDY0SE83emJ1YUM5TG80MzJ1Wl9TcVdSN056YkJweEVrT0ozTzZZYmJvWEpsV28zV2VTYlRXMndZWHRnSzJmQ2N3cHVoYkF6Tmd6WkhCWVByNmtjYjllWEt0aDhucDJadTlIOEJpd1BxcGNFU1dkRGltNjl6OHlkUQ?oc=5"
+    },
+    {
+     "t": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFlaNUMxWFNvMHZZbG5VUnJ0X0RkQVZJa1NBNUlkNGdDSzdFQkdBQjNkaXotT08xZjJNaXU1aXF5LWVuQ19CbWF6dVlxR1N0SXI5c2ZGVHREdFJFVG1Gb2YyWUJBSWJ3TThiWkVqV0xfalJiR2cwWWhoaHR4NEo0SFE4aVdTOWl3Nkk5MzRyN0RCeGw5THAtZjRUVlRYV2FnQTRaSVpxZ1otS0s2M0E?oc=5"
+    },
+    {
+     "t": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVpwNmsxU2RBQmpCWTY1SEp4eDNJMmgtS2N1Z1BMM1pIYW9vY0piOUU1bDREWEdZQ2JpU09sZ3h0UlZHTnBKQnc0c1IzZF9wUGRJcmdscWNTVzFZRF90LUJOWS02ZzJ1UjRrUXNYRl9PdkdmeU56SE5ZcjZRZXBZU2tfM3VEQUw5dGZvS0RPdWdoTGp2U3RMSy10b2cxRUhKMkpz?oc=5"
+    },
+    {
+     "t": "Chinese engines are powering new wave of Russian drones, experts say",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHkyWVFaNUpaRDQtNk54Y1ZXdFM2WXJ0OHkyc0VFTGphMTN4RGs1a3pudTMtXy1waFl3bEEzZVMwOU9xbmlvTF9hVFF2aUY5dTNsYUxqRmttTWF3TXAzbWRieXlCWldIcmlZSTAwWVRLRVNwemQ5RjFVTERTZVlVbHZFTUR2UzNtS240aFc4aw?oc=5"
+    }
+   ]
   },
   {
    "k": "daily_telegraph",
    "en": "The Daily Telegraph",
    "zh": "每日電訊報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/daily_telegraph.jpg",
-   "head": "Cuban regime propped up by EU",
-   "sum": "The Daily Telegraph says the European Union is providing the Cuban \"regime\" with €200m (£166m) of grants, including businesses sanctioned by the United States. The support comes despite efforts by the Trump administration to weaken the communist government and on Monday the US struck a shipyard in Havana. The paper also reports on the honours list, with a picture of Lt Col Jonny Thompson, senior equerry to the King and Queen, who has been made a Lieutenant of the Royal Victorian Order as he leaves royal service after seven years.",
-   "top": []
-  },
-  {
-   "k": "financial_times",
-   "en": "Financial Times",
-   "zh": "金融時報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/financial_times.jpg",
-   "head": "Five tech giants' $1.2tn spending poised to dwarf rest of S&P 500",
-   "sum": "The Financial Times leads its front page with figures that underline the extent to which the artificial intelligence (AI) boom is fuelling US growth and underpinning markets. The paper reports that just five US tech groups are expected to rack up a record $1.2tn in capital spending - an outlay that is set to exceed total capital investments by all other S&P 500 companies next year.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/3e86/live/8876d940-0566-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "Five-day blackouts in grid crisis plan",
+   "sum": "The Daily Telegraph says households will face up to five days without power in the event of winter blackouts under emergency plans which come into force on 1 January. The paper says a nationwide power cut would cost £13bn and only 60% of homes would get power back within 24 hours.",
    "top": [
     {
-     "t": "My top 10 investing ‘duhs’ of 2026",
-     "u": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c"
+     "t": "Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+     "u": "https://www.telegraph.co.uk/football/2026/12/30/fulham-vs-arsenal-live-score-latest-premier-league-updates/"
     },
     {
-     "t": "UK stocks’ biggest winners and losers of 2026",
-     "u": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1"
+     "t": "Man Utd’s 2027 already looks better than 2026 as Pochettino revival has lift-off",
+     "u": "https://www.telegraph.co.uk/football/2026/12/30/man-utd-vs-sunderland-live-score-latest-premier-league/"
     },
     {
-     "t": "Should we marry for tax and legal reasons?",
-     "u": "https://www.ft.com/content/318680fc-f961-4d73-8f5f-d63a8b19a0d7?syn-25a6b1a6=1"
-    },
-    {
-     "t": "‘Fortress Europe’ creates hostile trading conditions for UK business",
-     "u": "https://www.ft.com/content/7dd7223a-8755-4724-9b99-b2f9f89ebdbe?syn-25a6b1a6=1"
-    },
-    {
-     "t": "He is Elon Musk’s favourite UK politician. Can Rupert Lowe have an influence?",
-     "u": "https://www.ft.com/content/8389bfc6-4c1f-4014-8107-0a912465021f?syn-25a6b1a6=1"
+     "t": "Liverpool stage stunning comeback after red card triggers Villa implosion",
+     "u": "https://www.telegraph.co.uk/football/2026/12/30/aston-villa-vs-liverpool-live-score-latest-premier-league/"
     }
    ]
   },
@@ -69,19 +94,52 @@
    "k": "the_independent",
    "en": "The Independent",
    "zh": "獨立報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/the_independent.jpg",
-   "head": "Europe on fire",
-   "sum": "\"Europe on fire\" declares the Independent, which highlights the \"horrifying numbers behind a year of intense heat\". The paper says one million hectares were \"scorched by wildfires\" across Europe this year, while 50,000 deaths were linked to the heatwaves. The cost of the wildfires was believed to be around £16.4 billion.",
-   "top": []
+   "img": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/9a24/live/f6849b50-0568-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "Revealed: Britain's housing shame as councils fail to seize empty properties",
+   "sum": "The Independent leads on what it calls \"Britain's housing shame\" as it says councils are failing to seize empty properties.",
+   "top": [
+    {
+     "t": "Child killer Mary Bell has died, says victim’s family",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRUVGWUFaZEllY25PSVpZcE40eVBWeDlWUUQ1S19naVl3NzZpVFdRbjlLYnh5WEROMVVNa3JlZFdFbjBjZ0diVGJIQy0wWGQ1SmM4U3RZbUJISXFvbk1tVzEtY3ZtZklSclhxeTVWb18xUXliWG5ndmlmN2xKYXRxZ3pWdFBneWFkeWxkdHdNTFBhLWs?oc=5"
+    },
+    {
+     "t": "Worker who endured ‘humiliating’ toilet break rule awarded £10,000",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTBhN284VVo2TGdsOVlVWUFxeXFsc1kxaTFUVXVaR2FCdkRzLWtLY1Q4Zk84SHAzQkQyaUxDejdYU0YzbzVXdE00cmtwTDJkRGNUanFPeFFLcG1nYUpBY2tFNFkyOXYwSUdGR0FEVnE2SlQ3MHZNcWl3ZVUzWmRPVkZJVng2bXcwdG9JQ1Y0YmhzRmlwak1mME4wRW45eUoxTWtocGFyOA?oc=5"
+    },
+    {
+     "t": "Headteachers criticise government plan to make schools lock away phones",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0Q5MVl2Z0M2ZzBKMEEtOEZYcG9nT0h5M2pibUF2WnYwczN0SnI2MWllQ1lWLUU5RmpUa2pLT2Z5aFBTWTVwLU1zNy0xYjQ0eXRiOFZFZFhDelk0U3doT2ttZkRoeUdHRUJTS3VmX3BkY1A0WGs0cDdwdE1PT3lFVUYxSDdVUk1yV0syWWZreVNxelNxWlNaMFZwbll1QQ?oc=5"
+    },
+    {
+     "t": "Wonderkid JJ Gabriel completes controversial move to Real Madrid from Man United",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3F1VkVKMktrMjZPUkdHN3Vncy1qeXZBRVZSa3YtSFptWmRyd0hZOUpFaDB3aWtlcWxsYXcwcVRjRk5wTWozcnFpUVFrb1FBWHppOTlrc3EwQXZPV3RsN3pERHEtdUxBZ0VVdFJFS1pjWGcxd2dRLWQwX1hEU1V1QjYyTTE2akE5ZGhNR1J4N1RGTzNGZ2VieDRPelRINEZKUmpj?oc=5"
+    },
+    {
+     "t": "Democratic Socialists of America condemned Trump’s Cuba attack. Now he’s using a Red Scare-era law in response",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYThtUGU2RnR3NXlMWEhoOXhlWnlKTWFha3RxM0hQVlJvcFBvZmxGZUM0anZ4anY2Q3ltQ2dSenBrYjNGNnFDZDZhMlduSm5UU25RcTREMEVIelh4OEg4N0lpck51WnFYTTJLdzNVNE1jNFRTUzJIZVJ3LVB1YnlPbmstbzNldHJMTVFubTExT2JGcWc1TFRMS2FBek9Bb015VVJCYUlVQkR0eGJmX1FWT2NR?oc=5"
+    }
+   ]
   },
   {
    "k": "i",
    "en": "The i Paper",
    "zh": "i 報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/830/cpsprodpb/d332/live/b1869000-0499-11f2-b462-6bbda1ac84cb.jpg",
-   "head": "Ukraine's stolen children forced to train for Putin's war",
-   "sum": "The i Paper reports that Ukrainian children \"stolen\" by Russia are undergoing \"classes\" to prepare them to serve on the front line. The secondary school pupils are being taught how to assemble machine guns and fly drones, the paper reports. Since Russia's full-scale invasion of Ukraine in 2022, nearly 40,000 Ukrainian children are reported to have been forcibly moved to Russia or occupied Crimea. Russia has denied the accusation in the past, saying it protects vulnerable children by removing them from the war zone for their own safety.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/8748/live/0db23d00-0564-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "Kitchen stone workers to be tested on job in bid to halt deadly silicosis",
+   "sum": "The i paper leads on kitchen stonemasons being screened for the deadly disease silicosis, after the paper \"sounded the alarm\" over the deaths of young tradesmen.",
    "top": [
+    {
+     "t": "Southampton, Wrexham and Burnley battle for £8.3m Bournemouth star",
+     "u": "https://inews.co.uk/sport/football/daniel-jebbison-bournemouth-southampton-wrexham-burnley-5020649"
+    },
+    {
+     "t": "The pensions timebomb facing UK’s forever renters",
+     "u": "https://inews.co.uk/news/politics/ticking-pensions-timebomb-facing-uks-forever-renters-4969442"
+    },
+    {
+     "t": "Opinionated, smart and genuinely funny – Sky Sports has found a new star pundit",
+     "u": "https://inews.co.uk/sport/cricket/mark-wood-sky-sports-england-cricket-pundit-4930021"
+    },
     {
      "t": "Trump is flip-flopping on China again – his latest move shows the lack of a plan",
      "u": "https://inews.co.uk/news/world/trump-flip-flopping-china-again-shows-lack-plan-5019451"
@@ -89,18 +147,6 @@
     {
      "t": "The best new books to read in January 2027",
      "u": "https://inews.co.uk/culture/books/best-new-books-read-january-2027-4968974"
-    },
-    {
-     "t": "Lucy Letby has one last hope. But serious hurdles remain",
-     "u": "https://inews.co.uk/news/why-lucy-letby-waiting-years-appeal-murder-convictions-4953700"
-    },
-    {
-     "t": "Old people like me know who the real burden on society is",
-     "u": "https://inews.co.uk/opinion/old-people-real-burden-on-the-uk-5017195"
-    },
-    {
-     "t": "Nine rail experts reveal their best train trips this year – and where to go in 2027",
-     "u": "https://inews.co.uk/inews-lifestyle/travel/rail-experts-best-train-trips-2027-4961427"
     }
    ]
   },
@@ -108,29 +154,29 @@
    "k": "daily_mail",
    "en": "Daily Mail",
    "zh": "每日郵報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/daily_mail.jpg",
-   "head": "70 early release inmates arrested every month",
-   "sum": "Labour is being accused of putting the public in danger after it emerged that 70 early release prisoners are being rearrested every month, the Daily Mail reports. The warning comes from Paul Williams, the head of the Police Federation of England and Wales. Another story dominating the front pages is the New Year Honours list - with Wallace & Gromit creator Nick Park receiving a knighthood.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/d8a9/live/8649f910-0564-11f2-857b-116d6e26972c.jpg",
+   "head": "Net Zero blamed for energy bills farce",
+   "sum": "The Daily Mail focuses on energy costs rising by £450 from 1 January, and says experts believe they will stay high even if gas prices fall. The paper says \"Net zero blamed for energy bills farce\", which it lays at Labour's door.",
    "top": [
     {
-     "t": "Deputy head teacher, 40, is charged as part of international drug trafficking probe",
-     "u": "https://www.dailymail.com/news/article-16402679/Deputy-head-teacher-charged-international-drug-trafficking-probe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Stunning London New Year's Eve fireworks display rings in 2027",
+     "u": "https://www.dailymail.com/news/article-16403557/2027-world-countries-prepare-celebrate-New-Year.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
-     "u": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Family pay tribute to 'principled, fearless' tennis club chairwoman, 69, who 'helped women fleeing violence' after she was 'murdered by son at Christmas'",
+     "u": "https://www.dailymail.com/news/article-16404157/Family-pay-tribute-principled-fearless-tennis-club-chairwoman-69-helped-women-fleeing-violence-murdered-son-Christmas.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "More than 60 people killed as avalanche buries village in Indian Kashmir",
-     "u": "https://www.dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Chess prodigy schoolgirl, 11, from north-west London wins silver at world championship final",
+     "u": "https://www.dailymail.com/news/article-16403597/Chess-prodigy-schoolgirl-11-London-wins-silver-world-championship.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Driver, 17, dies after crash involving his Renault Clio and bus: Eight people in hospital including three with serious injuries",
-     "u": "https://www.dailymail.com/news/article-16403709/Driver-dies-crash-Renault-Clio-bus-Eight-people-hospital.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "King's Coastal Path tumbles into the sea just weeks after being opened after it is ravaged by erosion, landslips and storm damage",
+     "u": "https://www.dailymail.com/news/article-16403781/Kings-Coastal-Path-starts-falling-sea-just-weeks-opened-ravaged-erosion.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "t": "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-     "u": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "t": "Shoppers will pay extra 20p per bottle deposit for soft drinks and booze in plastic and metal containers under new anti-litter returns scheme starting next year",
+     "u": "https://www.dailymail.com/news/article-16404149/Shoppers-20p-bottle-soft-drinks-booze-plastic-metal-deposit-return-scheme.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     }
    ]
   },
@@ -138,29 +184,29 @@
    "k": "daily_mirror",
    "en": "Daily Mirror",
    "zh": "每日鏡報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/daily_mirror.jpg",
-   "head": "Cha Cha chuffed",
-   "sum": "Ballas, a former competitive Latin and ballroom dancer who works with anti-suicide charities, leads the Daily Mirror's front page with her MBE.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/3590/live/273cef40-0564-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "PM: My bolder braver Britain",
+   "sum": "Prime Minister Andy Burnham is sending a \"New Year message of hope\", according to the Daily Mirror, which says he has vowed to deliver change and cut living costs. New year TV also gets space on the front page with a picture of Claudia Winkleman and the cast of the new series of the Traitors.",
    "top": [
     {
-     "t": "Elton John tells of divine intervention that led to Rocketman",
-     "u": "https://www.mirror.co.uk/3am/celebrity-news/elton-john-bernie-taupin-rocketman-38027583"
+     "t": "NHS doctor issues important paracetamol or ibuprofen advice morning after drinking",
+     "u": "https://www.mirror.co.uk/news/health/nhs-doctor-issues-important-paracetamol-37984705"
     },
     {
-     "t": "B&M shoppers told 'check app' before buying for lower prices at checkout",
-     "u": "https://www.mirror.co.uk/money/shopping-deals/bm-shoppers-told-check-app-38027757"
+     "t": "Prince William's salary revealed as heir takes £1.3 million pay cut",
+     "u": "https://www.mirror.co.uk/news/royals/prince-william-salary-revealed-cut-38028794"
     },
     {
-     "t": "Property expert explains your rights if New Year's Eve visitors block your driveway",
-     "u": "https://www.mirror.co.uk/lifestyle/motoring/property-expert-explains-your-rights-38027740"
+     "t": "Lee Rigby's killer 'attacks prison officer' in maximum security jail",
+     "u": "https://www.mirror.co.uk/news/uk-news/michael-adebolajolee-rigby-murder-38028786"
     },
     {
-     "t": "Hangover scientist settles debate on what people should eat before boozing on New Year's Eve",
-     "u": "https://www.mirror.co.uk/news/health/hangover-scientist-settles-debate-what-38027659"
+     "t": "Soaring numbers of obese toddlers need hospital treatment in England - horror figures",
+     "u": "https://www.mirror.co.uk/news/uk-news/soaring-numbers-obese-toddlers-need-38028359"
     },
     {
-     "t": "Most Brits fear Donald Trump will refuse to give up power when his term ends in 2029",
-     "u": "https://www.mirror.co.uk/news/politics/donald-trump-third-term-president-38009366"
+     "t": "Terry’s Chocolate Orange fans feel 'cheated' after learning real purpose of plastic insert",
+     "u": "https://www.mirror.co.uk/news/weird-news/terrys-chocolate-orange-fans-feel-38027614"
     }
    ]
   },
@@ -168,29 +214,29 @@
    "k": "the_sun",
    "en": "The Sun",
    "zh": "太陽報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/612a/live/0be4e760-04b1-11f2-857b-116d6e26972c.jpg",
-   "head": "Strictly gong dancing",
-   "sum": "Ballas's honour leads the Sun as well, with the headline \"Strictly gong dancing\". Also on the paper's front page is a report that Andrew Mountbatten-Windsor spent around three days at paedophile financier Jeffrey Epstein's estate in 2000 or 2001. Former housekeeper Deirdre Stratton recalled that Mountbatten-Windsor stayed in a three-bedroom cottage on the Zorro Ranch in New Mexico while Epstein was absent, a report from the New Mexico Survivors Truth Commission says. The report does not accuse the former duke of wrongdoing at the ranch and he has consistently strongly denied any wrongdoing.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/623e/live/727a9300-0568-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "Brand's prison cell raid",
+   "sum": "The Sun says convicted rapist Russell Brand has had an \"'illicit' clock, lamp and clothes\" seized by prison guards after a raid on his cell.",
    "top": [
     {
-     "t": "Young girl ‘sexually assaulted’ in soft play area inside UK shopping centre as man, 21, arrested",
-     "u": "https://www.thesun.co.uk/news/41569502/man-arrested-girl-assaulted-soft-play/"
+     "t": "Mum-of-five, 25, jailed after smuggling over £400,000 of cannabis from Thailand to UK in illegal job worth just £5,000",
+     "u": "https://www.thesun.co.uk/news/41576589/woman-caught-smuggling-cannabis-thailand-uk/"
     },
     {
-     "t": "London New Year’s Day road closures: Parade and fireworks closures, route and timings",
-     "u": "https://www.thesun.co.uk/news/41570336/london-new-years-day-road-closures-parade-fireworks/"
+     "t": "Man, 32, identified after being stabbed to death outside block of flats as suspect, 27, arrested",
+     "u": "https://www.thesun.co.uk/news/41576760/man-stabbed-death-suspect-arrested/"
     },
     {
-     "t": "What time is New Year 2027 around the world, and which countries celebrate first and last?",
-     "u": "https://www.thesun.co.uk/news/41561393/new-year-2027-time-countries-first-last/"
+     "t": "Fury as Sadiq Khan ‘has spent nearly £12m on advertising, marketing and photography since 2022’",
+     "u": "https://www.thesun.co.uk/news/41576304/sadiq-khan-splurges-publicity-tax-hikes/"
     },
     {
-     "t": "Mum-of-three, 48, forced to close cake shed on her own driveway after killjoy council threaten her with £1,000 fine",
-     "u": "https://www.thesun.co.uk/news/41572144/council-threatens-mum-cake-shed-fine/"
+     "t": "Jubilant revellers brave Storm Eric to hit the town for boozy New Year’s Eve celebrations in pubs & bars across UK",
+     "u": "https://www.thesun.co.uk/news/41574112/new-years-eve-parties-storm-eric-celebrate-pubs-2027/"
     },
     {
-     "t": "Tragedy after woman found dead in hotel – as cops probe ‘unexpected’ death",
-     "u": "https://www.thesun.co.uk/news/41570532/woman-found-dead-hotel/"
+     "t": "Fury as Burnham claims he’ll ‘finally put Britain back on the right track’ in 2027 – just as energy bills soar",
+     "u": "https://www.thesun.co.uk/news/41576185/burnham-britain-back-right-track-energy-bills-soar/"
     }
    ]
   },
@@ -198,29 +244,29 @@
    "k": "daily_express",
    "en": "Daily Express",
    "zh": "每日快報",
-   "img": "https://ichef.bbci.co.uk/ace/standard/802/cpsprodpb/ca3f/live/ad6eaf10-049f-11f2-857b-116d6e26972c.jpg",
-   "head": "'Get a grip' and put our own UK workers first",
-   "sum": "Conservative MPs are demanding \"British workers be put first\" after it emerged that foreign workers had been sponsored more than 500,000 times by taxpayer-funded institutions and government departments, according to the Daily Express. Tory MPs say it is \"absurd\" that half of councils are sponsoring foreign staff.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/5314/live/3c09cb50-0564-11f2-83aa-1be806eb3ef7.jpg",
+   "head": "Don't fall prey to fake weight loss drugs",
+   "sum": "The Daily Express is warning New Year dieters: don't fall prey to fake weight loss drugs. It says readers should only use safe medication prescribed by their doctors.",
    "top": [
+    {
+     "t": "Lee Rigby killer Michael Adebolajo accused of 'attacking guard' at high-security prison",
+     "u": "https://www.express.co.uk/news/uk/2278299/lee-rigby-killer-michael-adebolajo"
+    },
     {
      "t": "Next issues urgent 'stop using' recall for children's coat over 'serious chemical risk'",
      "u": "https://www.express.co.uk/news/uk/2278144/next-childrens-coat-urgent-recall"
     },
     {
-     "t": "NHS GP shares 'easy to miss' heart attack symptom mistaken for indigestion at New Year",
-     "u": "https://www.express.co.uk/life-style/health/2278217/nhs-gp-shares-easy-miss"
+     "t": "BT announces major charges update at 10,000 UK phone boxes",
+     "u": "https://www.express.co.uk/news/uk/2278292/bt-announces-major-charges-update"
     },
     {
-     "t": "Bombshell poll reveals how Brits think human life will end",
-     "u": "https://www.express.co.uk/news/politics/2278179/bombshell-poll-reveals-how-britons"
+     "t": "Log burner and wood burner bans on table as Andy Burnham told to make change in 2027",
+     "u": "https://www.express.co.uk/news/uk/2278286/log-burner-wood-burner-bans"
     },
     {
-     "t": "Huge amount of Brits vow to fix finances in 2027 - top 10 money goals revealed",
-     "u": "https://www.express.co.uk/news/uk/2278155/eight-10-brits-vow-get"
-    },
-    {
-     "t": "Andy Burnham crushed by devastating poll with damning 2027 verdict",
-     "u": "https://www.express.co.uk/news/uk/2278146/andy-burnham-crushed-devastating-poll-2027"
+     "t": "Mary Bell dead: One of Britain's most notorious child killers has died",
+     "u": "https://www.express.co.uk/news/uk/2278284/mary-bell-dead-child-killer"
     }
    ]
   },
@@ -228,89 +274,29 @@
    "k": "daily_star",
    "en": "Daily Star",
    "zh": "每日星報",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/daily_star.jpg",
-   "head": "Cracking honour, Gromit",
-   "sum": "The Daily Star leads its front page with Sir Nick's knighthood, while Strictly Come Dancing's judge Shirley Ballas is also featured for her MBE.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/0b8b/live/78f7f050-0564-11f2-b462-6bbda1ac84cb.jpg",
+   "head": "Eric the Dread",
+   "sum": "The Daily Star warns of \"storm chaos\" hitting the UK. \"Eric the Dread\" is the headline as the Met Office warns of \"snow, ice and 80mph gales\" from Storm Eric.",
    "top": [
     {
-     "t": "Snow and ice could cause disruption on New Year’s Eve before Storm Eric sweeps in",
-     "u": "https://www.dailystar.co.uk/news/latest-news/snow-ice-could-cause-disruption-38027536"
+     "t": "Lee Rigby killer Michael Adebolajo accused of prison assault at high security jail",
+     "u": "https://www.dailystar.co.uk/news/latest-news/lee-rigby-killer-michael-adebolajo-38028817"
     },
     {
-     "t": "Forgetting four things before going on holiday can cost you hundreds of pounds",
-     "u": "https://www.dailystar.co.uk/news/latest-news/forgetting-four-things-before-going-38027274"
+     "t": "Man 'douses girlfriend in kerosene and sets her alight on Christmas Day after argument'",
+     "u": "https://www.dailystar.co.uk/news/us-news/man-douses-girlfriend-kerosene-sets-38028579"
     },
     {
-     "t": "Inside Epstein's notorious 'Playboy Ranch' feared to be site of sex attacks and murders",
-     "u": "https://www.dailystar.co.uk/news/latest-news/inside-epsteins-notorious-playboy-ranch-38027511"
+     "t": "Brits warned to prepare emergency kit in Storm Eric snow chaos – 92 areas listed",
+     "u": "https://www.dailystar.co.uk/news/latest-news/brits-warned-prepare-emergency-kit-38028174"
     },
     {
-     "t": "2026’s deadliest disasters – From heatwave killing thousands to deadly glacier collapse",
-     "u": "https://www.dailystar.co.uk/news/latest-news/gallery/2026s-deadliest-disasters--heatwave-38026992"
+     "t": "Major UK bank collapses into administration as deposit safety statement issued",
+     "u": "https://www.dailystar.co.uk/news/latest-news/major-uk-bank-collapses-administration-38028634"
     },
     {
-     "t": "Taking the kids to a football game and digital detoxes top of parents' wish list",
-     "u": "https://www.dailystar.co.uk/news/latest-news/taking-kids-football-game-digital-38027177"
-    }
-   ]
-  },
-  {
-   "k": "herald",
-   "en": "The Herald",
-   "zh": "先驅報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/herald.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Andy Burnham's House of Lords plan risks repeating Nicola Sturgeon's mistakes",
-     "u": "https://www.heraldscotland.com/politics/westminster/26857541.andy-burnhams-house-lords-reforms-risk-falling-apart/?ref=rss"
-    },
-    {
-     "t": "Sabotage ruled out after Royal Navy warship flooded in Glasgow",
-     "u": "https://www.heraldscotland.com/news/26858114.hms-glasgow-flooding-not-caused-sabotage-says-mod/?ref=rss"
-    },
-    {
-     "t": "Glasgow cannabis farm worth £85,000 uncovered by police",
-     "u": "https://www.heraldscotland.com/news/26857873.police-find-cannabis-farm-worth-85-000-glasgows-garnethill/?ref=rss"
-    },
-    {
-     "t": "Scottish car tyre firm posts rise in profits as higher prices boost revenue",
-     "u": "https://www.heraldscotland.com/news/26857828.higher-pricing-boosts-revenue-scottish-car-tyre-firm/?ref=rss"
-    },
-    {
-     "t": "Rare species found at conservation charity sites in biodiversity boost",
-     "u": "https://www.heraldscotland.com/news/26857721.rare-species-found-conservation-charity-sites-biodiversity-boost/?ref=rss"
-    }
-   ]
-  },
-  {
-   "k": "daily_record",
-   "en": "Daily Record",
-   "zh": "每日記錄報 (蘇格蘭)",
-   "img": "https://cdn.thepaperboy.com/frontpages/uk/20261231/daily_record.jpg",
-   "head": "",
-   "sum": "",
-   "top": [
-    {
-     "t": "Tribute to 'principled and fearless' tennis club chairwoman found dead at home",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/tribute-principled-fearless-tennis-club-38027666"
-    },
-    {
-     "t": "Fake baby scammer breaks silence and twisted Tartan Army love affair among craziest stories of 2026",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/fake-baby-scammer-breaks-silence-38027174"
-    },
-    {
-     "t": "Liverpool additional needs teacher charged in major international crime probe",
-     "u": "https://www.dailyrecord.co.uk/news/uk-world-news/liverpool-additional-needs-teacher-charged-38027288"
-    },
-    {
-     "t": "Partner of Graeme Dott's ex-wife jailed after campaign of domestic abuse",
-     "u": "https://www.dailyrecord.co.uk/news/scottish-news/partner-graeme-dotts-ex-wife-38027035"
-    },
-    {
-     "t": "Ayrshire curling stone manufacturer given conditional go-ahead for site redevelopment and heritage centre plan",
-     "u": "https://www.dailyrecord.co.uk/ayrshire/ayrshire-curling-stone-manufacturer-given-38021227"
+     "t": "Terror attack fears at London's New Year's fireworks sparks 'largest' security operation",
+     "u": "https://www.dailystar.co.uk/news/latest-news/terror-attack-fears-londons-new-38028054"
     }
    ]
   }
