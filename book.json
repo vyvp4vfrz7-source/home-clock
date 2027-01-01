@@ -1,69 +1,55 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31T05:13:50+00:00",
-  "id": "where-youll-find-us-jen-st-jude",
-  "t": "Where You'll Find Us",
-  "tz": "你會喺邊度搵到我哋",
+  "date": "2027-01-01",
+  "updated": "2027-01-01T05:13:17+00:00",
+  "id": "heartstopper-volume-6-alice-oseman",
+  "t": "Heartstopper Volume 6",
+  "tz": "戀愛修課 6",
   "tz_note": "暫譯",
-  "a": "Jen St. Jude",
-  "published": "4 Jun 2026",
-  "publisher": "Penguin (UK); Bloomsbury (US)",
-  "pages": 384,
+  "a": "Alice Oseman",
+  "published": "2 Jul 2026",
+  "publisher": "Hodder Children's Books (UK); Graphix (US)",
+  "pages": 448,
   "age": "14+",
   "isbn": [
-    "9780241627785",
-    "9781547611409"
+    "9781444974881",
+    "9781546102441"
   ],
-  "cover_url": "https://cdn2.penguin.com.au/covers/400/9780241627785.jpg",
+  "cover_url": "https://www.hachette.co.uk/wp-content/uploads/2026/01/hbg-title-heartstopper-volume-6-306.jpg",
   "tag": "小說",
-  "en": "On prom night, eighteen-year-old Cal is thrown out by their parents after being outed, and the plan to start college with girlfriend Ramona falls apart. Running through a storm in the Indiana woods, Cal finds Amaranth: an old farmhouse where time has stopped, sheltering queer teenagers from different decades, from the Harlem Renaissance to the AIDS years. It feels like the safe home Cal never had. But when the clocks start moving again, every housemate must face the life they ran from. A tender magical-realism novel about chosen family, history and change, for readers of 14 and up who like big feelings and a touch of the uncanny.",
-  "zh": "畢業舞會嗰晚，十八歲嘅Cal被父母趕出屋企，同女朋友Ramona一齊讀大學嘅計劃亦泡湯。佢喺暴風雨中衝入樹林，搵到一間叫Amaranth嘅舊農舍：屋入面時間停咗，住住幾個嚟自唔同年代嘅LGBTQ少年，由哈林文藝復興到愛滋病肆虐嘅八十年代都有。Cal終於有個安全嘅家，但當時鐘再行，每個人都要面對自己逃避咗嘅人生。一本講「自己揀嘅家人」同成長嘅魔幻寫實小說，啱十四歲以上讀者。",
+  "en": "The sixth and final Heartstopper graphic novel brings the story of Nick and Charlie to a close. After almost two years together, the pair face the last stretch of school: Charlie is running to be head boy, while Nick is about to leave for university and quietly wonders who he will be without Charlie beside him every day. Around them, their friends deal with exams, parties and growing up. Alice Oseman's warm, simple drawings carry a story about staying close through change, with honest threads on mental health. Best for readers 14 and up who loved the earlier books or the Netflix series.",
+  "zh": "《Heartstopper》第六集，亦係最後一集圖像小說，為Nick同Charlie嘅故事畫上句號。兩人拍拖差唔多兩年，中學生涯去到尾聲：Charlie想選學生會主席（head boy），Nick就準備去讀大學，心入面諗住冇咗Charlie日日喺身邊，自己會變成點樣嘅人。佢哋班朋友亦要面對考試、派對同成長嘅煩惱。Alice Oseman用溫暖簡潔嘅畫風，講點樣喺轉變之中依然守住一段感情，亦坦白觸及精神健康。適合十四歲以上、睇過前幾集或者Netflix劇集嘅讀者。",
   "reviews": [
     {
-      "src": "Kirkus Reviews",
-      "d": "A deep, affirming look at how change can't be avoided, carefully plotted and emotional, with a tender, satisfying ending.",
-      "dz": "深刻又溫暖咁探討無可避免嘅改變，結構細密，結局溫柔圓滿。",
-      "url": "https://www.kirkusreviews.com/book-reviews/jen-st-jude/where-youll-find-us/print/"
+      "src": "Common Sense Media",
+      "d": "A sweet farewell to the series; praised for showing a healthy, committed relationship, diverse characters and open talk about mental health. Rated 14+.",
+      "dz": "溫馨嘅告別篇，展現健康專一嘅感情，角色多元，坦誠講精神健康。",
+      "url": "https://www.commonsensemedia.org/book-reviews/heartstopper-volume-6"
     },
     {
-      "src": "Publishers Weekly",
-      "d": "A layered, cathartic story that dazzles, told in intimate and graceful prose.",
-      "dz": "層次豐富、令人釋懷，文字親密優雅，令人眼前一亮。",
-      "url": "https://www2.publishersweekly.com/9781547611409"
-    },
-    {
-      "src": "Shelf Awareness",
-      "d": "Moving and warm, with authentic, complicated characters and a bittersweet ending.",
-      "dz": "感人又溫暖，角色真實立體，結局苦中帶甜。",
-      "url": "https://shelf-awareness.com/readers/2026-06-19/where_you_ll_find_us.html"
+      "src": "Waterstones",
+      "d": "A Waterstones Manchester Arndale reviewer called it a perfect ending to a remarkable, beautiful series.",
+      "dz": "Waterstones曼徹斯特分店書評：為出色又美麗嘅系列寫下完美結局。",
+      "url": "https://www.waterstones.com/book/9781444987133"
     }
   ],
-  "ken": "A secret house outside time, full of friends from every era, and a reminder that you can find your people.",
-  "kzh": "一間時間停頓嘅神秘大屋，住滿唔同年代嘅朋友，話俾你知總會搵到屬於自己嘅一群人。",
+  "ken": "A gentle, funny goodbye to Nick and Charlie that shows growing up doesn't have to mean growing apart.",
+  "kzh": "溫柔又好笑咁同Nick同Charlie道別：長大唔一定代表要分開。",
   "sources": [
     {
-      "title": "Kirkus review",
-      "url": "https://www.kirkusreviews.com/book-reviews/jen-st-jude/where-youll-find-us/print/"
+      "title": "Hachette UK: Heartstopper Volume 6",
+      "url": "https://www.hachette.co.uk/titles/alice-oseman/heartstopper-volume-6/9781444974881/"
     },
     {
-      "title": "Publishers Weekly review",
-      "url": "https://www2.publishersweekly.com/9781547611409"
+      "title": "Common Sense Media review",
+      "url": "https://www.commonsensemedia.org/book-reviews/heartstopper-volume-6"
     },
     {
-      "title": "Shelf Awareness review",
-      "url": "https://shelf-awareness.com/readers/2026-06-19/where_you_ll_find_us.html"
+      "title": "Waterstones",
+      "url": "https://www.waterstones.com/book/9781444987133"
     },
     {
-      "title": "Penguin listing",
-      "url": "https://www.penguin.com.au/books/where-youll-find-us-9780241627785"
-    },
-    {
-      "title": "Five Books: best books for teens 2026",
-      "url": "https://fivebooks.com/best-books/best-books-teens-2026-jacqueline-bush/"
-    },
-    {
-      "title": "Book Riot: best YA books of 2026",
-      "url": "https://bookriot.com/the-best-ya-books-of-2026/"
+      "title": "Bookshop.org (US edition)",
+      "url": "https://bookshop.org/p/books/heartstopper-6-a-graphic-novel-alice-oseman/22982125"
     }
   ]
 }
