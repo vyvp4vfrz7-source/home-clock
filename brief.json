@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31T17:45+00:00",
+ "updated": "2027-01-01T05:55+00:00",
  "en": {
-  "greeting": "Good evening — Thursday 31 December",
+  "greeting": "Good morning — Friday 1 January",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "Iran says it is 'ready for war' as Trump weighs new strikes",
-      "d": "Tehran's foreign minister warned of a wider conflict after Trump met security chiefs on resuming strikes. The ten-month war is stalemated, with ports blockaded and a June ceasefire long collapsed.",
-      "u": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+      "t": "Trump says no decision yet on new Iran strikes",
+      "d": "Trump told Axios he has not decided whether to restart major combat against Iran. Tension over attacks on Hormuz shipping pushed oil sharply higher on New Year's Eve.",
+      "u": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
      },
      {
-      "t": "US tells Americans to consider leaving Cuba after Havana strike",
-      "d": "Days after US jets bombed Havana's port, the embassy urged citizens to keep a low profile or leave, but offered no evacuation. Thousands of Americans are reportedly stuck on the island.",
-      "u": "https://www.yahoo.com/news/us/articles/us-embassy-urges-americans-consider-143623778.html"
+      "t": "Russia and Ukraine begin 48-hour truce, swap 700 prisoners",
+      "d": "A US-brokered New Year ceasefire started, with 350 POWs freed by each side in Belarus. Both sides quickly accused the other of breaches.",
+      "u": "https://aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
      },
      {
-      "t": "Russia and Ukraine begin two-day New Year truce",
-      "d": "The pause runs through 1 January and came with a final 350-for-350 prisoner swap. It began a day after a Ukrainian strike killed 23 people in Lgov, in Russia's Kursk region.",
-      "u": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+      "t": "Hong Kong rings in 2027 with its longest fireworks show",
+      "d": "More than 50,000 fireworks lit Victoria Harbour in a 15-minute display, the city's longest, with dancing robots joining the countdown.",
+      "u": "https://scmp.com/news/hong-kong/society/article/3378206/hong-kong-ring-2027-dancing-robots-record-fireworks-countdown"
      }
     ]
    },
@@ -27,14 +27,19 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "US intelligence: Cuba's government still firmly entrenched",
-      "d": "A US assessment says a year of pressure from Trump has not loosened the Cuban leadership's grip, raising questions about where the military campaign is heading.",
-      "u": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
+      "t": "Iran says forces 'locked and loaded' as Gulf states push talks",
+      "d": "Tehran warned it is ready for renewed war, while Qatar's emir and Oman urged de-escalation in emergency diplomacy.",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
      },
      {
-      "t": "Medicaid work requirements about to start in the US",
-      "d": "Adults aged 19-64 on Medicaid must soon show work, study or volunteering to keep cover. Analysts warn many could lose insurance over paperwork.",
-      "u": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+      "t": "Trump signs ban on prediction-market bets on war and death",
+      "d": "The DEATH BETS Act bars CFTC-registered platforms from listing contracts on war, assassination, terrorism or deaths, after insider-trading worries.",
+      "u": "https://theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+     },
+     {
+      "t": "US bars Chinese-made cars for at least 15 years",
+      "d": "A new law signed by Trump blocks Chinese vehicles from the US market, a big win for Detroit carmakers and unions.",
+      "u": "https://www.hawaiinewsnow.com/2026/12/19/congress-votes-ban-chinese-vehicles-least-15-years/?outputType=amp"
      }
     ]
    },
@@ -42,14 +47,19 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "Wall Street slides on 2026's last trading day as oil jumps",
-      "d": "US indexes fell over 1% and crude rose about 6% on reports of possible new strikes on Iran. The S&P 500 still looks set for a single-digit gain for the year.",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      "t": "Wall Street ends 2026 on a losing streak",
+      "d": "The S&P 500 fell for a fourth straight month but still finished the year up about 6-7%; tech shares led the final-day slide.",
+      "u": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
      },
      {
-      "t": "Fed minutes point to more rate rises in 2027",
-      "d": "Almost all officials see further hikes needed to tame stubborn inflation, and some are open to bigger moves. Higher borrowing costs would weigh on markets and mortgages.",
-      "u": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
+      "t": "Oil jumps about 6% on Iran strike fears",
+      "d": "Brent rose to around $89 a barrel after reports the US is weighing fresh military action over Hormuz shipping attacks.",
+      "u": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429"
+     },
+     {
+      "t": "US copper tariffs start; Fed signals more rate hikes",
+      "d": "A 15% tariff on refined copper imports begins today, doubling in 2028. Fed minutes show most officials expect further rate rises in 2027.",
+      "u": "https://www.wptf.com/2026/12/31/20344/"
      }
     ]
    },
@@ -57,24 +67,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Google says code for two Gemini 4 models was stolen",
-      "d": "Attackers used an employee credential flaw to take code from Gemini 4 Hydrogen and Carbon over Christmas. Anthropic says it blocked a similar attack with no data or model weights taken.",
-      "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+      "t": "Alibaba launches Qwen-Audio-4 voice AI models",
+      "d": "Three new models cover live conversation, text-to-speech and speech recognition; its voice model tops a public leaderboard.",
+      "u": "https://ai.info/news/alibaba-qwen-audio-4-voice-model-family"
      },
      {
-      "t": "Snap settles with 39 US states over teen safety",
-      "d": "The deal, worth up to $500m, brings default time limits, night-time restrictions, more parental controls and automatic blurring of nude images for users aged 13-17.",
-      "u": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200"
+      "t": "MiniCPM-o 5.5: open model that sees, hears and talks",
+      "d": "OpenBMB released open weights for a model that handles live audio and video while speaking and using tools.",
+      "u": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights"
      },
      {
-      "t": "Tougher US curbs on AI chips for China set to become law",
-      "d": "Trump will let a bill become law without his signature. It makes chipmakers track advanced AI chips and pushes allies to limit chip-tool sales to China; Nvidia shares fell.",
-      "u": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
+      "t": "US House sets AI hearing with tech bosses",
+      "d": "Five tech executives will testify on 9 February; the incoming committee chair wants enforceable AI rules from Congress.",
+      "u": "https://ai.info/news/house-ai-ceos-hearing-february-2027"
      },
      {
-      "t": "OpenAI's chip financing troubles rattle AI boom",
-      "d": "Lenders are tightening terms on billions in loans for OpenAI's custom chips, with Broadcom and Oracle stepping in. It shows how debt-heavy the AI building spree has become.",
-      "u": "https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html"
+      "t": "1X starts first deliveries of NEO home robot",
+      "d": "The humanoid household robot is reaching a small group of early buyers linked to staff before a wider rollout.",
+      "u": "https://ai.info/news/1x-neo-limited-deliveries-friends-family"
+     },
+     {
+      "t": "Samsung Galaxy S27 launch tipped for 17 February",
+      "d": "A leak points to an earlier-than-usual Unpacked event, with four phones expected in the new series.",
+      "u": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/"
+     },
+     {
+      "t": "Solar Orbiter swings past Venus",
+      "d": "ESA's Sun probe used its fifth Venus flyby to tilt its orbit for a better view of the Sun's poles.",
+      "u": "https://www.esa.int/articles/about-us/directorates/operations/solar-orbiter-gets-a-christmas-boost-from-venus"
      }
     ]
    },
@@ -82,19 +102,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "New brain atlas could help diagnose genetic disorders",
-      "d": "Exeter scientists used long-read sequencing to map thousands of unknown RNA transcripts in the human cortex, giving doctors new clues to developmental conditions.",
-      "u": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
+      "t": "Webb catches a star's insides merging before it exploded",
+      "d": "Dust in the Cassiopeia A remnant suggests the star's inner shells merged, possibly hours before it went supernova.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
      },
      {
-      "t": "Protein link between sleep apnoea and heart damage found",
-      "d": "Researchers found a protein called PAI-1 drives blood-vessel damage in sleep apnoea; blocking it reversed the problem in the study, hinting at a drug target.",
-      "u": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
+      "t": "Hundreds of pesticides may raise breast cancer risk",
+      "d": "Researchers flagged nearly 500 pesticide chemicals with properties that could raise breast cancer risk, urging closer checks.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm"
      },
      {
-      "t": "Shoulder arthritis is common but often painless",
-      "d": "A Finnish study of 600 adults found 39% had shoulder osteoarthritis on X-ray, yet many felt no pain, so scans alone can mislead diagnosis.",
-      "u": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
+      "t": "New snake-like amphibian found in Brazil",
+      "d": "A burrowing legless amphibian turned out to be a new species after being overlooked in collections for 120 years.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
      }
     ]
    },
@@ -102,39 +122,44 @@
     "h": "UK",
     "items": [
      {
-      "t": "New Year Honours: Nick Park knighted, Lando Norris gets MBE",
-      "d": "Over 1,100 people are honoured, including a damehood for Paralympian Sarah Storey and Turner Prize winner Nnena Kalu, and an OBE for cricketer Jonny Bairstow.",
+      "t": "NHS braced for flu rise after New Year mixing",
+      "d": "Flu admissions hit a record in mid-December and eased over Christmas, but NHS England warns cases may climb again.",
+      "u": "https://www.lbc.co.uk/article/nhs-braced-for-flu-surge-in-hospitals-after-new-year-celebrations-5Hjdq9P_2/"
+     },
+     {
+      "t": "New Year Honours: Nick Park knighted, Sarah Storey honoured",
+      "d": "Over 1,100 people are recognised, including Wallace and Gromit creator Nick Park and Paralympian Dame Sarah Storey.",
       "u": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
      },
      {
-      "t": "Small boat crossings fall to six-year low",
-      "d": "The Home Office says arrivals in 2026 were 38% lower than in 2025, crediting more UK-France patrols and tougher action against smuggling gangs.",
-      "u": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+      "t": "UK sees in 2027 despite freezing weather",
+      "d": "Hundreds of thousands watched fireworks; London staged 12,000 fireworks over the Thames and Edinburgh's Hogmanay sold out.",
+      "u": "https://uk.news.yahoo.com/revellers-seeing-2027-fireworks-drinking-234558285.html"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "晚安 — 12月31日星期四",
+  "greeting": "早晨 — 1月1日星期五",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "伊朗稱「準備開戰」 特朗普考慮再空襲",
-      "d": "伊朗外長警告衝突或擴大，此前特朗普與國安官員商討恢復空襲。戰事已持續十個月陷僵局，港口遭封鎖，六月停火早已破裂。",
-      "u": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+      "t": "特朗普稱未決定是否再空襲伊朗",
+      "d": "特朗普向Axios表示，仍未決定是否恢復對伊朗大規模軍事行動。荷姆茲海峽船隻遇襲令局勢緊張，除夕油價急升。",
+      "u": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
      },
      {
-      "t": "美國促國民考慮撤離古巴",
-      "d": "美軍轟炸夏灣拿港口數日後，美國大使館呼籲國民保持低調或離境，但無安排撤僑，據報數以千計美國人滯留當地。",
-      "u": "https://www.yahoo.com/news/us/articles/us-embassy-urges-americans-consider-143623778.html"
+      "t": "俄烏展開48小時停火 交換700名戰俘",
+      "d": "美國斡旋的新年停火生效，雙方各釋放350名戰俘，在白俄羅斯交換，但隨即互指對方違反停火。",
+      "u": "https://aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
      },
      {
-      "t": "俄烏展開兩日新年停火",
-      "d": "停火至1月1日，雙方完成最後一輪各350人的換俘。停火前一日，烏克蘭空襲俄羅斯庫爾斯克州利戈夫，造成23人死亡。",
-      "u": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+      "t": "香港以史上最長煙花迎接2027",
+      "d": "維港上演15分鐘煙花匯演，發放逾5萬枚煙花，為歷來最長，並首次有跳舞機械人參與倒數。",
+      "u": "https://scmp.com/news/hong-kong/society/article/3378206/hong-kong-ring-2027-dancing-robots-record-fireworks-countdown"
      }
     ]
    },
@@ -142,14 +167,19 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "美情報：古巴政權仍然穩固",
-      "d": "美國評估指，特朗普施壓一年未能動搖古巴領導層，令外界質疑美軍行動的最終方向。",
-      "u": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
+      "t": "伊朗稱軍隊「嚴陣以待」 海灣國家促談判",
+      "d": "德黑蘭警告已準備再戰；卡塔爾埃米爾及阿曼展開緊急外交，呼籲降溫。",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
      },
      {
-      "t": "美國醫療補助工作規定即將生效",
-      "d": "19至64歲的Medicaid受助人須證明有工作、讀書或做義工才可保留保障，分析警告不少人或因文件問題失去保險。",
-      "u": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+      "t": "特朗普簽法禁止就戰爭及死亡投注",
+      "d": "新法禁止受CFTC監管的預測市場平台推出戰爭、暗殺、恐襲或個人死亡的合約，以防內幕交易。",
+      "u": "https://theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+     },
+     {
+      "t": "美國禁止中國汽車至少15年",
+      "d": "特朗普簽署新法，禁止中國製汽車進入美國市場，對底特律車廠及工會是一大勝利。",
+      "u": "https://www.hawaiinewsnow.com/2026/12/19/congress-votes-ban-chinese-vehicles-least-15-years/?outputType=amp"
      }
     ]
    },
@@ -157,14 +187,19 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "美股年終最後交易日下跌 油價急升",
-      "d": "美國三大指數跌逾1%，原油因美國或再空襲伊朗的報道急升約6%。標普500全年仍料錄得單位數升幅。",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      "t": "美股連跌收結2026年",
+      "d": "標普500指數連續第四個月下跌，但全年仍升約6至7%；科技股拖累除夕跌勢。",
+      "u": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
      },
      {
-      "t": "聯儲局會議紀錄：2027年或再加息",
-      "d": "幾乎所有官員認為需進一步加息以壓抑頑固通脹，部分更願意大幅加息，借貸成本上升將拖累股市及按揭。",
-      "u": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
+      "t": "伊朗局勢緊張 油價急升約6%",
+      "d": "有報道指美國考慮就荷姆茲海峽船隻遇襲再採取軍事行動，布蘭特期油升至每桶約89美元。",
+      "u": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429"
+     },
+     {
+      "t": "美國銅關稅生效 聯儲局暗示續加息",
+      "d": "今日起對進口精煉銅徵收15%關稅，2028年倍增至30%。聯儲局會議紀錄顯示多數官員預期2027年再加息。",
+      "u": "https://www.wptf.com/2026/12/31/20344/"
      }
     ]
    },
@@ -172,24 +207,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Google兩款Gemini 4模型源碼被盜",
-      "d": "黑客利用員工帳戶漏洞，於聖誕期間盜取Gemini 4 Hydrogen及Carbon的源碼。Anthropic表示攔截了類似攻擊，無數據或模型權重外洩。",
-      "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+      "t": "阿里巴巴推出Qwen-Audio-4語音AI模型",
+      "d": "三款新模型涵蓋即時對話、文字轉語音及語音辨識，其語音模型登上公開排行榜首位。",
+      "u": "https://ai.info/news/alibaba-qwen-audio-4-voice-model-family"
      },
      {
-      "t": "Snap與39州就青少年安全達和解",
-      "d": "和解金額最多5億美元，13至17歲用戶將預設使用時限、夜間限制、加強家長監控，並自動模糊裸露圖片。",
-      "u": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200"
+      "t": "MiniCPM-o 5.5開源模型 能看能聽能講",
+      "d": "OpenBMB開放模型權重，可在講話及使用工具的同時處理即時音訊及影像。",
+      "u": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights"
      },
      {
-      "t": "美國收緊對華AI晶片出口將成法例",
-      "d": "特朗普將讓法案不經簽署生效，要求晶片商追蹤先進AI晶片去向，並促盟友限制向中國出售製晶片設備，Nvidia股價下跌。",
-      "u": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
+      "t": "美國眾議院召科技巨頭出席AI聽證",
+      "d": "五名科技公司高層將於2月9日作供；新任委員會主席希望國會訂立具約束力的AI規則。",
+      "u": "https://ai.info/news/house-ai-ceos-hearing-february-2027"
      },
      {
-      "t": "OpenAI晶片融資受阻 震動AI熱潮",
-      "d": "貸款機構收緊OpenAI自研晶片的數十億美元貸款條款，Broadcom及Oracle介入，反映AI基建熱潮高度依賴借貸。",
-      "u": "https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html"
+      "t": "1X開始交付NEO家用機械人",
+      "d": "這款家居人形機械人首先交付予與員工相關的少量早期買家，之後再擴大推出。",
+      "u": "https://ai.info/news/1x-neo-limited-deliveries-friends-family"
+     },
+     {
+      "t": "傳Samsung Galaxy S27於2月17日發布",
+      "d": "消息指Unpacked發布會較以往提早，新系列預計有四款手機。",
+      "u": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/"
+     },
+     {
+      "t": "太陽軌道器掠過金星",
+      "d": "歐洲太空總署的太陽探測器第五次借金星引力變軌，以便更清楚觀測太陽兩極。",
+      "u": "https://www.esa.int/articles/about-us/directorates/operations/solar-orbiter-gets-a-christmas-boost-from-venus"
      }
     ]
    },
@@ -197,19 +242,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "大腦新圖譜助診斷遺傳病",
-      "d": "艾克斯特大學以長讀長測序繪製人類大腦皮層數以千計前所未知的轉錄本，為診斷發展障礙提供新線索。",
-      "u": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
+      "t": "韋伯望遠鏡發現恆星爆炸前內部合併",
+      "d": "仙后座A超新星遺骸的塵埃顯示，恆星內層可能在爆炸前數小時合併。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
      },
      {
-      "t": "研究揭睡眠窒息與心血管損害關聯",
-      "d": "研究發現PAI-1蛋白導致睡眠窒息患者血管受損，阻斷後情況逆轉，或成新藥目標。",
-      "u": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
+      "t": "數百種農藥或增乳癌風險",
+      "d": "研究人員列出近500種可能增加乳癌風險的農藥化學物，促請加強審查。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm"
      },
      {
-      "t": "肩關節炎常見但未必痛",
-      "d": "芬蘭研究600名成人，39%的X光顯示有肩關節退化，但不少人並無痛楚，單靠影像診斷或有誤導。",
-      "u": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
+      "t": "巴西發現蛇形兩棲動物新品種",
+      "d": "一種穴居無腳兩棲動物被確認為新品種，此前在標本館被忽略了120年。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
      }
     ]
    },
@@ -217,14 +262,19 @@
     "h": "英國",
     "items": [
      {
-      "t": "新年授勳名單：Nick Park封爵士",
-      "d": "逾1,100人獲授勳，殘奧選手Sarah Storey及特納獎得主Nnena Kalu獲封女爵士，車手Lando Norris獲MBE，板球手Bairstow獲OBE。",
+      "t": "新年聚會後 NHS嚴防流感再升",
+      "d": "流感住院人數12月中創新高，聖誕期間回落，但英格蘭NHS警告個案或會再上升。",
+      "u": "https://www.lbc.co.uk/article/nhs-braced-for-flu-surge-in-hospitals-after-new-year-celebrations-5Hjdq9P_2/"
+     },
+     {
+      "t": "新年授勳：Nick Park獲封爵士",
+      "d": "逾1,100人獲授勳，包括《超級無敵掌門狗》創作人Nick Park及殘奧名將Sarah Storey。",
       "u": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
      },
      {
-      "t": "小艇偷渡人數跌至六年低位",
-      "d": "內政部指2026年經海峽偷渡抵英人數較2025年減少38%，歸功於英法加強巡邏及打擊蛇頭集團。",
-      "u": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+      "t": "英國冒嚴寒迎接2027",
+      "d": "數十萬人觀賞煙花；倫敦泰晤士河上發放1.2萬枚煙花，愛丁堡除夕街頭派對門票售罄。",
+      "u": "https://uk.news.yahoo.com/revellers-seeing-2027-fireworks-drinking-234558285.html"
      }
     ]
    }
@@ -232,68 +282,88 @@
  },
  "sources": [
   {
-   "title": "Al-Monitor",
-   "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+   "title": "Trump says no decision yet on new Iran strikes",
+   "url": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
   },
   {
-   "title": "Yahoo News",
-   "url": "https://www.yahoo.com/news/us/articles/us-embassy-urges-americans-consider-143623778.html"
+   "title": "Russia and Ukraine begin 48-hour truce, swap 700 prisoners",
+   "url": "https://aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
   },
   {
-   "title": "Meduza",
-   "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+   "title": "Hong Kong rings in 2027 with its longest fireworks show",
+   "url": "https://scmp.com/news/hong-kong/society/article/3378206/hong-kong-ring-2027-dancing-robots-record-fireworks-countdown"
   },
   {
-   "title": "CNN",
-   "url": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
+   "title": "Iran says forces 'locked and loaded' as Gulf states push talks",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
   },
   {
-   "title": "FactCheck.org",
-   "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+   "title": "Trump signs ban on prediction-market bets on war and death",
+   "url": "https://theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
   },
   {
-   "title": "Yahoo Finance live",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+   "title": "US bars Chinese-made cars for at least 15 years",
+   "url": "https://www.hawaiinewsnow.com/2026/12/19/congress-votes-ban-chinese-vehicles-least-15-years/?outputType=amp"
   },
   {
-   "title": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
+   "title": "Wall Street ends 2026 on a losing streak",
+   "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
   },
   {
-   "title": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+   "title": "Oil jumps about 6% on Iran strike fears",
+   "url": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429"
   },
   {
-   "title": "ABC News",
-   "url": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200"
+   "title": "US copper tariffs start; Fed signals more rate hikes",
+   "url": "https://www.wptf.com/2026/12/31/20344/"
   },
   {
-   "title": "AJOT",
-   "url": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
+   "title": "Alibaba launches Qwen-Audio-4 voice AI models",
+   "url": "https://ai.info/news/alibaba-qwen-audio-4-voice-model-family"
   },
   {
-   "title": "Yahoo Finance tech",
-   "url": "https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html"
+   "title": "MiniCPM-o 5.5: open model that sees, hears and talks",
+   "url": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights"
   },
   {
-   "title": "Brightsurf / Univ. of Exeter",
-   "url": "https://www.brightsurf.com/news/8J45KV4L/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders.html"
+   "title": "US House sets AI hearing with tech bosses",
+   "url": "https://ai.info/news/house-ai-ceos-hearing-february-2027"
   },
   {
-   "title": "Brightsurf / Marshall Univ.",
-   "url": "https://www.brightsurf.com/news/LQ4YD9K8/study-sheds-light-on-how-sleep-apnea-may-contribute-to-cardiovascular-dysfunction.html"
+   "title": "1X starts first deliveries of NEO home robot",
+   "url": "https://ai.info/news/1x-neo-limited-deliveries-friends-family"
   },
   {
-   "title": "Brightsurf / Univ. of Helsinki",
-   "url": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html"
+   "title": "Samsung Galaxy S27 launch tipped for 17 February",
+   "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/"
   },
   {
-   "title": "GOV.UK honours",
+   "title": "Solar Orbiter swings past Venus",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/solar-orbiter-gets-a-christmas-boost-from-venus"
+  },
+  {
+   "title": "Webb catches a star's insides merging before it exploded",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+  },
+  {
+   "title": "Hundreds of pesticides may raise breast cancer risk",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm"
+  },
+  {
+   "title": "New snake-like amphibian found in Brazil",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
+  },
+  {
+   "title": "NHS braced for flu rise after New Year mixing",
+   "url": "https://www.lbc.co.uk/article/nhs-braced-for-flu-surge-in-hospitals-after-new-year-celebrations-5Hjdq9P_2/"
+  },
+  {
+   "title": "New Year Honours: Nick Park knighted, Sarah Storey honoured",
    "url": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
   },
   {
-   "title": "GOV.UK small boats",
-   "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+   "title": "UK sees in 2027 despite freezing weather",
+   "url": "https://uk.news.yahoo.com/revellers-seeing-2027-fireworks-drinking-234558285.html"
   }
  ]
 }
