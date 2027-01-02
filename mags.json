@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:58Z",
+ "updated": "2027-01-02T15:31Z",
  "mags": [
   {
    "key": "soho",
@@ -69,10 +69,22 @@
    "where": "HK",
    "color": "#c9a46a",
    "site": "https://www.mpweekly.com/culture",
-   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/chess01-20261231112857.jpg",
+   "cover": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-831869-4-819x1024.png",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "INNER STYLING｜IN FULL BLOOM",
+     "u": "https://www.mpweekly.com/culture/%e6%99%82%e5%b0%9a/inner-styling%ef%bd%9cin-full-bloom",
+     "d": "新一年，願你如花般自由綻放。 GOWN, VIVIAN LUKSHOES, CHRISTIAN LOUBOUTIN GOWN, NATACHA VAN DRESS, PRADA DRESS & BELT, PRADA TOP, PANTS & BELT, VIVIAN LUKSHOES, PEDRO JACK ...",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/inner-831869-4-819x1024.png"
+    },
+    {
+     "t": "唯願",
+     "u": "https://www.mpweekly.com/culture/%e5%b0%88%e6%ac%84/%e6%9e%97%e5%a4%95-%e5%8d%81%e6%96%b9%e4%b8%80%e5%bf%b5-%e5%b0%88%e6%ac%84-276151",
+     "d": "",
+     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/--46-20261230102114-683x1024.png"
+    },
     {
      "t": "【人類專屬領域】圍棋傳奇李世乭：AI時代 人類需要追求專屬自己的「勝負手」 不要問AI可以做甚麼 問人類應該做甚麼",
      "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e6%9d%8e%e4%b8%96%e4%b9%ad-%e6%9d%8e%e4%b8%96%e7%9f%b3-%e5%9c%8d%e6%a3%8b-276201",
@@ -108,18 +120,6 @@
      "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e9%a6%99%e6%b8%af%e7%b4%85%e5%8d%81%e5%ad%97%e6%9c%83-%e9%a6%99%e6%b8%af%e7%b4%85%e5%8d%81%e5%ad%97%e9%9d%92%e5%b0%91%e5%b9%b4-%e8%a2%81%e6%bc%a2%e6%a6%ae-276050",
      "d": "初中身穿紅十字青年團制服的內向少年，後來成為警隊首位華人拆彈專家，再到二〇二六年九月接棒為香港紅十字會新任主席——袁漢榮的人生軌跡，始終與「人道使命」緊密相連。在紅十字會服務逾五十載，他見證 ...",
      "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/wcc08782-v2-20261228071431-253x320.jpg"
-    },
-    {
-     "t": "跨時空中西對話 香港藝術館首與珠寶品牌聯乘 展出逾六百件珍品",
-     "u": "https://www.mpweekly.com/culture/%e8%97%9d%e6%96%87/%e5%b1%95%e8%a6%bd-%e9%a6%99%e6%b8%af%e8%97%9d%e8%a1%93%e9%a4%a8-%e7%89%a9%e8%89%b2%e5%b0%8d%e8%a9%b1-276061",
-     "d": "香港藝術館新展覽「物色對話」，展出超過六百件中外珍品，是自二◯一九年擴建重開以來最多。而展覽獨特之處在於，首次和法國兩間藝術館和逾百年珠寶品牌聯乘合作，展覽呈現方式顯得新穎，諸如龍袍鳳冠與 ...",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/-2026-12-28-180313-20261228100324.png"
-    },
-    {
-     "t": "法新社2026年度照片：戰爭和衝突 持續衝擊世界 + 氣候和科技 顛覆人類生活",
-     "u": "https://www.mpweekly.com/culture/%e7%a4%be%e6%9c%83/%e6%b3%95%e6%96%b0%e7%a4%be%e5%b9%b4%e5%ba%a6%e7%85%a7%e7%89%87-2026%e5%b9%b4-2026%e5%b9%b4%e5%8d%81%e4%ba%8c%e5%a4%a7%e7%85%a7%e7%89%87-276065",
-     "d": "法新社選出2026年一百張年度照片，涵蓋戰爭、衝突、氣候變化、天災和科技探索。以下為其中十二張精彩照片，約略展示了今年我們世界經歷過的各種衝擊。",
-     "img": "https://www.mpweekly.com/culture/wp-content/uploads/2026/12/106-20261228095607.png"
     }
    ]
   },
@@ -196,6 +196,36 @@
    "drawn": false,
    "stories": [
     {
+     "t": "The biggest space events to watch in 2027",
+     "u": "https://www.scientificamerican.com/article/the-biggest-space-events-to-watch-in-2027/",
+     "d": "The year 2027 will see astronauts rehearsing a moon mission, rival robots racing to the lunar south pole, a lengthy total solar eclipse arriving, and more",
+     "img": ""
+    },
+    {
+     "t": "How to build habits that actually last",
+     "u": "https://www.scientificamerican.com/article/how-to-build-habits-that-actually-last/",
+     "d": "Psychologists weigh in on how to build good habits and eliminate bad ones in 2027",
+     "img": ""
+    },
+    {
+     "t": "Math Puzzle: Solution for a new year",
+     "u": "https://www.scientificamerican.com/article/math-puzzle-solution-year/",
+     "d": "Crack a worn-out combination lock in this math puzzle",
+     "img": ""
+    },
+    {
+     "t": "What makes a ‘new’ year, anyway?",
+     "u": "https://www.scientificamerican.com/article/what-makes-a-new-year-anyway/",
+     "d": "On January 1 we celebrate the start of a new year. But is this date written in the stars, or is it just an arbitrary quirk of our calendars? The answer is complicated",
+     "img": ""
+    },
+    {
+     "t": "These are the science-backed New Year’s resolutions that actually pay off",
+     "u": "https://www.scientificamerican.com/article/these-are-the-science-backed-new-years-resolutions-that-actually-pay-off/",
+     "d": "“The calendar doesn’t train your brain. Repetition does”",
+     "img": ""
+    },
+    {
      "t": "Brain waves could be the key to understanding consciousness",
      "u": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
      "d": "A new theory argues that brain waves are more important than we thought—and could explain a fundamental mystery of consciousness",
@@ -211,36 +241,6 @@
      "t": "Massive New Year’s storm brings highest possible flood risk to Los Angeles",
      "u": "https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/",
      "d": "Only 4 percent of days have a “high” flood risk, but they cause 80 percent of flood-related damage",
-     "img": ""
-    },
-    {
-     "t": "What happened to AI that made it so good at math this year?",
-     "u": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/",
-     "d": "As AI has dazzled and terrified mathematicians around the world this year, a machine-learning technique called reinforcement learning has emerged as the most likely culprit for the technology’s astonishing improvement",
-     "img": ""
-    },
-    {
-     "t": "Flatworms can regenerate their entire brains—and researchers are learning how",
-     "u": "https://www.scientificamerican.com/article/flatworms-can-regenerate-their-entire-brains-and-researchers-are-learning-how/",
-     "d": "Humans have genes in common with brain-regenerating flatworms",
-     "img": ""
-    },
-    {
-     "t": "What the biggest science stories of 2026 were, and what they mean for 2027",
-     "u": "https://www.scientificamerican.com/podcast/episode/what-the-biggest-science-stories-of-2026-were-and-what-they-mean-for-2027/",
-     "d": "Science had quite the year. Here’s what shook 2026 and why 2027 could be even wilder",
-     "img": ""
-    },
-    {
-     "t": "How the super El Niño will define 2027",
-     "u": "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027/",
-     "d": "The record-breaking El Niño that shaped much of 2026 may have even more influence in 2027",
-     "img": ""
-    },
-    {
-     "t": "This algorithm can detect underground nuclear testing",
-     "u": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
-     "d": "The fast Fourier transform, developed to detect nuclear testing in the 1960s, is used today for image and sound compression. You’re using it right now",
      "img": ""
     }
    ]
@@ -313,10 +313,46 @@
    "where": "US",
    "color": "#f2c230",
    "site": "https://www.discovermagazine.com/",
-   "cover": "https://cdn.discovermagazine.com/assets/image/61387/snow-leopard-cub-t.jpg",
+   "cover": "https://cdn.discovermagazine.com/assets/image/61404/dinosaur-footprint-t.jpg",
    "issue": "story",
    "drawn": true,
    "stories": [
+    {
+     "t": "A Texas Ranch With 100-Million-Year-Old Dinosaur Tracks and Shark Fossils Is on the Market for $2.99 Million",
+     "u": "https://www.discovermagazine.com/a-texas-ranch-with-100-million-year-old-dinosaur-tracks-and-shark-fossils-is-on-the-market-for-2-99-million-50212",
+     "d": "Learn more about Paleo Ridge Ranch, a Texas ranch with a trove of prehistoric fossils that you can own for $2.99 million.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61404/dinosaur-footprint-t.jpg"
+    },
+    {
+     "t": "For 1.6 Million Years, China's Qinling Mountains May Have Offered Ancient Humans Climate Refuge",
+     "u": "https://www.discovermagazine.com/for-1-6-million-years-china-s-qinling-mountains-may-have-offered-ancient-humans-climate-refuge-50211",
+     "d": "Learn more about the ancient humans who kept returning to the Qingling Mountains for refuge and what this can tell us about their adaptability and survival skills.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61402/quinling-mountains-t.jpg"
+    },
+    {
+     "t": "The Universe’s Biggest Galaxies May Have Grown in Bursts Like Popping Popcorn",
+     "u": "https://www.discovermagazine.com/the-universe-s-biggest-galaxies-may-have-grown-in-bursts-like-popping-popcorn-50209",
+     "d": "Learn more about the popcorn formation model, which suggests that some of the largest galaxies in the universe grew through powerful bursts of star formation.",
+     "img": "https://cdn.discovermagazine.com/undefined"
+    },
+    {
+     "t": "700-Year-Old Icelandic Manuscript Contains Dye From India, Offering Clues to Ancient Trade Routes",
+     "u": "https://www.discovermagazine.com/700-year-old-icelandic-manuscript-contains-dye-from-india-offering-clues-to-ancient-trade-routes-50208",
+     "d": "Learn how the dye found on an ancient Icelandic manuscript is linked to India and what it could reveal about ancient trade.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61400/red-kerria-lacca-t.jpg"
+    },
+    {
+     "t": "Frogs, Sharks, and Other Animals Could Help Find New Ways to Fight Antibiotic Resistance",
+     "u": "https://www.discovermagazine.com/frogs-sharks-and-other-animals-could-help-find-new-ways-to-fight-antibiotic-resistance-50127",
+     "d": "Learn more about antimicrobial peptides and how they may help fight antibiotic resistance.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61268/antimicrobial-resistance-t.jpg"
+    },
+    {
+     "t": "How to Take Photos of Snowflakes With Your Phone, Explore Ice Caves, Hunt for Methane Bubbles, and Find Out Where Your Yard Was Millions of Years Ago",
+     "u": "https://www.discovermagazine.com/how-to-take-photos-of-snowflakes-with-your-phone-explore-ice-caves-hunt-for-methane-bubbles-and-find-out-where-your-yard-was-millions-of-years-ago-50213",
+     "d": "Discover December's roundup of science tips and learn more about the frozen world around you.",
+     "img": "https://cdn.discovermagazine.com/assets/image/61406/ice-cave-t.jpg"
+    },
     {
      "t": "8 of the Rarest Animal Births in 2026, From a Baby Snow Leopard to Rock Hyrax Pups Nicknamed \"Chaos Potatoes\"",
      "u": "https://www.discovermagazine.com/8-of-the-rarest-animal-births-in-2026-from-a-baby-snow-leopard-to-rock-hyrax-pups-nicknamed-chaos-potatoes-50204",
@@ -328,42 +364,6 @@
      "u": "https://www.discovermagazine.com/king-tut-s-only-surviving-ostrich-feather-fan-with-intact-feathers-is-now-on-display-50203",
      "d": "Learn more about the ruler's ostrich-feather fan decorated with jewels and gold.",
      "img": "https://cdn.discovermagazine.com/assets/image/61386/king-tut-t.jpg"
-    },
-    {
-     "t": "Historic First as a Rescued Lab Chimpanzee Named Roger Receives a Pacemaker",
-     "u": "https://www.discovermagazine.com/historic-first-as-a-rescued-lab-chimpanzee-named-roger-receives-a-pacemaker-50202",
-     "d": "Learn how the 35-year-old alpha chimpanzee has bounced back strong after receiving a pacemaker.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61385/chimpanzee-t.jpg"
-    },
-    {
-     "t": "The Future of Cancer Detection Could Be in Hiding in Our Blood",
-     "u": "https://www.discovermagazine.com/the-future-of-cancer-detection-could-be-in-hiding-in-our-blood-50200",
-     "d": "Learn more about biomarkers and how health professionals may use them to detect cancer early.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61382/biomarker-test-t.jpg"
-    },
-    {
-     "t": "3.3-Million-Year-Old Stone Tools Suggest Our Ancient Ancestors Made Tools Before the First Humans Appeared",
-     "u": "https://www.discovermagazine.com/3-3-million-year-old-stone-tools-suggest-our-ancient-ancestors-made-tools-before-the-first-humans-appeared-50130",
-     "d": "Learn what reseachers can tell about our ancient ancestors based on the stone tools they may have used.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61270/ancient-stone-tools-t.jpg"
-    },
-    {
-     "t": "Kīlauea Hurled Lava About 650 Feet High in Its Shortest Fountaining Episode Yet",
-     "u": "https://www.discovermagazine.com/k-lauea-hurled-lava-about-650-feet-high-in-its-shortest-fountaining-episode-yet-50207",
-     "d": "Learn how Kīlauea's 59th fountaining episode sent lava gushing faster than any before it during the current eruption in Hawaiʻi.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61398/k-lauea-s-episode-59-eruption-t.jpg"
-    },
-    {
-     "t": "The AI Singularity May Have Already Begun in Summer 2026, but What Does That Actually Mean?",
-     "u": "https://www.discovermagazine.com/the-ai-singularity-may-have-already-begun-in-summer-2026-but-what-does-that-actually-mean-50201",
-     "d": "Learn from co-founder of artificial intelligence firm Anthropic, Jack Clark, that the singularity has already begun.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61384/data-center-singularity-t.jpg"
-    },
-    {
-     "t": "Space Station Cooling Is Fully Restored After a Failed Pump Took Three Spacewalks to Replace",
-     "u": "https://www.discovermagazine.com/space-station-cooling-is-fully-restored-after-a-failed-pump-took-three-spacewalks-to-replace-50206",
-     "d": "Learn how NASA and Canadian astronauts restored the International Space Station's cooling system during three spacewalks after a pump failed.",
-     "img": "https://cdn.discovermagazine.com/assets/image/61389/international-space-station-t.jpg"
     }
    ]
   }
