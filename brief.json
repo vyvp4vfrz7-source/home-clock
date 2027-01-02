@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-02T05:50+00:00",
+ "updated": "2027-01-02T17:55+00:00",
  "en": {
-  "greeting": "Good morning — Saturday 2 January",
+  "greeting": "Good evening — Saturday 2 January",
   "sections": [
    {
     "h": "Top stories",
     "items": [
      {
-      "t": "US and Israel resume bombing Iran after eight-month pause",
-      "d": "Strikes hit Tehran, Mashhad, Isfahan and other cities overnight; Israel says military sites were targeted. Iran fired missiles at Israel, its internet is nearly cut off, and the UK pulled staff from its embassy.",
-      "u": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+      "t": "Iran's supreme leader's fate unknown after US-Israeli strikes",
+      "d": "Israel believes Mojtaba Khamenei was killed in an overnight strike, but Washington has not confirmed it. Iranian state media says at least 97 people died; Trump vowed to fight on to 'total victory'.",
+      "u": "https://www.timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike/"
      },
      {
-      "t": "Cuba hints at talks after US strikes on Havana shipyard",
-      "d": "Days after the biggest US military action against Cuba since the Bay of Pigs, Havana says dialogue is possible if Washington respects international law. Cuba has cut diplomatic ties and deployed troops in the capital.",
-      "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+      "t": "Iran hits back at US embassies across the Gulf",
+      "d": "Iranian drones and missiles targeted US embassies in Doha, Riyadh and Baghdad. Officials say debris killed at least 16 people in Gulf states, widening the war's reach.",
+      "u": "https://www.yahoo.com/news/us/articles/white-house-says-us-not-161141576.html"
      },
      {
-      "t": "Oil set to climb further as Middle East conflict flares",
-      "d": "Brent ended 2026 at about $90 a barrel after a 7% jump on the last trading day, up roughly 48% for the year. Analysts expect near $95 when markets reopen, more if Iran retaliates hard.",
+      "t": "Oil braced for another jump when markets reopen",
+      "d": "Brent ended 2026 at about $90, up 48% for the year. Analysts say the new strikes could push it towards $95-100 on Monday, with Hormuz traffic still well below normal.",
       "u": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
      }
     ]
@@ -27,19 +27,14 @@
     "h": "World & politics",
     "items": [
      {
-      "t": "Israeli strikes kill 18 across Gaza on New Year's Day",
-      "d": "Attacks continued across the Gaza Strip, with children among the dead. Separately, a strike on Yemen's al-Salif port killed at least six.",
-      "u": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+      "t": "Russia resumes drone attacks as New Year truce ends",
+      "d": "Russia launched 107 drones and guided missiles overnight once the 48-hour truce expired. Kyiv says Russia broke the ceasefire nearly 10,000 times, killing 16 civilians.",
+      "u": "https://www.kyivpost.com/post/94360"
      },
      {
-      "t": "Russia and Ukraine swap 700 prisoners in New Year truce",
-      "d": "The two sides exchanged hundreds of prisoners of war as part of a holiday truce, though Kyiv reports renewed Russian attacks. Analysts say Russia gained almost no ground in 2026.",
-      "u": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
-     },
-     {
-      "t": "Pope warns of a world ruled by 'worship of power'",
-      "d": "In his New Year's Day address the Pope urged leaders to choose peace and dialogue, as conflicts from Gaza to Iran and Cuba escalate.",
-      "u": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address"
+      "t": "Kashmir avalanche toll passes 65 as rescuers search",
+      "d": "An avalanche buried a village in Indian Kashmir's Gurez Valley, in the region's worst snowfall in decades. Blizzards and snowbound roads are hampering the search for the missing.",
+      "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
      }
     ]
    },
@@ -47,14 +42,14 @@
     "h": "Business & economy",
     "items": [
      {
-      "t": "AI chip boom gives South Korea its best export year since 1973",
-      "d": "Exports rose 68% in 2026 to $1.19 trillion; December chip sales more than tripled to a record $74 billion. Seoul will nearly double AI and chip investment this year.",
-      "u": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years"
+      "t": "Cyberattacks force 18 European banks to limit online services",
+      "d": "Banks in six countries restricted online banking over two weeks; an attack on Italy's CSE locked out about five million customers. Italy reports a 900% rise in cyber incidents, blamed largely on AI.",
+      "u": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
      },
      {
-      "t": "EU ban on Russian LNG takes full effect",
-      "d": "Europe has ended imports worth about €10bn a year, a major break with Moscow. Analysts say bills won't fall, as Russia reroutes gas to Asia and the US fills the gap.",
-      "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+      "t": "UK energy bills jump 26% as new price cap starts",
+      "d": "The average direct-debit bill rises by £443 to £2,166 a year. A £100 government energy payment for many households begins arriving from Monday.",
+      "u": "https://uk.news.yahoo.com/cheaper-buses-energy-relief-changes-120000149.html"
      }
     ]
    },
@@ -62,24 +57,34 @@
     "h": "Technology",
     "items": [
      {
-      "t": "Plaud confirms hackers accessed users' voice recordings",
-      "d": "The AI note-taker maker says an intruder reached some recordings, transcripts and summaries stored on AWS. It hasn't said how many users are affected; users should turn on two-step verification.",
-      "u": "https://explainx.ai/blog/plaud-cybersecurity-incident-aws-recordings-transcriptions-january-2027"
+      "t": "Google says hackers stole code for two Gemini 4 models",
+      "d": "An attacker used a staff credential to reach a Google cloud test system on 24-25 December. Google says no models were tampered with and no customer data was taken.",
+      "u": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
      },
      {
-      "t": "OpenAI posts bold maths claims made by its AI model",
-      "d": "OpenAI published AI-generated results claiming to disprove Penrose's cosmic censorship conjecture and solve Navier-Stokes blowup. None is peer-reviewed yet, and outside experts haven't confirmed them.",
-      "u": "https://explainx.ai/blog/openai-math-december-31-cosmic-censorship-navier-stokes-grand-riemann-claimed-vs-verified-2026"
+      "t": "Anthropic says it fought off attacks at the same time",
+      "d": "Anthropic's chief executive says attackers tried and failed to break in during late December. It is unclear whether the same group targeted Google.",
+      "u": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
      },
      {
-      "t": "Greece bans social media for under-15s, an EU first",
-      "d": "From 1 January, platforms like Meta and TikTok must verify ages and close underage accounts, even with parental consent, or face fines up to 6% of global turnover.",
-      "u": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+      "t": "ChatGPT Mac app sent users' code to OpenAI despite opt-outs",
+      "d": "A security firm found the desktop app uploaded local code even with training switched off. OpenAI says the bug is fixed, the code wasn't used for training and is being deleted.",
+      "u": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/"
      },
      {
-      "t": "German lab bets on light-powered AI chips",
-      "d": "Max Planck scientists launched Luminous Intelligence Labs to build AI that computes with light rather than electricity, promising faster, greener chips, though scaling to large models is unproven.",
-      "u": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+      "t": "New York and Illinois AI safety laws take effect",
+      "d": "Makers of the most powerful AI models must now report serious safety incidents within 72 hours. Firms that only use AI tools face no new duties.",
+      "u": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+     },
+     {
+      "t": "China publishes draft national AI law",
+      "d": "The 81-article draft would require safety tests and human oversight for critical AI systems, including from overseas providers, with fines up to 10 million yuan.",
+      "u": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+     },
+     {
+      "t": "Grok 5 opens in beta at half price",
+      "d": "SpaceX's AI arm released Grok 5 by application. Its own published scores place it behind two rival models, and a full safety evaluation is still pending.",
+      "u": "https://spacexsi.com/news/grok-5"
      }
     ]
    },
@@ -87,14 +92,19 @@
     "h": "Science & health",
     "items": [
      {
-      "t": "One odd dark-matter signal sparks 'fifth force' theory",
-      "d": "A single high-energy event in the LUX-ZEPLIN detector led a physicist to propose a new force linking dark matter and ordinary matter. Scientists stress one event proves nothing yet.",
-      "u": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+      "t": "Three risk factors linked to 13 fewer dementia-free years",
+      "d": "A 26-year US study found people without high blood pressure, diabetes or smoking in midlife lived about 30 dementia-free years, versus 17.5 with all three.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm"
      },
      {
-      "t": "Bukhara deer bounce back in Uzbekistan's river forests",
-      "d": "Protected riverside forests have helped the once nearly extinct deer recover, a rare conservation success in Central Asia.",
-      "u": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+      "t": "Two brain cell types tied to depression",
+      "d": "McGill researchers found altered gene activity in certain mood-related neurons and immune cells in the brains of people with depression, pointing to more targeted treatments.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+     },
+     {
+      "t": "Webb glimpses a star's final hours before exploding",
+      "d": "NASA's James Webb telescope captured clues to what happened inside a star just before it went supernova, helping explain how massive stars die.",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
      }
     ]
    },
@@ -102,38 +112,38 @@
     "h": "UK",
     "items": [
      {
-      "t": "'Smoke-free generation' law comes into force",
-      "d": "Shops can no longer sell tobacco to anyone born on or after 1 January 2009, so the legal age rises every year. Ministers hope it ends smoking among today's young people.",
-      "u": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+      "t": "Burnham declares 2027 a 'year of doing'",
+      "d": "The prime minister's New Year message promised cheaper buses and energy help despite tight public finances; £2 bus fares in England started on 1 January.",
+      "u": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-pledges-year-of-doing-for-uk-amid-spending-crunch"
      },
      {
-      "t": "Storm Eric brings snow, ice and 70mph winds",
-      "d": "Met Office warnings covered much of Britain on New Year's Day, including snow in north London; amber cold-health alerts in northern England run until Monday morning.",
-      "u": "https://uk.news.yahoo.com/storm-eric-sees-met-office-120144121.html"
+      "t": "Ice warnings and cold alerts after Storm Eric",
+      "d": "Fresh ice warnings cover the whole UK into the weekend after snow closed roads. Cold-health alerts are amber across northern England; check on vulnerable neighbours.",
+      "u": "https://www.worcesternews.co.uk/news/national/uk-today/26859231.met-office-issues-three-new-storm-eric-ice-weather-warnings/"
      }
     ]
    }
   ]
  },
  "zh": {
-  "greeting": "早晨 — 1月2日星期六",
+  "greeting": "晚安 — 1月2日星期六",
   "sections": [
    {
     "h": "頭條新聞",
     "items": [
      {
-      "t": "美以暫停八個月後再度空襲伊朗",
-      "d": "德黑蘭、馬什哈德、伊斯法罕等多個城市一夜之間遭轟炸，以色列稱目標為軍事設施。伊朗向以色列發射導彈，國內互聯網近乎全斷，英國撤走駐伊朗使館人員。",
-      "u": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+      "t": "美以空襲後　伊朗最高領袖生死未卜",
+      "d": "以色列相信穆傑塔巴·哈梅內伊已在夜間空襲中身亡，但美方未有證實。伊朗官方媒體指最少97人死亡，特朗普揚言會打到「全面勝利」為止。",
+      "u": "https://www.timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike/"
      },
      {
-      "t": "美軍轟炸哈瓦那船廠後 古巴暗示願對話",
-      "d": "美國對古巴採取自豬灣事件以來最大規模軍事行動，古巴表示若美方尊重國際法，仍可對話。古巴已斷絕外交關係，並在首都部署軍隊。",
-      "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+      "t": "伊朗反擊　襲擊海灣多國美國大使館",
+      "d": "伊朗無人機及導彈襲擊美國駐多哈、利雅得及巴格達大使館。官員指碎片在海灣國家造成最少16人死亡，戰火進一步擴大。",
+      "u": "https://www.yahoo.com/news/us/articles/white-house-says-us-not-161141576.html"
      },
      {
-      "t": "中東戰火再起 油價料進一步上升",
-      "d": "布蘭特期油去年最後交易日急升7%，收報約90美元一桶，全年累升約48%。分析師預料復市後逼近95美元，若伊朗強烈報復更會再升。",
+      "t": "油價料周一開市再急升",
+      "d": "布蘭特期油2026年以約90美元收市，全年升48%。分析指新一輪空襲或令油價周一升向95至100美元，荷姆茲海峽航運仍遠低於正常水平。",
       "u": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
      }
     ]
@@ -142,19 +152,14 @@
     "h": "國際及政治",
     "items": [
      {
-      "t": "以軍元旦空襲加沙 至少18死",
-      "d": "加沙各地繼續遭空襲，死者包括兒童。另外，也門薩利夫港遇襲，至少六人死亡。",
-      "u": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+      "t": "新年停火結束　俄羅斯恢復無人機襲擊",
+      "d": "48小時停火期一過，俄羅斯隨即出動107架無人機及導彈夜襲。烏克蘭指俄方違反停火近萬次，造成16名平民死亡。",
+      "u": "https://www.kyivpost.com/post/94360"
      },
      {
-      "t": "俄烏新年停火期間交換700名戰俘",
-      "d": "雙方在節日停火期間交換數百名戰俘，但基輔指俄軍仍有攻擊。分析指俄羅斯2026年幾乎沒有推進。",
-      "u": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
-     },
-     {
-      "t": "教宗元旦致辭 警告世界「崇拜權力」",
-      "d": "教宗呼籲各國領袖選擇和平與對話，正值加沙、伊朗及古巴局勢升級。",
-      "u": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address"
+      "t": "克什米爾雪崩死亡人數逾65人",
+      "d": "印控克什米爾古雷茲谷一條村被雪崩掩埋，當地遭遇數十年來最嚴重降雪。暴風雪及封路阻礙搜救失蹤者。",
+      "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
      }
     ]
    },
@@ -162,14 +167,14 @@
     "h": "商業及經濟",
     "items": [
      {
-      "t": "AI晶片熱潮 南韓出口創1973年來最佳",
-      "d": "南韓2026年出口增長68%至1.19萬億美元，12月晶片出口增逾兩倍，創740億美元新高。政府今年對AI及晶片投資將近乎倍增。",
-      "u": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years"
+      "t": "網絡攻擊逼使歐洲18間銀行限制網上服務",
+      "d": "六國銀行兩星期內先後限制網上銀行服務，意大利CSE遇襲令約500萬客戶無法登入。意大利指網絡事故急增九倍，主要歸咎AI驅動的攻擊。",
+      "u": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
      },
      {
-      "t": "歐盟全面禁止進口俄羅斯液化天然氣",
-      "d": "歐洲終止每年約100億歐元的進口，與莫斯科大幅切割。分析指電費不會下降，俄氣轉銷亞洲，美國填補缺口。",
-      "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+      "t": "英國新能源價格上限生效　電費升26%",
+      "d": "以直接付款計，平均每年能源開支增加443英鎊至2,166英鎊。政府向不少家庭發放的100英鎊能源補助下周一開始發放。",
+      "u": "https://uk.news.yahoo.com/cheaper-buses-energy-relief-changes-120000149.html"
      }
     ]
    },
@@ -177,24 +182,34 @@
     "h": "科技",
     "items": [
      {
-      "t": "Plaud證實黑客取得用戶錄音",
-      "d": "AI錄音筆公司Plaud表示，有入侵者取得部分儲存於AWS的錄音、文字稿及摘要，未透露受影響人數，建議用戶啟用雙重驗證。",
-      "u": "https://explainx.ai/blog/plaud-cybersecurity-incident-aws-recordings-transcriptions-january-2027"
+      "t": "Google證實黑客盜取兩款Gemini 4模型代碼",
+      "d": "黑客利用員工帳戶登入權限，於12月24至25日入侵Google雲端測試系統。Google指模型未被竄改，亦無客戶資料外洩。",
+      "u": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
      },
      {
-      "t": "OpenAI公布其AI模型得出的驚人數學結果",
-      "d": "OpenAI發表由AI產生的結果，聲稱推翻彭羅斯「宇宙審查」猜想，並解決納維-斯托克斯方程爆破問題，但仍未經同行評審或外界證實。",
-      "u": "https://explainx.ai/blog/openai-math-december-31-cosmic-censorship-navier-stokes-grand-riemann-claimed-vs-verified-2026"
+      "t": "Anthropic稱同期成功擊退入侵",
+      "d": "Anthropic行政總裁表示，12月下旬有人企圖入侵公司但失敗。暫不清楚是否與入侵Google的是同一批人。",
+      "u": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
      },
      {
-      "t": "希臘禁15歲以下用社交媒體 歐盟首例",
-      "d": "由1月1日起，Meta、TikTok等平台須核實年齡並關閉未成年帳戶，家長同意亦不例外，違者最高罰全球營業額6%。",
-      "u": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+      "t": "ChatGPT Mac版無視私隱設定上傳用戶代碼",
+      "d": "保安公司發現，即使用戶關閉訓練選項，桌面程式仍會上傳本機代碼。OpenAI稱漏洞已修補，代碼未用作訓練並正刪除。",
+      "u": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/"
      },
      {
-      "t": "德國實驗室研發光運算AI晶片",
-      "d": "馬克斯普朗克研究所成立新公司，以光代替電進行AI運算，有望更快更環保，但能否用於大型模型仍未證實。",
-      "u": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+      "t": "紐約州及伊利諾州AI安全法生效",
+      "d": "最強大AI模型的開發商須在72小時內通報嚴重安全事故；只使用AI工具的企業則毋須承擔新責任。",
+      "u": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+     },
+     {
+      "t": "中國公布全國人工智能法草案",
+      "d": "草案共81條，要求關鍵AI系統進行安全測試及由人類監督，境外供應商亦受規管，罰款最高1,000萬元人民幣。",
+      "u": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+     },
+     {
+      "t": "Grok 5半價開放測試",
+      "d": "Grok 5以申請形式推出測試版，價格減半。其自行公布的成績仍落後兩款對手模型，完整安全評估尚未完成。",
+      "u": "https://spacexsi.com/news/grok-5"
      }
     ]
    },
@@ -202,14 +217,19 @@
     "h": "科學及健康",
     "items": [
      {
-      "t": "一個暗物質異常訊號 引發「第五種力」理論",
-      "d": "LUX-ZEPLIN探測器錄得一次高能量事件，有物理學家提出暗物質與普通物質之間存在新的基本力，但科學家強調單一事件未能證明。",
-      "u": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+      "t": "三大風險因素　少13年無認知障礙歲月",
+      "d": "美國一項為期26年研究發現，中年沒有高血壓、糖尿病及吸煙習慣的人，平均有約30年無認知障礙，三者皆有則只有17.5年。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm"
      },
      {
-      "t": "烏茲別克河岸森林助布哈拉鹿重生",
-      "d": "受保護的河岸森林令曾瀕臨絕種的布哈拉鹿數量回升，是中亞罕見的保育成功例子。",
-      "u": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+      "t": "兩類腦細胞與抑鬱症有關",
+      "d": "麥基爾大學研究發現，抑鬱症患者腦內部分與情緒相關的神經元及免疫細胞基因活動出現變化，有助研發更精準療法。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+     },
+     {
+      "t": "韋伯望遠鏡窺見恆星爆炸前數小時",
+      "d": "NASA韋伯太空望遠鏡捕捉到一顆恆星變成超新星前內部變化的線索，有助了解大質量恆星如何死亡。",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
      }
     ]
    },
@@ -217,14 +237,14 @@
     "h": "英國",
     "items": [
      {
-      "t": "「無煙世代」法例生效",
-      "d": "商店不得再向2009年1月1日或之後出生人士出售煙草，合法年齡每年遞增。政府期望令今日的年輕人不再吸煙。",
-      "u": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+      "t": "賓咸宣布2027年為「實幹之年」",
+      "d": "首相新年致辭承諾在公共財政緊絀下仍會推出更便宜巴士及能源援助；英格蘭2英鎊巴士車費上限已於1月1日實施。",
+      "u": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-pledges-year-of-doing-for-uk-amid-spending-crunch"
      },
      {
-      "t": "風暴埃里克帶來大雪、結冰及時速70英里強風",
-      "d": "氣象局元旦向英國大部分地區發出警告，倫敦北部亦有雪；英格蘭北部琥珀級嚴寒健康警報維持至周一早上。",
-      "u": "https://uk.news.yahoo.com/storm-eric-sees-met-office-120144121.html"
+      "t": "風暴Eric過後　全英發出結冰警告",
+      "d": "大雪導致封路後，氣象局向全英發出新一輪結冰警告，持續至周末。英格蘭北部寒冷健康警報升至琥珀級，呼籲多關心體弱鄰居。",
+      "u": "https://www.worcesternews.co.uk/news/national/uk-today/26859231.met-office-issues-three-new-storm-eric-ice-weather-warnings/"
      }
     ]
    }
@@ -232,68 +252,76 @@
  },
  "sources": [
   {
-   "title": "iran",
-   "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+   "title": "Iran's supreme leader's fate unknown after US-Israeli strikes",
+   "url": "https://www.timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike/"
   },
   {
-   "title": "cuba",
-   "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+   "title": "Iran hits back at US embassies across the Gulf",
+   "url": "https://www.yahoo.com/news/us/articles/white-house-says-us-not-161141576.html"
   },
   {
-   "title": "oil",
+   "title": "Oil braced for another jump when markets reopen",
    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
   },
   {
-   "title": "gaza",
-   "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+   "title": "Russia resumes drone attacks as New Year truce ends",
+   "url": "https://www.kyivpost.com/post/94360"
   },
   {
-   "title": "pow",
-   "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
+   "title": "Kashmir avalanche toll passes 65 as rescuers search",
+   "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
   },
   {
-   "title": "pope",
-   "url": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address"
+   "title": "Cyberattacks force 18 European banks to limit online services",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
   },
   {
-   "title": "korea",
-   "url": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years"
+   "title": "UK energy bills jump 26% as new price cap starts",
+   "url": "https://uk.news.yahoo.com/cheaper-buses-energy-relief-changes-120000149.html"
   },
   {
-   "title": "lng",
-   "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+   "title": "Google says hackers stole code for two Gemini 4 models",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
   },
   {
-   "title": "plaud",
-   "url": "https://explainx.ai/blog/plaud-cybersecurity-incident-aws-recordings-transcriptions-january-2027"
+   "title": "Anthropic says it fought off attacks at the same time",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
   },
   {
-   "title": "oai",
-   "url": "https://explainx.ai/blog/openai-math-december-31-cosmic-censorship-navier-stokes-grand-riemann-claimed-vs-verified-2026"
+   "title": "ChatGPT Mac app sent users' code to OpenAI despite opt-outs",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/"
   },
   {
-   "title": "light",
-   "url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+   "title": "New York and Illinois AI safety laws take effect",
+   "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
   },
   {
-   "title": "greece",
-   "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+   "title": "China publishes draft national AI law",
+   "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
   },
   {
-   "title": "force",
-   "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+   "title": "Grok 5 opens in beta at half price",
+   "url": "https://spacexsi.com/news/grok-5"
   },
   {
-   "title": "deer",
-   "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+   "title": "Three risk factors linked to 13 fewer dementia-free years",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm"
   },
   {
-   "title": "smoke",
-   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+   "title": "Two brain cell types tied to depression",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
   },
   {
-   "title": "storm",
-   "url": "https://uk.news.yahoo.com/storm-eric-sees-met-office-120144121.html"
+   "title": "Webb glimpses a star's final hours before exploding",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+  },
+  {
+   "title": "Burnham declares 2027 a 'year of doing'",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-pledges-year-of-doing-for-uk-amid-spending-crunch"
+  },
+  {
+   "title": "Ice warnings and cold alerts after Storm Eric",
+   "url": "https://www.worcesternews.co.uk/news/national/uk-today/26859231.met-office-issues-three-new-storm-eric-ice-weather-warnings/"
   }
  ]
 }
